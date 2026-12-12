@@ -1,0 +1,338 @@
+= Ghana | Premier League 1999
+
+# Date       Sun Feb 07 1999 - Sun Oct 03 1999 (238d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesg/gha99.html
+# Left out   Okwawu United FC v Ashanti Gold SC  1999-09-26 (abandoned)
+
+
+▪ Matchday 1
+  Sun Feb 7 1999
+           Accra Hearts of Oak SC   v Afienya United FC         4-1
+           Ashanti Gold SC          v Swedru All Blacks FC      3-1
+           Cape Coast Ebusua Dwarfs v Asante Kotoko SC          3-0
+           GHAPOHA Readers FC       v Great Olympics FC         0-0
+           King Faisal FC           v Real Tamale United FC     0-0
+           Dawu Youngstars FC       v Bofoakwa Tano FC          3-1
+           Sekondi Hasaacas FC      v Liberty Professionals FC  0-1
+           Okwawu United FC         v Power FC                  2-0
+
+▪ Matchday 2
+  Wed Feb 10
+           Asante Kotoko SC         v Ashanti Gold SC           1-0
+           Power FC                 v Accra Hearts of Oak SC    1-1
+           Afienya United FC        v Cape Coast Ebusua Dwarfs  0-1
+           Swedru All Blacks FC     v King Faisal FC            1-0
+           Bofoakwa Tano FC         v Sekondi Hasaacas FC       0-0
+           Real Tamale United FC    v GHAPOHA Readers FC        1-1
+           Great Olympics FC        v Dawu Youngstars FC        0-0
+           Liberty Professionals FC v Okwawu United FC          0-1
+
+▪ Matchday 3
+  Sun Feb 14
+           Accra Hearts of Oak SC   v Liberty Professionals FC  2-0
+           Dawu Youngstars FC       v Real Tamale United FC     1-1
+           Sekondi Hasaacas FC      v Great Olympics FC         2-0
+           Okwawu United FC         v Bofoakwa Tano FC          1-0
+           Cape Coast Ebusua Dwarfs v Power FC                  1-0
+           Ashanti Gold SC          v Afienya United FC         5-0
+           Asante Kotoko SC         v Swedru All Blacks FC      3-1
+           GHAPOHA Readers FC       v King Faisal FC            3-1
+
+▪ Matchday 4
+  Sun Mar 21
+           Real Tamale United FC    v Sekondi Hasaacas FC       0-1
+           King Faisal FC           v Dawu Youngstars FC        2-0
+           Afienya United FC        v Asante Kotoko SC          1-1
+           Power FC                 v Ashanti Gold SC           1-0
+           Liberty Professionals FC v Cape Coast Ebusua Dwarfs  1-3
+           Bofoakwa Tano FC         v Accra Hearts of Oak SC    0-3
+           Great Olympics FC        v Okwawu United FC          3-2
+           Swedru All Blacks FC     v GHAPOHA Readers FC        4-0
+
+▪ Matchday 5
+  Wed Mar 24
+           Dawu Youngstars FC       v GHAPOHA Readers FC        5-1
+           Sekondi Hasaacas FC      v King Faisal FC            1-1
+           Okwawu United FC         v Real Tamale United FC     3-0
+           Accra Hearts of Oak SC   v Great Olympics FC         0-1
+           Cape Coast Ebusua Dwarfs v Bofoakwa Tano FC          1-0
+           Ashanti Gold SC          v Liberty Professionals FC  2-3
+           Asante Kotoko SC         v Power FC                  0-1
+           Afienya United FC        v Swedru All Blacks FC      1-1
+
+▪ Matchday 6
+  Sun Mar 28
+           Real Tamale United FC    v Accra Hearts of Oak SC    1-2
+           King Faisal FC           v Okwawu United FC          2-0
+           GHAPOHA Readers FC       v Sekondi Hasaacas FC       0-0
+           Power FC                 v Afienya United FC         1-0
+           Liberty Professionals FC v Asante Kotoko SC          1-2
+           Bofoakwa Tano FC         v Ashanti Gold SC           1-0
+           Great Olympics FC        v Cape Coast Ebusua Dwarfs  2-0
+           Swedru All Blacks FC     v Dawu Youngstars FC        0-1
+
+▪ Matchday 7
+  Sun Apr 11
+           Sekondi Hasaacas FC      v Dawu Youngstars FC        2-0
+           Okwawu United FC         v GHAPOHA Readers FC        0-0
+           Accra Hearts of Oak SC   v King Faisal FC            2-2
+           Cape Coast Ebusua Dwarfs v Real Tamale United FC     2-3
+           Ashanti Gold SC          v Great Olympics FC         1-0
+           Asante Kotoko SC         v Bofoakwa Tano FC          3-1
+           Afienya United FC        v Liberty Professionals FC  0-1
+           Power FC                 v Swedru All Blacks FC      1-1
+
+▪ Matchday 8
+  Sat Apr 17
+           Real Tamale United FC    v Ashanti Gold SC           2-0
+           King Faisal FC           v Cape Coast Ebusua Dwarfs  3-3
+           GHAPOHA Readers FC       v Accra Hearts of Oak SC    1-2
+           Dawu Youngstars FC       v Okwawu United FC          0-0
+           Liberty Professionals FC v Power FC                  2-0
+           Bofoakwa Tano FC         v Afienya United FC         2-1
+           Great Olympics FC        v Asante Kotoko SC          1-0
+           Swedru All Blacks FC     v Sekondi Hasaacas FC       2-2
+
+▪ Matchday 9
+  Sun Apr 25
+           Okwawu United FC         v Sekondi Hasaacas FC       0-2
+           Accra Hearts of Oak SC   v Dawu Youngstars FC        5-1
+           Cape Coast Ebusua Dwarfs v GHAPOHA Readers FC        0-0
+           Ashanti Gold SC          v King Faisal FC            1-0
+           Asante Kotoko SC         v Real Tamale United FC     2-1
+           Afienya United FC        v Great Olympics FC         0-2
+           Power FC                 v Bofoakwa Tano FC          1-0
+           Liberty Professionals FC v Swedru All Blacks FC      2-0
+
+▪ Matchday 10
+  Wed Apr 28
+           Real Tamale United FC    v Afienya United FC         4-0
+           King Faisal FC           v Asante Kotoko SC          1-2
+           GHAPOHA Readers FC       v Ashanti Gold SC           1-2
+           Dawu Youngstars FC       v Cape Coast Ebusua Dwarfs  3-1
+           Sekondi Hasaacas FC      v Accra Hearts of Oak SC    1-0
+           Bofoakwa Tano FC         v Liberty Professionals FC  1-0
+           Great Olympics FC        v Power FC                  3-2
+           Swedru All Blacks FC     v Okwawu United FC          0-3
+
+▪ Matchday 11
+  Sun May 2
+           Accra Hearts of Oak SC   v Okwawu United FC          2-1
+           Cape Coast Ebusua Dwarfs v Sekondi Hasaacas FC       1-1
+           Ashanti Gold SC          v Dawu Youngstars FC        2-0
+           Asante Kotoko SC         v GHAPOHA Readers FC        3-0
+           Afienya United FC        v King Faisal FC            2-1
+           Power FC                 v Real Tamale United FC     4-1
+           Liberty Professionals FC v Great Olympics FC         1-1
+           Bofoakwa Tano FC         v Swedru All Blacks FC      1-2
+
+▪ Matchday 12
+  Sun May 9
+           Real Tamale United FC    v Liberty Professionals FC  2-0
+           King Faisal FC           v Power FC                  0-0
+           GHAPOHA Readers FC       v Afienya United FC         0-0
+           Dawu Youngstars FC       v Asante Kotoko SC          1-1
+           Sekondi Hasaacas FC      v Ashanti Gold SC           0-1
+           Okwawu United FC         v Cape Coast Ebusua Dwarfs  2-1
+           Great Olympics FC        v Bofoakwa Tano FC          2-1
+           Swedru All Blacks FC     v Accra Hearts of Oak SC    1-1
+
+▪ Matchday 13
+  Sun May 16
+           Cape Coast Ebusua Dwarfs v Accra Hearts of Oak SC    2-1
+           Ashanti Gold SC          v Okwawu United FC          1-0
+           Asante Kotoko SC         v Sekondi Hasaacas FC       1-1
+           Afienya United FC        v Dawu Youngstars FC        1-1
+           Power FC                 v GHAPOHA Readers FC        0-1
+           Liberty Professionals FC v King Faisal FC            1-0
+           Bofoakwa Tano FC         v Real Tamale United FC     2-1
+           Great Olympics FC        v Swedru All Blacks FC      1-0
+
+▪ Matchday 14
+  Sun May 23
+           Real Tamale United FC    v Great Olympics FC         3-0
+           King Faisal FC           v Bofoakwa Tano FC          1-0
+           GHAPOHA Readers FC       v Liberty Professionals FC  1-0
+           Dawu Youngstars FC       v Power FC                  0-0
+           Sekondi Hasaacas FC      v Afienya United FC         5-1
+           Okwawu United FC         v Asante Kotoko SC          2-3
+           Accra Hearts of Oak SC   v Ashanti Gold SC           1-0
+           Swedru All Blacks FC     v Cape Coast Ebusua Dwarfs  0-1
+
+▪ Matchday 15
+  Sun May 30
+           Ashanti Gold SC          v Cape Coast Ebusua Dwarfs  1-0
+           Asante Kotoko SC         v Accra Hearts of Oak SC    0-1
+           Afienya United FC        v Okwawu United FC          0-2
+           Power FC                 v Sekondi Hasaacas FC       0-1
+           Liberty Professionals FC v Dawu Youngstars FC        2-2
+           Bofoakwa Tano FC         v GHAPOHA Readers FC        1-0
+           Great Olympics FC        v King Faisal FC            0-1
+           Swedru All Blacks FC     v Real Tamale United FC     2-1
+
+▪ Matchday 16
+  Sun Jun 20
+           Afienya United FC        v Accra Hearts of Oak SC    0-1
+           Swedru All Blacks FC     v Ashanti Gold SC           2-0
+           Asante Kotoko SC         v Cape Coast Ebusua Dwarfs  3-4
+           Great Olympics FC        v GHAPOHA Readers FC        1-1
+           Real Tamale United FC    v King Faisal FC            1-0
+           Bofoakwa Tano FC         v Dawu Youngstars FC        1-0
+           Liberty Professionals FC v Sekondi Hasaacas FC       3-0
+           Power FC                 v Okwawu United FC          2-1
+
+▪ Matchday 17
+  Sun Jun 27
+           Accra Hearts of Oak SC   v Power FC                  4-1
+           Cape Coast Ebusua Dwarfs v Afienya United FC         1-0
+           King Faisal FC           v Swedru All Blacks FC      3-1
+           Sekondi Hasaacas FC      v Bofoakwa Tano FC          3-1
+           GHAPOHA Readers FC       v Real Tamale United FC     0-1
+           Dawu Youngstars FC       v Great Olympics FC         0-0
+           Okwawu United FC         v Liberty Professionals FC  1-0
+           Ashanti Gold SC          v Asante Kotoko SC          1-0
+
+▪ Matchday 18
+  Wed Jul 7
+           Great Olympics FC        v Sekondi Hasaacas FC       2-0
+           Afienya United FC        v Ashanti Gold SC           1-2
+           King Faisal FC           v GHAPOHA Readers FC        2-1
+           Real Tamale United FC    v Dawu Youngstars FC        3-1
+           Power FC                 v Cape Coast Ebusua Dwarfs  1-0
+           Bofoakwa Tano FC         v Okwawu United FC          1-0
+           Liberty Professionals FC v Accra Hearts of Oak SC    0-1
+           Swedru All Blacks FC     v Asante Kotoko SC          0-1
+
+▪ Matchday 19
+  Sun Jul 11
+           Accra Hearts of Oak SC   v Bofoakwa Tano FC          4-0
+           Asante Kotoko SC         v Afienya United FC         1-0
+           Sekondi Hasaacas FC      v Real Tamale United FC     1-0
+           Ashanti Gold SC          v Power FC                  1-0
+           Okwawu United FC         v Great Olympics FC         2-1
+           Cape Coast Ebusua Dwarfs v Liberty Professionals FC  2-0
+           Dawu Youngstars FC       v King Faisal FC            0-0
+           GHAPOHA Readers FC       v Swedru All Blacks FC      0-0
+
+▪ Matchday 20
+  Sun Jul 18
+           Great Olympics FC        v Accra Hearts of Oak SC    2-2
+           GHAPOHA Readers FC       v Dawu Youngstars FC        2-1
+           King Faisal FC           v Sekondi Hasaacas FC       1-0
+           Real Tamale United FC    v Okwawu United FC          1-0
+           Bofoakwa Tano FC         v Cape Coast Ebusua Dwarfs  1-1
+           Power FC                 v Asante Kotoko SC          0-1
+           Swedru All Blacks FC     v Afienya United FC         3-0
+           Liberty Professionals FC v Ashanti Gold SC           1-0
+
+▪ Matchday 21
+  Wed Jul 21
+           Accra Hearts of Oak SC   v Real Tamale United FC     3-2
+           Asante Kotoko SC         v Liberty Professionals FC  1-0
+           Ashanti Gold SC          v Bofoakwa Tano FC          2-0
+           Sekondi Hasaacas FC      v GHAPOHA Readers FC        2-1
+           Cape Coast Ebusua Dwarfs v Great Olympics FC         1-1
+           Okwawu United FC         v King Faisal FC            2-1
+           Dawu Youngstars FC       v Swedru All Blacks FC      3-2
+           Afienya United FC        v Power FC                  0-0
+
+▪ Matchday 22
+  Sun Aug 8
+           Great Olympics FC        v Ashanti Gold SC           3-1
+           Bofoakwa Tano FC         v Asante Kotoko SC          0-1
+           Real Tamale United FC    v Cape Coast Ebusua Dwarfs  1-0
+           Dawu Youngstars FC       v Sekondi Hasaacas FC       2-0
+           King Faisal FC           v Accra Hearts of Oak SC    0-0
+           Swedru All Blacks FC     v Power FC                  2-0
+           GHAPOHA Readers FC       v Okwawu United FC          2-1
+           Liberty Professionals FC v Afienya United FC         1-0
+
+▪ Matchday 23
+  Sun Aug 15
+           Asante Kotoko SC         v Great Olympics FC         1-1
+           Accra Hearts of Oak SC   v GHAPOHA Readers FC        2-1
+           Ashanti Gold SC          v Real Tamale United FC     0-1
+           Sekondi Hasaacas FC      v Swedru All Blacks FC      1-0
+           Okwawu United FC         v Dawu Youngstars FC        1-0
+           Power FC                 v Liberty Professionals FC  0-0
+           Afienya United FC        v Bofoakwa Tano FC          0-0
+           Cape Coast Ebusua Dwarfs v King Faisal FC            2-1
+
+▪ Matchday 24
+  Sun Aug 22
+           Great Olympics FC        v Afienya United FC         2-0
+           Real Tamale United FC    v Asante Kotoko SC          2-0
+           Bofoakwa Tano FC         v Power FC                  2-1
+           GHAPOHA Readers FC       v Cape Coast Ebusua Dwarfs  2-0
+           King Faisal FC           v Ashanti Gold SC           2-1
+           Swedru All Blacks FC     v Liberty Professionals FC  1-0
+           Accra Hearts of Oak SC   v Dawu Youngstars FC        3-1
+           Sekondi Hasaacas FC      v Okwawu United FC          0-1
+
+▪ Matchday 25
+  Sun Aug 29
+           Asante Kotoko SC         v King Faisal FC            1-3
+           Accra Hearts of Oak SC   v Sekondi Hasaacas FC       2-1
+           Power FC                 v Great Olympics FC         2-1
+           Ashanti Gold SC          v GHAPOHA Readers FC        0-0
+           Afienya United FC        v Real Tamale United FC     0-0
+           Cape Coast Ebusua Dwarfs v Dawu Youngstars FC        1-0
+           Okwawu United FC         v Swedru All Blacks FC      2-0
+           Liberty Professionals FC v Bofoakwa Tano FC          4-0
+
+▪ Matchday 26
+  Sun Sep 12
+           Great Olympics FC        v Liberty Professionals FC  0-1
+           King Faisal FC           v Afienya United FC         2-1
+           Real Tamale United FC    v Power FC                  4-1
+           Sekondi Hasaacas FC      v Cape Coast Ebusua Dwarfs  1-0
+           Swedru All Blacks FC     v Bofoakwa Tano FC          2-0
+           Okwawu United FC         v Accra Hearts of Oak SC    3-2
+           GHAPOHA Readers FC       v Asante Kotoko SC          1-1
+           Dawu Youngstars FC       v Ashanti Gold SC           3-2
+
+▪ Matchday 27
+  Sun Sep 19
+           Liberty Professionals FC v Real Tamale United FC     3-1
+           Power FC                 v King Faisal FC            1-1
+           Afienya United FC        v GHAPOHA Readers FC        0-0
+           Asante Kotoko SC         v Dawu Youngstars FC        2-1
+           Ashanti Gold SC          v Sekondi Hasaacas FC       3-0
+           Cape Coast Ebusua Dwarfs v Okwawu United FC          2-0
+           Bofoakwa Tano FC         v Great Olympics FC         1-0
+           Accra Hearts of Oak SC   v Swedru All Blacks FC      3-0
+
+▪ Matchday 28
+  Sun Sep 26
+           Accra Hearts of Oak SC   v Cape Coast Ebusua Dwarfs  0-1
+           Swedru All Blacks FC     v Great Olympics FC         1-0
+           King Faisal FC           v Liberty Professionals FC  1-0
+           Sekondi Hasaacas FC      v Asante Kotoko SC          0-1
+           Real Tamale United FC    v Bofoakwa Tano FC          4-0
+           Dawu Youngstars FC       v Afienya United FC         1-0
+           GHAPOHA Readers FC       v Power FC                  1-1
+           Okwawu United FC         v Ashanti Gold SC           2-0
+
+▪ Matchday 29
+  Wed Sep 29
+           Great Olympics FC        v Real Tamale United FC     0-2
+           Asante Kotoko SC         v Okwawu United FC          2-0
+           Bofoakwa Tano FC         v King Faisal FC            2-1
+           Ashanti Gold SC          v Accra Hearts of Oak SC    2-1
+           Cape Coast Ebusua Dwarfs v Swedru All Blacks FC      4-1
+           Power FC                 v Dawu Youngstars FC        1-1
+           Afienya United FC        v Sekondi Hasaacas FC       1-0
+           Liberty Professionals FC v GHAPOHA Readers FC        1-2
+
+▪ Matchday 30
+  Sun Oct 3
+           Accra Hearts of Oak SC   v Asante Kotoko SC          2-0
+           Cape Coast Ebusua Dwarfs v Ashanti Gold SC           1-0
+           Real Tamale United FC    v Swedru All Blacks FC      4-1
+           King Faisal FC           v Great Olympics FC         1-0
+           GHAPOHA Readers FC       v Bofoakwa Tano FC          1-0
+           Sekondi Hasaacas FC      v Power FC                  1-3
+           Okwawu United FC         v Afienya United FC         3-1
+           Dawu Youngstars FC       v Liberty Professionals FC  3-1

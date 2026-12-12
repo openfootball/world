@@ -1,0 +1,204 @@
+= Ghana | Premier League 2019
+
+# Date       Sat Mar 30 2019 - Sun Jun 23 2019 (85d)
+# Teams      15
+# Matches    99
+# Stages     Group A (North) (42)  Group B (South) (56)  Playoff Stage (1)
+# Source     https://www.rsssf.org/tablesg/gha2019.html
+# No date    Accra Hearts of Oak SC v Asante Kotoko SC  1-1, 4-5 pen
+# No date    Ashanti Gold SC v Karela United FC  0-1
+# Left out   Techiman Eleven Wonders FC v Ashanti Gold SC  2019-05-23 (abandoned)
+# Left out   Cape Coast Ebusua Dwarfs v Dreams FC  2019-05-15 (abandoned)
+
+
+▪ Group A (North), Matchday 1
+  Sat Mar 30 2019
+           Asante Kotoko SC              v Aduana FC                      1-0
+           Ashanti Gold SC               v Techiman Eleven Wonders FC     2-0
+  Wed May 1
+           Berekum Chelsea FC            v Medeama SC                     1-2
+
+▪ Group A (North), Matchday 2
+  Tue Apr 2
+           Aduana FC                     v Techiman Eleven Wonders FC     2-1
+           Bechem United FC              v Ashanti Gold SC                0-0
+  Wed Apr 3
+           Medeama SC                    v Asante Kotoko SC               1-0
+
+▪ Group A (North), Matchday 3
+  Sat Apr 6
+           Aduana FC                     v Ashanti Gold SC                0-0
+           Bechem United FC              v Berekum Chelsea FC             1-0
+           Techiman Eleven Wonders FC    v Asante Kotoko SC               0-3
+
+▪ Group A (North), Matchday 4
+  Tue Apr 9
+           Berekum Chelsea FC            v Aduana FC                      0-1
+           Medeama SC                    v Bechem United FC               3-2
+           Asante Kotoko SC              v Ashanti Gold SC                2-0
+
+▪ Group A (North), Matchday 5
+  Sun Apr 14
+           Ashanti Gold SC               v Medeama SC                     1-0
+           Bechem United FC              v Asante Kotoko SC               1-1
+           Techiman Eleven Wonders FC    v Berekum Chelsea FC             2-0
+
+▪ Group A (North), Matchday 6
+  Sun Apr 21
+           Berekum Chelsea FC            v Ashanti Gold SC                1-0
+           Medeama SC                    v Techiman Eleven Wonders FC     1-0
+           Bechem United FC              v Aduana FC                      1-1
+
+▪ Group A (North), Matchday 7
+  Wed Apr 24
+           Asante Kotoko SC              v Berekum Chelsea FC             2-0
+           Aduana FC                     v Medeama SC                     1-1
+           Techiman Eleven Wonders FC    v Bechem United FC               0-0
+
+▪ Group A (North), Matchday 8
+  Sun Apr 28
+           Berekum Chelsea FC            v Asante Kotoko SC               0-0
+           Medeama SC                    v Aduana FC                      1-0
+           Bechem United FC              v Techiman Eleven Wonders FC     0-3
+
+▪ Group A (North), Matchday 9
+  Sun May 5
+           Aduana FC                     v Bechem United FC               2-0
+           Ashanti Gold SC               v Berekum Chelsea FC             2-1
+           Techiman Eleven Wonders FC    v Medeama SC                     2-1
+
+▪ Group A (North), Matchday 10
+  Wed May 8
+           Medeama SC                    v Ashanti Gold SC                1-0
+           Asante Kotoko SC              v Bechem United FC               1-1
+           Berekum Chelsea FC            v Techiman Eleven Wonders FC     1-1
+
+▪ Group A (North), Matchday 11
+  Sat May 11
+           Aduana FC                     v Berekum Chelsea FC             1-0
+  Sun May 12
+           Ashanti Gold SC               v Asante Kotoko SC               1-0
+           Bechem United FC              v Medeama SC                     1-0
+
+▪ Group A (North), Matchday 12
+  Wed May 15
+           Ashanti Gold SC               v Aduana FC                      4-1
+           Berekum Chelsea FC            v Bechem United FC               1-3
+           Asante Kotoko SC              v Techiman Eleven Wonders FC     1-0
+
+▪ Group A (North), Matchday 13
+  Sun May 19
+           Techiman Eleven Wonders FC    v Aduana FC                      0-0
+           Ashanti Gold SC               v Bechem United FC               4-0
+           Asante Kotoko SC              v Medeama SC                     2-0
+
+▪ Group A (North), Matchday 14
+  Thu May 23
+           Medeama SC                    v Berekum Chelsea FC             2-0
+           Aduana FC                     v Asante Kotoko SC               1-1
+  Fri May 24
+           Techiman Eleven Wonders FC    v Ashanti Gold SC                0-3
+
+▪ Group B (South), Matchday 1
+  Sat Mar 30
+           Accra Hearts of Oak SC        v Dreams FC                      1-0
+           Cape Coast Ebusua Dwarfs      v Karela United FC               1-2
+           Inter Allies FC               v Elmina Sharks FC               0-0
+           West African Football Academy v Liberty Professionals FC       3-1
+
+▪ Group B (South), Matchday 2
+  Tue Apr 2
+           Liberty Professionals FC      v Cape Coast Ebusua Dwarfs       4-0
+           Dreams FC                     v Karela United FC               1-1
+           West African Football Academy v Inter Allies FC                1-1
+           Elmina Sharks FC              v Accra Hearts of Oak SC         1-0
+
+▪ Group B (South), Matchday 3
+  Sat Apr 6
+           Liberty Professionals FC      v Inter Allies FC                2-1
+           Dreams FC                     v Cape Coast Ebusua Dwarfs       1-0
+           Elmina Sharks FC              v West African Football Academy  0-0
+           Karela United FC              v Accra Hearts of Oak SC         1-0
+
+▪ Group B (South), Matchday 4
+  Tue Apr 9
+           Accra Hearts of Oak SC        v Cape Coast Ebusua Dwarfs       2-1
+           West African Football Academy v Karela United FC               2-1
+           Elmina Sharks FC              v Liberty Professionals FC       0-0
+  Wed Apr 10
+           Inter Allies FC               v Dreams FC                      2-1
+
+▪ Group B (South), Matchday 5
+  Sun Apr 14
+           Liberty Professionals FC      v Accra Hearts of Oak SC         0-1
+           Cape Coast Ebusua Dwarfs      v Elmina Sharks FC               0-0
+           Dreams FC                     v West African Football Academy  1-1
+           Karela United FC              v Inter Allies FC                3-1
+
+▪ Group B (South), Matchday 6
+  Sun Apr 21
+           Liberty Professionals FC      v Dreams FC                      1-0
+           Inter Allies FC               v Cape Coast Ebusua Dwarfs       0-1
+           West African Football Academy v Accra Hearts of Oak SC         3-2
+           Elmina Sharks FC              v Karela United FC               2-0
+
+▪ Group B (South), Matchday 7
+  Wed Apr 24
+           Cape Coast Ebusua Dwarfs      v West African Football Academy  1-0
+           Dreams FC                     v Elmina Sharks FC               0-0
+           Karela United FC              v Liberty Professionals FC       1-0
+           Accra Hearts of Oak SC        v Inter Allies FC                2-0
+
+▪ Group B (South), Matchday 8
+  Sun Apr 28
+           Liberty Professionals FC      v Karela United FC               3-3
+           Inter Allies FC               v Accra Hearts of Oak SC         0-2
+           West African Football Academy v Cape Coast Ebusua Dwarfs       2-0
+           Elmina Sharks FC              v Dreams FC                      5-1
+
+▪ Group B (South), Matchday 9
+  Sun May 5
+           Karela United FC              v Elmina Sharks FC               1-0
+           Cape Coast Ebusua Dwarfs      v Inter Allies FC                2-1
+           Dreams FC                     v Liberty Professionals FC       0-0
+           Accra Hearts of Oak SC        v West African Football Academy  4-0
+
+▪ Group B (South), Matchday 10
+  Wed May 8
+           West African Football Academy v Dreams FC                      3-1
+           Elmina Sharks FC              v Cape Coast Ebusua Dwarfs       0-0
+           Inter Allies FC               v Karela United FC               2-2
+           Accra Hearts of Oak SC        v Liberty Professionals FC       0-0
+
+▪ Group B (South), Matchday 11
+  Sun May 12
+           Liberty Professionals FC      v Elmina Sharks FC               3-1
+           Cape Coast Ebusua Dwarfs      v Accra Hearts of Oak SC         1-2
+           Dreams FC                     v Inter Allies FC                1-0
+           Karela United FC              v West African Football Academy  2-0
+
+▪ Group B (South), Matchday 12
+  Wed May 15
+           West African Football Academy v Elmina Sharks FC               0-1
+           Inter Allies FC               v Liberty Professionals FC       0-2
+           Accra Hearts of Oak SC        v Karela United FC               1-0
+  Thu May 16
+           Cape Coast Ebusua Dwarfs      v Dreams FC                      1-2
+
+▪ Group B (South), Matchday 13
+  Sun May 19
+           Karela United FC              v Dreams FC                      2-0
+           Accra Hearts of Oak SC        v Elmina Sharks FC               3-1
+           Cape Coast Ebusua Dwarfs      v Liberty Professionals FC       1-2
+           Inter Allies FC               v West African Football Academy  4-2
+
+▪ Group B (South), Matchday 14
+  Sun May 26
+           Karela United FC              v Cape Coast Ebusua Dwarfs       1-0
+           Dreams FC                     v Accra Hearts of Oak SC         1-0
+           Elmina Sharks FC              v Inter Allies FC                1-0
+           Liberty Professionals FC      v West African Football Academy  2-0
+
+▪ Playoff Stage, Final
+  Sun Jun 23
+           Asante Kotoko SC              v Karela United FC               1-1, 4-1 pen
