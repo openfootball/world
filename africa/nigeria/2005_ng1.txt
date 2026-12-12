@@ -1,0 +1,579 @@
+= Nigeria | Professional Football League 2005
+
+# Date       Sat Feb 12 2005 - Sun Dec 18 2005 (309d)
+# Teams      20
+# Matches    380
+# Source     https://www.rsssf.org/tablesn/nig05.html
+# Left out   Niger Tornadoes FC v Bridge FC  2005-05-28 (abandoned)
+# Left out   Kwara United FC v Bendel FC  2005-07-16 (cancelled)
+# Left out   NPA FC v Bridge FC  2005-07-16 (cancelled)
+# Left out   Shooting Stars SC v Kano Pillars FC  2005-07-16 (cancelled)
+# Left out   Gateway United FC v El-Kanemi Warriors FC  2005-07-16 (cancelled)
+# Left out   Zamfara United FC v Nasarawa United FC  2005-07-16 (cancelled)
+# Left out   Ifeanyi Ubah FC v Wikki Tourists FC  2005-07-17 (cancelled)
+# Left out   Lobi Stars FC v Heartland FC  2005-07-17 (cancelled)
+# Left out   Niger Tornadoes FC v Sharks FC  2005-08-24 (postponed)
+# Left out   Dolphins FC v Rangers International FC  2005-08-24 (postponed)
+# Left out   Gombe United FC v Enyimba FC  2005-08-25 (postponed)
+# Left out   Bendel FC v Dolphins FC  2005-07-23 (postponed)
+# Left out   Gateway United FC v Sharks FC  2005-09-03 (cancelled)
+
+
+▪ Matchday 1
+  Sat Feb 12 2005
+           Kwara United FC          v Heartland FC              3-0
+           Niger Tornadoes FC       v Enyimba FC                1-1
+           NPA FC                   v Kano Pillars FC           1-1
+           Bridge FC                v Gateway United FC         0-0
+  Sun Feb 13
+           Shooting Stars SC        v Nasarawa United FC        3-1
+           Zamfara United FC        v Sharks FC                 1-0
+           Lobi Stars FC            v El-Kanemi Warriors FC     3-0
+           Gombe United FC          v Wikki Tourists FC         2-1
+           Ifeanyi Ubah FC          v Rangers International FC  1-1
+  Wed Feb 23
+           Dolphins FC              v Bendel FC                 2-0
+
+▪ Matchday 2
+  Sat Feb 19
+           El-Kanemi Warriors FC    v Kwara United FC           1-1
+           Bendel FC                v Ifeanyi Ubah FC           2-1
+           Wikki Tourists FC        v Niger Tornadoes FC        1-0
+           Kano Pillars FC          v Bridge FC                 2-1
+           Gateway United FC        v Lobi Stars FC             0-0
+           Sharks FC                v Shooting Stars SC         1-1
+  Sun Feb 20
+           Nasarawa United FC       v NPA FC                    1-0
+           Heartland FC             v Dolphins FC               1-0
+           Rangers International FC v Gombe United FC           0-0
+  Wed Feb 23
+           Enyimba FC               v Zamfara United FC         3-0
+
+▪ Matchday 3
+  Sat Feb 26
+           Kwara United FC          v Lobi Stars FC             2-1
+           Niger Tornadoes FC       v Rangers International FC  0-1
+           Shooting Stars SC        v Enyimba FC                0-0
+           NPA FC                   v Sharks FC                 3-1
+           Bridge FC                v Nasarawa United FC        2-1
+           Kano Pillars FC          v Gateway United FC         1-0
+  Sun Feb 27
+           Zamfara United FC        v Wikki Tourists FC         3-1
+           Dolphins FC              v El-Kanemi Warriors FC     2-0
+           Ifeanyi Ubah FC          v Heartland FC              2-0
+           Gombe United FC          v Bendel FC                 1-0
+
+▪ Matchday 4
+  Sat Mar 5
+           El-Kanemi Warriors FC    v Ifeanyi Ubah FC           0-0
+           Wikki Tourists FC        v Shooting Stars SC         2-1
+           Gateway United FC        v Kwara United FC           1-1
+           Sharks FC                v Bridge FC                 2-1
+  Sun Mar 6
+           Nasarawa United FC       v Kano Pillars FC           2-1
+           Heartland FC             v Gombe United FC           1-0
+  Wed Mar 9
+           Lobi Stars FC            v Dolphins FC               2-1
+  Wed Mar 16
+           Bendel FC                v Niger Tornadoes FC        1-0
+           Rangers International FC v Zamfara United FC         3-1
+           Enyimba FC               v NPA FC                    4-0
+
+▪ Matchday 5
+  Sun Feb 13
+           Zamfara United FC        v Bendel FC                 0-0
+           Dolphins FC              v Kwara United FC           1-0
+           Ifeanyi Ubah FC          v Lobi Stars FC             2-2
+           Gombe United FC          v El-Kanemi Warriors FC     1-0
+           Nasarawa United FC       v Gateway United FC         2-0
+  Sat Mar 12
+           Niger Tornadoes FC       v Heartland FC              3-0
+           Shooting Stars SC        v Rangers International FC  1-0
+           NPA FC                   v Wikki Tourists FC         1-0
+           Bridge FC                v Enyimba FC                0-0
+           Kano Pillars FC          v Sharks FC                 2-1
+
+▪ Matchday 6
+  Sat Mar 19
+           El-Kanemi Warriors FC    v Niger Tornadoes FC        1-0
+           Wikki Tourists FC        v Bridge FC                 2-0
+           Kwara United FC          v Ifeanyi Ubah FC           1-0
+           Sharks FC                v Nasarawa United FC        4-0
+  Sun Mar 20
+           Lobi Stars FC            v Gombe United FC           3-1
+           Heartland FC             v Zamfara United FC         1-0
+  Wed Mar 23
+           Enyimba FC               v Kano Pillars FC           3-0
+           Bendel FC                v Shooting Stars SC         1-0
+           Gateway United FC        v Dolphins FC               0-0
+           Rangers International FC v NPA FC                    1-0
+
+▪ Matchday 7
+  Sat Mar 26
+           NPA FC                   v Bendel FC                 2-0
+           Niger Tornadoes FC       v Lobi Stars FC             2-0
+           Shooting Stars SC        v Heartland FC              1-0
+           Bridge FC                v Rangers International FC  3-0
+  Sun Mar 27
+           Zamfara United FC        v El-Kanemi Warriors FC     1-0
+           Kano Pillars FC          v Wikki Tourists FC         1-0
+           Ifeanyi Ubah FC          v Dolphins FC               1-2
+           Nasarawa United FC       v Enyimba FC                0-1
+           Sharks FC                v Gateway United FC         3-0
+           Gombe United FC          v Kwara United FC           1-0
+
+▪ Matchday 8
+  Sat Apr 2
+           Bendel FC                v Bridge FC                 3-1
+           El-Kanemi Warriors FC    v Shooting Stars SC         1-0
+           Kwara United FC          v Niger Tornadoes FC        1-1
+           Wikki Tourists FC        v Nasarawa United FC        2-0
+           Gateway United FC        v Ifeanyi Ubah FC           2-1
+  Sun Apr 3
+           Enyimba FC               v Sharks FC                 2-0
+           Dolphins FC              v Gombe United FC           1-1
+           Lobi Stars FC            v Zamfara United FC         3-0
+           Heartland FC             v NPA FC                    2-1
+           Rangers International FC v Kano Pillars FC           1-0
+
+▪ Matchday 9
+  Sat Apr 9
+           Bridge FC                v Heartland FC              2-0
+           NPA FC                   v El-Kanemi Warriors FC     2-0
+           Shooting Stars SC        v Lobi Stars FC             2-1
+           Sharks FC                v Wikki Tourists FC         2-0
+  Sun Apr 10
+           Zamfara United FC        v Kwara United FC           1-1
+           Gombe United FC          v Ifeanyi Ubah FC           1-0
+  Wed Apr 13
+           Kano Pillars FC          v Bendel FC                 4-1
+           Niger Tornadoes FC       v Dolphins FC               1-0
+           Enyimba FC               v Gateway United FC         2-0
+           Nasarawa United FC       v Rangers International FC  0-2
+
+▪ Matchday 10
+  Sat Apr 16
+           Bendel FC                v Nasarawa United FC        1-0
+           El-Kanemi Warriors FC    v Bridge FC                 3-0
+           Kwara United FC          v Shooting Stars SC         0-0
+           Gateway United FC        v Gombe United FC           2-2
+  Sun Apr 17
+           Wikki Tourists FC        v Enyimba FC                0-0
+           Heartland FC             v Kano Pillars FC           2-0
+           Ifeanyi Ubah FC          v Niger Tornadoes FC        2-1
+           Dolphins FC              v Zamfara United FC         1-0
+           Lobi Stars FC            v NPA FC                    2-0
+           Rangers International FC v Sharks FC                 1-0
+
+▪ Matchday 11
+  Sat Apr 23
+           Niger Tornadoes FC       v Gombe United FC           0-1
+           NPA FC                   v Kwara United FC           0-0
+           Bridge FC                v Lobi Stars FC             1-0
+           Kano Pillars FC          v El-Kanemi Warriors FC     1-0
+           Wikki Tourists FC        v Gateway United FC         2-0
+  Sun Apr 24
+           Zamfara United FC        v Ifeanyi Ubah FC           2-0
+           Nasarawa United FC       v Heartland FC              2-1
+  Wed May 4
+           Sharks FC                v Bendel FC                 1-0
+  Wed May 11
+           Shooting Stars SC        v Dolphins FC               3-0
+  Sun May 15
+           Enyimba FC               v Rangers International FC  1-0
+
+▪ Matchday 12
+  Sat Apr 30
+           Bendel FC                v Enyimba FC                0-3
+           Kwara United FC          v Bridge FC                 2-1
+           El-Kanemi Warriors FC    v Nasarawa United FC        2-0
+           Gateway United FC        v Niger Tornadoes FC        1-1
+  Sun May 1
+           Gombe United FC          v Zamfara United FC         1-0
+           Ifeanyi Ubah FC          v Shooting Stars SC         0-0
+           Dolphins FC              v NPA FC                    2-1
+           Lobi Stars FC            v Kano Pillars FC           3-0
+           Heartland FC             v Sharks FC                 1-0
+           Rangers International FC v Wikki Tourists FC         1-0
+
+▪ Matchday 13
+  Sat May 7
+           Wikki Tourists FC        v Bendel FC                 1-0
+           Shooting Stars SC        v Gombe United FC           1-0
+           NPA FC                   v Ifeanyi Ubah FC           2-1
+           Kano Pillars FC          v Kwara United FC           2-1
+           Sharks FC                v El-Kanemi Warriors FC     3-1
+  Sun May 8
+           Zamfara United FC        v Niger Tornadoes FC        1-0
+           Enyimba FC               v Heartland FC              3-0
+           Nasarawa United FC       v Lobi Stars FC             1-1
+  Wed May 25
+           Rangers International FC v Gateway United FC         1-0
+  Wed Jun 8
+           Bridge FC                v Dolphins FC               1-0
+
+▪ Matchday 14
+  Wed May 18
+           Gateway United FC        v Zamfara United FC         2-1
+           Niger Tornadoes FC       v Shooting Stars SC         1-1
+           Kwara United FC          v Nasarawa United FC        2-1
+           El-Kanemi Warriors FC    v Enyimba FC                1-0
+           Gombe United FC          v NPA FC                    1-0
+           Heartland FC             v Wikki Tourists FC         2-0
+           Ifeanyi Ubah FC          v Bridge FC                 1-0
+           Lobi Stars FC            v Sharks FC                 1-1
+  Wed Jun 8
+           Bendel FC                v Rangers International FC  2-2
+  Wed Jun 15
+           Dolphins FC              v Kano Pillars FC           2-0
+
+▪ Matchday 15
+  Sat May 21
+           Shooting Stars SC        v Zamfara United FC         2-1
+           Bridge FC                v Gombe United FC           1-0
+           Kano Pillars FC          v Ifeanyi Ubah FC           2-0
+           Wikki Tourists FC        v El-Kanemi Warriors FC     0-0
+           Sharks FC                v Kwara United FC           0-0
+  Sun May 22
+           Bendel FC                v Gateway United FC         0-3 [awarded]
+           NPA FC                   v Niger Tornadoes FC        1-1
+           Enyimba FC               v Lobi Stars FC             3-0
+  Wed Jun 1
+           Rangers International FC v Heartland FC              1-0
+           Nasarawa United FC       v Dolphins FC               1-0
+
+▪ Matchday 16
+  Sat May 28
+           Kwara United FC          v Enyimba FC                1-0
+           El-Kanemi Warriors FC    v Rangers International FC  1-0
+  Sun May 29
+           Zamfara United FC        v NPA FC                    2-2
+           Gateway United FC        v Shooting Stars SC         0-1
+           Heartland FC             v Bendel FC                 2-0
+           Dolphins FC              v Sharks FC                 2-1
+           Gombe United FC          v Kano Pillars FC           2-1
+           Lobi Stars FC            v Wikki Tourists FC         1-0
+           Ifeanyi Ubah FC          v Nasarawa United FC        2-0
+  Wed Jun 15
+           Niger Tornadoes FC       v Bridge FC                 1-1
+
+▪ Matchday 17
+  Sat Jun 4
+           Bendel FC                v El-Kanemi Warriors FC     1-0
+           NPA FC                   v Shooting Stars SC         1-1
+           Kano Pillars FC          v Niger Tornadoes FC        2-0
+           Wikki Tourists FC        v Kwara United FC           2-0
+           Sharks FC                v Ifeanyi Ubah FC           2-1
+  Sun Jun 5
+           Bridge FC                v Zamfara United FC         3-0
+           Enyimba FC               v Dolphins FC               2-1
+           Nasarawa United FC       v Gombe United FC           2-1
+           Heartland FC             v Gateway United FC         1-1
+           Rangers International FC v Lobi Stars FC             2-0
+
+▪ Matchday 18
+  Sat Jun 11
+           Shooting Stars SC        v Bridge FC                 1-2
+           Niger Tornadoes FC       v Nasarawa United FC        0-0
+           Kwara United FC          v Rangers International FC  2-0
+           El-Kanemi Warriors FC    v Heartland FC              0-1
+           Gateway United FC        v NPA FC                    2-0
+  Sun Jun 12
+           Zamfara United FC        v Kano Pillars FC           1-0
+           Lobi Stars FC            v Bendel FC                 1-0
+           Gombe United FC          v Sharks FC                 0-0
+           Ifeanyi Ubah FC          v Enyimba FC                2-1
+           Dolphins FC              v Wikki Tourists FC         0-0
+
+▪ Matchday 19
+  Sun Jun 19
+           Bendel FC                v Kwara United FC           2-0
+           Bridge FC                v NPA FC                    1-0
+           Kano Pillars FC          v Shooting Stars SC         1-0
+           El-Kanemi Warriors FC    v Gateway United FC         5-0
+           Wikki Tourists FC        v Ifeanyi Ubah FC           2-0
+           Rangers International FC v Dolphins FC               1-0
+           Heartland FC             v Lobi Stars FC             1-0
+           Enyimba FC               v Gombe United FC           3-0
+           Sharks FC                v Niger Tornadoes FC        1-0
+           Nasarawa United FC       v Zamfara United FC         1-0
+
+▪ Replay Round 20
+  Sun Nov 20
+           Shooting Stars SC        v Kano Pillars FC           1-0
+           Gateway United FC        v El-Kanemi Warriors FC     1-1
+           Zamfara United FC        v Nasarawa United FC        2-0
+           Ifeanyi Ubah FC          v Wikki Tourists FC         1-1
+           Lobi Stars FC            v Heartland FC              2-0
+           Niger Tornadoes FC       v Sharks FC                 3-0
+           Gombe United FC          v Enyimba FC                3-0 [awarded]
+  Wed Nov 23
+           NPA FC                   v Bridge FC                 3-0
+           Kwara United FC          v Bendel FC                 0-3 [awarded]
+  Mon Dec 5
+           Dolphins FC              v Rangers International FC  1-0
+
+▪ Matchday 21
+  Sat Jul 23
+           Kano Pillars FC          v NPA FC                    4-1
+           Gateway United FC        v Bridge FC                 0-1
+           El-Kanemi Warriors FC    v Lobi Stars FC             3-0
+           Wikki Tourists FC        v Gombe United FC           2-1
+  Sun Jul 24
+           Heartland FC             v Kwara United FC           2-1
+           Nasarawa United FC       v Shooting Stars SC         3-0
+           Sharks FC                v Zamfara United FC         4-0
+           Rangers International FC v Ifeanyi Ubah FC           2-0
+  Wed Sep 28
+           Enyimba FC               v Niger Tornadoes FC        4-0
+           Bendel FC                v Dolphins FC               4-0
+
+▪ Matchday 22
+  Sat Jul 30
+           Kwara United FC          v El-Kanemi Warriors FC     2-0
+           Niger Tornadoes FC       v Wikki Tourists FC         3-0
+           Bridge FC                v Kano Pillars FC           1-0
+           Shooting Stars SC        v Sharks FC                 0-1
+           NPA FC                   v Nasarawa United FC        2-1
+  Sun Jul 31
+           Zamfara United FC        v Enyimba FC                0-0
+           Ifeanyi Ubah FC          v Bendel FC                 2-2
+           Lobi Stars FC            v Gateway United FC         2-0
+           Dolphins FC              v Heartland FC              1-1
+           Gombe United FC          v Rangers International FC  0-0
+
+▪ Matchday 23
+  Sat Aug 6
+           Gateway United FC        v Kano Pillars FC           1-0
+           Wikki Tourists FC        v Zamfara United FC         2-1
+           Bendel FC                v Gombe United FC           3-0
+           Sharks FC                v NPA FC                    2-1
+  Sun Aug 7
+           Lobi Stars FC            v Kwara United FC           1-0
+           Rangers International FC v Niger Tornadoes FC        0-1
+           Nasarawa United FC       v Bridge FC                 3-1
+           Heartland FC             v Ifeanyi Ubah FC           0-1
+  Thu Oct 6
+           Enyimba FC               v Shooting Stars SC         3-1
+  Wed Oct 19
+           El-Kanemi Warriors FC    v Dolphins FC               1-0
+
+▪ Matchday 24
+  Sat Aug 13
+           Shooting Stars SC        v Wikki Tourists FC         1-0
+           Kwara United FC          v Gateway United FC         1-0
+           Bridge FC                v Sharks FC                 0-1
+           Kano Pillars FC          v Nasarawa United FC        3-1
+           Niger Tornadoes FC       v Bendel FC                 2-1
+           NPA FC                   v Enyimba FC                1-1
+  Sun Aug 14
+           Zamfara United FC        v Rangers International FC  0-1
+           Ifeanyi Ubah FC          v El-Kanemi Warriors FC     2-1
+           Gombe United FC          v Heartland FC              1-0
+           Dolphins FC              v Lobi Stars FC             1-0
+
+▪ Matchday 25
+  Sat Aug 20
+           Wikki Tourists FC        v NPA FC                    0-0
+           Bendel FC                v Zamfara United FC         2-1
+           El-Kanemi Warriors FC    v Gombe United FC           1-0
+           Gateway United FC        v Nasarawa United FC        2-0
+           Sharks FC                v Kano Pillars FC           2-2
+  Sun Aug 21
+           Heartland FC             v Niger Tornadoes FC        2-1
+           Rangers International FC v Shooting Stars SC         2-0
+           Lobi Stars FC            v Ifeanyi Ubah FC           2-0
+  Wed Oct 5
+           Kwara United FC          v Dolphins FC               1-0
+  Wed Oct 19
+           Enyimba FC               v Bridge FC                 4-1
+
+▪ Matchday 26
+  Sat Aug 27
+           Niger Tornadoes FC       v El-Kanemi Warriors FC     2-0
+           Bridge FC                v Wikki Tourists FC         1-0
+           Zamfara United FC        v Heartland FC              0-0
+           Shooting Stars SC        v Bendel FC                 2-1
+           NPA FC                   v Rangers International FC  0-1
+  Sun Aug 28
+           Kano Pillars FC          v Enyimba FC                1-0
+           Ifeanyi Ubah FC          v Kwara United FC           2-0
+           Nasarawa United FC       v Sharks FC                 2-0
+           Gombe United FC          v Lobi Stars FC             2-1
+           Dolphins FC              v Gateway United FC         2-0
+
+▪ Matchday 27
+  Sat Sep 3
+           Bendel FC                v NPA FC                    2-1
+           El-Kanemi Warriors FC    v Zamfara United FC         2-2
+           Kwara United FC          v Gombe United FC           0-0
+  Sun Sep 4
+           Wikki Tourists FC        v Kano Pillars FC           1-0
+           Lobi Stars FC            v Niger Tornadoes FC        1-0
+           Heartland FC             v Shooting Stars SC         2-0
+           Rangers International FC v Bridge FC                 1-0
+           Dolphins FC              v Ifeanyi Ubah FC           2-1
+           Enyimba FC               v Nasarawa United FC        4-1
+  Wed Nov 16
+           Gateway United FC        v Sharks FC                 0-4
+
+▪ Matchday 28
+  Sat Sep 10
+           Bridge FC                v Bendel FC                 1-0
+           Shooting Stars SC        v El-Kanemi Warriors FC     3-0
+           Niger Tornadoes FC       v Kwara United FC           1-0
+           Zamfara United FC        v Lobi Stars FC             2-2
+           NPA FC                   v Heartland FC              2-1
+  Sun Sep 11
+           Nasarawa United FC       v Wikki Tourists FC         1-0
+           Ifeanyi Ubah FC          v Gateway United FC         1-0
+           Kano Pillars FC          v Rangers International FC  1-0
+  Wed Oct 26
+           Gombe United FC          v Dolphins FC               1-0
+           Sharks FC                v Enyimba FC                3-1
+
+▪ Matchday 29
+  Sat Sep 17
+           El-Kanemi Warriors FC    v NPA FC                    1-0
+           Kwara United FC          v Zamfara United FC         3-0
+           Bendel FC                v Kano Pillars FC           3-0
+  Sun Sep 18
+           Gateway United FC        v Enyimba FC                1-1
+           Wikki Tourists FC        v Sharks FC                 0-0
+           Heartland FC             v Bridge FC                 1-0
+           Lobi Stars FC            v Shooting Stars SC         2-2
+           Ifeanyi Ubah FC          v Gombe United FC           2-1
+           Dolphins FC              v Niger Tornadoes FC        2-1
+           Rangers International FC v Nasarawa United FC        1-0
+
+▪ Matchday 30
+  Sat Sep 24
+           Bridge FC                v El-Kanemi Warriors FC     1-0
+           Shooting Stars SC        v Kwara United FC           1-0
+           Kano Pillars FC          v Heartland FC              0-0
+           Niger Tornadoes FC       v Ifeanyi Ubah FC           3-0
+           NPA FC                   v Lobi Stars FC             2-1
+           Sharks FC                v Rangers International FC  1-0
+  Sun Sep 25
+           Nasarawa United FC       v Bendel FC                 3-1
+           Gombe United FC          v Gateway United FC         2-0
+           Enyimba FC               v Wikki Tourists FC         3-0
+  Sat Dec 17
+           Zamfara United FC        v Dolphins FC               1-0
+
+▪ Matchday 31
+  Sat Oct 1
+           Kwara United FC          v NPA FC                    3-1
+           El-Kanemi Warriors FC    v Kano Pillars FC           1-0
+  Sun Oct 2
+           Gombe United FC          v Niger Tornadoes FC        2-0
+           Ifeanyi Ubah FC          v Zamfara United FC         1-0
+           Dolphins FC              v Shooting Stars SC         1-0
+  Wed Oct 5
+           Bendel FC                v Sharks FC                 1-0
+           Lobi Stars FC            v Bridge FC                 1-0
+           Heartland FC             v Nasarawa United FC        3-0
+  Wed Oct 12
+           Rangers International FC v Enyimba FC                1-1
+  Wed Oct 19
+           Gateway United FC        v Wikki Tourists FC         1-1
+
+▪ Matchday 32
+  Sun Oct 9
+           Enyimba FC               v Bendel FC                 2-0
+           Bridge FC                v Kwara United FC           1-0
+           Nasarawa United FC       v El-Kanemi Warriors FC     2-1
+           Niger Tornadoes FC       v Gateway United FC         2-0
+           Zamfara United FC        v Gombe United FC           1-0
+           Shooting Stars SC        v Ifeanyi Ubah FC           4-0
+           NPA FC                   v Dolphins FC               2-1
+           Kano Pillars FC          v Lobi Stars FC             1-0
+           Sharks FC                v Heartland FC              0-1
+           Wikki Tourists FC        v Rangers International FC  0-0
+
+▪ Matchday 33
+  Sat Oct 15
+           Bendel FC                v Wikki Tourists FC         1-0
+           Kwara United FC          v Kano Pillars FC           1-0
+           El-Kanemi Warriors FC    v Sharks FC                 1-0
+           Niger Tornadoes FC       v Zamfara United FC         3-2
+           Gateway United FC        v Rangers International FC  4-2
+  Sun Oct 16
+           Gombe United FC          v Shooting Stars SC         1-0
+           Ifeanyi Ubah FC          v NPA FC                    1-1
+           Heartland FC             v Enyimba FC                0-0
+           Lobi Stars FC            v Nasarawa United FC        1-1
+  Wed Nov 30
+           Dolphins FC              v Bridge FC                 2-0
+
+▪ Matchday 34
+  Sat Oct 22
+           Shooting Stars SC        v Niger Tornadoes FC        1-0
+           NPA FC                   v Gombe United FC           1-0
+           Sharks FC                v Lobi Stars FC             1-0
+           Kano Pillars FC          v Dolphins FC               2-1
+  Sun Oct 23
+           Zamfara United FC        v Gateway United FC         2-0
+           Wikki Tourists FC        v Heartland FC              1-0
+           Bridge FC                v Ifeanyi Ubah FC           2-1
+           Rangers International FC v Bendel FC                 1-0
+           Nasarawa United FC       v Kwara United FC           1-0
+           Enyimba FC               v El-Kanemi Warriors FC     2-0
+
+▪ Matchday 35
+  Mon Oct 31
+           Dolphins FC              v Nasarawa United FC        2-1
+  Wed Nov 2
+           Zamfara United FC        v Shooting Stars SC         2-0
+           El-Kanemi Warriors FC    v Wikki Tourists FC         4-1
+           Kwara United FC          v Sharks FC                 1-0
+           Gateway United FC        v Bendel FC                 2-0
+           Niger Tornadoes FC       v NPA FC                    2-1
+           Gombe United FC          v Bridge FC                 1-0
+           Ifeanyi Ubah FC          v Kano Pillars FC           2-0
+           Lobi Stars FC            v Enyimba FC                1-0
+           Heartland FC             v Rangers International FC  1-0
+
+▪ Matchday 36
+  Sat Nov 5
+           NPA FC                   v Zamfara United FC         2-1
+           Bendel FC                v Heartland FC              1-2
+           Kano Pillars FC          v Gombe United FC           1-1
+           Wikki Tourists FC        v Lobi Stars FC             1-0
+  Sun Nov 6
+           Bridge FC                v Niger Tornadoes FC        0-0
+           Shooting Stars SC        v Gateway United FC         2-1
+           Enyimba FC               v Kwara United FC           2-0
+           Rangers International FC v El-Kanemi Warriors FC     1-0
+           Nasarawa United FC       v Ifeanyi Ubah FC           2-0
+  Sun Nov 27
+           Sharks FC                v Dolphins FC               0-2
+
+▪ Matchday 37
+  Sun Nov 13
+           El-Kanemi Warriors FC    v Bendel FC                 6-2
+           Shooting Stars SC        v NPA FC                    2-1
+           Niger Tornadoes FC       v Kano Pillars FC           1-0
+           Kwara United FC          v Wikki Tourists FC         1-0
+           Zamfara United FC        v Bridge FC                 1-0
+  Wed Nov 16
+           Gombe United FC          v Nasarawa United FC        2-0
+           Lobi Stars FC            v Rangers International FC  0-0
+  Wed Nov 23
+           Gateway United FC        v Heartland FC              0-1
+           Ifeanyi Ubah FC          v Sharks FC                 2-0
+  Sat Dec 3
+           Dolphins FC              v Enyimba FC                2-0
+
+▪ Matchday 38
+  Sun Dec 18
+           Bridge FC                v Shooting Stars SC         2-1
+           Nasarawa United FC       v Niger Tornadoes FC        2-0
+           Rangers International FC v Kwara United FC           2-0
+           Heartland FC             v El-Kanemi Warriors FC     2-0
+           NPA FC                   v Gateway United FC         1-0
+           Kano Pillars FC          v Zamfara United FC         1-1
+           Bendel FC                v Lobi Stars FC             3-0
+           Sharks FC                v Gombe United FC           0-3
+           Enyimba FC               v Ifeanyi Ubah FC           3-0 [awarded]
+           Wikki Tourists FC        v Dolphins FC               2-0
