@@ -2,7 +2,7 @@
 
 # Date       Sat Feb 28 2004 - Wed Sep 22 2004 (207d)
 # Teams      18
-# Matches    308
+# Matches    306
 # Source     https://www.rsssf.org/tablesn/nig04.html
 
 
@@ -461,5 +461,3 @@
            Kwara United FC          v Bridge FC                 2-1
            Enyimba FC               v El-Kanemi Warriors FC     3-0
            Shooting Stars SC        v Rangers International FC  2-1
-           Kano Pillars FC          v Gombe United FC           7-1
-           Wikki Tourists FC        v Ifeanyi Ubah FC           3-0
