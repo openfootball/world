@@ -1,0 +1,366 @@
+= Ghana | Premier League 2016
+
+# Date       Sat Feb 20 2016 - Sun Sep 18 2016 (211d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesg/gha2016.html
+
+
+▪ Matchday 1
+  Sat Feb 20 2016
+           West African Football Academy v Asante Kotoko SC               2-0
+  Sun Feb 21
+           Ashanti Gold SC               v Medeama SC                     2-1
+           Bechem United FC              v Liberty Professionals FC       2-0
+           Cape Coast Ebusua Dwarfs      v Dreams FC                      0-1
+           Accra Hearts of Oak SC        v New Edubiase United FC         1-0
+           Inter Allies FC               v Aduana FC                      2-0
+           Techiman City FC              v Berekum Chelsea FC             1-0
+           Legon Cities FC               v Sekondi Hasaacas FC            3-0
+
+▪ Matchday 2
+  Fri Feb 26
+           New Edubiase United FC        v Cape Coast Ebusua Dwarfs       1-0
+  Sat Feb 27
+           Sekondi Hasaacas FC           v Techiman City FC               4-2
+  Sun Feb 28
+           Aduana FC                     v Legon Cities FC                0-1
+           Berekum Chelsea FC            v West African Football Academy  1-0
+           Dreams FC                     v Bechem United FC               1-0
+           Liberty Professionals FC      v Inter Allies FC                2-1
+           Medeama SC                    v Accra Hearts of Oak SC         0-2
+  Wed Mar 9
+           Asante Kotoko SC              v Ashanti Gold SC                0-0
+
+▪ Matchday 3
+  Sat Mar 5
+           Ashanti Gold SC               v Berekum Chelsea FC             0-0
+  Sun Mar 6
+           Asante Kotoko SC              v Medeama SC                     2-2
+           Bechem United FC              v New Edubiase United FC         1-0
+           Cape Coast Ebusua Dwarfs      v Accra Hearts of Oak SC         0-0
+           Inter Allies FC               v Dreams FC                      2-2
+           Techiman City FC              v Aduana FC                      1-0
+           Legon Cities FC               v Liberty Professionals FC       0-0
+           West African Football Academy v Sekondi Hasaacas FC            5-0
+
+▪ Matchday 4
+  Sat Mar 12
+           Dreams FC                     v Legon Cities FC                1-1
+  Sun Mar 13
+           Aduana FC                     v West African Football Academy  1-0
+           Berekum Chelsea FC            v Asante Kotoko SC               2-0
+           Sekondi Hasaacas FC           v Ashanti Gold SC                1-1
+           Accra Hearts of Oak SC        v Bechem United FC               3-1
+           Liberty Professionals FC      v Techiman City FC               1-0
+           New Edubiase United FC        v Inter Allies FC                0-0
+  Wed Mar 23
+           Medeama SC                    v Cape Coast Ebusua Dwarfs       2-1
+
+▪ Matchday 5
+  Fri Mar 18
+           Asante Kotoko SC              v Sekondi Hasaacas FC            1-0
+  Sat Mar 19
+           Ashanti Gold SC               v Aduana FC                      1-1
+  Sun Mar 20
+           Bechem United FC              v Cape Coast Ebusua Dwarfs       0-0
+           Inter Allies FC               v Accra Hearts of Oak SC         2-3
+           Techiman City FC              v Dreams FC                      1-0
+           Legon Cities FC               v New Edubiase United FC         1-0
+           West African Football Academy v Liberty Professionals FC       1-0
+  Wed Mar 30
+           Berekum Chelsea FC            v Medeama SC                     1-0
+
+▪ Matchday 6
+  Sat Apr 2
+           Cape Coast Ebusua Dwarfs      v Inter Allies FC                3-1
+  Sun Apr 3
+           Aduana FC                     v Asante Kotoko SC               1-0
+           Dreams FC                     v West African Football Academy  1-0
+           Sekondi Hasaacas FC           v Berekum Chelsea FC             2-1
+           Accra Hearts of Oak SC        v Legon Cities FC                1-3
+           Liberty Professionals FC      v Ashanti Gold SC                5-1
+           Medeama SC                    v Bechem United FC               2-0
+           New Edubiase United FC        v Techiman City FC               2-2
+
+▪ Matchday 7
+  Sun Apr 10
+           Asante Kotoko SC              v Liberty Professionals FC       3-1
+           Ashanti Gold SC               v Dreams FC                      0-1
+           Berekum Chelsea FC            v Aduana FC                      1-0
+           Inter Allies FC               v Bechem United FC               4-0
+           Techiman City FC              v Accra Hearts of Oak SC         0-0
+           Legon Cities FC               v Cape Coast Ebusua Dwarfs       1-0
+           West African Football Academy v New Edubiase United FC         1-1
+  Thu Apr 14
+           Sekondi Hasaacas FC           v Medeama SC                     2-0
+
+▪ Matchday 8
+  Wed Apr 20
+           Aduana FC                     v Sekondi Hasaacas FC            4-0
+           Bechem United FC              v Legon Cities FC                2-1
+           Dreams FC                     v Asante Kotoko SC               0-1
+           Cape Coast Ebusua Dwarfs      v Techiman City FC               2-1
+           Accra Hearts of Oak SC        v West African Football Academy  1-1
+           Liberty Professionals FC      v Berekum Chelsea FC             3-1
+           New Edubiase United FC        v Ashanti Gold SC                1-2
+  Wed Apr 27
+           Medeama SC                    v Inter Allies FC                1-0
+
+▪ Matchday 9
+  Sat Apr 23
+           Asante Kotoko SC              v New Edubiase United FC         0-1
+  Sun Apr 24
+           Aduana FC                     v Medeama SC                     3-0
+           Ashanti Gold SC               v Accra Hearts of Oak SC         1-2
+           Berekum Chelsea FC            v Dreams FC                      3-0
+           Sekondi Hasaacas FC           v Liberty Professionals FC       0-1
+           Techiman City FC              v Bechem United FC               2-0
+           Legon Cities FC               v Inter Allies FC                2-0
+           West African Football Academy v Cape Coast Ebusua Dwarfs       2-0
+
+▪ Matchday 10
+  Sun May 1
+           Bechem United FC              v West African Football Academy  2-0
+           Dreams FC                     v Sekondi Hasaacas FC            2-1
+           Cape Coast Ebusua Dwarfs      v Ashanti Gold SC                1-1
+           Inter Allies FC               v Techiman City FC               1-1
+           Liberty Professionals FC      v Aduana FC                      2-3
+           Medeama SC                    v Legon Cities FC                1-0
+           New Edubiase United FC        v Berekum Chelsea FC             2-1
+  Mon May 2
+           Accra Hearts of Oak SC        v Asante Kotoko SC               0-1
+
+▪ Matchday 11
+  Sun May 8
+           Aduana FC                     v Dreams FC                      4-0
+           Asante Kotoko SC              v Cape Coast Ebusua Dwarfs       3-0
+           Ashanti Gold SC               v Bechem United FC               0-0
+           Berekum Chelsea FC            v Accra Hearts of Oak SC         0-1
+           Sekondi Hasaacas FC           v New Edubiase United FC         3-1
+           Techiman City FC              v Legon Cities FC                3-1
+           West African Football Academy v Inter Allies FC                0-0
+  Wed Jun 1
+           Liberty Professionals FC      v Medeama SC                     0-1
+
+▪ Matchday 12
+  Wed May 18
+           Bechem United FC              v Asante Kotoko SC               0-1
+           Dreams FC                     v Liberty Professionals FC       2-2
+           Cape Coast Ebusua Dwarfs      v Berekum Chelsea FC             0-0
+           Accra Hearts of Oak SC        v Sekondi Hasaacas FC            1-0
+           Inter Allies FC               v Ashanti Gold SC                1-1
+           New Edubiase United FC        v Aduana FC                      0-1
+           Legon Cities FC               v West African Football Academy  1-1
+  Tue Jun 14
+           Medeama SC                    v Techiman City FC               2-0
+
+▪ Matchday 13
+  Sat May 21
+           Berekum Chelsea FC            v Bechem United FC               1-0
+  Sun May 22
+           Aduana FC                     v Accra Hearts of Oak SC         1-1
+           Asante Kotoko SC              v Inter Allies FC                1-0
+           Ashanti Gold SC               v Legon Cities FC                0-0
+           Dreams FC                     v Medeama SC                     2-2
+           Sekondi Hasaacas FC           v Cape Coast Ebusua Dwarfs       2-1
+           West African Football Academy v Techiman City FC               1-0
+  Mon May 23
+           Liberty Professionals FC      v New Edubiase United FC         2-0
+
+▪ Matchday 14
+  Wed May 25
+           Bechem United FC              v Sekondi Hasaacas FC            1-1
+           Cape Coast Ebusua Dwarfs      v Aduana FC                      2-1
+           Inter Allies FC               v Berekum Chelsea FC             3-1
+           Medeama SC                    v West African Football Academy  3-2
+           Techiman City FC              v Ashanti Gold SC                1-1
+           Legon Cities FC               v Asante Kotoko SC               1-0
+  Thu May 26
+           Accra Hearts of Oak SC        v Liberty Professionals FC       0-1
+           New Edubiase United FC        v Dreams FC                      0-1
+
+▪ Matchday 15
+  Sat May 28
+           Ashanti Gold SC               v West African Football Academy  0-0
+  Sun May 29
+           Aduana FC                     v Bechem United FC               4-2
+           Asante Kotoko SC              v Techiman City FC               4-2
+           Berekum Chelsea FC            v Legon Cities FC                0-1
+           Dreams FC                     v Accra Hearts of Oak SC         1-1
+           Sekondi Hasaacas FC           v Inter Allies FC                1-1
+           Liberty Professionals FC      v Cape Coast Ebusua Dwarfs       1-1
+           Medeama SC                    v New Edubiase United FC         2-0
+
+▪ Matchday 16
+  Sun Jun 26
+           Bechem United FC              v Aduana FC                      2-1
+           Cape Coast Ebusua Dwarfs      v Liberty Professionals FC       1-0
+           Accra Hearts of Oak SC        v Dreams FC                      1-0
+           Inter Allies FC               v Sekondi Hasaacas FC            1-0
+           New Edubiase United FC        v Medeama SC                     1-0
+           Techiman City FC              v Asante Kotoko SC               1-1
+           Legon Cities FC               v Berekum Chelsea FC             1-0
+           West African Football Academy v Ashanti Gold SC                2-1
+
+▪ Matchday 17
+  Wed Jun 29
+           Aduana FC                     v Cape Coast Ebusua Dwarfs       3-0
+           Asante Kotoko SC              v Legon Cities FC                1-0
+           Ashanti Gold SC               v Techiman City FC               2-0
+           Berekum Chelsea FC            v Inter Allies FC                2-0
+           Dreams FC                     v New Edubiase United FC         2-0
+           Liberty Professionals FC      v Accra Hearts of Oak SC         1-1
+  Thu Jun 30
+           Sekondi Hasaacas FC           v Bechem United FC               3-1
+  Wed Jul 6
+           West African Football Academy v Medeama SC                     0-0
+
+▪ Matchday 18
+  Sat Jul 9
+           Inter Allies FC               v Asante Kotoko SC               1-1
+  Sun Jul 10
+           Bechem United FC              v Berekum Chelsea FC             2-0
+           Cape Coast Ebusua Dwarfs      v Sekondi Hasaacas FC            2-0
+           Accra Hearts of Oak SC        v Aduana FC                      0-0
+           Medeama SC                    v Dreams FC                      2-1
+           New Edubiase United FC        v Liberty Professionals FC       1-1
+           Techiman City FC              v West African Football Academy  1-0
+           Legon Cities FC               v Ashanti Gold SC                0-0
+
+▪ Matchday 19
+  Sun Jul 17
+           Aduana FC                     v New Edubiase United FC         1-1
+           Asante Kotoko SC              v Bechem United FC               0-0
+           Ashanti Gold SC               v Inter Allies FC                1-0
+           Berekum Chelsea FC            v Cape Coast Ebusua Dwarfs       1-0
+           Sekondi Hasaacas FC           v Accra Hearts of Oak SC         0-1
+           Liberty Professionals FC      v Dreams FC                      0-1
+           West African Football Academy v Legon Cities FC                2-1
+  Sun Jul 31
+           Techiman City FC              v Medeama SC                     1-0
+
+▪ Matchday 20
+  Wed Jul 20
+           Bechem United FC              v Ashanti Gold SC                1-1
+           Dreams FC                     v Aduana FC                      2-0
+           Cape Coast Ebusua Dwarfs      v Asante Kotoko SC               4-1
+           Accra Hearts of Oak SC        v Berekum Chelsea FC             1-0
+           Inter Allies FC               v West African Football Academy  1-0
+           Medeama SC                    v Liberty Professionals FC       1-0
+           New Edubiase United FC        v Sekondi Hasaacas FC            0-0
+           Legon Cities FC               v Techiman City FC               2-0
+
+▪ Matchday 21
+  Sat Jul 23
+           Aduana FC                     v Liberty Professionals FC       1-0
+           Ashanti Gold SC               v Cape Coast Ebusua Dwarfs       1-1
+           Berekum Chelsea FC            v New Edubiase United FC         2-1
+           Techiman City FC              v Inter Allies FC                2-0
+           West African Football Academy v Bechem United FC               2-0
+           Legon Cities FC               v Medeama SC                     1-0
+  Sun Jul 24
+           Asante Kotoko SC              v Accra Hearts of Oak SC         1-1
+           Sekondi Hasaacas FC           v Dreams FC                      2-0
+
+▪ Matchday 22
+  Wed Jul 27
+           Bechem United FC              v Techiman City FC               2-0
+           Dreams FC                     v Berekum Chelsea FC             4-0
+           Cape Coast Ebusua Dwarfs      v West African Football Academy  1-0
+           Accra Hearts of Oak SC        v Ashanti Gold SC                1-1
+           Inter Allies FC               v Legon Cities FC                2-0
+           Liberty Professionals FC      v Sekondi Hasaacas FC            4-0
+           Medeama SC                    v Aduana FC                      0-1
+           New Edubiase United FC        v Asante Kotoko SC               2-1
+
+▪ Matchday 23
+  Sat Aug 6
+           West African Football Academy v Accra Hearts of Oak SC         3-0
+  Sun Aug 7
+           Asante Kotoko SC              v Dreams FC                      1-0
+           Ashanti Gold SC               v New Edubiase United FC         2-0
+           Berekum Chelsea FC            v Liberty Professionals FC       1-1
+           Sekondi Hasaacas FC           v Aduana FC                      2-1
+           Inter Allies FC               v Medeama SC                     1-1
+           Techiman City FC              v Cape Coast Ebusua Dwarfs       0-1
+           Legon Cities FC               v Bechem United FC               2-0
+
+▪ Matchday 24
+  Sat Aug 13
+           Accra Hearts of Oak SC        v Techiman City FC               1-1
+           Liberty Professionals FC      v Asante Kotoko SC               0-2
+           New Edubiase United FC        v West African Football Academy  1-1
+           Dreams FC                     v Ashanti Gold SC                1-1
+           Aduana FC                     v Berekum Chelsea FC             1-0
+           Bechem United FC              v Inter Allies FC                2-0
+           Cape Coast Ebusua Dwarfs      v Legon Cities FC                1-0
+  Wed Aug 31
+           Medeama SC                    v Sekondi Hasaacas FC            2-2
+
+▪ Matchday 25
+  Wed Aug 17
+           Asante Kotoko SC              v Aduana FC                      0-0
+           Ashanti Gold SC               v Liberty Professionals FC       2-0
+           Bechem United FC              v Medeama SC                     2-0
+           Berekum Chelsea FC            v Sekondi Hasaacas FC            1-0
+           Inter Allies FC               v Cape Coast Ebusua Dwarfs       2-2
+           Techiman City FC              v New Edubiase United FC         3-0 [awarded]
+           Legon Cities FC               v Accra Hearts of Oak SC         1-1
+           West African Football Academy v Dreams FC                      1-0
+
+▪ Matchday 26
+  Sat Aug 20
+           Cape Coast Ebusua Dwarfs      v Bechem United FC               0-2
+  Sun Aug 21
+           Aduana FC                     v Ashanti Gold SC                2-0
+           Dreams FC                     v Techiman City FC               2-1
+           Sekondi Hasaacas FC           v Asante Kotoko SC               1-1
+           Accra Hearts of Oak SC        v Inter Allies FC                1-1
+           Liberty Professionals FC      v West African Football Academy  0-0
+           New Edubiase United FC        v Legon Cities FC                0-1
+           Medeama SC                    v Berekum Chelsea FC             2-0
+
+▪ Matchday 27
+  Sun Aug 28
+           Asante Kotoko SC              v Berekum Chelsea FC             0-0
+           Ashanti Gold SC               v Sekondi Hasaacas FC            1-0
+           Bechem United FC              v Accra Hearts of Oak SC         3-1
+           Cape Coast Ebusua Dwarfs      v Medeama SC                     0-2
+           Inter Allies FC               v New Edubiase United FC         4-0
+           Techiman City FC              v Liberty Professionals FC       1-1
+           Legon Cities FC               v Dreams FC                      3-1
+           West African Football Academy v Aduana FC                      1-1
+
+▪ Matchday 28
+  Sun Sep 11
+           Aduana FC                     v Techiman City FC               4-0
+           Berekum Chelsea FC            v Ashanti Gold SC                2-0
+           Dreams FC                     v Inter Allies FC                0-1
+           Sekondi Hasaacas FC           v West African Football Academy  2-1
+           Accra Hearts of Oak SC        v Cape Coast Ebusua Dwarfs       1-0
+           Liberty Professionals FC      v Legon Cities FC                1-0
+           Medeama SC                    v Asante Kotoko SC               1-1
+           New Edubiase United FC        v Bechem United FC               0-1
+
+▪ Matchday 29
+  Wed Sep 14
+           Ashanti Gold SC               v Asante Kotoko SC               5-3
+           Bechem United FC              v Dreams FC                      1-1
+           Cape Coast Ebusua Dwarfs      v New Edubiase United FC         5-1
+           Accra Hearts of Oak SC        v Medeama SC                     0-1
+           Inter Allies FC               v Liberty Professionals FC       1-0
+           Techiman City FC              v Sekondi Hasaacas FC            2-0
+           Legon Cities FC               v Aduana FC                      2-1
+           West African Football Academy v Berekum Chelsea FC             1-0
+
+▪ Matchday 30
+  Sun Sep 18
+           Aduana FC                     v Inter Allies FC                1-1
+           Asante Kotoko SC              v West African Football Academy  2-1
+           Berekum Chelsea FC            v Techiman City FC               4-0
+           Dreams FC                     v Cape Coast Ebusua Dwarfs       0-2
+           Sekondi Hasaacas FC           v Legon Cities FC                3-0
+           Liberty Professionals FC      v Bechem United FC               3-1
+           Medeama SC                    v Ashanti Gold SC                3-3
+           New Edubiase United FC        v Accra Hearts of Oak SC         1-3

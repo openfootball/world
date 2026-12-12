@@ -1,0 +1,365 @@
+= Ghana | Premier League 2012/2013
+
+# Date       Sat Oct 06 2012 - Sun Jun 23 2013 (260d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesg/gha2013.html
+# Left out   King Faisal FC v Berekum Chelsea FC  2012-12-02 (abandoned)
+# Left out   New Edubiase United FC v Accra Hearts of Oak SC  2013-06-09 (abandoned)
+
+
+▪ Matchday 1
+  Sat Oct 6 2012
+           Liberty Professionals FC v King Faisal FC            1-1
+  Sun Oct 7
+           Legon Cities FC          v Aduana FC                 1-2
+           Asante Kotoko SC         v Amidaus Professionals FC  0-0
+           Berekum Chelsea FC       v Heart of Lions FC         2-0
+           Cape Coast Ebusua Dwarfs v Berekum Arsenal FC        1-1
+           New Edubiase United FC   v Medeama SC                0-1
+           Real Tamale United FC    v Ashanti Gold SC           2-2
+  Wed Oct 10
+           Tema Youth FC            v Accra Hearts of Oak SC    1-1
+
+▪ Matchday 2
+  Sat Oct 13
+           Heart of Lions FC        v Real Tamale United FC     2-1
+  Sun Oct 14
+           Aduana FC                v Berekum Chelsea FC        0-0
+           Amidaus Professionals FC v Liberty Professionals FC  2-0
+           Ashanti Gold SC          v Asante Kotoko SC          2-2
+           Berekum Arsenal FC       v Legon Cities FC           1-1
+           Accra Hearts of Oak SC   v New Edubiase United FC    5-2
+           King Faisal FC           v Tema Youth FC             0-1
+           Medeama SC               v Cape Coast Ebusua Dwarfs  1-0
+
+▪ Matchday 3
+  Sat Oct 20
+           Cape Coast Ebusua Dwarfs v Accra Hearts of Oak SC    3-1
+  Sun Oct 21
+           Legon Cities FC          v Medeama SC                1-1
+           Amidaus Professionals FC v King Faisal FC            0-1
+           Asante Kotoko SC         v Heart of Lions FC         1-1
+           Berekum Chelsea FC       v Berekum Arsenal FC        2-0
+           Liberty Professionals FC v Ashanti Gold SC           0-0
+           New Edubiase United FC   v Tema Youth FC             1-0
+           Real Tamale United FC    v Aduana FC                 1-1
+
+▪ Matchday 4
+  Wed Oct 24
+           Aduana FC                v Asante Kotoko SC          0-0
+           Ashanti Gold SC          v Amidaus Professionals FC  3-1
+           Berekum Arsenal FC       v Real Tamale United FC     0-0
+           Heart of Lions FC        v Liberty Professionals FC  1-1
+           Accra Hearts of Oak SC   v Legon Cities FC           1-2
+           King Faisal FC           v New Edubiase United FC    3-2
+           Medeama SC               v Berekum Chelsea FC        1-0
+           Tema Youth FC            v Cape Coast Ebusua Dwarfs  2-0
+
+▪ Matchday 5
+  Sat Oct 27
+           Cape Coast Ebusua Dwarfs v New Edubiase United FC    0-0
+  Sun Oct 28
+           Legon Cities FC          v Tema Youth FC             1-1
+           Amidaus Professionals FC v Heart of Lions FC         2-2
+           Asante Kotoko SC         v Berekum Arsenal FC        2-0
+           Ashanti Gold SC          v King Faisal FC            1-0
+           Berekum Chelsea FC       v Accra Hearts of Oak SC    2-0
+           Liberty Professionals FC v Aduana FC                 2-0
+           Real Tamale United FC    v Medeama SC                0-2
+
+▪ Matchday 6
+  Sun Nov 4
+           Aduana FC                v Amidaus Professionals FC  2-0
+           Berekum Arsenal FC       v Liberty Professionals FC  0-1
+           Heart of Lions FC        v Ashanti Gold SC           0-1
+           Accra Hearts of Oak SC   v Real Tamale United FC     3-2
+           King Faisal FC           v Cape Coast Ebusua Dwarfs  0-1
+           Medeama SC               v Asante Kotoko SC          0-1
+           New Edubiase United FC   v Legon Cities FC           1-0
+           Tema Youth FC            v Berekum Chelsea FC        1-1
+
+▪ Matchday 7
+  Sat Nov 10
+           Berekum Chelsea FC       v New Edubiase United FC    2-1
+  Sun Nov 11
+           Legon Cities FC          v Cape Coast Ebusua Dwarfs  1-2
+           Amidaus Professionals FC v Berekum Arsenal FC        1-0
+           Ashanti Gold SC          v Aduana FC                 0-1
+           Heart of Lions FC        v King Faisal FC            1-0
+           Liberty Professionals FC v Medeama SC                2-1
+           Real Tamale United FC    v Tema Youth FC             1-1
+  Sun Nov 18
+           Asante Kotoko SC         v Accra Hearts of Oak SC    0-0
+
+▪ Matchday 8
+  Sat Nov 24
+           Aduana FC                v Heart of Lions FC         2-0
+  Sun Nov 25
+           Berekum Arsenal FC       v Ashanti Gold SC           1-0
+           Cape Coast Ebusua Dwarfs v Berekum Chelsea FC        4-1
+           Accra Hearts of Oak SC   v Liberty Professionals FC  2-0
+           King Faisal FC           v Legon Cities FC           0-0
+           Medeama SC               v Amidaus Professionals FC  2-2
+           New Edubiase United FC   v Real Tamale United FC     2-0
+           Tema Youth FC            v Asante Kotoko SC          1-2
+
+▪ Matchday 9
+  Wed Nov 28
+           Aduana FC                v King Faisal FC            1-0
+           Amidaus Professionals FC v Accra Hearts of Oak SC    2-2
+           Asante Kotoko SC         v New Edubiase United FC    0-0
+           Ashanti Gold SC          v Medeama SC                0-1
+           Berekum Chelsea FC       v Legon Cities FC           1-0
+           Heart of Lions FC        v Berekum Arsenal FC        1-1
+           Liberty Professionals FC v Tema Youth FC             1-0
+           Real Tamale United FC    v Cape Coast Ebusua Dwarfs  0-2
+
+▪ Matchday 10
+  Sun Dec 2
+           Legon Cities FC          v Real Tamale United FC     3-0
+           Berekum Arsenal FC       v Aduana FC                 1-1
+           Cape Coast Ebusua Dwarfs v Asante Kotoko SC          0-0
+           Accra Hearts of Oak SC   v Ashanti Gold SC           0-1
+           Medeama SC               v Heart of Lions FC         1-0
+           New Edubiase United FC   v Liberty Professionals FC  1-0
+           Tema Youth FC            v Amidaus Professionals FC  1-1
+           King Faisal FC           v Berekum Chelsea FC        0-0
+
+▪ Matchday 11
+  Sat Dec 15
+           Real Tamale United FC    v Berekum Chelsea FC        2-3
+  Sun Dec 16
+           Aduana FC                v Medeama SC                2-0
+           Amidaus Professionals FC v New Edubiase United FC    1-0
+           Asante Kotoko SC         v Legon Cities FC           3-1
+           Ashanti Gold SC          v Tema Youth FC             1-1
+           Berekum Arsenal FC       v King Faisal FC            1-2
+           Heart of Lions FC        v Accra Hearts of Oak SC    2-0
+           Liberty Professionals FC v Cape Coast Ebusua Dwarfs  0-1
+
+▪ Matchday 12
+  Sat Dec 22
+           New Edubiase United FC   v Ashanti Gold SC           1-1
+  Sun Dec 23
+           Accra Hearts of Oak SC   v Aduana FC                 1-1
+           Tema Youth FC            v Heart of Lions FC         0-1
+           Cape Coast Ebusua Dwarfs v Amidaus Professionals FC  0-2
+           Legon Cities FC          v Liberty Professionals FC  1-0
+           Berekum Chelsea FC       v Asante Kotoko SC          2-0
+           Medeama SC               v Berekum Arsenal FC        3-0
+           King Faisal FC           v Real Tamale United FC     1-0
+
+▪ Matchday 13
+  Wed Dec 26
+           Asante Kotoko SC         v Real Tamale United FC     3-2
+           Liberty Professionals FC v Berekum Chelsea FC        5-1
+           Amidaus Professionals FC v Legon Cities FC           2-2
+           Ashanti Gold SC          v Cape Coast Ebusua Dwarfs  2-1
+           Heart of Lions FC        v New Edubiase United FC    1-0
+           Aduana FC                v Tema Youth FC             1-0
+           Berekum Arsenal FC       v Accra Hearts of Oak SC    2-2
+           Medeama SC               v King Faisal FC            0-0
+
+▪ Matchday 14
+  Sat Dec 29
+           Legon Cities FC          v Ashanti Gold SC           0-1
+           Real Tamale United FC    v Liberty Professionals FC  1-1
+  Sun Dec 30
+           Berekum Chelsea FC       v Amidaus Professionals FC  0-1
+           Cape Coast Ebusua Dwarfs v Heart of Lions FC         0-0
+           Accra Hearts of Oak SC   v Medeama SC                1-3
+           King Faisal FC           v Asante Kotoko SC          1-1
+           New Edubiase United FC   v Aduana FC                 1-0
+           Tema Youth FC            v Berekum Arsenal FC        2-0
+
+▪ Matchday 15
+  Sat Jan 5 2013
+           Heart of Lions FC        v Legon Cities FC           1-1
+  Sun Jan 6
+           Aduana FC                v Cape Coast Ebusua Dwarfs  0-0
+           Amidaus Professionals FC v Real Tamale United FC     4-0
+           Ashanti Gold SC          v Berekum Chelsea FC        1-1
+           Berekum Arsenal FC       v New Edubiase United FC    1-0
+           King Faisal FC           v Accra Hearts of Oak SC    1-1
+           Medeama SC               v Tema Youth FC             1-0
+  Sun Jan 13
+           Liberty Professionals FC v Asante Kotoko SC          1-2
+
+▪ Matchday 16
+  Sat Feb 23
+           New Edubiase United FC   v Berekum Arsenal FC        1-0
+           Real Tamale United FC    v Amidaus Professionals FC  1-3
+  Sun Feb 24
+           Legon Cities FC          v Heart of Lions FC         1-0
+           Cape Coast Ebusua Dwarfs v Aduana FC                 2-0
+           Berekum Chelsea FC       v Ashanti Gold SC           0-0
+           Accra Hearts of Oak SC   v King Faisal FC            1-0
+           Tema Youth FC            v Medeama SC                4-0
+           Asante Kotoko SC         v Liberty Professionals FC  3-3
+
+▪ Matchday 17
+  Sat Mar 2
+           Amidaus Professionals FC v Berekum Chelsea FC        0-1
+  Sun Mar 3
+           Ashanti Gold SC          v Legon Cities FC           0-1
+           Liberty Professionals FC v Real Tamale United FC     1-0
+           Heart of Lions FC        v Cape Coast Ebusua Dwarfs  1-0
+           Medeama SC               v Accra Hearts of Oak SC    1-1
+           Berekum Arsenal FC       v Tema Youth FC             2-1
+  Wed Mar 20
+           Asante Kotoko SC         v King Faisal FC            1-2
+           Aduana FC                v New Edubiase United FC    1-0
+
+▪ Matchday 18
+  Sun Mar 17
+           Berekum Chelsea FC       v Liberty Professionals FC  2-0
+           Legon Cities FC          v Amidaus Professionals FC  3-0
+           Cape Coast Ebusua Dwarfs v Ashanti Gold SC           3-2
+           Tema Youth FC            v Aduana FC                 2-2
+           Accra Hearts of Oak SC   v Berekum Arsenal FC        3-1
+           King Faisal FC           v Medeama SC                0-1
+           New Edubiase United FC   v Heart of Lions FC         2-0
+  Sat Mar 23
+           Real Tamale United FC    v Asante Kotoko SC          1-2
+
+▪ Matchday 19
+  Wed Mar 27
+           Ashanti Gold SC          v New Edubiase United FC    2-1
+           Aduana FC                v Accra Hearts of Oak SC    0-0
+           Amidaus Professionals FC v Cape Coast Ebusua Dwarfs  1-0
+           Liberty Professionals FC v Legon Cities FC           0-0
+           Asante Kotoko SC         v Berekum Chelsea FC        2-0
+           Berekum Arsenal FC       v Medeama SC                1-1
+           Real Tamale United FC    v King Faisal FC            1-2
+  Wed Apr 10
+           Heart of Lions FC        v Tema Youth FC             3-0
+
+▪ Matchday 20
+  Sat Mar 30
+           New Edubiase United FC   v Amidaus Professionals FC  1-0
+  Sun Mar 31
+           Berekum Chelsea FC       v Real Tamale United FC     1-0
+           Medeama SC               v Aduana FC                 3-1
+           Legon Cities FC          v Asante Kotoko SC          0-0
+           King Faisal FC           v Berekum Arsenal FC        1-0
+           Accra Hearts of Oak SC   v Heart of Lions FC         2-1
+           Cape Coast Ebusua Dwarfs v Liberty Professionals FC  1-0
+  Wed Apr 17
+           Tema Youth FC            v Ashanti Gold SC           1-2
+
+▪ Matchday 21
+  Sat Apr 13
+           Liberty Professionals FC v New Edubiase United FC    1-0
+  Sun Apr 14
+           Real Tamale United FC    v Legon Cities FC           0-3
+           Aduana FC                v Berekum Arsenal FC        0-1
+           Asante Kotoko SC         v Cape Coast Ebusua Dwarfs  2-1
+           Ashanti Gold SC          v Accra Hearts of Oak SC    2-1
+           Berekum Chelsea FC       v King Faisal FC            1-0
+           Heart of Lions FC        v Medeama SC                0-0
+           Amidaus Professionals FC v Tema Youth FC             0-3
+
+▪ Matchday 22
+  Sun Apr 21
+           King Faisal FC           v Aduana FC                 2-1
+           Accra Hearts of Oak SC   v Amidaus Professionals FC  1-0
+           New Edubiase United FC   v Asante Kotoko SC          1-1
+           Medeama SC               v Ashanti Gold SC           1-0
+           Legon Cities FC          v Berekum Chelsea FC        1-1
+           Berekum Arsenal FC       v Heart of Lions FC         0-0
+           Tema Youth FC            v Liberty Professionals FC  1-1
+           Cape Coast Ebusua Dwarfs v Real Tamale United FC     6-1
+
+▪ Matchday 23
+  Wed Apr 24
+           Heart of Lions FC        v Aduana FC                 0-1
+           Ashanti Gold SC          v Berekum Arsenal FC        2-2
+           Berekum Chelsea FC       v Cape Coast Ebusua Dwarfs  1-0
+           Liberty Professionals FC v Accra Hearts of Oak SC    1-3
+           Amidaus Professionals FC v Medeama SC                2-1
+           Real Tamale United FC    v New Edubiase United FC    1-3
+           Asante Kotoko SC         v Tema Youth FC             1-0
+  Thu Apr 25
+           Legon Cities FC          v King Faisal FC            3-0
+
+▪ Matchday 24
+  Sat May 4
+           Tema Youth FC            v Real Tamale United FC     2-0
+  Sun May 5
+           New Edubiase United FC   v Berekum Chelsea FC        0-0
+           Cape Coast Ebusua Dwarfs v Legon Cities FC           2-1
+           Berekum Arsenal FC       v Amidaus Professionals FC  1-0
+           Aduana FC                v Ashanti Gold SC           1-2
+           King Faisal FC           v Heart of Lions FC         3-1
+           Medeama SC               v Liberty Professionals FC  1-2
+           Accra Hearts of Oak SC   v Asante Kotoko SC          1-1
+
+▪ Matchday 25
+  Wed May 8
+           Liberty Professionals FC v Berekum Arsenal FC        2-1
+           Ashanti Gold SC          v Heart of Lions FC         3-2
+           Real Tamale United FC    v Accra Hearts of Oak SC    0-4
+           Cape Coast Ebusua Dwarfs v King Faisal FC            3-1
+           Asante Kotoko SC         v Medeama SC                0-0
+           Legon Cities FC          v New Edubiase United FC    0-0
+           Berekum Chelsea FC       v Tema Youth FC             2-1
+  Thu May 9
+           Amidaus Professionals FC v Aduana FC                 1-2
+
+▪ Matchday 26
+  Sun May 12
+           New Edubiase United FC   v Cape Coast Ebusua Dwarfs  2-0
+           Tema Youth FC            v Legon Cities FC           1-1
+           Heart of Lions FC        v Amidaus Professionals FC  1-1
+           Berekum Arsenal FC       v Asante Kotoko SC          0-3
+           King Faisal FC           v Ashanti Gold SC           1-0
+           Accra Hearts of Oak SC   v Berekum Chelsea FC        3-0
+           Aduana FC                v Liberty Professionals FC  2-1
+           Medeama SC               v Real Tamale United FC     3-0
+
+▪ Matchday 27
+  Sun May 19
+           Asante Kotoko SC         v Aduana FC                 1-1
+           Amidaus Professionals FC v Ashanti Gold SC           1-0
+           Real Tamale United FC    v Berekum Arsenal FC        0-3 [awarded]
+           Liberty Professionals FC v Heart of Lions FC         3-1
+           Legon Cities FC          v Accra Hearts of Oak SC    0-0
+           New Edubiase United FC   v King Faisal FC            1-0
+           Berekum Chelsea FC       v Medeama SC                3-0
+           Cape Coast Ebusua Dwarfs v Tema Youth FC             1-0
+
+▪ Matchday 28
+  Wed May 29
+           Accra Hearts of Oak SC   v Cape Coast Ebusua Dwarfs  1-0
+           King Faisal FC           v Amidaus Professionals FC  2-2
+           Heart of Lions FC        v Asante Kotoko SC          1-2
+           Berekum Arsenal FC       v Berekum Chelsea FC        1-1
+           Ashanti Gold SC          v Liberty Professionals FC  2-0
+           Tema Youth FC            v New Edubiase United FC    3-2
+           Aduana FC                v Real Tamale United FC     2-1
+  Thu May 30
+           Medeama SC               v Legon Cities FC           1-0
+
+▪ Matchday 29
+  Sun Jun 9
+           Real Tamale United FC    v Heart of Lions FC         1-5
+           Berekum Chelsea FC       v Aduana FC                 1-0
+           Liberty Professionals FC v Amidaus Professionals FC  0-0
+           Asante Kotoko SC         v Ashanti Gold SC           2-1
+           Legon Cities FC          v Berekum Arsenal FC        0-2
+           Tema Youth FC            v King Faisal FC            2-2
+           Cape Coast Ebusua Dwarfs v Medeama SC                2-1
+  Mon Jun 10
+           New Edubiase United FC   v Accra Hearts of Oak SC    1-2
+
+▪ Matchday 30
+  Sun Jun 23
+           King Faisal FC           v Liberty Professionals FC  2-1
+           Aduana FC                v Legon Cities FC           0-1
+           Amidaus Professionals FC v Asante Kotoko SC          0-1
+           Heart of Lions FC        v Berekum Chelsea FC        2-1
+           Berekum Arsenal FC       v Cape Coast Ebusua Dwarfs  2-4
+           Medeama SC               v New Edubiase United FC    0-0
+           Ashanti Gold SC          v Real Tamale United FC     2-0
+           Accra Hearts of Oak SC   v Tema Youth FC             3-0

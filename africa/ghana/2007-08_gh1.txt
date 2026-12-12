@@ -1,0 +1,352 @@
+= Ghana | Premier League 2007/2008
+
+# Date       Sun Dec 02 2007 - Sun Jul 06 2008 (217d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesg/gha08.html
+# Left out   Legon Cities FC v Asante Kotoko SC  2008-06-25 (abandoned)
+
+
+▪ Matchday 1
+  Sun Dec 2 2007
+           Liberty Professionals FC v King Faisal FC            4-0
+           Medeama SC               v Sekondi Hasaacas FC       2-0
+           Tema Youth FC            v Ashanti Gold SC           2-0
+           Accra Hearts of Oak SC   v Great Olympics FC         0-0
+           Heart of Lions FC        v Real Sportive FC          2-0
+           Berekum Arsenal FC       v Legon Cities FC           0-0
+           Real Tamale United FC    v Zaytuna United FC         2-1
+           Asante Kotoko SC         v Swedru All Blacks FC      3-0
+
+▪ Matchday 2
+  Sat Dec 8
+           Real Sportive FC         v Berekum Arsenal FC        2-0
+  Sun Dec 9
+           Great Olympics FC        v Heart of Lions FC         0-1
+           Ashanti Gold SC          v Accra Hearts of Oak SC    1-0
+           Sekondi Hasaacas FC      v Tema Youth FC             1-1
+           Swedru All Blacks FC     v Liberty Professionals FC  1-0
+           King Faisal FC           v Medeama SC                0-1
+           Zaytuna United FC        v Asante Kotoko SC          0-3
+           Legon Cities FC          v Real Tamale United FC     1-0
+
+▪ Matchday 3
+  Wed Dec 12
+           Berekum Arsenal FC       v Great Olympics FC         2-1
+           Heart of Lions FC        v Ashanti Gold SC           1-0
+           Accra Hearts of Oak SC   v Sekondi Hasaacas FC       2-0
+           Medeama SC               v Liberty Professionals FC  1-2
+           Asante Kotoko SC         v Legon Cities FC           1-0
+           Real Tamale United FC    v Real Sportive FC          1-0
+           Tema Youth FC            v King Faisal FC            0-0
+           Zaytuna United FC        v Swedru All Blacks FC      3-2
+
+▪ Matchday 4
+  Sat Dec 15
+           Real Sportive FC         v Asante Kotoko SC          0-3
+  Sun Dec 16
+           Swedru All Blacks FC     v Medeama SC                1-1
+           Legon Cities FC          v Zaytuna United FC         0-1
+           Ashanti Gold SC          v Berekum Arsenal FC        2-2
+           Sekondi Hasaacas FC      v Heart of Lions FC         1-0
+           King Faisal FC           v Accra Hearts of Oak SC    2-0
+           Liberty Professionals FC v Tema Youth FC             2-0
+           Great Olympics FC        v Real Tamale United FC     0-1
+
+▪ Matchday 5
+  Wed Dec 19
+           Legon Cities FC          v Swedru All Blacks FC      2-1
+           Berekum Arsenal FC       v Sekondi Hasaacas FC       1-0
+           Heart of Lions FC        v King Faisal FC            1-0
+           Accra Hearts of Oak SC   v Liberty Professionals FC  1-0
+           Asante Kotoko SC         v Great Olympics FC         5-0
+           Real Tamale United FC    v Ashanti Gold SC           3-1
+           Tema Youth FC            v Medeama SC                1-2
+           Zaytuna United FC        v Real Sportive FC          2-2
+
+▪ Matchday 6
+  Sat Dec 22
+           Real Sportive FC         v Legon Cities FC           2-1
+  Sun Dec 23
+           Swedru All Blacks FC     v Tema Youth FC             1-0
+           Ashanti Gold SC          v Asante Kotoko SC          1-0
+           Medeama SC               v Accra Hearts of Oak SC    1-0
+           King Faisal FC           v Berekum Arsenal FC        2-0
+           Liberty Professionals FC v Heart of Lions FC         0-0
+           Great Olympics FC        v Zaytuna United FC         0-0
+           Sekondi Hasaacas FC      v Real Tamale United FC     3-0 [awarded]
+
+▪ Matchday 7
+  Sat Dec 29
+           Real Sportive FC         v Swedru All Blacks FC      1-2
+  Sun Dec 30
+           Legon Cities FC          v Great Olympics FC         2-1
+           Berekum Arsenal FC       v Liberty Professionals FC  2-0
+           Heart of Lions FC        v Medeama SC                1-0
+           Accra Hearts of Oak SC   v Tema Youth FC             1-1
+           Asante Kotoko SC         v Sekondi Hasaacas FC       2-1
+           Real Tamale United FC    v King Faisal FC            0-0
+           Zaytuna United FC        v Ashanti Gold SC           1-2
+
+▪ Matchday 8
+  Wed Jan 2 2008
+           King Faisal FC           v Asante Kotoko SC          0-0
+           Liberty Professionals FC v Real Tamale United FC     6-2
+           Medeama SC               v Berekum Arsenal FC        0-1
+           Tema Youth FC            v Heart of Lions FC         0-1
+           Great Olympics FC        v Real Sportive FC          1-1
+           Ashanti Gold SC          v Legon Cities FC           2-0
+           Sekondi Hasaacas FC      v Zaytuna United FC         2-1
+           Swedru All Blacks FC     v Accra Hearts of Oak SC    0-1
+
+▪ Matchday 9
+  Sat Jan 5
+           Real Sportive FC         v Ashanti Gold SC           2-1
+  Sun Jan 6
+           Berekum Arsenal FC       v Tema Youth FC             0-0
+           Legon Cities FC          v Sekondi Hasaacas FC       1-0
+           Heart of Lions FC        v Accra Hearts of Oak SC    2-0
+           Zaytuna United FC        v King Faisal FC            1-1
+           Great Olympics FC        v Swedru All Blacks FC      2-0
+           Asante Kotoko SC         v Liberty Professionals FC  1-0
+           Real Tamale United FC    v Medeama SC                2-0
+
+▪ Matchday 10
+  Sat Jan 12
+           King Faisal FC           v Legon Cities FC           2-1
+  Sun Jan 13
+           Liberty Professionals FC v Zaytuna United FC         2-1
+           Medeama SC               v Asante Kotoko SC          0-1
+           Tema Youth FC            v Real Tamale United FC     1-0
+           Accra Hearts of Oak SC   v Berekum Arsenal FC        2-2
+           Ashanti Gold SC          v Great Olympics FC         3-1
+           Sekondi Hasaacas FC      v Real Sportive FC          2-1
+           Swedru All Blacks FC     v Heart of Lions FC         1-0
+
+▪ Matchday 11
+  Sun Feb 24
+           Berekum Arsenal FC       v Heart of Lions FC         2-0
+           Real Tamale United FC    v Accra Hearts of Oak SC    2-0
+           Asante Kotoko SC         v Tema Youth FC             2-0
+           Zaytuna United FC        v Medeama SC                1-1
+           Legon Cities FC          v Liberty Professionals FC  0-1
+           Real Sportive FC         v King Faisal FC            1-1
+           Great Olympics FC        v Sekondi Hasaacas FC       2-1
+           Ashanti Gold SC          v Swedru All Blacks FC      4-0
+
+▪ Matchday 12
+  Sun Mar 2
+           King Faisal FC           v Great Olympics FC         4-2
+           Liberty Professionals FC v Real Sportive FC          3-1
+           Medeama SC               v Legon Cities FC           2-1
+           Tema Youth FC            v Zaytuna United FC         1-0
+           Heart of Lions FC        v Real Tamale United FC     1-0
+           Swedru All Blacks FC     v Berekum Arsenal FC        0-1
+  Sun Mar 9
+           Accra Hearts of Oak SC   v Asante Kotoko SC          0-0
+           Sekondi Hasaacas FC      v Ashanti Gold SC           0-0
+
+▪ Matchday 13
+  Wed Mar 5
+           Real Tamale United FC    v Berekum Arsenal FC        3-1
+           Asante Kotoko SC         v Heart of Lions FC         3-2
+           Legon Cities FC          v Tema Youth FC             1-0
+           Real Sportive FC         v Medeama SC                3-0
+           Great Olympics FC        v Liberty Professionals FC  1-3
+           Ashanti Gold SC          v King Faisal FC            0-0
+           Sekondi Hasaacas FC      v Swedru All Blacks FC      5-1
+  Thu Mar 6
+           Zaytuna United FC        v Accra Hearts of Oak SC    2-1
+
+▪ Matchday 14
+  Wed Mar 12
+           Liberty Professionals FC v Ashanti Gold SC           2-0
+           Medeama SC               v Great Olympics FC         3-0
+           Tema Youth FC            v Real Sportive FC          1-1
+           Heart of Lions FC        v Zaytuna United FC         2-1
+           Berekum Arsenal FC       v Asante Kotoko SC          0-0
+           Swedru All Blacks FC     v Real Tamale United FC     2-0
+           King Faisal FC           v Sekondi Hasaacas FC       2-0
+  Wed Mar 19
+           Accra Hearts of Oak SC   v Legon Cities FC           3-0
+
+▪ Matchday 15
+  Sun Mar 16
+           Asante Kotoko SC         v Real Tamale United FC     2-0
+           Zaytuna United FC        v Berekum Arsenal FC        1-0
+           Legon Cities FC          v Heart of Lions FC         3-0
+           Real Sportive FC         v Accra Hearts of Oak SC    0-0
+           Great Olympics FC        v Tema Youth FC             1-1
+           Ashanti Gold SC          v Medeama SC                2-0
+           Sekondi Hasaacas FC      v Liberty Professionals FC  2-2
+           Swedru All Blacks FC     v King Faisal FC            1-0
+
+▪ Matchday 16
+  Sun Apr 27
+           Berekum Arsenal FC       v Zaytuna United FC         3-0
+           Heart of Lions FC        v Legon Cities FC           1-0
+           Medeama SC               v Ashanti Gold SC           1-1
+  Mon Apr 28
+           King Faisal FC           v Swedru All Blacks FC      1-1
+           Accra Hearts of Oak SC   v Real Sportive FC          3-2
+           Liberty Professionals FC v Sekondi Hasaacas FC       2-0
+           Tema Youth FC            v Great Olympics FC         1-1
+  Wed Jun 4
+           Real Tamale United FC    v Asante Kotoko SC          1-0
+
+▪ Matchday 17
+  Sun May 4
+           Ashanti Gold SC          v Liberty Professionals FC  0-0
+           Real Sportive FC         v Tema Youth FC             0-1
+           Sekondi Hasaacas FC      v King Faisal FC            2-2
+           Legon Cities FC          v Accra Hearts of Oak SC    1-0
+           Real Tamale United FC    v Swedru All Blacks FC      2-1
+  Wed May 7
+           Great Olympics FC        v Medeama SC                2-1
+           Zaytuna United FC        v Heart of Lions FC         1-0
+           Asante Kotoko SC         v Berekum Arsenal FC        2-0
+
+▪ Matchday 18
+  Sun May 11
+           Berekum Arsenal FC       v Real Tamale United FC     1-0
+           Tema Youth FC            v Legon Cities FC           0-3
+           Medeama SC               v Real Sportive FC          2-0
+           Liberty Professionals FC v Great Olympics FC         3-1
+           Swedru All Blacks FC     v Sekondi Hasaacas FC       2-1
+           Accra Hearts of Oak SC   v Zaytuna United FC         1-0
+  Wed May 14
+           King Faisal FC           v Ashanti Gold SC           0-0
+           Heart of Lions FC        v Asante Kotoko SC          1-2
+
+▪ Matchday 19
+  Sun May 18
+           Great Olympics FC        v King Faisal FC            0-3
+           Real Sportive FC         v Liberty Professionals FC  2-1
+           Legon Cities FC          v Medeama SC                1-0
+           Zaytuna United FC        v Tema Youth FC             2-2
+           Berekum Arsenal FC       v Swedru All Blacks FC      1-0
+           Ashanti Gold SC          v Sekondi Hasaacas FC       2-1
+  Sun May 25
+           Real Tamale United FC    v Heart of Lions FC         0-4
+           Asante Kotoko SC         v Accra Hearts of Oak SC    3-3
+
+▪ Matchday 20
+  Wed May 21
+           Heart of Lions FC        v Berekum Arsenal FC        4-2
+           Accra Hearts of Oak SC   v Real Tamale United FC     0-0
+           Tema Youth FC            v Asante Kotoko SC          0-2
+           Medeama SC               v Zaytuna United FC         2-0
+           Liberty Professionals FC v Legon Cities FC           3-1
+           King Faisal FC           v Real Sportive FC          3-1
+           Swedru All Blacks FC     v Ashanti Gold SC           1-0
+  Sun May 25
+           Sekondi Hasaacas FC      v Great Olympics FC         0-0
+
+▪ Matchday 21
+  Wed May 28
+           Legon Cities FC          v King Faisal FC            1-0
+           Zaytuna United FC        v Liberty Professionals FC  3-1
+           Asante Kotoko SC         v Medeama SC                2-0
+           Real Tamale United FC    v Tema Youth FC             2-2
+           Berekum Arsenal FC       v Accra Hearts of Oak SC    2-0
+           Great Olympics FC        v Ashanti Gold SC           0-3
+           Real Sportive FC         v Sekondi Hasaacas FC       4-3
+           Heart of Lions FC        v Swedru All Blacks FC      2-1
+
+▪ Matchday 22
+  Sat May 31
+           Ashanti Gold SC          v Real Sportive FC          3-1
+           Tema Youth FC            v Berekum Arsenal FC        2-1
+           Sekondi Hasaacas FC      v Legon Cities FC           4-1
+           Swedru All Blacks FC     v Great Olympics FC         0-0
+           Liberty Professionals FC v Asante Kotoko SC          1-1
+           Medeama SC               v Real Tamale United FC     1-0
+  Wed Jun 4
+           Accra Hearts of Oak SC   v Heart of Lions FC         1-1
+           King Faisal FC           v Zaytuna United FC         2-2
+
+▪ Matchday 23
+  Sun Jun 8
+           Asante Kotoko SC         v King Faisal FC            2-1
+           Real Tamale United FC    v Liberty Professionals FC  4-3
+           Berekum Arsenal FC       v Medeama SC                1-1
+           Heart of Lions FC        v Tema Youth FC             2-0
+           Real Sportive FC         v Great Olympics FC         2-0
+           Legon Cities FC          v Ashanti Gold SC           0-0
+           Zaytuna United FC        v Sekondi Hasaacas FC       2-1
+           Accra Hearts of Oak SC   v Swedru All Blacks FC      2-1
+
+▪ Matchday 24
+  Wed Jun 11
+           Swedru All Blacks FC     v Real Sportive FC          3-0
+           Great Olympics FC        v Legon Cities FC           2-2
+           Liberty Professionals FC v Berekum Arsenal FC        1-0
+           Medeama SC               v Heart of Lions FC         1-1
+           Tema Youth FC            v Accra Hearts of Oak SC    3-2
+           Sekondi Hasaacas FC      v Asante Kotoko SC          2-2
+           King Faisal FC           v Real Tamale United FC     2-1
+           Ashanti Gold SC          v Zaytuna United FC         3-0
+
+▪ Matchday 25
+  Sun Jun 15
+           Legon Cities FC          v Real Sportive FC          0-0
+           Tema Youth FC            v Swedru All Blacks FC      2-0
+           Asante Kotoko SC         v Ashanti Gold SC           2-0
+           Accra Hearts of Oak SC   v Medeama SC                2-0
+           Berekum Arsenal FC       v King Faisal FC            2-1
+           Heart of Lions FC        v Liberty Professionals FC  1-1
+           Zaytuna United FC        v Great Olympics FC         0-1
+           Real Tamale United FC    v Sekondi Hasaacas FC       1-1
+
+▪ Matchday 26
+  Wed Jun 18
+           Swedru All Blacks FC     v Legon Cities FC           1-1
+           Sekondi Hasaacas FC      v Berekum Arsenal FC        2-1
+           King Faisal FC           v Heart of Lions FC         2-2
+           Liberty Professionals FC v Accra Hearts of Oak SC    1-2
+           Great Olympics FC        v Asante Kotoko SC          2-0
+           Ashanti Gold SC          v Real Tamale United FC     0-0
+           Medeama SC               v Tema Youth FC             3-1
+           Real Sportive FC         v Zaytuna United FC         0-3 [awarded]
+           Asante Kotoko SC         v Real Sportive FC          2-1
+           Medeama SC               v Swedru All Blacks FC      1-1
+           Zaytuna United FC        v Legon Cities FC           1-0
+           Berekum Arsenal FC       v Ashanti Gold SC           1-0
+           Heart of Lions FC        v Sekondi Hasaacas FC       0-2
+           Accra Hearts of Oak SC   v King Faisal FC            0-0
+           Tema Youth FC            v Liberty Professionals FC  2-1
+           Real Tamale United FC    v Great Olympics FC         2-1
+
+▪ Matchday 28
+  Wed Jun 25
+           Great Olympics FC        v Berekum Arsenal FC        1-1
+           Ashanti Gold SC          v Heart of Lions FC         1-2
+           Sekondi Hasaacas FC      v Accra Hearts of Oak SC    3-2
+           Liberty Professionals FC v Medeama SC                1-1
+           Real Sportive FC         v Real Tamale United FC     2-0
+           King Faisal FC           v Tema Youth FC             2-2
+           Swedru All Blacks FC     v Zaytuna United FC         2-0
+  Thu Jun 26
+           Legon Cities FC          v Asante Kotoko SC          0-2
+
+▪ Matchday 29
+  Sat Jun 28
+           Berekum Arsenal FC       v Real Sportive FC          2-1
+           Heart of Lions FC        v Great Olympics FC         4-0
+           Accra Hearts of Oak SC   v Ashanti Gold SC           1-1
+           Tema Youth FC            v Sekondi Hasaacas FC       1-0
+           Liberty Professionals FC v Swedru All Blacks FC      1-2
+           Medeama SC               v King Faisal FC            0-0
+           Real Tamale United FC    v Legon Cities FC           0-2
+           Asante Kotoko SC         v Zaytuna United FC         2-1
+
+▪ Matchday 30
+  Sun Jul 6
+           King Faisal FC           v Liberty Professionals FC  3-1
+           Sekondi Hasaacas FC      v Medeama SC                4-1
+           Ashanti Gold SC          v Tema Youth FC             1-2
+           Great Olympics FC        v Accra Hearts of Oak SC    0-1
+           Real Sportive FC         v Heart of Lions FC         3-1
+           Legon Cities FC          v Berekum Arsenal FC        1-0
+           Zaytuna United FC        v Real Tamale United FC     1-2
+           Swedru All Blacks FC     v Asante Kotoko SC          1-3
