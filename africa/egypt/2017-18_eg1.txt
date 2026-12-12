@@ -1,0 +1,518 @@
+= Egypt | Premier League 2017/2018
+
+# Date       Fri Sep 08 2017 - Sun May 20 2018 (254d)
+# Teams      18
+# Matches    306
+# Source     https://www.rsssf.org/tablese/egy2018.html
+
+
+▪ Matchday 1
+  Fri Sep 8 2017
+           El Dakhleya SC             v Petrojet SC                 1-1
+           Al Mokawloon Al Arab SC    v El Raja SC Marsa Matruh     3-0
+  Sat Sep 9
+           Tanta SC                   v El Nasr SC Cairo            0-0
+           Al Ittihad Alexandria Club v Ismaily SC                  2-4
+           El Entag El Harby SC       v Zamalek SC                  1-1
+  Sun Sep 10
+           Pyramids FC                v Misr Lel Makkasa SC         1-1
+           Al Masry SC                v Wadi Degla SC               1-0
+           Al Ahly SC                 v Tala'ea El Gaish SC         1-1
+  Mon Sep 11
+           ENPPI SC                   v Smouha SC                   1-1
+
+▪ Matchday 2
+  Thu Sep 14
+           Petrojet SC                v Al Masry SC                 0-1
+           Tala'ea El Gaish SC        v El Entag El Harby SC        2-2
+  Fri Sep 15
+           El Raja SC Marsa Matruh    v Pyramids FC                 0-2
+  Sat Sep 16
+           El Nasr SC Cairo           v Al Ittihad Alexandria Club  2-3
+           Wadi Degla SC              v ENPPI SC                    2-1
+  Sun Sep 17
+           Smouha SC                  v Tanta SC                    2-0
+           Ismaily SC                 v Al Mokawloon Al Arab SC     1-1
+           Zamalek SC                 v El Dakhleya SC              3-0
+  Sun Dec 10
+           Misr Lel Makkasa SC        v Al Ahly SC                  3-2
+
+▪ Matchday 3
+  Thu Sep 21
+           ENPPI SC                   v Petrojet SC                 0-2
+           Smouha SC                  v El Nasr SC Cairo            1-1
+           El Entag El Harby SC       v Misr Lel Makkasa SC         1-0
+  Fri Sep 22
+           Tanta SC                   v Wadi Degla SC               3-1
+           Al Mokawloon Al Arab SC    v Al Ittihad Alexandria Club  3-2
+           Al Masry SC                v Zamalek SC                  1-2
+  Sat Sep 23
+           Pyramids FC                v Ismaily SC                  0-2
+           El Dakhleya SC             v Tala'ea El Gaish SC         1-2
+  Mon Oct 16
+           Al Ahly SC                 v El Raja SC Marsa Matruh     4-1
+
+▪ Matchday 4
+  Wed Sep 27
+           El Raja SC Marsa Matruh    v El Entag El Harby SC        0-2
+  Thu Sep 28
+           El Nasr SC Cairo           v Al Mokawloon Al Arab SC     1-2
+           Tala'ea El Gaish SC        v Al Masry SC                 0-4
+           Wadi Degla SC              v Smouha SC                   0-1
+  Fri Sep 29
+           Al Ittihad Alexandria Club v Pyramids FC                 2-0
+           Zamalek SC                 v ENPPI SC                    0-0
+  Sat Sep 30
+           Petrojet SC                v Tanta SC                    1-1
+           Misr Lel Makkasa SC        v El Dakhleya SC              1-2
+  Mon Nov 20
+           Ismaily SC                 v Al Ahly SC                  0-2
+
+▪ Matchday 5
+  Wed Oct 11
+           El Dakhleya SC             v El Raja SC Marsa Matruh     2-0
+           Smouha SC                  v Petrojet SC                 0-0
+           Wadi Degla SC              v El Nasr SC Cairo            1-1
+  Thu Oct 12
+           Pyramids FC                v Al Mokawloon Al Arab SC     1-1
+           Al Masry SC                v Misr Lel Makkasa SC         3-2
+           Al Ahly SC                 v Al Ittihad Alexandria Club  2-0
+  Fri Oct 13
+           El Entag El Harby SC       v Ismaily SC                  0-1
+           Tanta SC                   v Zamalek SC                  1-1
+           ENPPI SC                   v Tala'ea El Gaish SC         1-1
+
+▪ Matchday 6
+  Thu Oct 19
+           El Nasr SC Cairo           v Pyramids FC                 2-2
+           Tala'ea El Gaish SC        v Tanta SC                    0-0
+           Misr Lel Makkasa SC        v ENPPI SC                    1-2
+           Al Ittihad Alexandria Club v El Entag El Harby SC        1-1
+  Fri Oct 20
+           El Raja SC Marsa Matruh    v Al Masry SC                 0-0
+           Petrojet SC                v Wadi Degla SC               2-2
+           Ismaily SC                 v El Dakhleya SC              2-1
+           Zamalek SC                 v Smouha SC                   0-3
+  Thu Feb 8 2018
+           Al Mokawloon Al Arab SC    v Al Ahly SC                  0-3
+
+▪ Matchday 7
+  Thu Oct 26 2017
+           Tanta SC                   v Misr Lel Makkasa SC         3-3
+           Smouha SC                  v Tala'ea El Gaish SC         0-1
+  Fri Oct 27
+           El Dakhleya SC             v Al Ittihad Alexandria Club  2-2
+           Al Masry SC                v Ismaily SC                  1-2
+           ENPPI SC                   v El Raja SC Marsa Matruh     2-0
+           El Entag El Harby SC       v Al Mokawloon Al Arab SC     2-3
+  Sat Oct 28
+           Petrojet SC                v El Nasr SC Cairo            2-0
+  Sun Oct 29
+           Wadi Degla SC              v Zamalek SC                  0-3
+  Wed Dec 6
+           Al Ahly SC                 v Pyramids FC                 1-0
+
+▪ Matchday 8
+  Thu Nov 2
+           Al Mokawloon Al Arab SC    v El Dakhleya SC              1-1
+           Ismaily SC                 v ENPPI SC                    1-1
+  Fri Nov 3
+           El Raja SC Marsa Matruh    v Tanta SC                    0-1
+           Zamalek SC                 v Petrojet SC                 3-0
+  Sun Nov 5
+           Pyramids FC                v El Entag El Harby SC        3-1
+           Al Ittihad Alexandria Club v Al Masry SC                 0-1
+           Tala'ea El Gaish SC        v Wadi Degla SC               0-0
+           Misr Lel Makkasa SC        v Smouha SC                   2-0
+  Tue Jan 2 2018
+           El Nasr SC Cairo           v Al Ahly SC                  0-4
+
+▪ Matchday 9
+  Wed Nov 15 2017
+           El Dakhleya SC             v Pyramids FC                 2-0
+           ENPPI SC                   v Al Ittihad Alexandria Club  2-0
+           Wadi Degla SC              v Misr Lel Makkasa SC         3-3
+  Thu Nov 16
+           Tanta SC                   v Ismaily SC                  0-1
+           Smouha SC                  v El Raja SC Marsa Matruh     1-0
+           El Entag El Harby SC       v Al Ahly SC                  1-2
+  Fri Nov 17
+           Petrojet SC                v Tala'ea El Gaish SC         2-0
+           Zamalek SC                 v El Nasr SC Cairo            2-1
+  Sat Nov 18
+           Al Masry SC                v Al Mokawloon Al Arab SC     1-0
+
+▪ Matchday 10
+  Tue Nov 21
+           Al Ittihad Alexandria Club v Tanta SC                    1-1
+  Wed Nov 22
+           El Raja SC Marsa Matruh    v Wadi Degla SC               3-3
+           Misr Lel Makkasa SC        v Petrojet SC                 2-0
+  Thu Nov 23
+           Pyramids FC                v Al Masry SC                 1-2
+           El Nasr SC Cairo           v El Entag El Harby SC        0-1
+           Al Mokawloon Al Arab SC    v ENPPI SC                    2-2
+  Fri Nov 24
+           Ismaily SC                 v Smouha SC                   1-0
+           Al Ahly SC                 v El Dakhleya SC              2-0
+  Wed Jan 3 2018
+           Tala'ea El Gaish SC        v Zamalek SC                  1-0
+
+▪ Matchday 11
+  Mon Nov 27 2017
+           Petrojet SC                v El Raja SC Marsa Matruh     0-1
+           Tala'ea El Gaish SC        v El Nasr SC Cairo            1-3
+           Zamalek SC                 v Misr Lel Makkasa SC         1-3
+  Tue Nov 28
+           Tanta SC                   v Al Mokawloon Al Arab SC     0-1
+           ENPPI SC                   v Pyramids FC                 0-0
+           Al Masry SC                v Al Ahly SC                  0-2
+  Wed Nov 29
+           El Dakhleya SC             v El Entag El Harby SC        0-1
+           Smouha SC                  v Al Ittihad Alexandria Club  1-1
+           Wadi Degla SC              v Ismaily SC                  1-2
+
+▪ Matchday 12
+  Sat Dec 2
+           Pyramids FC                v Tanta SC                    2-1
+           El Raja SC Marsa Matruh    v Zamalek SC                  1-1
+           Al Ahly SC                 v ENPPI SC                    4-1
+  Sun Dec 3
+           Ismaily SC                 v Petrojet SC                 0-0
+           Al Ittihad Alexandria Club v Wadi Degla SC               4-0
+           Al Mokawloon Al Arab SC    v Smouha SC                   0-3
+  Mon Dec 4
+           El Nasr SC Cairo           v El Dakhleya SC              0-0
+           El Entag El Harby SC       v Al Masry SC                 1-1
+           Misr Lel Makkasa SC        v Tala'ea El Gaish SC         4-0
+
+▪ Matchday 13
+  Wed Dec 13
+           Tala'ea El Gaish SC        v El Raja SC Marsa Matruh     2-1
+           Al Masry SC                v El Dakhleya SC              1-1
+           ENPPI SC                   v El Entag El Harby SC        2-0
+  Thu Dec 14
+           Misr Lel Makkasa SC        v El Nasr SC Cairo            1-4
+           Wadi Degla SC              v Al Mokawloon Al Arab SC     2-0
+           Zamalek SC                 v Ismaily SC                  0-1
+  Fri Dec 15
+           Smouha SC                  v Pyramids FC                 1-3
+           Tanta SC                   v Al Ahly SC                  1-1
+           Petrojet SC                v Al Ittihad Alexandria Club  2-0
+
+▪ Matchday 14
+  Mon Dec 18
+           El Nasr SC Cairo           v Al Masry SC                 2-3
+           El Dakhleya SC             v ENPPI SC                    1-2
+  Tue Dec 19
+           El Raja SC Marsa Matruh    v Misr Lel Makkasa SC         1-1
+           El Entag El Harby SC       v Tanta SC                    1-0
+           Ismaily SC                 v Tala'ea El Gaish SC         1-1
+           Al Mokawloon Al Arab SC    v Petrojet SC                 2-0
+  Wed Dec 20
+           Pyramids FC                v Wadi Degla SC               0-2
+           Al Ittihad Alexandria Club v Zamalek SC                  0-2
+           Al Ahly SC                 v Smouha SC                   2-1
+
+▪ Matchday 15
+  Fri Dec 22
+           ENPPI SC                   v Al Masry SC                 2-1
+  Sat Dec 23
+           Tanta SC                   v El Dakhleya SC              1-2
+           Misr Lel Makkasa SC        v Ismaily SC                  1-4
+           El Raja SC Marsa Matruh    v El Nasr SC Cairo            0-0
+  Sun Dec 24
+           Petrojet SC                v Pyramids FC                 1-2
+           Smouha SC                  v El Entag El Harby SC        2-1
+  Mon Dec 25
+           Tala'ea El Gaish SC        v Al Ittihad Alexandria Club  0-0
+           Wadi Degla SC              v Al Ahly SC                  1-1
+  Tue Dec 26
+           Zamalek SC                 v Al Mokawloon Al Arab SC     1-0
+
+▪ Matchday 16
+  Wed Dec 27
+           ENPPI SC                   v El Nasr SC Cairo            1-1
+           Ismaily SC                 v El Raja SC Marsa Matruh     5-0
+  Thu Dec 28
+           Al Masry SC                v Tanta SC                    6-3
+  Fri Dec 29
+           Al Ittihad Alexandria Club v Misr Lel Makkasa SC         2-2
+           Al Ahly SC                 v Petrojet SC                 3-0
+  Sat Dec 30
+           Pyramids FC                v Zamalek SC                  0-1
+           El Dakhleya SC             v Smouha SC                   0-0
+           Al Mokawloon Al Arab SC    v Tala'ea El Gaish SC         0-2
+           El Entag El Harby SC       v Wadi Degla SC               2-0
+
+▪ Matchday 17
+  Thu Jan 4 2018
+           El Raja SC Marsa Matruh    v Al Ittihad Alexandria Club  0-0
+           Misr Lel Makkasa SC        v Al Mokawloon Al Arab SC     0-2
+  Fri Jan 5
+           Tanta SC                   v ENPPI SC                    0-1
+           Petrojet SC                v El Entag El Harby SC        1-0
+           Smouha SC                  v Al Masry SC                 3-2
+           Wadi Degla SC              v El Dakhleya SC              1-2
+  Mon Jan 8
+           Zamalek SC                 v Al Ahly SC                  0-3
+  Tue Jan 9
+           Tala'ea El Gaish SC        v Pyramids FC                 2-1
+           El Nasr SC Cairo           v Ismaily SC                  2-3
+
+▪ Matchday 18
+  Sat Jan 13
+           Misr Lel Makkasa SC        v Pyramids FC                 0-0
+           El Raja SC Marsa Matruh    v Al Mokawloon Al Arab SC     1-0
+           Ismaily SC                 v Al Ittihad Alexandria Club  0-0
+           El Nasr SC Cairo           v Tanta SC                    1-2
+  Sun Jan 14
+           Petrojet SC                v El Dakhleya SC              1-1
+           Smouha SC                  v ENPPI SC                    4-0
+           Zamalek SC                 v El Entag El Harby SC        0-0
+  Tue Jan 16
+           Wadi Degla SC              v Al Masry SC                 0-0
+           Tala'ea El Gaish SC        v Al Ahly SC                  0-2
+  Wed Jan 17
+           Pyramids FC                v El Raja SC Marsa Matruh     3-1
+           Al Ittihad Alexandria Club v El Nasr SC Cairo            3-0
+           Al Mokawloon Al Arab SC    v Ismaily SC                  2-0
+  Thu Jan 18
+           El Dakhleya SC             v Zamalek SC                  1-2
+  Fri Jan 19
+           Tanta SC                   v Smouha SC                   1-0
+  Sat Jan 20
+           Al Masry SC                v Petrojet SC                 2-1
+           ENPPI SC                   v Wadi Degla SC               1-0
+           El Entag El Harby SC       v Tala'ea El Gaish SC         1-0
+  Sun Jan 21
+           Al Ahly SC                 v Misr Lel Makkasa SC         2-1
+
+▪ Matchday 20
+  Mon Jan 22
+           Al Ittihad Alexandria Club v Al Mokawloon Al Arab SC     1-1
+           Ismaily SC                 v Pyramids FC                 1-1
+  Tue Jan 23
+           El Nasr SC Cairo           v Smouha SC                   0-2
+  Wed Jan 24
+           Wadi Degla SC              v Tanta SC                    0-0
+           Tala'ea El Gaish SC        v El Dakhleya SC              0-2
+           Petrojet SC                v ENPPI SC                    1-0
+           Zamalek SC                 v Al Masry SC                 0-1
+  Thu Jan 25
+           El Raja SC Marsa Matruh    v Al Ahly SC                  1-3
+           Misr Lel Makkasa SC        v El Entag El Harby SC        3-1
+
+▪ Matchday 21
+  Sun Jan 28
+           Pyramids FC                v Al Ittihad Alexandria Club  1-1
+           Al Mokawloon Al Arab SC    v El Nasr SC Cairo            2-2
+  Mon Jan 29
+           Tanta SC                   v Petrojet SC                 0-0
+           Smouha SC                  v Wadi Degla SC               2-1
+           El Entag El Harby SC       v El Raja SC Marsa Matruh     2-1
+  Tue Jan 30
+           Misr Lel Makkasa SC        v El Dakhleya SC              2-2
+           Al Ahly SC                 v Ismaily SC                  1-0
+  Wed Jan 31
+           Al Masry SC                v Tala'ea El Gaish SC         0-0
+           ENPPI SC                   v Zamalek SC                  0-0
+
+▪ Matchday 22
+  Fri Feb 2
+           Al Mokawloon Al Arab SC    v Pyramids FC                 1-1
+           Petrojet SC                v Smouha SC                   2-1
+           El Nasr SC Cairo           v Wadi Degla SC               0-1
+  Sat Feb 3
+           El Raja SC Marsa Matruh    v El Dakhleya SC              0-1
+           Ismaily SC                 v El Entag El Harby SC        2-0
+  Sun Feb 4
+           Tala'ea El Gaish SC        v ENPPI SC                    1-0
+           Al Ittihad Alexandria Club v Al Ahly SC                  0-3
+           Zamalek SC                 v Tanta SC                    2-1
+  Mon Feb 5
+           Misr Lel Makkasa SC        v Al Masry SC                 1-4
+
+▪ Matchday 23
+  Fri Feb 9
+           El Dakhleya SC             v Ismaily SC                  0-0
+           Wadi Degla SC              v Petrojet SC                 2-1
+           El Entag El Harby SC       v Al Ittihad Alexandria Club  3-2
+  Sat Feb 10
+           Pyramids FC                v El Nasr SC Cairo            5-1
+           Smouha SC                  v Zamalek SC                  0-1
+  Mon Feb 12
+           Tanta SC                   v Tala'ea El Gaish SC         0-1
+           Al Ahly SC                 v Al Mokawloon Al Arab SC     5-2
+  Thu Feb 15
+           Al Masry SC                v El Raja SC Marsa Matruh     0-0
+  Fri Mar 30
+           ENPPI SC                   v Misr Lel Makkasa SC         0-0
+
+▪ Matchday 24
+  Fri Feb 9
+           El Raja SC Marsa Matruh    v ENPPI SC                    3-0
+  Wed Feb 14
+           Zamalek SC                 v Wadi Degla SC               1-0
+           Al Ittihad Alexandria Club v El Dakhleya SC              2-1
+  Thu Feb 15
+           El Nasr SC Cairo           v Petrojet SC                 0-1
+  Fri Feb 16
+           Misr Lel Makkasa SC        v Tanta SC                    0-0
+           Pyramids FC                v Al Ahly SC                  0-1
+           Al Mokawloon Al Arab SC    v El Entag El Harby SC        1-1
+           Tala'ea El Gaish SC        v Smouha SC                   0-1
+  Fri May 11
+           Ismaily SC                 v Al Masry SC                 1-1
+
+▪ Matchday 25
+  Sun Feb 18
+           ENPPI SC                   v Ismaily SC                  2-0
+  Mon Feb 19
+           Petrojet SC                v Zamalek SC                  1-3
+           Al Ahly SC                 v El Nasr SC Cairo            5-0
+  Tue Feb 20
+           Tanta SC                   v El Raja SC Marsa Matruh     0-0
+           El Dakhleya SC             v Al Mokawloon Al Arab SC     1-2
+           El Entag El Harby SC       v Pyramids FC                 1-0
+           Wadi Degla SC              v Tala'ea El Gaish SC         1-0
+  Sat Mar 31
+           Al Masry SC                v Al Ittihad Alexandria Club  0-2
+  Tue Apr 3
+           Smouha SC                  v Misr Lel Makkasa SC         1-0
+
+▪ Matchday 26
+  Thu Feb 22
+           Al Ittihad Alexandria Club v ENPPI SC                    1-1
+           El Nasr SC Cairo           v Zamalek SC                  1-2
+  Fri Feb 23
+           Tala'ea El Gaish SC        v Petrojet SC                 1-2
+  Sat Feb 24
+           Pyramids FC                v El Dakhleya SC              4-2
+           El Raja SC Marsa Matruh    v Smouha SC                   0-0
+           Ismaily SC                 v Tanta SC                    2-2
+           Al Ahly SC                 v El Entag El Harby SC        2-1
+  Sun Feb 25
+           Al Mokawloon Al Arab SC    v Al Masry SC                 1-2
+           Misr Lel Makkasa SC        v Wadi Degla SC               2-0
+
+▪ Matchday 27
+  Tue Feb 27
+           Zamalek SC                 v Tala'ea El Gaish SC         3-0
+  Wed Feb 28
+           Tanta SC                   v Al Ittihad Alexandria Club  0-1
+           El Dakhleya SC             v Al Ahly SC                  0-3
+  Thu Mar 1
+           Wadi Degla SC              v El Raja SC Marsa Matruh     2-3
+           El Entag El Harby SC       v El Nasr SC Cairo            1-1
+           Smouha SC                  v Ismaily SC                  1-2
+           ENPPI SC                   v Al Mokawloon Al Arab SC     3-2
+  Fri Mar 2
+           Petrojet SC                v Misr Lel Makkasa SC         0-0
+           Al Masry SC                v Pyramids FC                 3-1
+
+▪ Matchday 28
+  Mon Mar 5
+           Al Mokawloon Al Arab SC    v Tanta SC                    1-1
+           Al Ittihad Alexandria Club v Smouha SC                   2-0
+           El Entag El Harby SC       v El Dakhleya SC              1-1
+  Tue Mar 6
+           Pyramids FC                v ENPPI SC                    1-1
+           Ismaily SC                 v Wadi Degla SC               2-1
+  Wed Mar 7
+           El Raja SC Marsa Matruh    v Petrojet SC                 1-1
+           El Nasr SC Cairo           v Tala'ea El Gaish SC         1-0
+  Sun Apr 8
+           Misr Lel Makkasa SC        v Zamalek SC                  1-0
+  Sun May 20
+           Al Ahly SC                 v Al Masry SC                 2-0
+
+▪ Matchday 29
+  Sun Mar 11
+           ENPPI SC                   v Al Ahly SC                  0-1
+  Mon Mar 12
+           Al Masry SC                v El Entag El Harby SC        0-0
+  Tue Mar 13
+           Tala'ea El Gaish SC        v Misr Lel Makkasa SC         1-0
+  Wed Mar 14
+           Tanta SC                   v Pyramids FC                 1-1
+           Wadi Degla SC              v Al Ittihad Alexandria Club  1-0
+           Zamalek SC                 v El Raja SC Marsa Matruh     4-1
+  Thu Mar 15
+           Petrojet SC                v Ismaily SC                  0-1
+           Smouha SC                  v Al Mokawloon Al Arab SC     3-0
+           El Dakhleya SC             v El Nasr SC Cairo            1-1
+
+▪ Matchday 30
+  Mon Mar 19
+           Pyramids FC                v Smouha SC                   0-0
+           El Raja SC Marsa Matruh    v Tala'ea El Gaish SC         1-0
+           El Nasr SC Cairo           v Misr Lel Makkasa SC         0-1
+           Al Mokawloon Al Arab SC    v Wadi Degla SC               0-0
+           Al Ittihad Alexandria Club v Petrojet SC                 2-2
+           El Entag El Harby SC       v ENPPI SC                    1-1
+  Mon Apr 2
+           Ismaily SC                 v Zamalek SC                  3-1
+           Al Ahly SC                 v Tanta SC                    2-1
+  Sun Apr 29
+           El Dakhleya SC             v Al Masry SC                 0-3
+
+▪ Matchday 31
+  Thu Apr 5
+           Petrojet SC                v Al Mokawloon Al Arab SC     1-1
+           Wadi Degla SC              v Pyramids FC                 0-2
+  Fri Apr 6
+           ENPPI SC                   v El Dakhleya SC              3-3
+  Sat Apr 7
+           Tanta SC                   v El Entag El Harby SC        0-2
+           Tala'ea El Gaish SC        v Ismaily SC                  1-1
+  Sun Apr 8
+           Smouha SC                  v Al Ahly SC                  0-0
+  Thu Apr 12
+           Al Masry SC                v El Nasr SC Cairo            2-1
+           Zamalek SC                 v Al Ittihad Alexandria Club  1-2
+  Fri Apr 13
+           Misr Lel Makkasa SC        v El Raja SC Marsa Matruh     3-0
+
+▪ Matchday 32
+  Mon Apr 16
+           Pyramids FC                v Petrojet SC                 3-2
+           Al Ittihad Alexandria Club v Tala'ea El Gaish SC         0-0
+           El Nasr SC Cairo           v El Raja SC Marsa Matruh     3-1
+  Tue Apr 17
+           El Dakhleya SC             v Tanta SC                    2-0
+           Al Ahly SC                 v Wadi Degla SC               1-0
+           El Entag El Harby SC       v Smouha SC                   0-0
+  Wed Apr 18
+           Ismaily SC                 v Misr Lel Makkasa SC         2-1
+           Al Mokawloon Al Arab SC    v Zamalek SC                  0-0
+  Wed May 2
+           Al Masry SC                v ENPPI SC                    1-1
+
+▪ Matchday 33
+  Sat Apr 21
+           Smouha SC                  v El Dakhleya SC              1-0
+           Tanta SC                   v Al Masry SC                 1-2
+           Wadi Degla SC              v El Entag El Harby SC        2-1
+           El Nasr SC Cairo           v ENPPI SC                    1-2
+  Sun Apr 22
+           El Raja SC Marsa Matruh    v Ismaily SC                  0-0
+           Petrojet SC                v Al Ahly SC                  1-2
+           Zamalek SC                 v Pyramids FC                 2-1
+  Mon Apr 23
+           Tala'ea El Gaish SC        v Al Mokawloon Al Arab SC     4-5
+           Misr Lel Makkasa SC        v Al Ittihad Alexandria Club  2-0
+
+▪ Matchday 34
+  Wed Apr 25
+           El Dakhleya SC             v Wadi Degla SC               1-1
+           ENPPI SC                   v Tanta SC                    3-1
+           Al Masry SC                v Smouha SC                   2-1
+  Thu Apr 26
+           Pyramids FC                v Tala'ea El Gaish SC         1-1
+           Al Ahly SC                 v Zamalek SC                  1-2
+  Fri Apr 27
+           El Raja SC Marsa Matruh    v Al Ittihad Alexandria Club  2-2
+           Ismaily SC                 v El Nasr SC Cairo            2-0
+           Al Mokawloon Al Arab SC    v Misr Lel Makkasa SC         0-1
+           El Entag El Harby SC       v Petrojet SC                 2-1
