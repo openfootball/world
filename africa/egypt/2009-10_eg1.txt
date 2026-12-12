@@ -1,0 +1,366 @@
+= Egypt | Premier League 2009/2010
+
+# Date       Thu Aug 06 2009 - Mon May 17 2010 (284d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablese/egy2010.html
+
+
+▪ Matchday 1
+  Thu Aug 6 2009
+           El Mansoura SC             v Ismaily SC                  2-2
+           Al Mokawloon Al Arab SC    v Tala'ea El Gaish SC         1-1
+           Al Ahly SC                 v Ghazl El Mahalla SC         2-0
+  Fri Aug 7
+           Petrojet SC                v Al Ittihad Alexandria Club  3-1
+           Petrol Assiut SC           v El Gouna FC                 1-1
+           Haras El Hodoud SC         v Ittihad El Shorta SC        1-1
+           El Entag El Harby SC       v Al Masry SC                 2-0
+           ENPPI SC                   v Zamalek SC                  1-3
+
+▪ Matchday 2
+  Wed Aug 19
+           El Entag El Harby SC       v Petrol Assiut SC            0-0
+           El Gouna FC                v El Mansoura SC              1-1
+           Ghazl El Mahalla SC        v Al Masry SC                 0-3
+           Al Ittihad Alexandria Club v Al Mokawloon Al Arab SC     1-1
+           Tala'ea El Gaish SC        v Haras El Hodoud SC          2-3
+           Ittihad El Shorta SC       v Al Ahly SC                  1-2
+  Thu Aug 20
+           Ismaily SC                 v ENPPI SC                    2-3
+           Zamalek SC                 v Petrojet SC                 1-2
+
+▪ Matchday 3
+  Sun Aug 23
+           El Mansoura SC             v El Entag El Harby SC        1-1
+           Petrol Assiut SC           v Ghazl El Mahalla SC         0-0
+           Al Masry SC                v Ittihad El Shorta SC        1-3
+           Al Ittihad Alexandria Club v Tala'ea El Gaish SC         1-3
+           Al Ahly SC                 v Haras El Hodoud SC          1-1
+  Mon Aug 24
+           Petrojet SC                v Ismaily SC                  1-1
+           Al Mokawloon Al Arab SC    v Zamalek SC                  2-2
+  Tue Aug 25
+           ENPPI SC                   v El Gouna FC                 2-1
+
+▪ Matchday 4
+  Thu Sep 10
+           Ghazl El Mahalla SC        v El Mansoura SC              1-0
+           Zamalek SC                 v Al Ittihad Alexandria Club  1-0
+  Fri Sep 11
+           El Gouna FC                v Petrojet SC                 1-0
+           Ismaily SC                 v Al Mokawloon Al Arab SC     1-0
+           Tala'ea El Gaish SC        v Al Ahly SC                  2-4
+           Ittihad El Shorta SC       v Petrol Assiut SC            2-1
+  Sun Sep 27
+           Haras El Hodoud SC         v Al Masry SC                 2-2
+  Fri Oct 30
+           El Entag El Harby SC       v ENPPI SC                    3-1
+
+▪ Matchday 5
+  Wed Sep 16
+           Al Mokawloon Al Arab SC    v El Gouna FC                 2-0
+           El Mansoura SC             v Ittihad El Shorta SC        2-0
+           Al Ittihad Alexandria Club v Ismaily SC                  0-1
+           Al Masry SC                v Al Ahly SC                  1-1
+  Thu Sep 17
+           Petrojet SC                v El Entag El Harby SC        2-2
+           Zamalek SC                 v Tala'ea El Gaish SC         0-1
+  Sat Nov 21
+           Petrol Assiut SC           v Haras El Hodoud SC          0-1
+           ENPPI SC                   v Ghazl El Mahalla SC         2-2
+
+▪ Matchday 6
+  Tue Sep 22
+           Ghazl El Mahalla SC        v Petrojet SC                 1-3
+           El Entag El Harby SC       v Al Mokawloon Al Arab SC     3-1
+           Tala'ea El Gaish SC        v Al Masry SC                 3-1
+           Zamalek SC                 v Ismaily SC                  0-1
+  Wed Sep 23
+           Al Ahly SC                 v Petrol Assiut SC            1-0
+           El Gouna FC                v Al Ittihad Alexandria Club  2-1
+           Haras El Hodoud SC         v El Mansoura SC              2-1
+           Ittihad El Shorta SC       v ENPPI SC                    0-0
+
+▪ Matchday 7
+  Mon Oct 19
+           Petrol Assiut SC           v Al Masry SC                 1-2
+           Al Mokawloon Al Arab SC    v Ghazl El Mahalla SC         1-1
+           El Mansoura SC             v Al Ahly SC                  1-2
+           Al Ittihad Alexandria Club v El Entag El Harby SC        1-0
+           Petrojet SC                v Ittihad El Shorta SC        2-1
+           Ismaily SC                 v Tala'ea El Gaish SC         1-1
+  Tue Oct 20
+           Zamalek SC                 v El Gouna FC                 1-1
+  Thu Oct 22
+           ENPPI SC                   v Haras El Hodoud SC          2-1
+
+▪ Matchday 8
+  Fri Oct 23
+           Ghazl El Mahalla SC        v Al Ittihad Alexandria Club  0-0
+           Al Masry SC                v El Mansoura SC              0-0
+           Tala'ea El Gaish SC        v Petrol Assiut SC            3-1
+           Ittihad El Shorta SC       v Al Mokawloon Al Arab SC     1-1
+  Sat Oct 24
+           El Gouna FC                v Ismaily SC                  2-2
+           El Entag El Harby SC       v Zamalek SC                  2-3
+  Mon Oct 26
+           Haras El Hodoud SC         v Petrojet SC                 1-3
+           Al Ahly SC                 v ENPPI SC                    2-0
+
+▪ Matchday 9
+  Tue Nov 24
+           El Gouna FC                v Tala'ea El Gaish SC         1-1
+           Ismaily SC                 v El Entag El Harby SC        2-1
+           Al Ittihad Alexandria Club v Ittihad El Shorta SC        1-0
+           Petrojet SC                v Al Ahly SC                  0-1
+  Wed Nov 25
+           ENPPI SC                   v Al Masry SC                 1-1
+           El Mansoura SC             v Petrol Assiut SC            4-0
+           Al Mokawloon Al Arab SC    v Haras El Hodoud SC          2-0
+           Zamalek SC                 v Ghazl El Mahalla SC         0-1
+
+▪ Matchday 10
+  Sun Nov 29
+           Petrol Assiut SC           v ENPPI SC                    1-1
+           Al Masry SC                v Petrojet SC                 0-1
+           El Entag El Harby SC       v El Gouna FC                 2-0
+           Tala'ea El Gaish SC        v El Mansoura SC              3-1
+           Haras El Hodoud SC         v Al Ittihad Alexandria Club  0-1
+           Ghazl El Mahalla SC        v Ismaily SC                  0-1
+           Ittihad El Shorta SC       v Zamalek SC                  2-0
+           Al Ahly SC                 v Al Mokawloon Al Arab SC     2-0
+
+▪ Matchday 11
+  Thu Dec 3
+           El Gouna FC                v Ghazl El Mahalla SC         0-2 [awarded]
+           Petrojet SC                v Petrol Assiut SC            1-1
+           Ismaily SC                 v Ittihad El Shorta SC        1-0
+           Al Mokawloon Al Arab SC    v Al Masry SC                 1-1
+           El Entag El Harby SC       v Tala'ea El Gaish SC         1-2
+           ENPPI SC                   v El Mansoura SC              1-0
+           Al Ittihad Alexandria Club v Al Ahly SC                  1-1
+           Zamalek SC                 v Haras El Hodoud SC          1-2
+
+▪ Matchday 12
+  Mon Dec 7
+           Petrol Assiut SC           v Al Mokawloon Al Arab SC     0-1
+           Ittihad El Shorta SC       v El Gouna FC                 1-0
+           Haras El Hodoud SC         v Ismaily SC                  0-0
+           El Mansoura SC             v Petrojet SC                 1-3
+           Al Masry SC                v Al Ittihad Alexandria Club  1-1
+           Ghazl El Mahalla SC        v El Entag El Harby SC        1-1
+           Tala'ea El Gaish SC        v ENPPI SC                    2-0
+  Tue Dec 8
+           Al Ahly SC                 v Zamalek SC                  0-0
+
+▪ Matchday 13
+  Fri Dec 11
+           El Gouna FC                v Haras El Hodoud SC          2-0
+           Petrojet SC                v ENPPI SC                    0-0
+           Al Mokawloon Al Arab SC    v El Mansoura SC              2-0
+           Al Ittihad Alexandria Club v Petrol Assiut SC            4-0
+           Ghazl El Mahalla SC        v Tala'ea El Gaish SC         1-0
+           El Entag El Harby SC       v Ittihad El Shorta SC        1-1
+  Sat Dec 12
+           Ismaily SC                 v Al Ahly SC                  1-1
+           Zamalek SC                 v Al Masry SC                 3-0
+
+▪ Matchday 14
+  Tue Dec 15
+           Ittihad El Shorta SC       v Ghazl El Mahalla SC         4-0
+           Haras El Hodoud SC         v El Entag El Harby SC        2-3
+           El Mansoura SC             v Al Ittihad Alexandria Club  0-1
+           ENPPI SC                   v Al Mokawloon Al Arab SC     2-1
+  Wed Dec 16
+           Petrol Assiut SC           v Zamalek SC                  0-2
+           Petrojet SC                v Tala'ea El Gaish SC         2-1
+           Al Masry SC                v Ismaily SC                  1-2
+           Al Ahly SC                 v El Gouna FC                 1-0
+
+▪ Matchday 15
+  Sat Dec 19
+           Al Ittihad Alexandria Club v ENPPI SC                    1-1
+           Ghazl El Mahalla SC        v Haras El Hodoud SC          0-0
+  Sun Dec 20
+           El Gouna FC                v Al Masry SC                 0-0
+           Al Mokawloon Al Arab SC    v Petrojet SC                 1-1
+           Ismaily SC                 v Petrol Assiut SC            0-0
+           Tala'ea El Gaish SC        v Ittihad El Shorta SC        2-2
+           El Entag El Harby SC       v Al Ahly SC                  0-1
+           Zamalek SC                 v El Mansoura SC              1-0
+
+▪ Matchday 16
+  Sun Feb 7 2010
+           Ismaily SC                 v El Mansoura SC              2-1
+           Al Ittihad Alexandria Club v Petrojet SC                 1-0
+  Mon Feb 8
+           Ittihad El Shorta SC       v Haras El Hodoud SC          2-1
+           El Gouna FC                v Petrol Assiut SC            0-1
+           Ghazl El Mahalla SC        v Al Ahly SC                  2-0
+           Tala'ea El Gaish SC        v Al Mokawloon Al Arab SC     2-1
+           Al Masry SC                v El Entag El Harby SC        2-1
+           Zamalek SC                 v ENPPI SC                    2-0
+
+▪ Matchday 17
+  Fri Feb 12
+           Petrol Assiut SC           v El Entag El Harby SC        0-1
+           El Mansoura SC             v El Gouna FC                 0-2
+           Haras El Hodoud SC         v Tala'ea El Gaish SC         0-0
+           Al Masry SC                v Ghazl El Mahalla SC         1-0
+           Al Mokawloon Al Arab SC    v Al Ittihad Alexandria Club  4-1
+           Al Ahly SC                 v Ittihad El Shorta SC        4-2
+  Sun Mar 7
+           ENPPI SC                   v Ismaily SC                  1-1
+           Petrojet SC                v Zamalek SC                  2-3
+
+▪ Matchday 18
+  Wed Feb 17
+           Ittihad El Shorta SC       v Al Masry SC                 1-1
+           El Gouna FC                v ENPPI SC                    0-1
+           Ghazl El Mahalla SC        v Petrol Assiut SC            1-2
+           Tala'ea El Gaish SC        v Al Ittihad Alexandria Club  0-1
+           Zamalek SC                 v Al Mokawloon Al Arab SC     1-0
+  Thu Feb 18
+           Haras El Hodoud SC         v Al Ahly SC                  1-1
+           El Entag El Harby SC       v El Mansoura SC              0-0
+           Ismaily SC                 v Petrojet SC                 1-3
+
+▪ Matchday 19
+  Mon Feb 22
+           Petrol Assiut SC           v Ittihad El Shorta SC        1-2
+           Al Ittihad Alexandria Club v Zamalek SC                  1-2
+           Petrojet SC                v El Gouna FC                 3-1
+           ENPPI SC                   v El Entag El Harby SC        1-3
+           Al Mokawloon Al Arab SC    v Ismaily SC                  1-1
+  Tue Feb 23
+           El Mansoura SC             v Ghazl El Mahalla SC         1-0
+           Al Masry SC                v Haras El Hodoud SC          1-1
+           Al Ahly SC                 v Tala'ea El Gaish SC         2-2
+
+▪ Matchday 20
+  Wed Mar 10
+           El Gouna FC                v Al Mokawloon Al Arab SC     3-2
+           Ittihad El Shorta SC       v El Mansoura SC              1-0
+           Haras El Hodoud SC         v Petrol Assiut SC            2-0
+           Al Ahly SC                 v Al Masry SC                 2-0
+  Thu Mar 11
+           El Entag El Harby SC       v Petrojet SC                 3-1
+           Ismaily SC                 v Al Ittihad Alexandria Club  3-0
+           Ghazl El Mahalla SC        v ENPPI SC                    1-0
+           Tala'ea El Gaish SC        v Zamalek SC                  0-1
+
+▪ Matchday 21
+  Mon Mar 15
+           Petrol Assiut SC           v Al Ahly SC                  1-2
+           Petrojet SC                v Ghazl El Mahalla SC         1-0
+           El Mansoura SC             v Haras El Hodoud SC          1-2
+           Ismaily SC                 v Zamalek SC                  0-0
+           Al Masry SC                v Tala'ea El Gaish SC         2-2
+           ENPPI SC                   v Ittihad El Shorta SC        1-0
+           Al Ittihad Alexandria Club v El Gouna FC                 2-0
+           Al Mokawloon Al Arab SC    v El Entag El Harby SC        0-0
+
+▪ Matchday 22
+  Fri Mar 19
+           El Gouna FC                v Zamalek SC                  0-1
+           Ghazl El Mahalla SC        v Al Mokawloon Al Arab SC     2-1
+           Al Masry SC                v Petrol Assiut SC            2-1
+           El Entag El Harby SC       v Al Ittihad Alexandria Club  2-0
+  Thu Apr 29
+           Ittihad El Shorta SC       v Petrojet SC                 0-0
+           Haras El Hodoud SC         v ENPPI SC                    4-0
+           Tala'ea El Gaish SC        v Ismaily SC                  1-1
+           Al Ahly SC                 v El Mansoura SC              3-0
+
+▪ Matchday 23
+  Wed Mar 24
+           Petrol Assiut SC           v Tala'ea El Gaish SC         3-3
+           Al Ittihad Alexandria Club v Ghazl El Mahalla SC         1-0
+           Al Mokawloon Al Arab SC    v Ittihad El Shorta SC        0-0
+           El Mansoura SC             v Al Masry SC                 0-1
+           Zamalek SC                 v El Entag El Harby SC        2-0
+  Thu Mar 25
+           Ismaily SC                 v El Gouna FC                 1-2
+           Petrojet SC                v Haras El Hodoud SC          1-4
+           ENPPI SC                   v Al Ahly SC                  1-2
+
+▪ Matchday 24
+  Mon Mar 29
+           Petrol Assiut SC           v El Mansoura SC              3-2
+           Ittihad El Shorta SC       v Al Ittihad Alexandria Club  2-0
+           Ghazl El Mahalla SC        v Zamalek SC                  0-1
+           El Entag El Harby SC       v Ismaily SC                  1-0
+           Haras El Hodoud SC         v Al Mokawloon Al Arab SC     1-0
+           Tala'ea El Gaish SC        v El Gouna FC                 1-2
+           Al Masry SC                v ENPPI SC                    0-0
+           Al Ahly SC                 v Petrojet SC                 2-1
+
+▪ Matchday 25
+  Wed Apr 7
+           El Gouna FC                v El Entag El Harby SC        2-0
+           El Mansoura SC             v Tala'ea El Gaish SC         0-0
+           Al Ittihad Alexandria Club v Haras El Hodoud SC          1-1
+           ENPPI SC                   v Petrol Assiut SC            3-1
+           Al Mokawloon Al Arab SC    v Al Ahly SC                  1-1
+           Zamalek SC                 v Ittihad El Shorta SC        1-1
+  Thu Apr 8
+           Ismaily SC                 v Ghazl El Mahalla SC         2-0
+           Petrojet SC                v Al Masry SC                 0-0
+
+▪ Matchday 26
+  Sun Apr 11
+           Haras El Hodoud SC         v Zamalek SC                  2-1
+           Tala'ea El Gaish SC        v El Entag El Harby SC        1-1
+           El Mansoura SC             v ENPPI SC                    0-0
+           Al Ahly SC                 v Al Ittihad Alexandria Club  1-0
+  Mon Apr 12
+           Petrol Assiut SC           v Petrojet SC                 2-3
+           Ghazl El Mahalla SC        v El Gouna FC                 0-0
+           Al Masry SC                v Al Mokawloon Al Arab SC     0-0
+           Ittihad El Shorta SC       v Ismaily SC                  0-0
+
+▪ Matchday 27
+  Fri Apr 16
+           El Gouna FC                v Ittihad El Shorta SC        0-1
+           Ismaily SC                 v Haras El Hodoud SC          0-0
+           Petrojet SC                v El Mansoura SC              1-0
+           Al Ittihad Alexandria Club v Al Masry SC                 1-1
+           Al Mokawloon Al Arab SC    v Petrol Assiut SC            4-2
+           El Entag El Harby SC       v Ghazl El Mahalla SC         2-0
+           Zamalek SC                 v Al Ahly SC                  3-3
+  Sat Apr 24
+           ENPPI SC                   v Tala'ea El Gaish SC         0-0
+
+▪ Matchday 28
+  Mon May 3
+           Petrol Assiut SC           v Al Ittihad Alexandria Club  4-2
+           Tala'ea El Gaish SC        v Ghazl El Mahalla SC         0-0
+           El Mansoura SC             v Al Mokawloon Al Arab SC     1-1
+           Ittihad El Shorta SC       v El Entag El Harby SC        2-0
+           Haras El Hodoud SC         v El Gouna FC                 1-1
+           Al Masry SC                v Zamalek SC                  1-3
+           ENPPI SC                   v Petrojet SC                 0-0
+           Al Ahly SC                 v Ismaily SC                  1-1
+
+▪ Matchday 29
+  Thu May 13
+           Zamalek SC                 v Petrol Assiut SC            4-1
+           Ghazl El Mahalla SC        v Ittihad El Shorta SC        0-0
+           El Gouna FC                v Al Ahly SC                  0-0
+           Ismaily SC                 v Al Masry SC                 1-1
+           Al Mokawloon Al Arab SC    v ENPPI SC                    1-3
+           Al Ittihad Alexandria Club v El Mansoura SC              1-1
+           Tala'ea El Gaish SC        v Petrojet SC                 3-2
+           El Entag El Harby SC       v Haras El Hodoud SC          0-2
+
+▪ Matchday 30
+  Mon May 17
+           Al Ahly SC                 v El Entag El Harby SC        1-0
+           El Mansoura SC             v Zamalek SC                  0-0
+           Al Masry SC                v El Gouna FC                 1-1
+           ENPPI SC                   v Al Ittihad Alexandria Club  1-0
+           Haras El Hodoud SC         v Ghazl El Mahalla SC         1-1
+           Ittihad El Shorta SC       v Tala'ea El Gaish SC         2-0
+           Petrol Assiut SC           v Ismaily SC                  1-2
+           Petrojet SC                v Al Mokawloon Al Arab SC     0-3

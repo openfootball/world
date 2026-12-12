@@ -1,0 +1,306 @@
+= Egypt | Premier League 1999/2000
+
+# Date       Fri Aug 27 1999 - Mon Jul 17 2000 (325d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablese/egy00.html
+
+
+▪ Matchday 1
+  Fri Aug 27 1999
+           Suez SC                    v Goldi SC                    1-0
+           Zamalek SC                 v Al Mokawloon Al Arab SC     0-0
+           El Mansoura SC             v Al Masry SC                 0-2
+  Sat Aug 28
+           El Koroum SC               v Ismaily SC                  0-1
+           El Qanah FC                v Al Ittihad Alexandria Club  1-0
+           Aluminium Nag Hammadi SC   v El Sharkia SC               0-1
+  Sun Aug 29
+           Dina Farms SC              v Al Ahly SC                  0-3
+
+▪ Matchday 2
+  Fri Sep 3
+           El Sharkia SC              v El Mansoura SC              1-3
+           Goldi SC                   v El Koroum SC                3-3
+  Sat Sep 4
+           Al Mokawloon Al Arab SC    v Dina Farms SC               1-1
+  Sun Sep 5
+           Al Ittihad Alexandria Club v Aluminium Nag Hammadi SC    2-0
+  Tue Sep 7
+           Al Ahly SC                 v El Qanah FC                 2-0
+  Thu Sep 30
+           Ismaily SC                 v Zamalek SC                  0-2
+           Al Masry SC                v Suez SC                     2-0
+
+▪ Matchday 3
+  Fri Sep 10
+           Zamalek SC                 v Goldi SC                    1-1
+           El Mansoura SC             v Al Ittihad Alexandria Club  0-1
+  Sat Sep 11
+           El Koroum SC               v Suez SC                     2-0
+           Dina Farms SC              v Ismaily SC                  0-0
+  Sun Sep 12
+           Aluminium Nag Hammadi SC   v Al Ahly SC                  0-1
+           El Qanah FC                v Al Mokawloon Al Arab SC     2-1
+           El Sharkia SC              v Al Masry SC                 0-0
+
+▪ Matchday 4
+  Fri Sep 17
+           Goldi SC                   v Dina Farms SC               1-1
+  Sat Sep 18
+           Al Ittihad Alexandria Club v El Sharkia SC               4-2
+           Al Mokawloon Al Arab SC    v Aluminium Nag Hammadi SC    1-0
+  Sun Sep 19
+           Ismaily SC                 v El Qanah FC                 2-0
+  Tue Sep 21
+           Suez SC                    v Zamalek SC                  1-1
+           Al Masry SC                v El Koroum SC                1-0
+  Tue Nov 30
+           Al Ahly SC                 v El Mansoura SC              1-0
+
+▪ Matchday 5
+  Fri Sep 24
+           El Qanah FC                v Goldi SC                    1-0
+           Aluminium Nag Hammadi SC   v Ismaily SC                  2-2
+           El Mansoura SC             v Al Mokawloon Al Arab SC     1-1
+  Sat Sep 25
+           Zamalek SC                 v El Koroum SC                5-1
+           Al Ittihad Alexandria Club v Al Masry SC                 0-0
+           Dina Farms SC              v Suez SC                     1-0
+  Fri Dec 17
+           El Sharkia SC              v Al Ahly SC                  0-3
+
+▪ Matchday 6
+  Fri Oct 1
+           El Koroum SC               v Dina Farms SC               0-0
+           Goldi SC                   v Aluminium Nag Hammadi SC    1-0
+  Mon Oct 4
+           Al Masry SC                v Zamalek SC                  1-2
+           Ismaily SC                 v El Mansoura SC              1-0
+           Al Mokawloon Al Arab SC    v El Sharkia SC               2-2
+           Suez SC                    v El Qanah FC                 0-0
+  Sun Dec 12
+           Al Ahly SC                 v Al Ittihad Alexandria Club  3-1
+
+▪ Matchday 7
+  Fri Oct 22
+           Suez SC                    v El Mansoura SC              2-1
+           El Koroum SC               v Aluminium Nag Hammadi SC    2-0
+           Goldi SC                   v El Sharkia SC               1-0
+  Sat Oct 23
+           Ismaily SC                 v Al Ittihad Alexandria Club  3-1
+  Sun Nov 28
+           Al Masry SC                v Dina Farms SC               0-0
+  Mon Nov 29
+           Zamalek SC                 v El Qanah FC                 4-1
+  Sun Dec 26
+           Al Mokawloon Al Arab SC    v Al Ahly SC                  0-1
+
+▪ Matchday 8
+  Fri Nov 5
+           Aluminium Nag Hammadi SC   v Zamalek SC                  1-1
+           Al Ittihad Alexandria Club v Goldi SC                    1-1
+           El Sharkia SC              v Suez SC                     4-0
+           El Qanah FC                v Dina Farms SC               0-3
+  Fri Nov 26
+           Al Ahly SC                 v Ismaily SC                  1-0
+  Sat Dec 11
+           Al Mokawloon Al Arab SC    v Al Masry SC                 0-0
+  Tue Dec 21
+           El Mansoura SC             v El Koroum SC                2-1
+
+▪ Matchday 9
+  Mon Nov 8
+           Ismaily SC                 v Al Mokawloon Al Arab SC     0-1
+  Wed Nov 10
+           Zamalek SC                 v El Mansoura SC              2-1
+  Fri Nov 12
+           Suez SC                    v Al Ittihad Alexandria Club  0-0
+           El Koroum SC               v El Sharkia SC               2-0
+  Sat Nov 13
+           Goldi SC                   v Al Ahly SC                  0-2
+           Dina Farms SC              v Aluminium Nag Hammadi SC    2-1
+  Sun Dec 26
+           Al Masry SC                v El Qanah FC                 1-1
+
+▪ Matchday 10
+  Tue Nov 16
+           Al Ittihad Alexandria Club v El Koroum SC                1-0
+           El Sharkia SC              v Zamalek SC                  1-0
+  Wed Nov 17
+           Al Ahly SC                 v Suez SC                     3-1
+           Al Mokawloon Al Arab SC    v Goldi SC                    2-1
+           El Mansoura SC             v Dina Farms SC               3-1
+           Aluminium Nag Hammadi SC   v El Qanah FC                 0-0
+  Wed Dec 15
+           Ismaily SC                 v Al Masry SC                 3-0
+
+▪ Matchday 11
+  Sun Nov 21
+           El Koroum SC               v Al Ahly SC                  1-2
+  Mon Nov 22
+           Suez SC                    v Al Mokawloon Al Arab SC     1-0
+           Zamalek SC                 v Al Ittihad Alexandria Club  0-0
+           Dina Farms SC              v El Sharkia SC               4-1
+           El Qanah FC                v El Mansoura SC              2-1
+  Tue Nov 23
+           Goldi SC                   v Ismaily SC                  2-1
+           Aluminium Nag Hammadi SC   v Al Masry SC                 1-0
+
+▪ Matchday 12
+  Fri Dec 3
+           Al Masry SC                v Goldi SC                    1-1
+           Ismaily SC                 v Suez SC                     3-0
+           El Sharkia SC              v El Qanah FC                 0-3
+           El Mansoura SC             v Aluminium Nag Hammadi SC    2-1
+  Sat Dec 4
+           Al Mokawloon Al Arab SC    v El Koroum SC                1-1
+           Al Ittihad Alexandria Club v Dina Farms SC               1-0
+  Sun Dec 5
+           Al Ahly SC                 v Zamalek SC                  1-2
+  Tue Dec 7
+           El Mansoura SC             v Goldi SC                    4-1
+  Fri Dec 10
+           Zamalek SC                 v Dina Farms SC               3-1
+           El Sharkia SC              v Ismaily SC                  1-3
+           Aluminium Nag Hammadi SC   v Suez SC                     4-0
+           El Qanah FC                v El Koroum SC                0-1
+  Fri Dec 17
+           Al Ittihad Alexandria Club v Al Mokawloon Al Arab SC     0-0
+  Tue Dec 21
+           Al Ahly SC                 v Al Masry SC                 2-0
+
+▪ Matchday 14
+  Fri Apr 7 2000
+           Al Masry SC                v El Mansoura SC              0-1
+           Al Ittihad Alexandria Club v El Qanah FC                 0-0
+           El Sharkia SC              v Aluminium Nag Hammadi SC    0-1
+  Sat Apr 8
+           Al Ahly SC                 v Dina Farms SC               0-0
+  Sun Apr 9
+           Al Mokawloon Al Arab SC    v Zamalek SC                  0-0
+           Ismaily SC                 v El Koroum SC                0-1
+           Goldi SC                   v Suez SC                     2-0
+
+▪ Matchday 15
+  Thu Apr 13
+           Zamalek SC                 v Ismaily SC                  1-0
+           El Qanah FC                v Al Ahly SC                  0-1
+           Suez SC                    v Al Masry SC                 1-4
+           El Mansoura SC             v El Sharkia SC               2-1
+           Dina Farms SC              v Al Mokawloon Al Arab SC     2-1
+           El Koroum SC               v Goldi SC                    1-2
+           Aluminium Nag Hammadi SC   v Al Ittihad Alexandria Club  0-1
+
+▪ Matchday 16
+  Thu Apr 27
+           Al Ahly SC                 v Aluminium Nag Hammadi SC    2-0
+  Fri Apr 28
+           Goldi SC                   v Zamalek SC                  0-1
+           Ismaily SC                 v Dina Farms SC               4-0
+           Al Masry SC                v El Sharkia SC               0-0
+           Al Ittihad Alexandria Club v El Mansoura SC              0-0
+           Al Mokawloon Al Arab SC    v El Qanah FC                 1-0
+           Suez SC                    v El Koroum SC                0-0
+
+▪ Matchday 17
+  Mon May 1
+           El Mansoura SC             v Al Ahly SC                  1-1
+  Tue May 2
+           Zamalek SC                 v Suez SC                     0-0
+           El Qanah FC                v Ismaily SC                  1-3
+           El Koroum SC               v Al Masry SC                 0-0
+           Aluminium Nag Hammadi SC   v Al Mokawloon Al Arab SC     2-1
+           El Sharkia SC              v Al Ittihad Alexandria Club  1-1
+           Dina Farms SC              v Goldi SC                    0-0
+
+▪ Matchday 18
+  Tue May 9
+           Al Ahly SC                 v El Sharkia SC               2-0
+           Al Masry SC                v Al Ittihad Alexandria Club  3-1
+           Goldi SC                   v El Qanah FC                 0-0
+           Suez SC                    v Dina Farms SC               0-0
+  Wed May 10
+           El Koroum SC               v Zamalek SC                  1-3
+           Ismaily SC                 v Aluminium Nag Hammadi SC    2-0
+           Al Mokawloon Al Arab SC    v El Mansoura SC              1-0
+
+▪ Matchday 19
+  Sun May 14
+           Zamalek SC                 v Al Masry SC                 3-1
+           Al Ittihad Alexandria Club v Al Ahly SC                  0-0
+           El Mansoura SC             v Ismaily SC                  1-2
+           El Sharkia SC              v Al Mokawloon Al Arab SC     0-2
+           Aluminium Nag Hammadi SC   v Goldi SC                    0-3
+           El Qanah FC                v Suez SC                     1-1
+           Dina Farms SC              v El Koroum SC                0-0
+
+▪ Matchday 20
+  Thu May 18
+           Zamalek SC                 v Dina Farms SC               2-2
+           Al Masry SC                v Al Ahly SC                  1-2
+           Ismaily SC                 v El Sharkia SC               3-1
+           Al Mokawloon Al Arab SC    v Al Ittihad Alexandria Club  3-1
+           Goldi SC                   v El Mansoura SC              3-1
+           Suez SC                    v Aluminium Nag Hammadi SC    1-0
+           El Koroum SC               v El Qanah FC                 0-1
+
+▪ Matchday 21
+  Mon May 22
+           El Qanah FC                v Zamalek SC                  0-0
+           Al Ahly SC                 v Al Mokawloon Al Arab SC     1-0
+           Al Ittihad Alexandria Club v Ismaily SC                  0-3
+           Dina Farms SC              v Al Masry SC                 3-1
+           El Mansoura SC             v Suez SC                     1-0
+           El Sharkia SC              v Goldi SC                    1-1
+           Aluminium Nag Hammadi SC   v El Koroum SC                0-5
+
+▪ Matchday 22
+  Fri Jun 2
+           Zamalek SC                 v Aluminium Nag Hammadi SC    3-2
+           Ismaily SC                 v Al Ahly SC                  4-3
+           Al Masry SC                v Al Mokawloon Al Arab SC     0-2
+           El Koroum SC               v El Mansoura SC              1-2
+           Goldi SC                   v Al Ittihad Alexandria Club  1-0
+           Suez SC                    v El Sharkia SC               3-1
+           Dina Farms SC              v El Qanah FC                 0-1
+
+▪ Matchday 23
+  Wed Jun 14
+           El Mansoura SC             v Zamalek SC                  2-1
+           Al Ahly SC                 v Goldi SC                    1-1
+           Al Mokawloon Al Arab SC    v Ismaily SC                  1-3
+           El Qanah FC                v Al Masry SC                 0-2
+           Al Ittihad Alexandria Club v Suez SC                     0-0
+           El Sharkia SC              v El Koroum SC                0-0
+           Aluminium Nag Hammadi SC   v Dina Farms SC               1-2
+
+▪ Matchday 24
+  Sun Jun 18
+           Zamalek SC                 v El Sharkia SC               7-3
+           Suez SC                    v Al Ahly SC                  0-0
+           Al Masry SC                v Ismaily SC                  1-1
+           Dina Farms SC              v El Mansoura SC              2-2
+           Goldi SC                   v Al Mokawloon Al Arab SC     1-2
+           El Qanah FC                v Aluminium Nag Hammadi SC    1-1
+           El Koroum SC               v Al Ittihad Alexandria Club  2-0
+
+▪ Matchday 25
+  Thu Jul 13
+           Al Ittihad Alexandria Club v Zamalek SC                  2-4
+           Al Ahly SC                 v El Koroum SC                3-2
+           Ismaily SC                 v Goldi SC                    4-1
+           Al Masry SC                v Aluminium Nag Hammadi SC    2-1
+           El Mansoura SC             v El Qanah FC                 1-1
+           Al Mokawloon Al Arab SC    v Suez SC                     0-1
+           El Sharkia SC              v Dina Farms SC               1-2
+
+▪ Matchday 26
+  Mon Jul 17
+           Zamalek SC                 v Al Ahly SC                  0-0
+           Suez SC                    v Ismaily SC                  1-5
+           Goldi SC                   v Al Masry SC                 0-2
+           Aluminium Nag Hammadi SC   v El Mansoura SC              0-1
+           El Koroum SC               v Al Mokawloon Al Arab SC     1-1
+           El Qanah FC                v El Sharkia SC               5-0
+           Dina Farms SC              v Al Ittihad Alexandria Club  0-1
