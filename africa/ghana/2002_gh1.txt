@@ -1,0 +1,353 @@
+= Ghana | Premier League 2002
+
+# Date       Sun Apr 07 2002 - Sun Nov 10 2002 (217d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesg/gha02.html
+
+
+▪ Matchday 1
+  Sun Apr 7 2002
+           Brong-Ahafo United FC    v Great Olympics FC         1-1
+           Sekondi Hasaacas FC      v Berekum Arsenal FC        1-0
+           Accra Hearts of Oak SC   v Bofoakwa Tano FC          2-0
+           King Faisal FC           v Okwawu United FC          3-1
+           Liberty Professionals FC v Asante Kotoko SC          2-2
+           Maxbees FC               v Power FC                  1-1
+           Ashanti Gold SC          v Dawu Youngstars FC        1-0
+  Wed Apr 10
+           Prestea Mine Stars FC    v Real Tamale United FC     1-2
+
+▪ Matchday 2
+  Sun Apr 14
+           Berekum Arsenal FC       v King Faisal FC            1-0
+           Bofoakwa Tano FC         v Liberty Professionals FC  1-1
+           Dawu Youngstars FC       v Sekondi Hasaacas FC       2-0
+           Okwawu United FC         v Brong-Ahafo United FC     1-0
+           Great Olympics FC        v Maxbees FC                2-1
+           Power FC                 v Accra Hearts of Oak SC    0-1
+           Prestea Mine Stars FC    v Ashanti Gold SC           0-1
+           Asante Kotoko SC         v Real Tamale United FC     5-0
+
+▪ Matchday 3
+  Sat Apr 20
+           Liberty Professionals FC v Power FC                  0-0
+  Sun Apr 21
+           Accra Hearts of Oak SC   v Great Olympics FC         2-0
+           Ashanti Gold SC          v Asante Kotoko SC          3-1
+           Prestea Mine Stars FC    v Dawu Youngstars FC        2-0
+           Real Tamale United FC    v Bofoakwa Tano FC          1-0
+           Maxbees FC               v Okwawu United FC          0-0
+           Brong-Ahafo United FC    v Berekum Arsenal FC        2-0
+           King Faisal FC           v Sekondi Hasaacas FC       1-1
+
+▪ Matchday 4
+  Sun Apr 28
+           Berekum Arsenal FC       v Maxbees FC                1-0
+           Bofoakwa Tano FC         v Ashanti Gold SC           2-0
+           Dawu Youngstars FC       v King Faisal FC            2-2
+           Sekondi Hasaacas FC      v Brong-Ahafo United FC     0-1
+           Okwawu United FC         v Accra Hearts of Oak SC    0-1
+           Great Olympics FC        v Liberty Professionals FC  0-3
+           Power FC                 v Real Tamale United FC     1-0
+  Thu May 2
+           Asante Kotoko SC         v Prestea Mine Stars FC     2-0
+
+▪ Matchday 5
+  Wed May 8
+           Brong-Ahafo United FC    v King Faisal FC            1-0
+           Maxbees FC               v Sekondi Hasaacas FC       0-1
+           Accra Hearts of Oak SC   v Berekum Arsenal FC        3-0
+           Liberty Professionals FC v Okwawu United FC          1-0
+           Asante Kotoko SC         v Dawu Youngstars FC        5-2
+           Ashanti Gold SC          v Power FC                  1-1
+  Thu May 9
+           Real Tamale United FC    v Great Olympics FC         2-1
+           Prestea Mine Stars FC    v Bofoakwa Tano FC          0-0
+
+▪ Matchday 6
+  Sun May 12
+           Berekum Arsenal FC       v Liberty Professionals FC  1-0
+           Sekondi Hasaacas FC      v Accra Hearts of Oak SC    1-2
+           King Faisal FC           v Maxbees FC                0-0
+           Bofoakwa Tano FC         v Asante Kotoko SC          0-1
+           Power FC                 v Prestea Mine Stars FC     0-0
+           Great Olympics FC        v Ashanti Gold SC           1-2
+           Dawu Youngstars FC       v Brong-Ahafo United FC     1-1
+  Mon May 13
+           Okwawu United FC         v Real Tamale United FC     1-0
+
+▪ Matchday 7
+  Sun May 19
+           Maxbees FC               v Brong-Ahafo United FC     2-0
+           Accra Hearts of Oak SC   v King Faisal FC            3-2
+           Real Tamale United FC    v Berekum Arsenal FC        2-1
+           Liberty Professionals FC v Sekondi Hasaacas FC       2-0
+           Asante Kotoko SC         v Power FC                  1-0
+           Prestea Mine Stars FC    v Great Olympics FC         0-1
+           Ashanti Gold SC          v Okwawu United FC          0-0
+  Mon May 20
+           Bofoakwa Tano FC         v Dawu Youngstars FC        2-1
+
+▪ Matchday 8
+  Wed May 22
+           Great Olympics FC        v Asante Kotoko SC          0-3
+           Brong-Ahafo United FC    v Accra Hearts of Oak SC    0-2
+           Sekondi Hasaacas FC      v Real Tamale United FC     3-0
+           Berekum Arsenal FC       v Ashanti Gold SC           2-1
+           King Faisal FC           v Liberty Professionals FC  1-0
+  Thu May 23
+           Power FC                 v Bofoakwa Tano FC          2-2
+           Okwawu United FC         v Prestea Mine Stars FC     2-0
+           Dawu Youngstars FC       v Maxbees FC                1-1
+
+▪ Matchday 9
+  Sun May 26
+           Asante Kotoko SC         v Okwawu United FC          1-0
+           Real Tamale United FC    v King Faisal FC            0-0
+           Accra Hearts of Oak SC   v Maxbees FC                5-0
+           Ashanti Gold SC          v Sekondi Hasaacas FC       5-1
+           Bofoakwa Tano FC         v Great Olympics FC         1-1
+           Liberty Professionals FC v Brong-Ahafo United FC     2-0
+           Power FC                 v Dawu Youngstars FC        2-0
+  Mon May 27
+           Prestea Mine Stars FC    v Berekum Arsenal FC        1-0
+
+▪ Matchday 10
+  Sun Jun 2
+           King Faisal FC           v Ashanti Gold SC           2-0
+           Sekondi Hasaacas FC      v Prestea Mine Stars FC     1-0
+           Dawu Youngstars FC       v Accra Hearts of Oak SC    1-2
+           Brong-Ahafo United FC    v Real Tamale United FC     2-1
+           Okwawu United FC         v Bofoakwa Tano FC          2-0
+           Maxbees FC               v Liberty Professionals FC  0-1
+           Great Olympics FC        v Power FC                  3-1
+           Berekum Arsenal FC       v Asante Kotoko SC          1-3
+
+▪ Matchday 11
+  Wed Jun 5
+           Power FC                 v Okwawu United FC          1-2
+           Asante Kotoko SC         v Sekondi Hasaacas FC       2-0
+           Real Tamale United FC    v Maxbees FC                2-0
+           Prestea Mine Stars FC    v King Faisal FC            2-1
+           Ashanti Gold SC          v Brong-Ahafo United FC     1-1
+           Great Olympics FC        v Dawu Youngstars FC        2-1
+           Bofoakwa Tano FC         v Berekum Arsenal FC        0-0
+  Thu Jun 6
+           Liberty Professionals FC v Accra Hearts of Oak SC    1-2
+
+▪ Matchday 12
+  Sun Jun 9
+           Dawu Youngstars FC       v Liberty Professionals FC  0-0
+           Brong-Ahafo United FC    v Prestea Mine Stars FC     1-0
+           Berekum Arsenal FC       v Power FC                  1-1
+           Okwawu United FC         v Great Olympics FC         0-1
+           Sekondi Hasaacas FC      v Bofoakwa Tano FC          2-0
+           Accra Hearts of Oak SC   v Real Tamale United FC     4-0
+           Maxbees FC               v Ashanti Gold SC           0-0
+           King Faisal FC           v Asante Kotoko SC          1-2
+
+▪ Matchday 13
+  Sun Jun 16
+           Bofoakwa Tano FC         v King Faisal FC            1-1
+           Great Olympics FC        v Berekum Arsenal FC        1-1
+           Ashanti Gold SC          v Accra Hearts of Oak SC    0-1
+           Okwawu United FC         v Dawu Youngstars FC        1-3
+           Real Tamale United FC    v Liberty Professionals FC  2-1
+           Asante Kotoko SC         v Brong-Ahafo United FC     3-0
+           Power FC                 v Sekondi Hasaacas FC       0-2
+           Prestea Mine Stars FC    v Maxbees FC                3-0
+
+▪ Matchday 14
+  Wed Jun 19
+           Dawu Youngstars FC       v Real Tamale United FC     2-1
+           Berekum Arsenal FC       v Okwawu United FC          2-1
+           Maxbees FC               v Asante Kotoko SC          1-1
+           Accra Hearts of Oak SC   v Prestea Mine Stars FC     4-0
+           King Faisal FC           v Power FC                  3-0
+           Brong-Ahafo United FC    v Bofoakwa Tano FC          1-1
+           Liberty Professionals FC v Ashanti Gold SC           3-0
+           Sekondi Hasaacas FC      v Great Olympics FC         1-2
+
+▪ Matchday 15
+  Sun Jun 23
+           Okwawu United FC         v Sekondi Hasaacas FC       2-0
+           Bofoakwa Tano FC         v Maxbees FC                3-1
+           Great Olympics FC        v King Faisal FC            1-1
+           Asante Kotoko SC         v Accra Hearts of Oak SC    1-1
+           Power FC                 v Brong-Ahafo United FC     0-0
+           Dawu Youngstars FC       v Berekum Arsenal FC        2-0
+           Prestea Mine Stars FC    v Liberty Professionals FC  1-1
+           Ashanti Gold SC          v Real Tamale United FC     0-0
+
+▪ Matchday 16
+  Sun Jul 21
+           Sekondi Hasaacas FC      v Okwawu United FC          0-0
+           Maxbees FC               v Bofoakwa Tano FC          1-0
+           King Faisal FC           v Great Olympics FC         2-1
+           Accra Hearts of Oak SC   v Asante Kotoko SC          3-0
+           Brong-Ahafo United FC    v Power FC                  0-1
+           Berekum Arsenal FC       v Dawu Youngstars FC        1-0
+           Liberty Professionals FC v Prestea Mine Stars FC     2-1
+           Real Tamale United FC    v Ashanti Gold SC           0-0
+
+▪ Matchday 17
+  Sun Jul 28
+           Great Olympics FC        v Sekondi Hasaacas FC       2-0
+           Asante Kotoko SC         v Maxbees FC                1-0
+           Bofoakwa Tano FC         v Brong-Ahafo United FC     1-2
+           Power FC                 v King Faisal FC            1-1
+           Real Tamale United FC    v Dawu Youngstars FC        0-0
+           Okwawu United FC         v Berekum Arsenal FC        2-1
+           Prestea Mine Stars FC    v Accra Hearts of Oak SC    0-2
+           Ashanti Gold SC          v Liberty Professionals FC  2-2
+
+▪ Matchday 18
+  Wed Jul 31
+           Accra Hearts of Oak SC   v Ashanti Gold SC           5-1
+           King Faisal FC           v Bofoakwa Tano FC          1-0
+           Brong-Ahafo United FC    v Asante Kotoko SC          0-1
+           Maxbees FC               v Prestea Mine Stars FC     5-0
+           Berekum Arsenal FC       v Great Olympics FC         1-0
+           Dawu Youngstars FC       v Okwawu United FC          1-1
+           Sekondi Hasaacas FC      v Power FC                  1-0
+  Thu Aug 1
+           Liberty Professionals FC v Real Tamale United FC     2-0
+
+▪ Matchday 19
+  Sun Aug 4
+           Real Tamale United FC    v Accra Hearts of Oak SC    2-1
+           Power FC                 v Berekum Arsenal FC        2-0
+           Bofoakwa Tano FC         v Sekondi Hasaacas FC       1-0
+           Asante Kotoko SC         v King Faisal FC            1-0
+           Prestea Mine Stars FC    v Brong-Ahafo United FC     1-0
+           Ashanti Gold SC          v Maxbees FC                6-0
+           Liberty Professionals FC v Dawu Youngstars FC        1-0
+           Great Olympics FC        v Okwawu United FC          0-0
+
+▪ Matchday 20
+  Sun Aug 11
+           Accra Hearts of Oak SC   v Liberty Professionals FC  0-1
+           Maxbees FC               v Real Tamale United FC     0-0
+           Brong-Ahafo United FC    v Ashanti Gold SC           1-1
+           King Faisal FC           v Prestea Mine Stars FC     2-0
+           Sekondi Hasaacas FC      v Asante Kotoko SC          0-1
+           Berekum Arsenal FC       v Bofoakwa Tano FC          1-1
+           Okwawu United FC         v Power FC                  2-0
+           Dawu Youngstars FC       v Great Olympics FC         0-0
+
+▪ Matchday 21
+  Wed Aug 14
+           Ashanti Gold SC          v King Faisal FC            2-1
+           Prestea Mine Stars FC    v Sekondi Hasaacas FC       1-0
+           Accra Hearts of Oak SC   v Dawu Youngstars FC        4-2
+           Real Tamale United FC    v Brong-Ahafo United FC     5-2
+           Bofoakwa Tano FC         v Okwawu United FC          1-1
+           Power FC                 v Great Olympics FC         0-0
+           Asante Kotoko SC         v Berekum Arsenal FC        2-0
+  Thu Aug 15
+           Liberty Professionals FC v Maxbees FC                1-0
+
+▪ Matchday 22
+  Sat Aug 17
+           Okwawu United FC         v Asante Kotoko SC          0-1
+  Sun Aug 18
+           Great Olympics FC        v Bofoakwa Tano FC          4-2
+           Maxbees FC               v Accra Hearts of Oak SC    0-3
+           Brong-Ahafo United FC    v Liberty Professionals FC  0-0
+           King Faisal FC           v Real Tamale United FC     0-0
+           Sekondi Hasaacas FC      v Ashanti Gold SC           0-0
+           Berekum Arsenal FC       v Prestea Mine Stars FC     1-0
+           Dawu Youngstars FC       v Power FC                  1-0
+
+▪ Matchday 23
+  Sun Aug 25
+           Ashanti Gold SC          v Berekum Arsenal FC        3-1
+           Real Tamale United FC    v Sekondi Hasaacas FC       2-1
+           Liberty Professionals FC v King Faisal FC            2-0
+           Accra Hearts of Oak SC   v Brong-Ahafo United FC     5-1
+           Bofoakwa Tano FC         v Power FC                  1-1
+           Asante Kotoko SC         v Great Olympics FC         2-1
+           Prestea Mine Stars FC    v Okwawu United FC          1-0
+           Maxbees FC               v Dawu Youngstars FC        0-2
+
+▪ Matchday 24
+  Sun Sep 22
+           Brong-Ahafo United FC    v Maxbees FC                3-1
+           King Faisal FC           v Accra Hearts of Oak SC    1-2
+           Berekum Arsenal FC       v Real Tamale United FC     1-0
+           Sekondi Hasaacas FC      v Liberty Professionals FC  4-3
+           Power FC                 v Asante Kotoko SC          1-2
+           Great Olympics FC        v Prestea Mine Stars FC     1-0
+           Okwawu United FC         v Ashanti Gold SC           0-1
+           Dawu Youngstars FC       v Bofoakwa Tano FC          0-0
+
+▪ Matchday 25
+  Wed Sep 25
+           Ashanti Gold SC          v Great Olympics FC         2-2
+           Real Tamale United FC    v Okwawu United FC          2-2
+           Accra Hearts of Oak SC   v Sekondi Hasaacas FC       2-0
+           Brong-Ahafo United FC    v Dawu Youngstars FC        2-1
+           Asante Kotoko SC         v Bofoakwa Tano FC          2-0
+           Maxbees FC               v King Faisal FC            3-3
+  Thu Sep 26
+           Prestea Mine Stars FC    v Power FC                  1-0
+           Liberty Professionals FC v Berekum Arsenal FC        1-0
+
+▪ Matchday 26
+  Sun Sep 29
+           King Faisal FC           v Brong-Ahafo United FC     0-0
+           Sekondi Hasaacas FC      v Maxbees FC                4-0
+           Berekum Arsenal FC       v Accra Hearts of Oak SC    0-1
+           Okwawu United FC         v Liberty Professionals FC  0-0
+           Dawu Youngstars FC       v Asante Kotoko SC          1-4
+           Power FC                 v Ashanti Gold SC           1-0
+           Great Olympics FC        v Real Tamale United FC     2-0
+           Bofoakwa Tano FC         v Prestea Mine Stars FC     1-0
+
+▪ Matchday 27
+  Wed Oct 30
+           Maxbees FC               v Berekum Arsenal FC        2-2
+           Brong-Ahafo United FC    v Sekondi Hasaacas FC       1-0
+           Prestea Mine Stars FC    v Asante Kotoko SC          1-1
+           Ashanti Gold SC          v Bofoakwa Tano FC          0-0
+           Real Tamale United FC    v Power FC                  3-1
+           Accra Hearts of Oak SC   v Okwawu United FC          2-1
+           King Faisal FC           v Dawu Youngstars FC        1-0
+  Thu Oct 31
+           Liberty Professionals FC v Great Olympics FC         1-1
+
+▪ Matchday 28
+  Sun Nov 3
+           Asante Kotoko SC         v Ashanti Gold SC           1-0
+           Okwawu United FC         v Maxbees FC                1-2
+           Sekondi Hasaacas FC      v King Faisal FC            2-1
+           Great Olympics FC        v Accra Hearts of Oak SC    2-2
+           Berekum Arsenal FC       v Brong-Ahafo United FC     4-0
+           Dawu Youngstars FC       v Prestea Mine Stars FC     1-1
+           Power FC                 v Liberty Professionals FC  2-1
+           Bofoakwa Tano FC         v Real Tamale United FC     1-0
+
+▪ Matchday 29
+  Wed Nov 6
+           King Faisal FC           v Berekum Arsenal FC        2-0
+           Sekondi Hasaacas FC      v Dawu Youngstars FC        1-0
+           Brong-Ahafo United FC    v Okwawu United FC          1-0
+           Maxbees FC               v Great Olympics FC         1-1
+           Accra Hearts of Oak SC   v Power FC                  4-0
+           Ashanti Gold SC          v Prestea Mine Stars FC     1-2
+           Real Tamale United FC    v Asante Kotoko SC          1-0
+  Thu Nov 7
+           Liberty Professionals FC v Bofoakwa Tano FC          1-2
+
+▪ Matchday 30
+  Sat Nov 9
+           Okwawu United FC         v King Faisal FC            0-1
+  Sun Nov 10
+           Great Olympics FC        v Brong-Ahafo United FC     2-0
+           Berekum Arsenal FC       v Sekondi Hasaacas FC       0-0
+           Bofoakwa Tano FC         v Accra Hearts of Oak SC    1-1
+           Asante Kotoko SC         v Liberty Professionals FC  2-1
+           Power FC                 v Maxbees FC                3-1
+           Dawu Youngstars FC       v Ashanti Gold SC           1-0
+           Real Tamale United FC    v Prestea Mine Stars FC     0-3

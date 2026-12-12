@@ -1,0 +1,364 @@
+= Ghana | Premier League 2003
+
+# Date       Sat May 10 2003 - Sun Dec 07 2003 (211d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesg/gha03.html
+# Left out   Ashanti Gold SC v Accra Hearts of Oak SC  2003-11-09 (abandoned)
+
+
+▪ Matchday 1
+  Sat May 10 2003
+           Liberty Professionals FC v Accra Hearts of Oak SC    1-1
+  Sun May 11
+           Great Olympics FC        v Power FC                  0-0
+           Real Tamale United FC    v Asante Kotoko SC          0-1
+           King Faisal FC           v Heart of Lions FC         4-1
+           Brong-Ahafo United FC    v Prestea Mine Stars FC     0-0
+           Sekondi Hasaacas FC      v Bofoakwa Tano FC          3-2
+           Ashanti Gold SC          v Berekum Arsenal FC        0-3 [awarded]
+           Stay Cool FC             v Okwawu United FC          0-0
+
+▪ Matchday 2
+  Sun May 18
+           Okwawu United FC         v Great Olympics FC         1-3
+           Prestea Mine Stars FC    v Stay Cool FC              2-0
+           Heart of Lions FC        v Brong-Ahafo United FC     2-1
+           Berekum Arsenal FC       v King Faisal FC            2-1
+           Bofoakwa Tano FC         v Real Tamale United FC     1-1
+           Power FC                 v Liberty Professionals FC  1-2
+  Wed Jun 4
+           Accra Hearts of Oak SC   v Sekondi Hasaacas FC       2-0
+  Thu Jun 5
+           Asante Kotoko SC         v Ashanti Gold SC           1-1
+
+▪ Matchday 3
+  Sat May 24
+           Okwawu United FC         v Power FC                  0-1
+  Sun May 25
+           King Faisal FC           v Asante Kotoko SC          0-1
+           Sekondi Hasaacas FC      v Liberty Professionals FC  2-2
+           Brong-Ahafo United FC    v Berekum Arsenal FC        0-3 [awarded]
+           Real Tamale United FC    v Accra Hearts of Oak SC    0-1
+           Stay Cool FC             v Heart of Lions FC         0-1
+           Ashanti Gold SC          v Bofoakwa Tano FC          1-0
+           Great Olympics FC        v Prestea Mine Stars FC     1-0
+
+▪ Matchday 4
+  Wed May 28
+           Heart of Lions FC        v Great Olympics FC         1-1
+           Power FC                 v Sekondi Hasaacas FC       1-0
+           Accra Hearts of Oak SC   v Ashanti Gold SC           1-1
+           Asante Kotoko SC         v Brong-Ahafo United FC     4-0
+           Prestea Mine Stars FC    v Okwawu United FC          0-3 [awarded]
+           Bofoakwa Tano FC         v King Faisal FC            1-1
+           Berekum Arsenal FC       v Stay Cool FC              0-0
+  Thu Jun 5
+           Liberty Professionals FC v Real Tamale United FC     0-0
+
+▪ Matchday 5
+  Sat Jun 7
+           Okwawu United FC         v Heart of Lions FC         1-0
+  Sun Jun 8
+           King Faisal FC           v Accra Hearts of Oak SC    0-1
+           Brong-Ahafo United FC    v Bofoakwa Tano FC          2-0
+           Prestea Mine Stars FC    v Power FC                  2-0
+           Real Tamale United FC    v Sekondi Hasaacas FC       1-0
+           Stay Cool FC             v Asante Kotoko SC          1-3
+           Ashanti Gold SC          v Liberty Professionals FC  1-1
+           Great Olympics FC        v Berekum Arsenal FC        1-1
+
+▪ Matchday 6
+  Sun Jun 15
+           Bofoakwa Tano FC         v Stay Cool FC              3-0 [awarded]
+           Heart of Lions FC        v Prestea Mine Stars FC     2-1
+           Power FC                 v Real Tamale United FC     1-0
+           Accra Hearts of Oak SC   v Brong-Ahafo United FC     2-1
+           Berekum Arsenal FC       v Okwawu United FC          1-0
+  Wed Jul 16
+           Sekondi Hasaacas FC      v Ashanti Gold SC           1-0
+           Liberty Professionals FC v King Faisal FC            0-0
+           Asante Kotoko SC         v Great Olympics FC         2-0
+
+▪ Matchday 7
+  Sat Jul 5
+           Stay Cool FC             v Accra Hearts of Oak SC    1-1
+  Sun Jul 6
+           King Faisal FC           v Sekondi Hasaacas FC       0-0
+           Prestea Mine Stars FC    v Berekum Arsenal FC        0-1
+           Brong-Ahafo United FC    v Liberty Professionals FC  1-3
+           Heart of Lions FC        v Power FC                  1-0
+           Great Olympics FC        v Bofoakwa Tano FC          1-0
+  Wed Jul 23
+           Okwawu United FC         v Asante Kotoko SC          1-1
+           Ashanti Gold SC          v Real Tamale United FC     0-3 [awarded]
+
+▪ Matchday 8
+  Sat Jul 12
+           Liberty Professionals FC v Stay Cool FC              4-2
+  Sun Jul 13
+           Asante Kotoko SC         v Prestea Mine Stars FC     4-0
+           Sekondi Hasaacas FC      v Brong-Ahafo United FC     1-0
+           Bofoakwa Tano FC         v Okwawu United FC          1-0
+           Real Tamale United FC    v King Faisal FC            0-1
+           Power FC                 v Ashanti Gold SC           0-0
+           Great Olympics FC        v Accra Hearts of Oak SC    1-1
+           Berekum Arsenal FC       v Heart of Lions FC         2-0
+
+▪ Matchday 9
+  Sat Jul 19
+           Okwawu United FC         v Accra Hearts of Oak SC    1-2
+  Sun Jul 20
+           King Faisal FC           v Ashanti Gold SC           5-2
+           Stay Cool FC             v Sekondi Hasaacas FC       1-0
+           Prestea Mine Stars FC    v Bofoakwa Tano FC          1-0
+           Brong-Ahafo United FC    v Real Tamale United FC     0-0
+           Heart of Lions FC        v Asante Kotoko SC          1-0
+           Great Olympics FC        v Liberty Professionals FC  0-1
+           Berekum Arsenal FC       v Power FC                  0-2
+
+▪ Matchday 10
+  Sat Jul 26
+           Liberty Professionals FC v Okwawu United FC          1-1
+  Sun Jul 27
+           Accra Hearts of Oak SC   v Prestea Mine Stars FC     5-0
+           Ashanti Gold SC          v Brong-Ahafo United FC     2-1
+           Asante Kotoko SC         v Berekum Arsenal FC        1-0
+           Sekondi Hasaacas FC      v Great Olympics FC         0-0
+           Bofoakwa Tano FC         v Heart of Lions FC         2-0
+           Real Tamale United FC    v Stay Cool FC              0-0
+           Power FC                 v King Faisal FC            0-2
+
+▪ Matchday 11
+  Sat Aug 2
+           Okwawu United FC         v Sekondi Hasaacas FC       3-1
+  Sun Aug 3
+           Asante Kotoko SC         v Power FC                  2-1
+           Brong-Ahafo United FC    v King Faisal FC            0-0
+           Prestea Mine Stars FC    v Liberty Professionals FC  1-0
+           Stay Cool FC             v Ashanti Gold SC           0-2
+           Heart of Lions FC        v Accra Hearts of Oak SC    0-3
+           Great Olympics FC        v Real Tamale United FC     3-1
+           Berekum Arsenal FC       v Bofoakwa Tano FC          1-0
+
+▪ Matchday 12
+  Wed Aug 6
+           Real Tamale United FC    v Okwawu United FC          1-0
+           Power FC                 v Brong-Ahafo United FC     1-0
+           Accra Hearts of Oak SC   v Berekum Arsenal FC        1-0
+           Ashanti Gold SC          v Great Olympics FC         0-3 [awarded]
+           King Faisal FC           v Stay Cool FC              3-1
+           Sekondi Hasaacas FC      v Prestea Mine Stars FC     1-0
+           Bofoakwa Tano FC         v Asante Kotoko SC          0-2
+  Thu Aug 7
+           Liberty Professionals FC v Heart of Lions FC         2-0
+
+▪ Matchday 13
+  Sat Aug 9
+           Okwawu United FC         v Ashanti Gold SC           0-0
+  Sun Aug 10
+           Berekum Arsenal FC       v Liberty Professionals FC  3-0
+           Great Olympics FC        v King Faisal FC            0-2
+           Heart of Lions FC        v Sekondi Hasaacas FC       1-1
+           Stay Cool FC             v Brong-Ahafo United FC     0-1
+           Bofoakwa Tano FC         v Power FC                  1-0
+           Prestea Mine Stars FC    v Real Tamale United FC     0-0
+           Asante Kotoko SC         v Accra Hearts of Oak SC    0-0
+
+▪ Matchday 14
+  Wed Aug 13
+           Sekondi Hasaacas FC      v Berekum Arsenal FC        1-0
+           Brong-Ahafo United FC    v Great Olympics FC         1-0
+           Real Tamale United FC    v Heart of Lions FC         4-1
+           Power FC                 v Stay Cool FC              0-0
+           Accra Hearts of Oak SC   v Bofoakwa Tano FC          3-1
+           Ashanti Gold SC          v Prestea Mine Stars FC     2-1
+           King Faisal FC           v Okwawu United FC          1-1
+  Thu Aug 14
+           Liberty Professionals FC v Asante Kotoko SC          1-3
+
+▪ Matchday 15
+  Sat Aug 16
+           Okwawu United FC         v Brong-Ahafo United FC     1-0
+  Sun Aug 17
+           Asante Kotoko SC         v Sekondi Hasaacas FC       2-1
+           Prestea Mine Stars FC    v King Faisal FC            2-1
+           Bofoakwa Tano FC         v Liberty Professionals FC  0-1
+           Heart of Lions FC        v Ashanti Gold SC           2-2
+           Power FC                 v Accra Hearts of Oak SC    0-1
+           Great Olympics FC        v Stay Cool FC              2-0
+           Berekum Arsenal FC       v Real Tamale United FC     3-0
+
+▪ Matchday 16
+  Sat Aug 23
+           Liberty Professionals FC v Bofoakwa Tano FC          0-0
+  Sun Aug 24
+           Brong-Ahafo United FC    v Okwawu United FC          1-0
+           Sekondi Hasaacas FC      v Asante Kotoko SC          0-0
+           King Faisal FC           v Prestea Mine Stars FC     1-0
+           Ashanti Gold SC          v Heart of Lions FC         2-1
+           Accra Hearts of Oak SC   v Power FC                  0-0
+           Stay Cool FC             v Great Olympics FC         1-1
+           Real Tamale United FC    v Berekum Arsenal FC        3-0
+
+▪ Matchday 17
+  Thu Aug 28
+           Berekum Arsenal FC       v Sekondi Hasaacas FC       1-2
+           Great Olympics FC        v Brong-Ahafo United FC     4-2
+           Heart of Lions FC        v Real Tamale United FC     4-0
+           Stay Cool FC             v Power FC                  2-0
+           Bofoakwa Tano FC         v Accra Hearts of Oak SC    0-2
+           Prestea Mine Stars FC    v Ashanti Gold SC           0-0
+           Asante Kotoko SC         v Liberty Professionals FC  3-2
+  Fri Aug 29
+           Okwawu United FC         v King Faisal FC            1-4
+
+▪ Matchday 18
+  Sat Aug 30
+           Liberty Professionals FC v Berekum Arsenal FC        3-0
+  Sun Aug 31
+           Ashanti Gold SC          v Okwawu United FC          2-0
+           King Faisal FC           v Great Olympics FC         1-0
+           Sekondi Hasaacas FC      v Heart of Lions FC         2-1
+           Brong-Ahafo United FC    v Stay Cool FC              1-0
+           Power FC                 v Bofoakwa Tano FC          0-0
+           Real Tamale United FC    v Prestea Mine Stars FC     1-0
+           Accra Hearts of Oak SC   v Asante Kotoko SC          1-1
+
+▪ Matchday 19
+  Wed Sep 3
+           Brong-Ahafo United FC    v Power FC                  2-1
+           Berekum Arsenal FC       v Accra Hearts of Oak SC    0-0
+           Great Olympics FC        v Ashanti Gold SC           3-0 [awarded]
+           Stay Cool FC             v King Faisal FC            1-0
+           Prestea Mine Stars FC    v Sekondi Hasaacas FC       1-0
+           Asante Kotoko SC         v Bofoakwa Tano FC          1-0
+           Heart of Lions FC        v Liberty Professionals FC  2-0
+  Thu Sep 4
+           Okwawu United FC         v Real Tamale United FC     1-1
+
+▪ Matchday 20
+  Sat Sep 6
+           Liberty Professionals FC v Prestea Mine Stars FC     1-0
+  Sun Sep 7
+           Real Tamale United FC    v Great Olympics FC         0-0
+           Bofoakwa Tano FC         v Berekum Arsenal FC        1-0
+           Sekondi Hasaacas FC      v Okwawu United FC          1-1
+           Ashanti Gold SC          v Stay Cool FC              2-0
+           Accra Hearts of Oak SC   v Heart of Lions FC         1-0
+  Wed Sep 10
+           King Faisal FC           v Brong-Ahafo United FC     2-0
+           Power FC                 v Asante Kotoko SC          1-1
+
+▪ Matchday 21
+  Sun Sep 14
+           Great Olympics FC        v Sekondi Hasaacas FC       0-0
+           Heart of Lions FC        v Bofoakwa Tano FC          0-0
+           Stay Cool FC             v Real Tamale United FC     1-0
+           King Faisal FC           v Power FC                  2-0
+           Prestea Mine Stars FC    v Accra Hearts of Oak SC    0-3 [awarded]
+           Brong-Ahafo United FC    v Ashanti Gold SC           1-0
+           Okwawu United FC         v Liberty Professionals FC  2-0
+           Berekum Arsenal FC       v Asante Kotoko SC          0-1
+
+▪ Matchday 22
+  Sat Sep 20
+           Liberty Professionals FC v Great Olympics FC         0-0
+  Sun Sep 21
+           Real Tamale United FC    v Brong-Ahafo United FC     2-1
+           Power FC                 v Berekum Arsenal FC        1-0
+           Ashanti Gold SC          v King Faisal FC            0-0
+           Accra Hearts of Oak SC   v Okwawu United FC          1-0
+           Sekondi Hasaacas FC      v Stay Cool FC              2-1
+           Bofoakwa Tano FC         v Prestea Mine Stars FC     1-1
+  Thu Sep 25
+           Asante Kotoko SC         v Heart of Lions FC         3-0
+
+▪ Matchday 23
+  Sun Sep 28
+           Stay Cool FC             v Liberty Professionals FC  0-0
+           Prestea Mine Stars FC    v Asante Kotoko SC          0-2
+           Brong-Ahafo United FC    v Sekondi Hasaacas FC       1-0
+           Okwawu United FC         v Bofoakwa Tano FC          2-0
+           King Faisal FC           v Real Tamale United FC     4-1
+           Ashanti Gold SC          v Power FC                  2-0
+           Accra Hearts of Oak SC   v Great Olympics FC         2-1
+           Heart of Lions FC        v Berekum Arsenal FC        1-0
+
+▪ Matchday 24
+  Wed Oct 29
+           Accra Hearts of Oak SC   v Stay Cool FC              3-0
+           Sekondi Hasaacas FC      v King Faisal FC            1-1
+           Berekum Arsenal FC       v Prestea Mine Stars FC     2-0
+           Liberty Professionals FC v Brong-Ahafo United FC     4-0
+           Power FC                 v Heart of Lions FC         0-1
+           Bofoakwa Tano FC         v Great Olympics FC         1-0
+           Asante Kotoko SC         v Okwawu United FC          3-0
+           Real Tamale United FC    v Ashanti Gold SC           1-0
+
+▪ Matchday 25
+  Sun Nov 2
+           Stay Cool FC             v Bofoakwa Tano FC          3-1
+           Prestea Mine Stars FC    v Heart of Lions FC         3-0
+           Real Tamale United FC    v Power FC                  3-1
+           Brong-Ahafo United FC    v Accra Hearts of Oak SC    0-0
+           Okwawu United FC         v Berekum Arsenal FC        1-0
+           Ashanti Gold SC          v Sekondi Hasaacas FC       1-0
+           King Faisal FC           v Liberty Professionals FC  1-1
+           Great Olympics FC        v Asante Kotoko SC          0-1
+
+▪ Matchday 26
+  Wed Nov 5
+           Heart of Lions FC        v Okwawu United FC          1-1
+           Accra Hearts of Oak SC   v King Faisal FC            1-1
+           Bofoakwa Tano FC         v Brong-Ahafo United FC     1-0
+           Power FC                 v Prestea Mine Stars FC     3-2
+           Sekondi Hasaacas FC      v Real Tamale United FC     1-0
+           Asante Kotoko SC         v Stay Cool FC              2-1
+           Liberty Professionals FC v Ashanti Gold SC           4-2
+           Berekum Arsenal FC       v Great Olympics FC         3-0
+
+▪ Matchday 27
+  Sun Nov 9
+           Great Olympics FC        v Heart of Lions FC         3-0
+           Sekondi Hasaacas FC      v Power FC                  0-0
+           Brong-Ahafo United FC    v Asante Kotoko SC          1-3
+           Okwawu United FC         v Prestea Mine Stars FC     1-1
+           King Faisal FC           v Bofoakwa Tano FC          2-0
+           Stay Cool FC             v Berekum Arsenal FC        0-0
+           Real Tamale United FC    v Liberty Professionals FC  1-1
+  Mon Nov 10
+           Ashanti Gold SC          v Accra Hearts of Oak SC    1-1
+
+▪ Matchday 28
+  Sun Nov 23
+           Power FC                 v Okwawu United FC          1-0
+           Asante Kotoko SC         v King Faisal FC            1-0
+           Liberty Professionals FC v Sekondi Hasaacas FC       1-0
+           Berekum Arsenal FC       v Brong-Ahafo United FC     1-0
+           Accra Hearts of Oak SC   v Real Tamale United FC     2-0
+           Heart of Lions FC        v Stay Cool FC              3-0
+           Bofoakwa Tano FC         v Ashanti Gold SC           0-0
+           Prestea Mine Stars FC    v Great Olympics FC         1-2
+
+▪ Matchday 29
+  Sun Nov 30
+           Great Olympics FC        v Okwawu United FC          2-4
+           Stay Cool FC             v Prestea Mine Stars FC     1-4
+           Brong-Ahafo United FC    v Heart of Lions FC         2-0
+           King Faisal FC           v Berekum Arsenal FC        1-0
+           Real Tamale United FC    v Bofoakwa Tano FC          3-1
+           Liberty Professionals FC v Power FC                  2-1
+           Sekondi Hasaacas FC      v Accra Hearts of Oak SC    0-0
+           Ashanti Gold SC          v Asante Kotoko SC          0-1
+
+▪ Matchday 30
+  Sun Dec 7
+           Accra Hearts of Oak SC   v Liberty Professionals FC  3-1
+           Power FC                 v Great Olympics FC         3-0
+           Asante Kotoko SC         v Real Tamale United FC     2-0
+           Heart of Lions FC        v King Faisal FC            2-3
+           Prestea Mine Stars FC    v Brong-Ahafo United FC     2-0
+           Bofoakwa Tano FC         v Sekondi Hasaacas FC       2-0
+           Berekum Arsenal FC       v Ashanti Gold SC           0-0
+           Okwawu United FC         v Stay Cool FC              2-1
