@@ -1,0 +1,384 @@
+= Egypt | Premier League 2007/2008
+
+# Date       Mon Aug 13 2007 - Thu May 22 2008 (283d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablese/egy08.html
+
+
+▪ Matchday 1
+  Mon Aug 13 2007
+           Ismaily SC                 v Zamalek SC                  1-0
+           Al Masry SC                v Al Ahly SC                  2-2
+  Tue Aug 14
+           El Tersana SC              v Petrojet SC                 3-1
+           Haras El Hodoud SC         v Al Ittihad Alexandria Club  0-0
+           Ghazl El Mahalla SC        v ENPPI SC                    3-2
+  Wed Aug 15
+           Al Mokawloon Al Arab SC    v Baladiyat El Mahalla SC     2-3
+           Suez Cement SC             v Tala'ea El Gaish SC         0-1
+           Telecom Egypt SC           v Aluminium Nag Hammadi SC    0-1
+
+▪ Matchday 2
+  Fri Aug 24
+           Petrojet SC                v Telecom Egypt SC            2-0
+           ENPPI SC                   v Haras El Hodoud SC          3-2
+           Ismaily SC                 v El Tersana SC               3-0
+           Al Ahly SC                 v Ghazl El Mahalla SC         3-2
+  Sat Aug 25
+           Baladiyat El Mahalla SC    v Zamalek SC                  1-2
+           Tala'ea El Gaish SC        v Al Masry SC                 1-0
+           Al Ittihad Alexandria Club v Al Mokawloon Al Arab SC     1-2
+           Aluminium Nag Hammadi SC   v Suez Cement SC              2-2
+
+▪ Matchday 3
+  Tue Aug 28
+           Haras El Hodoud SC         v Al Ahly SC                  1-2
+           Telecom Egypt SC           v Ismaily SC                  1-4
+  Wed Aug 29
+           Zamalek SC                 v Al Ittihad Alexandria Club  2-0
+           El Tersana SC              v Baladiyat El Mahalla SC     4-1
+           Ghazl El Mahalla SC        v Tala'ea El Gaish SC         1-1
+  Thu Aug 30
+           Petrojet SC                v Aluminium Nag Hammadi SC    3-0
+           Al Masry SC                v Suez Cement SC              2-0
+           Al Mokawloon Al Arab SC    v ENPPI SC                    1-1
+
+▪ Matchday 4
+  Wed Sep 12
+           Tala'ea El Gaish SC        v Haras El Hodoud SC          2-1
+           Aluminium Nag Hammadi SC   v Al Masry SC                 2-1
+  Thu Sep 13
+           Al Ahly SC                 v Al Mokawloon Al Arab SC     0-0
+           ENPPI SC                   v Zamalek SC                  0-1
+           Ismaily SC                 v Petrojet SC                 0-1
+  Fri Sep 14
+           Suez Cement SC             v Ghazl El Mahalla SC         0-1
+           Baladiyat El Mahalla SC    v Telecom Egypt SC            0-2
+           Al Ittihad Alexandria Club v El Tersana SC               1-1
+
+▪ Matchday 5
+  Mon Sep 17
+           Zamalek SC                 v Al Ahly SC                  0-1
+           Ismaily SC                 v Aluminium Nag Hammadi SC    1-1
+  Tue Sep 18
+           El Tersana SC              v ENPPI SC                    2-3
+           Petrojet SC                v Baladiyat El Mahalla SC     3-2
+  Wed Sep 19
+           Telecom Egypt SC           v Al Ittihad Alexandria Club  2-0
+           Haras El Hodoud SC         v Suez Cement SC              1-1
+  Sat Sep 22
+           Ghazl El Mahalla SC        v Al Masry SC                 1-0
+           Al Mokawloon Al Arab SC    v Tala'ea El Gaish SC         0-2
+
+▪ Matchday 6
+  Tue Sep 25
+           Al Ittihad Alexandria Club v Petrojet SC                 0-0
+           ENPPI SC                   v Telecom Egypt SC            0-1
+  Wed Sep 26
+           Suez Cement SC             v Al Mokawloon Al Arab SC     1-2
+           Tala'ea El Gaish SC        v Zamalek SC                  2-1
+           Al Masry SC                v Haras El Hodoud SC          0-0
+           Aluminium Nag Hammadi SC   v Ghazl El Mahalla SC         1-0
+  Thu Sep 27
+           Al Ahly SC                 v El Tersana SC               1-0
+  Tue Nov 6
+           Baladiyat El Mahalla SC    v Ismaily SC                  0-2
+
+▪ Matchday 7
+  Mon Oct 1
+           Ismaily SC                 v Al Ittihad Alexandria Club  4-4
+           Telecom Egypt SC           v Al Ahly SC                  1-2
+  Tue Oct 2
+           Baladiyat El Mahalla SC    v Aluminium Nag Hammadi SC    2-0
+           Zamalek SC                 v Suez Cement SC              1-1
+  Wed Oct 3
+           Petrojet SC                v ENPPI SC                    3-1
+           Haras El Hodoud SC         v Ghazl El Mahalla SC         1-1
+  Sat Oct 6
+           El Tersana SC              v Tala'ea El Gaish SC         1-2
+           Al Mokawloon Al Arab SC    v Al Masry SC                 0-0
+
+▪ Matchday 8
+  Fri Oct 26
+           Al Ittihad Alexandria Club v Baladiyat El Mahalla SC     0-2
+           Aluminium Nag Hammadi SC   v Haras El Hodoud SC          1-2
+           Ghazl El Mahalla SC        v Al Mokawloon Al Arab SC     0-0
+           Suez Cement SC             v El Tersana SC               2-1
+  Sat Oct 27
+           Al Masry SC                v Zamalek SC                  0-2 [awarded]
+           Tala'ea El Gaish SC        v Telecom Egypt SC            1-0
+           ENPPI SC                   v Ismaily SC                  1-1
+  Mon Dec 10
+           Al Ahly SC                 v Petrojet SC                 2-0
+
+▪ Matchday 9
+  Wed Oct 31
+           Petrojet SC                v Tala'ea El Gaish SC         2-1
+           Telecom Egypt SC           v Suez Cement SC              3-2
+           El Tersana SC              v Al Masry SC                 1-0
+  Thu Nov 1
+           Zamalek SC                 v Ghazl El Mahalla SC         3-1
+           Al Ittihad Alexandria Club v Aluminium Nag Hammadi SC    5-0
+           Ismaily SC                 v Al Ahly SC                  1-1
+  Fri Nov 2
+           Al Mokawloon Al Arab SC    v Haras El Hodoud SC          0-2
+           Baladiyat El Mahalla SC    v ENPPI SC                    1-1
+
+▪ Matchday 10
+  Mon Nov 5
+           Ghazl El Mahalla SC        v El Tersana SC               1-1
+  Tue Nov 6
+           Suez Cement SC             v Petrojet SC                 0-8
+           Al Masry SC                v Telecom Egypt SC            3-1
+           ENPPI SC                   v Al Ittihad Alexandria Club  2-1
+           Haras El Hodoud SC         v Zamalek SC                  1-1
+  Wed Nov 7
+           Aluminium Nag Hammadi SC   v Al Mokawloon Al Arab SC     2-2
+  Sat Dec 22
+           Al Ahly SC                 v Baladiyat El Mahalla SC     1-0
+  Tue Apr 22 2008
+           Tala'ea El Gaish SC        v Ismaily SC                  1-0
+
+▪ Matchday 11
+  Wed Nov 21 2007
+           Baladiyat El Mahalla SC    v Tala'ea El Gaish SC         0-0
+  Wed Nov 28
+           El Tersana SC              v Haras El Hodoud SC          1-3
+           Petrojet SC                v Al Masry SC                 4-2
+           ENPPI SC                   v Aluminium Nag Hammadi SC    1-1
+           Telecom Egypt SC           v Ghazl El Mahalla SC         2-2
+           Al Ittihad Alexandria Club v Al Ahly SC                  0-2
+           Ismaily SC                 v Suez Cement SC              3-0
+           Zamalek SC                 v Al Mokawloon Al Arab SC     1-0
+
+▪ Matchday 12
+  Sun Dec 2
+           Aluminium Nag Hammadi SC   v Zamalek SC                  2-2
+           Haras El Hodoud SC         v Telecom Egypt SC            1-1
+           Al Ahly SC                 v ENPPI SC                    4-3
+           Ghazl El Mahalla SC        v Petrojet SC                 3-0
+           Tala'ea El Gaish SC        v Al Ittihad Alexandria Club  2-1
+  Mon Dec 3
+           Al Mokawloon Al Arab SC    v El Tersana SC               1-1
+           Suez Cement SC             v Baladiyat El Mahalla SC     2-1
+           Al Masry SC                v Ismaily SC                  2-1
+
+▪ Matchday 13
+  Thu Dec 6
+           ENPPI SC                   v Tala'ea El Gaish SC         0-0
+           Petrojet SC                v Haras El Hodoud SC          2-3
+           Al Ahly SC                 v Aluminium Nag Hammadi SC    3-0
+  Fri Dec 7
+           Baladiyat El Mahalla SC    v Al Masry SC                 0-0
+           Ismaily SC                 v Ghazl El Mahalla SC         2-1
+           Al Ittihad Alexandria Club v Suez Cement SC              1-0
+           Telecom Egypt SC           v Al Mokawloon Al Arab SC     0-4
+           El Tersana SC              v Zamalek SC                  0-3
+
+▪ Matchday 14
+  Fri Dec 14
+           Suez Cement SC             v ENPPI SC                    1-1
+           Al Masry SC                v Al Ittihad Alexandria Club  2-2
+           Haras El Hodoud SC         v Ismaily SC                  1-1
+           Ghazl El Mahalla SC        v Baladiyat El Mahalla SC     2-0
+           Tala'ea El Gaish SC        v Al Ahly SC                  0-1
+  Sat Dec 15
+           El Tersana SC              v Aluminium Nag Hammadi SC    1-0
+           Al Mokawloon Al Arab SC    v Petrojet SC                 2-2
+           Zamalek SC                 v Telecom Egypt SC            3-0
+
+▪ Matchday 15
+  Tue Dec 18
+           Baladiyat El Mahalla SC    v Haras El Hodoud SC          2-2
+           ENPPI SC                   v Al Masry SC                 0-0
+           Al Ahly SC                 v Suez Cement SC              1-0
+           Al Ittihad Alexandria Club v Ghazl El Mahalla SC         1-2
+  Wed Dec 19
+           Ismaily SC                 v Al Mokawloon Al Arab SC     1-0
+           Aluminium Nag Hammadi SC   v Tala'ea El Gaish SC         0-1
+           Petrojet SC                v Zamalek SC                  1-0
+           Telecom Egypt SC           v El Tersana SC               0-2
+
+▪ Matchday 16
+  Fri Feb 8 2008
+           Tala'ea El Gaish SC        v Suez Cement SC              0-1
+  Wed Feb 20
+           Al Ahly SC                 v Al Masry SC                 1-0
+           Baladiyat El Mahalla SC    v Al Mokawloon Al Arab SC     0-1
+           Aluminium Nag Hammadi SC   v Telecom Egypt SC            1-0
+           Al Ittihad Alexandria Club v Haras El Hodoud SC          0-2
+           ENPPI SC                   v Ghazl El Mahalla SC         2-0
+           Ismaily SC                 v Zamalek SC                  1-0
+           Petrojet SC                v El Tersana SC               4-0
+
+▪ Matchday 17
+  Sat Feb 23
+           Suez Cement SC             v Aluminium Nag Hammadi SC    1-0
+           Ghazl El Mahalla SC        v Al Ahly SC                  0-1
+           Al Masry SC                v Tala'ea El Gaish SC         1-1
+           Al Mokawloon Al Arab SC    v Al Ittihad Alexandria Club  2-2
+           Zamalek SC                 v Baladiyat El Mahalla SC     1-0
+  Sun Feb 24
+           El Tersana SC              v Ismaily SC                  0-0
+           Haras El Hodoud SC         v ENPPI SC                    2-0
+           Telecom Egypt SC           v Petrojet SC                 1-0
+
+▪ Matchday 18
+  Wed Feb 27
+           Suez Cement SC             v Al Masry SC                 1-0
+           Al Ittihad Alexandria Club v Zamalek SC                  1-1
+           Tala'ea El Gaish SC        v Ghazl El Mahalla SC         3-1
+  Thu Feb 28
+           Baladiyat El Mahalla SC    v El Tersana SC               1-0
+           ENPPI SC                   v Al Mokawloon Al Arab SC     2-1
+           Aluminium Nag Hammadi SC   v Petrojet SC                 1-0
+           Ismaily SC                 v Telecom Egypt SC            2-0
+           Al Ahly SC                 v Haras El Hodoud SC          2-0
+
+▪ Matchday 19
+  Sun Mar 9
+           Haras El Hodoud SC         v Tala'ea El Gaish SC         0-0
+           Telecom Egypt SC           v Baladiyat El Mahalla SC     1-1
+           Petrojet SC                v Ismaily SC                  2-2
+           El Tersana SC              v Al Ittihad Alexandria Club  1-1
+  Mon Mar 10
+           Al Mokawloon Al Arab SC    v Al Ahly SC                  1-4
+           Ghazl El Mahalla SC        v Suez Cement SC              4-0
+           Al Masry SC                v Aluminium Nag Hammadi SC    1-1
+           Zamalek SC                 v ENPPI SC                    1-0
+
+▪ Matchday 20
+  Thu Mar 13
+           Baladiyat El Mahalla SC    v Petrojet SC                 1-2
+           Al Ittihad Alexandria Club v Telecom Egypt SC            1-0
+  Fri Mar 14
+           Al Ahly SC                 v Zamalek SC                  2-0
+           Tala'ea El Gaish SC        v Al Mokawloon Al Arab SC     1-1
+           Suez Cement SC             v Haras El Hodoud SC          1-2
+  Sat Mar 15
+           Aluminium Nag Hammadi SC   v Ismaily SC                  1-1
+           Al Masry SC                v Ghazl El Mahalla SC         3-1
+           ENPPI SC                   v El Tersana SC               3-1
+
+▪ Matchday 21
+  Sat Mar 29
+           Zamalek SC                 v Tala'ea El Gaish SC         2-1
+           Ghazl El Mahalla SC        v Aluminium Nag Hammadi SC    4-2
+           Haras El Hodoud SC         v Al Masry SC                 0-0
+           Al Mokawloon Al Arab SC    v Suez Cement SC              3-1
+  Sun Mar 30
+           El Tersana SC              v Al Ahly SC                  0-1
+           Ismaily SC                 v Baladiyat El Mahalla SC     0-0
+           Telecom Egypt SC           v ENPPI SC                    1-1
+           Petrojet SC                v Al Ittihad Alexandria Club  0-1
+
+▪ Matchday 22
+  Fri Apr 4
+           Al Masry SC                v Al Mokawloon Al Arab SC     1-1
+           Aluminium Nag Hammadi SC   v Baladiyat El Mahalla SC     2-2
+           Tala'ea El Gaish SC        v El Tersana SC               0-0
+  Sat Apr 5
+           Al Ittihad Alexandria Club v Ismaily SC                  1-1
+           Al Ahly SC                 v Telecom Egypt SC            1-1
+           ENPPI SC                   v Petrojet SC                 2-0
+  Sun Apr 13
+           Ghazl El Mahalla SC        v Haras El Hodoud SC          0-1
+  Mon Apr 14
+           Suez Cement SC             v Zamalek SC                  3-4
+
+▪ Matchday 23
+  Wed Apr 9
+           El Tersana SC              v Suez Cement SC              1-1
+           Baladiyat El Mahalla SC    v Al Ittihad Alexandria Club  1-1
+           Al Mokawloon Al Arab SC    v Ghazl El Mahalla SC         1-2
+           Haras El Hodoud SC         v Aluminium Nag Hammadi SC    3-0
+           Ismaily SC                 v ENPPI SC                    2-0
+  Thu Apr 10
+           Petrojet SC                v Al Ahly SC                  1-3
+           Telecom Egypt SC           v Tala'ea El Gaish SC         0-3
+           Zamalek SC                 v Al Masry SC                 1-2
+
+▪ Matchday 24
+  Wed Apr 16
+           Al Masry SC                v El Tersana SC               1-0
+           Aluminium Nag Hammadi SC   v Al Ittihad Alexandria Club  2-0
+           ENPPI SC                   v Baladiyat El Mahalla SC     3-0
+  Thu Apr 17
+           Ghazl El Mahalla SC        v Zamalek SC                  1-2
+           Suez Cement SC             v Telecom Egypt SC            0-1
+           Haras El Hodoud SC         v Al Mokawloon Al Arab SC     0-0
+           Al Ahly SC                 v Ismaily SC                  1-1
+  Fri Apr 18
+           Tala'ea El Gaish SC        v Petrojet SC                 0-0
+
+▪ Matchday 25
+  Mon Apr 21
+           Baladiyat El Mahalla SC    v Al Ahly SC                  0-0
+           Telecom Egypt SC           v Al Masry SC                 1-1
+           Zamalek SC                 v Haras El Hodoud SC          1-0
+  Tue Apr 22
+           El Tersana SC              v Ghazl El Mahalla SC         2-1
+           Petrojet SC                v Suez Cement SC              1-1
+           Al Mokawloon Al Arab SC    v Aluminium Nag Hammadi SC    2-2
+           Al Ittihad Alexandria Club v ENPPI SC                    0-0
+  Sat May 10
+           Ismaily SC                 v Tala'ea El Gaish SC         4-2
+
+▪ Matchday 26
+  Sun Apr 27
+           Al Masry SC                v Petrojet SC                 2-1
+           Tala'ea El Gaish SC        v Baladiyat El Mahalla SC     1-0
+           Ghazl El Mahalla SC        v Telecom Egypt SC            1-1
+  Mon Apr 28
+           Suez Cement SC             v Ismaily SC                  1-4
+           Aluminium Nag Hammadi SC   v ENPPI SC                    0-1
+  Thu May 1
+           Al Ahly SC                 v Al Ittihad Alexandria Club  0-2
+           Haras El Hodoud SC         v El Tersana SC               1-1
+           Al Mokawloon Al Arab SC    v Zamalek SC                  1-1
+
+▪ Matchday 27
+  Mon May 5
+           Zamalek SC                 v Aluminium Nag Hammadi SC    5-1
+           Telecom Egypt SC           v Haras El Hodoud SC          0-2
+           Petrojet SC                v Ghazl El Mahalla SC         2-2
+           Al Ittihad Alexandria Club v Tala'ea El Gaish SC         2-1
+  Tue May 6
+           Baladiyat El Mahalla SC    v Suez Cement SC              1-1
+           Ismaily SC                 v Al Masry SC                 2-0
+           ENPPI SC                   v Al Ahly SC                  3-0
+           El Tersana SC              v Al Mokawloon Al Arab SC     2-1
+
+▪ Matchday 28
+  Thu May 15
+           Al Masry SC                v Baladiyat El Mahalla SC     0-1
+           Aluminium Nag Hammadi SC   v Al Ahly SC                  1-2
+           Al Mokawloon Al Arab SC    v Telecom Egypt SC            0-1
+           Tala'ea El Gaish SC        v ENPPI SC                    1-2
+           Haras El Hodoud SC         v Petrojet SC                 2-2
+           Zamalek SC                 v El Tersana SC               1-0
+           Ghazl El Mahalla SC        v Ismaily SC                  2-0
+           Suez Cement SC             v Al Ittihad Alexandria Club  1-2
+
+▪ Matchday 29
+  Mon May 19
+           Al Ahly SC                 v Tala'ea El Gaish SC         0-0
+           Telecom Egypt SC           v Zamalek SC                  3-2
+           ENPPI SC                   v Suez Cement SC              2-0
+           Al Ittihad Alexandria Club v Al Masry SC                 1-1
+           Aluminium Nag Hammadi SC   v El Tersana SC               2-0
+           Petrojet SC                v Al Mokawloon Al Arab SC     1-0
+           Ismaily SC                 v Haras El Hodoud SC          1-0
+           Baladiyat El Mahalla SC    v Ghazl El Mahalla SC         0-2
+
+▪ Matchday 30
+  Thu May 22
+           Zamalek SC                 v Petrojet SC                 1-3
+           Tala'ea El Gaish SC        v Aluminium Nag Hammadi SC    2-0
+           Ghazl El Mahalla SC        v Al Ittihad Alexandria Club  3-0
+           Haras El Hodoud SC         v Baladiyat El Mahalla SC     2-0
+           El Tersana SC              v Telecom Egypt SC            3-0
+           Suez Cement SC             v Al Ahly SC                  2-3
+           Al Masry SC                v ENPPI SC                    2-2
+           Al Mokawloon Al Arab SC    v Ismaily SC                  3-1
