@@ -1,0 +1,528 @@
+= Egypt | Premier League 2019/2020
+
+# Date       Tue Aug 06 2019 - Wed Mar 11 2020 (218d)
+# Teams      18
+# Matches    306
+# Source     https://www.rsssf.org/tablese/egy2020.html
+
+
+▪ Matchday 1
+  Sat Sep 21 2019
+           Tala'ea El Gaish SC        v Al Mokawloon Al Arab SC     0-1
+           El Gouna FC                v Ismaily SC                  0-1
+           Pyramids FC                v ENPPI SC                    4-0
+  Sun Sep 22
+           Aswan SC                   v Misr Lel Makkasa SC         2-3
+           El Entag El Harby SC       v FC Masr                     3-0
+           Wadi Degla SC              v Tanta SC                    0-1
+           Al Masry SC                v Haras El Hodoud SC          1-1
+  Mon Sep 23
+           Smouha SC                  v Al Ahly SC                  0-1
+           Zamalek SC                 v Al Ittihad Alexandria Club  1-0
+
+▪ Matchday 2
+  Thu Sep 26
+           Haras El Hodoud SC         v Wadi Degla SC               2-2
+           ENPPI SC                   v Tala'ea El Gaish SC         1-1
+  Sat Sep 28
+           Al Mokawloon Al Arab SC    v Smouha SC                   2-2
+           FC Masr                    v Aswan SC                    0-0
+  Tue Oct 1
+           Al Ittihad Alexandria Club v El Gouna FC                 1-0
+  Wed Oct 2
+           Ismaily SC                 v Al Masry SC                 1-3
+           Al Ahly SC                 v El Entag El Harby SC        4-0
+  Thu Oct 3
+           Tanta SC                   v Pyramids FC                 1-2
+           Misr Lel Makkasa SC        v Zamalek SC                  0-1
+
+▪ Matchday 3
+  Fri Oct 4
+           Smouha SC                  v ENPPI SC                    2-1
+  Sat Oct 5
+           Aswan SC                   v Al Ahly SC                  1-5
+           El Entag El Harby SC       v Al Mokawloon Al Arab SC     0-1
+           Wadi Degla SC              v Ismaily SC                  0-1
+           Al Masry SC                v Al Ittihad Alexandria Club  0-1
+  Sun Oct 6
+           El Gouna FC                v Misr Lel Makkasa SC         1-0
+           Haras El Hodoud SC         v Tanta SC                    1-1
+           Tala'ea El Gaish SC        v Pyramids FC                 2-2
+           Zamalek SC                 v FC Masr                     1-1
+
+▪ Matchday 4
+  Thu Oct 17
+           FC Masr                    v El Gouna FC                 0-0
+           Misr Lel Makkasa SC        v Al Masry SC                 1-0
+           ENPPI SC                   v El Entag El Harby SC        0-1
+           Pyramids FC                v Smouha SC                   0-0
+  Fri Oct 18
+           Al Ittihad Alexandria Club v Wadi Degla SC               1-1
+           Ismaily SC                 v Haras El Hodoud SC          0-1
+           Tanta SC                   v Tala'ea El Gaish SC         0-0
+           Al Mokawloon Al Arab SC    v Aswan SC                    2-1
+  Mon Feb 24 2020
+           Al Ahly SC                 v Zamalek SC                  2-0 [awarded]
+
+▪ Matchday 5
+  Sat Oct 19 2019
+           Zamalek SC                 v Al Mokawloon Al Arab SC     2-1
+  Mon Oct 21
+           El Entag El Harby SC       v Pyramids FC                 2-3
+           Al Masry SC                v FC Masr                     2-0
+  Tue Oct 22
+           Aswan SC                   v ENPPI SC                    1-0
+           Wadi Degla SC              v Misr Lel Makkasa SC         2-2
+  Mon Nov 25
+           El Gouna FC                v Al Ahly SC                  0-4
+  Mon Dec 2
+           Smouha SC                  v Tala'ea El Gaish SC         2-1
+  Wed Dec 4
+           Ismaily SC                 v Tanta SC                    0-0
+           Haras El Hodoud SC         v Al Ittihad Alexandria Club  0-1
+
+▪ Matchday 6
+  Mon Nov 25
+           ENPPI SC                   v Zamalek SC                  2-1
+  Tue Nov 26
+           FC Masr                    v Wadi Degla SC               1-0
+           Misr Lel Makkasa SC        v Haras El Hodoud SC          1-2
+  Wed Nov 27
+           Tanta SC                   v Smouha SC                   2-2
+           Pyramids FC                v Aswan SC                    2-2
+  Thu Nov 28
+           Tala'ea El Gaish SC        v El Entag El Harby SC        0-0
+  Fri Nov 29
+           Al Mokawloon Al Arab SC    v El Gouna FC                 2-0
+  Sat Nov 30
+           Al Ittihad Alexandria Club v Ismaily SC                  3-0
+  Fri Feb 14 2020
+           Al Ahly SC                 v Al Masry SC                 3-0
+
+▪ Matchday 7
+  Tue Dec 10 2019
+           El Gouna FC                v ENPPI SC                    1-4
+           El Entag El Harby SC       v Smouha SC                   1-1
+  Wed Dec 11
+           Haras El Hodoud SC         v FC Masr                     0-0
+           Ismaily SC                 v Misr Lel Makkasa SC         2-0
+           Wadi Degla SC              v Al Ahly SC                  0-3
+  Thu Dec 12
+           Al Ittihad Alexandria Club v Tanta SC                    0-0
+           Al Masry SC                v Al Mokawloon Al Arab SC     0-1
+           Zamalek SC                 v Pyramids FC                 2-0
+  Sun Dec 29
+           Aswan SC                   v Tala'ea El Gaish SC         1-1
+
+▪ Matchday 8
+  Sun Dec 15
+           FC Masr                    v Ismaily SC                  0-1
+           Smouha SC                  v Aswan SC                    1-0
+           Al Ahly SC                 v Haras El Hodoud SC          1-0
+  Mon Dec 16
+           Tanta SC                   v El Entag El Harby SC        0-1
+           Al Mokawloon Al Arab SC    v Wadi Degla SC               0-1
+           Misr Lel Makkasa SC        v Al Ittihad Alexandria Club  2-3
+           Tala'ea El Gaish SC        v Zamalek SC                  3-2
+  Tue Dec 17
+           ENPPI SC                   v Al Masry SC                 1-0
+           Pyramids FC                v El Gouna FC                 2-3
+
+▪ Matchday 9
+  Thu Dec 19
+           Ismaily SC                 v Al Ahly SC                  0-1
+  Fri Dec 20
+           Aswan SC                   v El Entag El Harby SC        0-1
+           Haras El Hodoud SC         v Al Mokawloon Al Arab SC     0-1
+           Al Ittihad Alexandria Club v FC Masr                     2-1
+           Misr Lel Makkasa SC        v Tanta SC                    1-1
+           Zamalek SC                 v Smouha SC                   0-0
+  Sat Dec 21
+           El Gouna FC                v Tala'ea El Gaish SC         2-0
+           Wadi Degla SC              v ENPPI SC                    2-3
+           Al Masry SC                v Pyramids FC                 1-1
+
+▪ Matchday 10
+  Mon Dec 23
+           Al Mokawloon Al Arab SC    v Ismaily SC                  2-0
+           Al Ahly SC                 v Al Ittihad Alexandria Club  4-0
+  Tue Dec 24
+           Tanta SC                   v Aswan SC                    2-2
+           FC Masr                    v Misr Lel Makkasa SC         2-2
+           El Entag El Harby SC       v Zamalek SC                  0-0
+  Wed Dec 25
+           ENPPI SC                   v Haras El Hodoud SC          0-0
+           Smouha SC                  v El Gouna FC                 2-1
+           Tala'ea El Gaish SC        v Al Masry SC                 0-1
+           Pyramids FC                v Wadi Degla SC               1-0
+
+▪ Matchday 11
+  Mon Dec 30
+           FC Masr                    v Tanta SC                    2-1
+           El Gouna FC                v El Entag El Harby SC        0-0
+  Wed Jan 1 2020
+           Al Ittihad Alexandria Club v Al Mokawloon Al Arab SC     0-1
+           Ismaily SC                 v ENPPI SC                    1-1
+           Misr Lel Makkasa SC        v Al Ahly SC                  0-2
+  Thu Jan 2
+           Haras El Hodoud SC         v Pyramids FC                 1-0
+           Al Masry SC                v Smouha SC                   2-1
+           Zamalek SC                 v Aswan SC                    2-0
+  Fri Jan 3
+           Wadi Degla SC              v Tala'ea El Gaish SC         1-3
+
+▪ Matchday 12
+  Sun Jan 5
+           Al Mokawloon Al Arab SC    v Misr Lel Makkasa SC         1-1
+           Tanta SC                   v Zamalek SC                  2-3
+           Al Ahly SC                 v FC Masr                     3-1
+  Tue Jan 7
+           Aswan SC                   v El Gouna FC                 1-1
+           El Entag El Harby SC       v Al Masry SC                 1-1
+           Pyramids FC                v Ismaily SC                  1-0
+  Wed Jan 8
+           Tala'ea El Gaish SC        v Haras El Hodoud SC          0-3
+           Smouha SC                  v Wadi Degla SC               2-3
+           ENPPI SC                   v Al Ittihad Alexandria Club  0-0
+
+▪ Matchday 13
+  Sat Jan 11
+           FC Masr                    v Al Mokawloon Al Arab SC     1-3
+  Sun Jan 12
+           Haras El Hodoud SC         v Smouha SC                   0-0
+           Misr Lel Makkasa SC        v ENPPI SC                    1-1
+           Ismaily SC                 v Tala'ea El Gaish SC         2-1
+  Mon Jan 13
+           Wadi Degla SC              v El Entag El Harby SC        1-1
+  Wed Jan 15
+           El Gouna FC                v Zamalek SC                  0-2
+           Al Ahly SC                 v Tanta SC                    5-0
+  Thu Jan 16
+           Al Masry SC                v Aswan SC                    2-2
+           Al Ittihad Alexandria Club v Pyramids FC                 1-1
+
+▪ Matchday 14
+  Tue Aug 6 2019
+           Zamalek SC                 v Al Masry SC                 1-0
+  Sat Jan 18 2020
+           ENPPI SC                   v FC Masr                     2-1
+           El Entag El Harby SC       v Haras El Hodoud SC          1-0
+           Smouha SC                  v Ismaily SC                  1-1
+  Sun Jan 19
+           Al Mokawloon Al Arab SC    v Al Ahly SC                  0-2
+  Mon Jan 20
+           Aswan SC                   v Wadi Degla SC               1-3
+           Tala'ea El Gaish SC        v Al Ittihad Alexandria Club  0-3
+           Tanta SC                   v El Gouna FC                 1-0
+  Tue Jan 21
+           Pyramids FC                v Misr Lel Makkasa SC         3-1
+
+▪ Matchday 15
+  Fri Aug 9 2019
+           Al Ahly SC                 v ENPPI SC                    2-0
+  Sun Jan 26 2020
+           Al Mokawloon Al Arab SC    v Tanta SC                    2-0
+  Mon Jan 27
+           Haras El Hodoud SC         v Aswan SC                    1-2
+           Misr Lel Makkasa SC        v Tala'ea El Gaish SC         1-1
+  Tue Jan 28
+           Wadi Degla SC              v Zamalek SC                  1-1
+  Wed Jan 29
+           Al Masry SC                v El Gouna FC                 1-2
+           FC Masr                    v Pyramids FC                 1-2
+  Thu Jan 30
+           Ismaily SC                 v El Entag El Harby SC        3-2
+           Al Ittihad Alexandria Club v Smouha SC                   1-1
+
+▪ Matchday 16
+  Mon Feb 3
+           Aswan SC                   v Ismaily SC                  2-1
+           El Entag El Harby SC       v Al Ittihad Alexandria Club  0-0
+           ENPPI SC                   v Al Mokawloon Al Arab SC     2-1
+           Smouha SC                  v Misr Lel Makkasa SC         1-1
+  Tue Feb 4
+           El Gouna FC                v Wadi Degla SC               1-0
+           Tala'ea El Gaish SC        v FC Masr                     4-0
+  Wed Feb 5
+           Zamalek SC                 v Haras El Hodoud SC          2-0
+  Thu Feb 6
+           Al Masry SC                v Tanta SC                    2-2
+           Pyramids FC                v Al Ahly SC                  1-2
+
+▪ Matchday 17
+  Sat Feb 8
+           Al Ittihad Alexandria Club v Aswan SC                    0-1
+           FC Masr                    v Smouha SC                   0-1
+           Misr Lel Makkasa SC        v El Entag El Harby SC        1-1
+  Sun Feb 9
+           Haras El Hodoud SC         v El Gouna FC                 2-2
+           Ismaily SC                 v Zamalek SC                  1-2
+  Mon Feb 10
+           Tanta SC                   v ENPPI SC                    0-0
+           Wadi Degla SC              v Al Masry SC                 0-3
+           Al Ahly SC                 v Tala'ea El Gaish SC         3-0
+  Tue Feb 11
+           Al Mokawloon Al Arab SC    v Pyramids FC                 0-2
+
+▪ Matchday 18
+  Fri Aug 9 2019
+           Misr Lel Makkasa SC        v Aswan SC                    2-1
+  Sat Aug 10
+           Al Ittihad Alexandria Club v Zamalek SC                  1-1
+  Sat Sep 14
+           Haras El Hodoud SC         v Al Masry SC                 1-2
+  Sat Oct 12
+           FC Masr                    v El Entag El Harby SC        0-3
+  Mon Mar 9 2020
+           Ismaily SC                 v El Gouna FC                 1-1
+  Tue Mar 10
+           Al Mokawloon Al Arab SC    v Tala'ea El Gaish SC         1-1
+  Wed Mar 11
+           ENPPI SC                   v Pyramids FC                 0-1
+           Al Ahly SC                 v Smouha SC                   1-1
+           Tanta SC                   v Wadi Degla SC               0-0
+
+▪ Matchday 19
+  Sat Aug 10 2019
+           Pyramids FC                v Tanta SC                    3-0
+  Tue Aug 13
+           Aswan SC                   v FC Masr                     1-1
+           Smouha SC                  v Al Mokawloon Al Arab SC     1-1
+  Wed Aug 14
+           El Gouna FC                v Al Ittihad Alexandria Club  1-1
+           Wadi Degla SC              v Haras El Hodoud SC          1-0
+           El Entag El Harby SC       v Al Ahly SC                  1-1
+  Thu Aug 15
+           Zamalek SC                 v Misr Lel Makkasa SC         1-0
+  Wed Oct 9
+           Al Masry SC                v Ismaily SC                  2-0
+  Thu Mar 5 2020
+           Tala'ea El Gaish SC        v ENPPI SC                    0-0
+
+▪ Matchday 20
+  Fri Aug 16 2019
+           Pyramids FC                v Tala'ea El Gaish SC         2-2
+  Sat Aug 17
+           ENPPI SC                   v Smouha SC                   0-0
+           Al Mokawloon Al Arab SC    v El Entag El Harby SC        2-1
+           Al Ahly SC                 v Aswan SC                    3-0
+  Sun Aug 18
+           Tanta SC                   v Haras El Hodoud SC          0-1
+           Misr Lel Makkasa SC        v El Gouna FC                 1-0
+           FC Masr                    v Zamalek SC                  0-0
+  Mon Aug 19
+           Ismaily SC                 v Wadi Degla SC               1-1
+  Sat Oct 12
+           Al Ittihad Alexandria Club v Al Masry SC                 1-2
+
+▪ Matchday 21
+  Wed Aug 21
+           El Entag El Harby SC       v ENPPI SC                    0-2
+           Aswan SC                   v Al Mokawloon Al Arab SC     1-0
+           Smouha SC                  v Pyramids FC                 1-2
+  Thu Aug 22
+           El Gouna FC                v FC Masr                     0-1
+           Tala'ea El Gaish SC        v Tanta SC                    1-0
+           Al Masry SC                v Misr Lel Makkasa SC         0-2
+           Zamalek SC                 v Al Ahly SC                  3-1
+  Fri Aug 23
+           Haras El Hodoud SC         v Ismaily SC                  2-2
+           Wadi Degla SC              v Al Ittihad Alexandria Club  0-0
+
+▪ Matchday 22
+  Sun Aug 25
+           ENPPI SC                   v Aswan SC                    1-1
+           Pyramids FC                v El Entag El Harby SC        3-0
+  Mon Aug 26
+           Tala'ea El Gaish SC        v Smouha SC                   1-1
+           FC Masr                    v Al Masry SC                 0-0
+           Al Ahly SC                 v El Gouna FC                 1-0
+  Tue Aug 27
+           Al Ittihad Alexandria Club v Haras El Hodoud SC          1-1
+           Misr Lel Makkasa SC        v Wadi Degla SC               1-3
+           Tanta SC                   v Ismaily SC                  1-3
+           Al Mokawloon Al Arab SC    v Zamalek SC                  2-1
+
+▪ Matchday 23
+  Thu Aug 29
+           El Entag El Harby SC       v Tala'ea El Gaish SC         0-1
+           Aswan SC                   v Pyramids FC                 1-2
+           Al Masry SC                v Al Ahly SC                  0-2
+  Fri Aug 30
+           Wadi Degla SC              v FC Masr                     2-1
+           El Gouna FC                v Al Mokawloon Al Arab SC     2-0
+           Smouha SC                  v Tanta SC                    3-0
+           Zamalek SC                 v ENPPI SC                    1-0
+  Sat Aug 31
+           Haras El Hodoud SC         v Misr Lel Makkasa SC         1-1
+           Ismaily SC                 v Al Ittihad Alexandria Club  1-3
+
+▪ Matchday 24
+  Mon Sep 2
+           Tala'ea El Gaish SC        v Aswan SC                    0-0
+           ENPPI SC                   v El Gouna FC                 0-0
+           Smouha SC                  v El Entag El Harby SC        1-2
+  Tue Sep 3
+           Tanta SC                   v Al Ittihad Alexandria Club  1-1
+           FC Masr                    v Haras El Hodoud SC          1-1
+           Al Mokawloon Al Arab SC    v Al Masry SC                 2-0
+           Pyramids FC                v Zamalek SC                  0-2
+  Wed Sep 4
+           Misr Lel Makkasa SC        v Ismaily SC                  4-1
+           Al Ahly SC                 v Wadi Degla SC               2-0
+
+▪ Matchday 25
+  Thu Sep 5
+           Aswan SC                   v Smouha SC                   3-3
+  Fri Sep 6
+           El Entag El Harby SC       v Tanta SC                    3-0
+           Al Masry SC                v ENPPI SC                    1-1
+           El Gouna FC                v Pyramids FC                 2-1
+           Zamalek SC                 v Tala'ea El Gaish SC         1-0
+  Sat Sep 7
+           Al Ittihad Alexandria Club v Misr Lel Makkasa SC         1-3
+           Ismaily SC                 v FC Masr                     4-0
+           Wadi Degla SC              v Al Mokawloon Al Arab SC     1-1
+           Haras El Hodoud SC         v Al Ahly SC                  0-2
+
+▪ Matchday 26
+  Tue Sep 10
+           Pyramids FC                v Al Masry SC                 0-1
+           Al Mokawloon Al Arab SC    v Haras El Hodoud SC          3-2
+           El Entag El Harby SC       v Aswan SC                    0-2
+           Smouha SC                  v Zamalek SC                  3-3
+  Wed Sep 11
+           FC Masr                    v Al Ittihad Alexandria Club  2-2
+           Tala'ea El Gaish SC        v El Gouna FC                 4-1
+           Tanta SC                   v Misr Lel Makkasa SC         0-2
+           Al Ahly SC                 v Ismaily SC                  3-0
+  Thu Sep 12
+           ENPPI SC                   v Wadi Degla SC               2-1
+
+▪ Matchday 27
+  Fri Sep 13
+           Zamalek SC                 v El Entag El Harby SC        1-0
+  Sat Sep 14
+           Aswan SC                   v Tanta SC                    4-0
+           Al Ittihad Alexandria Club v Al Ahly SC                  0-0
+  Sun Sep 15
+           Misr Lel Makkasa SC        v FC Masr                     3-0
+           Ismaily SC                 v Al Mokawloon Al Arab SC     1-1
+  Mon Sep 16
+           El Gouna FC                v Smouha SC                   1-2
+           Wadi Degla SC              v Pyramids FC                 0-2
+  Tue Sep 17
+           Al Masry SC                v Tala'ea El Gaish SC         0-0
+  Wed Sep 18
+           Haras El Hodoud SC         v ENPPI SC                    3-2
+
+▪ Matchday 28
+  Wed Sep 18
+           Aswan SC                   v Zamalek SC                  1-0
+  Thu Sep 19
+           Tanta SC                   v FC Masr                     0-0
+           Al Ahly SC                 v Misr Lel Makkasa SC         0-0
+  Fri Sep 20
+           El Entag El Harby SC       v El Gouna FC                 2-1
+           Al Mokawloon Al Arab SC    v Al Ittihad Alexandria Club  1-1
+  Sat Sep 21
+           ENPPI SC                   v Ismaily SC                  1-0
+           Tala'ea El Gaish SC        v Wadi Degla SC               1-0
+           Smouha SC                  v Al Masry SC                 2-0
+           Pyramids FC                v Haras El Hodoud SC          1-0
+
+▪ Matchday 29
+  Sun Sep 22
+           Zamalek SC                 v Tanta SC                    3-1
+  Mon Sep 23
+           FC Masr                    v Al Ahly SC                  0-3
+  Tue Sep 24
+           Wadi Degla SC              v Smouha SC                   0-0
+           Al Masry SC                v El Entag El Harby SC        2-2
+           El Gouna FC                v Aswan SC                    1-0
+           Ismaily SC                 v Pyramids FC                 1-3
+  Wed Sep 25
+           Haras El Hodoud SC         v Tala'ea El Gaish SC         0-0
+           Misr Lel Makkasa SC        v Al Mokawloon Al Arab SC     1-0
+           Al Ittihad Alexandria Club v ENPPI SC                    0-2
+
+▪ Matchday 30
+  Thu Sep 26
+           Tanta SC                   v Al Ahly SC                  0-1
+  Fri Sep 27
+           Zamalek SC                 v El Gouna FC                 4-3
+  Sat Sep 28
+           Smouha SC                  v Haras El Hodoud SC          2-0
+           El Entag El Harby SC       v Wadi Degla SC               1-4
+           Tala'ea El Gaish SC        v Ismaily SC                  0-1
+           Aswan SC                   v Al Masry SC                 0-1
+  Sun Sep 29
+           Al Mokawloon Al Arab SC    v FC Masr                     6-0
+           ENPPI SC                   v Misr Lel Makkasa SC         1-0
+           Pyramids FC                v Al Ittihad Alexandria Club  1-0
+
+▪ Matchday 31
+  Tue Oct 1
+           El Gouna FC                v Tanta SC                    2-0
+           Al Masry SC                v Zamalek SC                  0-1
+  Wed Oct 2
+           Haras El Hodoud SC         v El Entag El Harby SC        1-3
+           Ismaily SC                 v Smouha SC                   1-1
+  Thu Oct 3
+           FC Masr                    v ENPPI SC                    1-1
+           Wadi Degla SC              v Aswan SC                    1-0
+           Misr Lel Makkasa SC        v Pyramids FC                 2-3
+  Fri Oct 4
+           Al Ittihad Alexandria Club v Tala'ea El Gaish SC         2-2
+           Al Ahly SC                 v Al Mokawloon Al Arab SC     1-0
+
+▪ Matchday 32
+  Sat Oct 5
+           El Gouna FC                v Al Masry SC                 0-2
+  Sun Oct 6
+           El Entag El Harby SC       v Ismaily SC                  0-1
+  Mon Oct 7
+           Pyramids FC                v FC Masr                     1-0
+           ENPPI SC                   v Al Ahly SC                  0-3
+  Tue Oct 8
+           Aswan SC                   v Haras El Hodoud SC          2-1
+           Zamalek SC                 v Wadi Degla SC               0-0
+  Wed Oct 9
+           Tanta SC                   v Al Mokawloon Al Arab SC     2-2
+           Smouha SC                  v Al Ittihad Alexandria Club  2-1
+  Thu Oct 10
+           Tala'ea El Gaish SC        v Misr Lel Makkasa SC         1-0
+
+▪ Matchday 33
+  Fri Oct 11
+           Al Ahly SC                 v Pyramids FC                 0-0
+  Sat Oct 12
+           Haras El Hodoud SC         v Zamalek SC                  1-2
+  Mon Oct 14
+           Wadi Degla SC              v El Gouna FC                 0-2
+  Tue Oct 15
+           Ismaily SC                 v Aswan SC                    4-2
+           Al Mokawloon Al Arab SC    v ENPPI SC                    0-2
+  Wed Oct 16
+           Misr Lel Makkasa SC        v Smouha SC                   0-0
+  Thu Oct 17
+           Al Ittihad Alexandria Club v El Entag El Harby SC        1-2
+  Fri Oct 18
+           Tanta SC                   v Al Masry SC                 1-2
+  Sat Oct 19
+           FC Masr                    v Tala'ea El Gaish SC         0-1
+
+▪ Matchday 34
+  Sat Oct 26
+           Zamalek SC                 v Ismaily SC                  3-1
+  Tue Oct 29
+           Aswan SC                   v Al Ittihad Alexandria Club  1-3
+           El Entag El Harby SC       v Misr Lel Makkasa SC         0-0
+  Wed Oct 30
+           ENPPI SC                   v Tanta SC                    1-2
+           El Gouna FC                v Haras El Hodoud SC          1-2
+           Al Masry SC                v Wadi Degla SC               2-1
+  Thu Oct 31
+           Smouha SC                  v FC Masr                     2-0
+           Pyramids FC                v Al Mokawloon Al Arab SC     2-2
+           Tala'ea El Gaish SC        v Al Ahly SC                  0-3
