@@ -1,0 +1,463 @@
+= Nigeria | Professional Football League 2004
+
+# Date       Sat Feb 28 2004 - Wed Sep 22 2004 (207d)
+# Teams      18
+# Matches    306
+# Source     https://www.rsssf.org/tablesn/nig04.html
+
+
+▪ Matchday 1
+  Sat Feb 28 2004
+           Shooting Stars SC        v Enyimba FC                2-0
+           Niger Tornadoes FC       v Bendel FC                 2-0
+           Mighty Jets FC           v Lobi Stars FC             0-0
+           Bridge FC                v Wikki Tourists FC         2-0
+           El-Kanemi Warriors FC    v Kano Pillars FC           0-0
+  Sun Feb 29
+           Rangers International FC v Kwara United FC           1-0
+           Ifeanyi Ubah FC          v Dolphins FC               1-0
+           Heartland FC             v Plateau United FC         1-0
+           Gombe United FC          v NPA FC                    1-0
+
+▪ Matchday 2
+  Wed Mar 3
+           Plateau United FC        v Niger Tornadoes FC        2-1
+           Kano Pillars FC          v Rangers International FC  1-1
+           Bendel FC                v Ifeanyi Ubah FC           2-2
+           Kwara United FC          v Shooting Stars SC         3-1
+           Wikki Tourists FC        v El-Kanemi Warriors FC     1-0
+           Dolphins FC              v Gombe United FC           2-1
+           Enyimba FC               v Mighty Jets FC            2-0
+           Lobi Stars FC            v Heartland FC              1-0
+  Sun May 9
+           NPA FC                   v Bridge FC                 2-1
+
+▪ Matchday 3
+  Sat Mar 6
+           Niger Tornadoes FC       v Lobi Stars FC             1-1
+           El-Kanemi Warriors FC    v NPA FC                    1-0
+           Mighty Jets FC           v Heartland FC              1-1
+           Shooting Stars SC        v Kano Pillars FC           2-1
+  Sun Mar 7
+           Ifeanyi Ubah FC          v Plateau United FC         2-0
+           Rangers International FC v Wikki Tourists FC         2-0
+           Enyimba FC               v Kwara United FC           1-0
+           Gombe United FC          v Bendel FC                 1-0
+  Thu May 6
+           Bridge FC                v Dolphins FC               1-0
+
+▪ Matchday 4
+  Wed Mar 10
+           Dolphins FC              v El-Kanemi Warriors FC     1-0
+           Kwara United FC          v Mighty Jets FC            2-0
+           Kano Pillars FC          v Enyimba FC                1-1
+           Heartland FC             v Niger Tornadoes FC        1-0
+           NPA FC                   v Rangers International FC  0-0
+           Lobi Stars FC            v Ifeanyi Ubah FC           0-2
+           Wikki Tourists FC        v Shooting Stars SC         2-3
+           Plateau United FC        v Gombe United FC           1-0
+  Wed Apr 28
+           Bendel FC                v Bridge FC                 0-0
+
+▪ Matchday 5
+  Sat Mar 13
+           El-Kanemi Warriors FC    v Bendel FC                 1-0
+           Mighty Jets FC           v Niger Tornadoes FC        1-0
+           Kwara United FC          v Kano Pillars FC           0-1
+           Bridge FC                v Plateau United FC         0-0
+           Shooting Stars SC        v NPA FC                    3-0
+  Sun Mar 14
+           Rangers International FC v Dolphins FC               1-1
+           Ifeanyi Ubah FC          v Heartland FC              1-0
+           Enyimba FC               v Wikki Tourists FC         1-1
+           Gombe United FC          v Lobi Stars FC             0-0
+
+▪ Matchday 6
+  Wed Mar 17
+           Wikki Tourists FC        v Kwara United FC           2-1
+           Plateau United FC        v El-Kanemi Warriors FC     1-0
+           Bendel FC                v Rangers International FC  2-0
+           Niger Tornadoes FC       v Ifeanyi Ubah FC           1-0
+           Kano Pillars FC          v Mighty Jets FC            1-0
+           Dolphins FC              v Shooting Stars SC         3-1
+           NPA FC                   v Enyimba FC                1-2
+           Heartland FC             v Gombe United FC           1-0
+  Wed Jun 9
+           Lobi Stars FC            v Bridge FC                 3-0
+
+▪ Matchday 7
+  Sat Mar 20
+           Mighty Jets FC           v Ifeanyi Ubah FC           1-0
+           Kano Pillars FC          v Wikki Tourists FC         2-2
+           Kwara United FC          v NPA FC                    1-1
+           El-Kanemi Warriors FC    v Lobi Stars FC             3-0
+           Shooting Stars SC        v Bendel FC                 0-0
+  Sun Mar 21
+           Rangers International FC v Plateau United FC         1-0
+           Gombe United FC          v Niger Tornadoes FC        2-1
+           Enyimba FC               v Dolphins FC               0-1
+  Wed Jun 2
+           Bridge FC                v Heartland FC              1-0
+
+▪ Matchday 8
+  Wed Mar 24
+           Lobi Stars FC            v Rangers International FC  2-0
+           Bendel FC                v Enyimba FC                1-0
+           Heartland FC             v El-Kanemi Warriors FC     4-0
+           Plateau United FC        v Shooting Stars SC         4-0
+           Niger Tornadoes FC       v Bridge FC                 1-0
+           Dolphins FC              v Kwara United FC           1-0
+           Ifeanyi Ubah FC          v Gombe United FC           0-2
+           Wikki Tourists FC        v Mighty Jets FC            0-1
+           NPA FC                   v Kano Pillars FC           1-0
+
+▪ Matchday 9
+  Wed Mar 31
+           El-Kanemi Warriors FC    v Niger Tornadoes FC        2-0
+           Shooting Stars SC        v Lobi Stars FC             1-1
+           Kwara United FC          v Bendel FC                 3-0
+           Mighty Jets FC           v Gombe United FC           3-1
+           Kano Pillars FC          v Dolphins FC               3-0
+           Rangers International FC v Heartland FC              0-0
+           Enyimba FC               v Plateau United FC         1-0
+           Bridge FC                v Ifeanyi Ubah FC           1-0
+  Thu Apr 1
+           Wikki Tourists FC        v NPA FC                    2-1
+
+▪ Matchday 10
+  Sat Apr 3
+           Plateau United FC        v Kwara United FC           1-1
+           Bendel FC                v Kano Pillars FC           1-0
+           Niger Tornadoes FC       v Rangers International FC  1-1
+  Sun Apr 4
+           NPA FC                   v Mighty Jets FC            2-1
+           Lobi Stars FC            v Enyimba FC                1-0
+           Gombe United FC          v Bridge FC                 1-1
+           Heartland FC             v Shooting Stars SC         1-0
+           Ifeanyi Ubah FC          v El-Kanemi Warriors FC     0-0
+           Dolphins FC              v Wikki Tourists FC         2-0
+
+▪ Matchday 11
+  Wed Apr 7
+           Kano Pillars FC          v Plateau United FC         4-0
+           El-Kanemi Warriors FC    v Gombe United FC           1-0
+           Shooting Stars SC        v Niger Tornadoes FC        0-0
+           NPA FC                   v Dolphins FC               0-1
+           Mighty Jets FC           v Bridge FC                 1-0
+           Wikki Tourists FC        v Bendel FC                 0-3
+  Wed Apr 28
+           Kwara United FC          v Lobi Stars FC             2-0
+           Rangers International FC v Ifeanyi Ubah FC           1-0
+  Wed Jun 9
+           Enyimba FC               v Heartland FC              2-1
+
+▪ Matchday 12
+  Sat Apr 10
+           Bendel FC                v NPA FC                    3-0
+           Plateau United FC        v Wikki Tourists FC         2-1
+           Bridge FC                v El-Kanemi Warriors FC     3-0
+  Sun Apr 11
+           Dolphins FC              v Mighty Jets FC            2-0
+           Heartland FC             v Kwara United FC           4-0
+           Ifeanyi Ubah FC          v Shooting Stars SC         2-0
+  Wed May 5
+           Niger Tornadoes FC       v Enyimba FC                1-0
+           Gombe United FC          v Rangers International FC  2-0
+           Lobi Stars FC            v Kano Pillars FC           0-1
+
+▪ Matchday 13
+  Wed Apr 14
+           Shooting Stars SC        v Gombe United FC           1-0
+           NPA FC                   v Plateau United FC         1-1
+           Enyimba FC               v Ifeanyi Ubah FC           3-0
+           Dolphins FC              v Bendel FC                 1-0
+           Kano Pillars FC          v Heartland FC              2-1
+           Kwara United FC          v Niger Tornadoes FC        1-0
+           Mighty Jets FC           v El-Kanemi Warriors FC     1-0
+  Thu Apr 15
+           Wikki Tourists FC        v Lobi Stars FC             2-0
+           Rangers International FC v Bridge FC                 0-0
+
+▪ Matchday 14
+  Sat Apr 17
+           Bendel FC                v Mighty Jets FC            2-1
+           Niger Tornadoes FC       v Kano Pillars FC           2-1
+           Plateau United FC        v Dolphins FC               0-1
+  Sun Apr 18
+           El-Kanemi Warriors FC    v Rangers International FC  1-1
+           Bridge FC                v Shooting Stars SC         2-1
+           Ifeanyi Ubah FC          v Kwara United FC           1-0
+           Heartland FC             v Wikki Tourists FC         1-0
+           Lobi Stars FC            v NPA FC                    3-1
+           Gombe United FC          v Enyimba FC                1-1
+
+▪ Matchday 15
+  Wed Apr 21
+           NPA FC                   v Heartland FC              1-0
+           Shooting Stars SC        v El-Kanemi Warriors FC     2-0
+           Kwara United FC          v Gombe United FC           3-0
+           Kano Pillars FC          v Ifeanyi Ubah FC           2-0
+           Wikki Tourists FC        v Niger Tornadoes FC        2-1
+           Bendel FC                v Plateau United FC         1-1
+  Wed May 19
+           Dolphins FC              v Lobi Stars FC             3-1
+           Enyimba FC               v Bridge FC                 2-0
+  Wed Jun 9
+           Mighty Jets FC           v Rangers International FC  0-0
+
+▪ Matchday 16
+  Sat Apr 24
+           Niger Tornadoes FC       v NPA FC                    1-0
+           Plateau United FC        v Mighty Jets FC            0-1
+           Bridge FC                v Kwara United FC           3-2
+  Sun Apr 25
+           Gombe United FC          v Kano Pillars FC           1-0
+           Ifeanyi Ubah FC          v Wikki Tourists FC         1-0
+           Heartland FC             v Dolphins FC               2-0
+  Sat May 8
+           El-Kanemi Warriors FC    v Enyimba FC                1-0
+  Sun May 9
+           Lobi Stars FC            v Bendel FC                 2-1
+           Rangers International FC v Shooting Stars SC         2-0
+
+▪ Matchday 17
+  Sat May 1
+           Shooting Stars SC        v Mighty Jets FC            4-0
+           Plateau United FC        v Lobi Stars FC             0-0
+           NPA FC                   v Ifeanyi Ubah FC           2-0
+           Kano Pillars FC          v Bridge FC                 2-0
+           Bendel FC                v Heartland FC              2-0
+           Kwara United FC          v El-Kanemi Warriors FC     1-0
+  Sun May 2
+           Enyimba FC               v Rangers International FC  1-0
+           Wikki Tourists FC        v Gombe United FC           1-0
+           Dolphins FC              v Niger Tornadoes FC        3-0
+
+▪ Matchday 18
+  Wed May 26
+           Mighty Jets FC           v Shooting Stars SC         1-1
+           Ifeanyi Ubah FC          v NPA FC                    1-0
+           El-Kanemi Warriors FC    v Kwara United FC           2-0
+           Gombe United FC          v Wikki Tourists FC         1-0
+           Niger Tornadoes FC       v Dolphins FC               1-0
+           Heartland FC             v Bendel FC                 2-0
+  Wed Jun 23
+           Lobi Stars FC            v Plateau United FC         2-0
+           Rangers International FC v Enyimba FC                2-0
+           Bridge FC                v Kano Pillars FC           0-3 [awarded]
+
+▪ Matchday 19
+  Sat May 29
+           Bendel FC                v Niger Tornadoes FC        1-0
+           Kano Pillars FC          v El-Kanemi Warriors FC     1-1
+           Plateau United FC        v Heartland FC              0-0
+           NPA FC                   v Gombe United FC           2-0
+  Sun May 30
+           Wikki Tourists FC        v Bridge FC                 0-0
+           Dolphins FC              v Ifeanyi Ubah FC           1-1
+  Wed Jun 2
+           Kwara United FC          v Rangers International FC  1-0
+  Wed Jun 16
+           Enyimba FC               v Shooting Stars SC         3-1
+  Thu Jun 17
+           Lobi Stars FC            v Mighty Jets FC            3-0
+
+▪ Matchday 20
+  Sat Jun 5
+           Shooting Stars SC        v Kwara United FC           3-1
+           Mighty Jets FC           v Enyimba FC                2-2
+           Bridge FC                v NPA FC                    1-0
+           El-Kanemi Warriors FC    v Wikki Tourists FC         0-3 [awarded]
+  Sun Jun 6
+           Niger Tornadoes FC       v Plateau United FC         1-0
+           Rangers International FC v Kano Pillars FC           2-0
+           Ifeanyi Ubah FC          v Bendel FC                 0-0
+           Gombe United FC          v Dolphins FC               2-1
+           Heartland FC             v Lobi Stars FC             1-0
+
+▪ Matchday 21
+  Sat Jun 12
+           NPA FC                   v El-Kanemi Warriors FC     2-1
+           Kano Pillars FC          v Shooting Stars SC         1-0
+           Plateau United FC        v Ifeanyi Ubah FC           2-0
+           Wikki Tourists FC        v Rangers International FC  1-0
+           Kwara United FC          v Enyimba FC                2-1
+           Bendel FC                v Gombe United FC           1-0
+  Sun Jun 13
+           Lobi Stars FC            v Niger Tornadoes FC        2-0
+           Dolphins FC              v Bridge FC                 2-1
+  Mon Jun 14
+           Heartland FC             v Mighty Jets FC            2-0
+
+▪ Matchday 22
+  Sat Jun 19
+           El-Kanemi Warriors FC    v Dolphins FC               3-1
+           Niger Tornadoes FC       v Heartland FC              0-1
+           Shooting Stars SC        v Wikki Tourists FC         2-1
+           Bridge FC                v Bendel FC                 2-1
+  Sun Jun 20
+           Mighty Jets FC           v Kwara United FC           1-1
+           Enyimba FC               v Kano Pillars FC           1-0
+           Rangers International FC v NPA FC                    2-0
+           Ifeanyi Ubah FC          v Lobi Stars FC             1-0
+           Gombe United FC          v Plateau United FC         3-0 [awarded]
+
+▪ Matchday 23
+  Sat Jun 26
+           Bendel FC                v El-Kanemi Warriors FC     3-0 [awarded]
+           Kano Pillars FC          v Kwara United FC           1-0
+           Plateau United FC        v Bridge FC                 2-2
+           NPA FC                   v Shooting Stars SC         4-1
+           Wikki Tourists FC        v Enyimba FC                2-0
+  Sun Jun 27
+           Niger Tornadoes FC       v Mighty Jets FC            3-0 [awarded]
+           Dolphins FC              v Rangers International FC  1-1
+           Heartland FC             v Ifeanyi Ubah FC           1-0
+           Lobi Stars FC            v Gombe United FC           4-0
+
+▪ Matchday 24
+  Sat Jul 3
+           Kwara United FC          v Wikki Tourists FC         3-1
+           El-Kanemi Warriors FC    v Plateau United FC         1-0
+           Shooting Stars SC        v Dolphins FC               2-0
+           Bridge FC                v Lobi Stars FC             3-2
+  Sun Jul 4
+           Mighty Jets FC           v Kano Pillars FC           0-1
+           Rangers International FC v Bendel FC                 1-0
+           Ifeanyi Ubah FC          v Niger Tornadoes FC        0-0
+           Enyimba FC               v NPA FC                    2-0
+           Gombe United FC          v Heartland FC              1-0
+
+▪ Matchday 25
+  Sat Jul 10
+           Wikki Tourists FC        v Kano Pillars FC           1-0
+           NPA FC                   v Kwara United FC           2-0
+           Bendel FC                v Shooting Stars SC         4-1
+           Niger Tornadoes FC       v Gombe United FC           2-1
+  Sun Jul 11
+           Ifeanyi Ubah FC          v Mighty Jets FC            2-0
+           Lobi Stars FC            v El-Kanemi Warriors FC     4-0
+           Heartland FC             v Bridge FC                 1-0
+  Wed Aug 18
+           Dolphins FC              v Enyimba FC                1-1
+  Thu Aug 19
+           Plateau United FC        v Rangers International FC  2-0
+
+▪ Matchday 26
+  Sat Jul 17
+           El-Kanemi Warriors FC    v Heartland FC              1-0
+           Shooting Stars SC        v Plateau United FC         1-1
+           Bridge FC                v Niger Tornadoes FC        2-1
+           Kwara United FC          v Dolphins FC               2-2
+           Kano Pillars FC          v NPA FC                    1-0
+  Sun Jul 18
+           Mighty Jets FC           v Wikki Tourists FC         1-2
+           Rangers International FC v Lobi Stars FC             1-0
+           Enyimba FC               v Bendel FC                 5-0
+           Gombe United FC          v Ifeanyi Ubah FC           1-0
+
+▪ Matchday 27
+  Sat Jul 24
+           Niger Tornadoes FC       v El-Kanemi Warriors FC     2-0
+           NPA FC                   v Wikki Tourists FC         4-1
+           Bendel FC                v Kwara United FC           3-0 [awarded]
+  Sun Jul 25
+           Lobi Stars FC            v Shooting Stars SC         4-0
+           Gombe United FC          v Mighty Jets FC            1-0
+           Dolphins FC              v Kano Pillars FC           2-0
+           Ifeanyi Ubah FC          v Bridge FC                 2-1
+  Wed Jul 28
+           Plateau United FC        v Enyimba FC                0-2
+  Thu Jul 29
+           Heartland FC             v Rangers International FC  1-0
+
+▪ Matchday 28
+  Sat Jul 31
+           Kwara United FC          v Plateau United FC         0-0
+           Kano Pillars FC          v Bendel FC                 2-1
+           Bridge FC                v Gombe United FC           3-0
+           Shooting Stars SC        v Heartland FC              2-0
+           El-Kanemi Warriors FC    v Ifeanyi Ubah FC           1-0
+           Wikki Tourists FC        v Dolphins FC               1-2
+  Sun Aug 1
+           Mighty Jets FC           v NPA FC                    0-2
+           Rangers International FC v Niger Tornadoes FC        2-0
+           Enyimba FC               v Lobi Stars FC             3-0
+
+▪ Matchday 29
+  Sat Aug 7
+           Plateau United FC        v Kano Pillars FC           3-0
+           Bridge FC                v Mighty Jets FC            3-1
+           Bendel FC                v Wikki Tourists FC         1-0
+  Sun Aug 8
+           Gombe United FC          v El-Kanemi Warriors FC     2-0
+           Dolphins FC              v NPA FC                    1-0
+           Lobi Stars FC            v Kwara United FC           4-1
+  Wed Aug 25
+           Niger Tornadoes FC       v Shooting Stars SC         1-0
+           Heartland FC             v Enyimba FC                0-0
+  Thu Aug 26
+           Ifeanyi Ubah FC          v Rangers International FC  1-0
+
+▪ Matchday 30
+  Sat Aug 14
+           NPA FC                   v Bendel FC                 1-0
+           Wikki Tourists FC        v Plateau United FC         2-1
+           El-Kanemi Warriors FC    v Bridge FC                 1-0
+           Mighty Jets FC           v Dolphins FC               1-2
+           Kwara United FC          v Heartland FC              2-2
+           Shooting Stars SC        v Ifeanyi Ubah FC           1-0
+           Kano Pillars FC          v Lobi Stars FC             1-0
+  Sun Aug 15
+           Enyimba FC               v Niger Tornadoes FC        1-0
+           Rangers International FC v Gombe United FC           2-0
+
+▪ Matchday 31
+  Sat Aug 21
+           Plateau United FC        v NPA FC                    1-1
+           Bendel FC                v Dolphins FC               2-1
+           Niger Tornadoes FC       v Kwara United FC           1-0
+           El-Kanemi Warriors FC    v Mighty Jets FC            2-0
+           Bridge FC                v Rangers International FC  1-1
+  Sun Aug 22
+           Gombe United FC          v Shooting Stars SC         2-0
+           Heartland FC             v Kano Pillars FC           1-0
+           Lobi Stars FC            v Wikki Tourists FC         2-0
+           Ifeanyi Ubah FC          v Enyimba FC                1-0
+
+▪ Matchday 32
+  Sat Aug 28
+           Kano Pillars FC          v Niger Tornadoes FC        3-0
+           Shooting Stars SC        v Bridge FC                 1-0
+           Wikki Tourists FC        v Heartland FC              2-0
+           NPA FC                   v Lobi Stars FC             2-1
+  Sun Aug 29
+           Mighty Jets FC           v Bendel FC                 0-3 [awarded]
+           Kwara United FC          v Ifeanyi Ubah FC           1-0
+           Dolphins FC              v Plateau United FC         1-0
+           Rangers International FC v El-Kanemi Warriors FC     1-0
+           Enyimba FC               v Gombe United FC           1-0
+
+▪ Matchday 33
+  Sun Sep 5
+           Heartland FC             v NPA FC                    1-0
+           El-Kanemi Warriors FC    v Shooting Stars SC         2-0
+           Gombe United FC          v Kwara United FC           2-1
+           Ifeanyi Ubah FC          v Kano Pillars FC           2-0
+           Niger Tornadoes FC       v Wikki Tourists FC         2-0
+           Plateau United FC        v Bendel FC                 0-3
+           Lobi Stars FC            v Dolphins FC               1-0
+           Rangers International FC v Mighty Jets FC            1-0
+           Bridge FC                v Enyimba FC                1-2
+
+▪ Matchday 34
+  Wed Sep 22
+           NPA FC                   v Niger Tornadoes FC        2-0
+           Mighty Jets FC           v Plateau United FC         1-1
+           Kano Pillars FC          v Gombe United FC           7-1
+           Wikki Tourists FC        v Ifeanyi Ubah FC           3-0
+           Dolphins FC              v Heartland FC              4-0
+           Bendel FC                v Lobi Stars FC             4-0
+           Kwara United FC          v Bridge FC                 2-1
+           Enyimba FC               v El-Kanemi Warriors FC     3-0
+           Shooting Stars SC        v Rangers International FC  2-1
