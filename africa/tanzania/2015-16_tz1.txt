@@ -1,0 +1,393 @@
+= Tanzania | Tanzanian Premier League 2015/2016
+
+# Date       Sat Sep 12 2015 - Sun May 22 2016 (253d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablest/tanz2016.html
+# Left out   Mtibwa Sugar v Stand United  2016-01-30 (abandoned)
+
+
+▪ Matchday 1
+  Sat Sep 12 2015
+           Ndanda         v Mgambo JKT      1-1
+           African Sports v Simba SC        0-1
+           Majimaji       v JKT Tanzania    1-0
+           Stand United   v Mtibwa Sugar    0-1
+           Toto Africans  v Mwadui          1-0
+           Mbeya City     v Kagera Sugar    0-1
+           Azam FC        v Prisons Mbeya   2-1
+  Sun Sep 13
+           Young Africans v Coastal Union   2-0
+
+▪ Matchday 2
+  Wed Sep 16
+           Young Africans v Prisons Mbeya   3-0
+           Mgambo JKT     v Simba SC        0-2
+           Ndanda         v Coastal Union   1-0
+           Mbeya City     v JKT Tanzania    3-0
+           Majimaji       v Kagera Sugar    1-0
+           Stand United   v Azam FC         0-2
+           Mwadui         v African Sports  2-0
+           Toto Africans  v Mtibwa Sugar    1-2
+
+▪ Matchday 3
+  Sat Sep 19
+           Stand United   v African Sports  2-0
+           Mgambo JKT     v Majimaji        1-0
+           Prisons Mbeya  v Mbeya City      1-0
+           Young Africans v JKT Tanzania    4-1
+  Sun Sep 20
+           Mwadui         v Azam FC         0-1
+           Mtibwa Sugar   v Ndanda          2-1
+           Simba SC       v Kagera Sugar    3-1
+           Coastal Union  v Toto Africans   0-0
+
+▪ Matchday 4
+  Sat Sep 26
+           Simba SC       v Young Africans  0-2
+           Coastal Union  v Mwadui          0-0
+           JKT Tanzania   v Stand United    0-1
+           Prisons Mbeya  v Mgambo JKT      1-0
+           Kagera Sugar   v Toto Africans   0-0
+           Mtibwa Sugar   v Majimaji        1-0
+  Sun Sep 27
+           Azam FC        v Mbeya City      2-1
+           African Sports v Ndanda          1-0
+
+▪ Matchday 5
+  Wed Sep 30
+           Simba SC       v Stand United    1-0
+           Azam FC        v Coastal Union   2-0
+           Mtibwa Sugar   v Young Africans  0-2
+           Majimaji       v Ndanda          1-1
+           Kagera Sugar   v JKT Tanzania    0-0
+           African Sports v Mgambo JKT      0-1
+           Prisons Mbeya  v Mwadui          0-0
+  Thu Oct 1
+           Toto Africans  v Mbeya City      1-1
+
+▪ Matchday 6
+  Sat Oct 3
+           Mgambo JKT     v Coastal Union   0-0
+           Majimaji       v Mwadui          0-1
+  Sun Oct 4
+           Toto Africans  v JKT Tanzania    1-0
+           Stand United   v Mbeya City      1-0
+           Kagera Sugar   v Prisons Mbeya   0-3
+  Wed Dec 16
+           African Sports v Young Africans  0-1
+  Wed Dec 30
+           Azam FC        v Mtibwa Sugar    1-0
+  Fri Jan 1 2016
+           Ndanda         v Simba SC        0-1
+
+▪ Matchday 7
+  Sat Oct 17 2015
+           Young Africans v Azam FC         1-1
+           Majimaji       v African Sports  1-0
+           Mbeya City     v Simba SC        0-1
+           Ndanda         v Toto Africans   0-0
+           Stand United   v Prisons Mbeya   3-0
+           Coastal Union  v Mtibwa Sugar    0-1
+  Sun Oct 18
+           Mwadui         v JKT Tanzania    2-1
+           Mgambo JKT     v Kagera Sugar    2-0
+
+▪ Matchday 8
+  Wed Oct 21
+           Coastal Union  v Kagera Sugar    1-0
+           Stand United   v Majimaji        3-0
+           Prisons Mbeya  v Simba SC        1-0
+           Young Africans v Toto Africans   4-1
+  Thu Oct 22
+           JKT Tanzania   v Mtibwa Sugar    0-0
+           Mbeya City     v African Sports  1-0
+           Mwadui         v Mgambo JKT      3-1
+           Ndanda         v Azam FC         0-1
+
+▪ Matchday 9
+  Wed Oct 28
+           Mbeya City     v Majimaji        1-1
+           Mtibwa Sugar   v Kagera Sugar    1-0
+           Mwadui         v Young Africans  2-2
+           Ndanda         v Stand United    0-0
+           Simba SC       v Coastal Union   1-0
+           Toto Africans  v Mgambo JKT      1-0
+  Thu Oct 29
+           JKT Tanzania   v Azam FC         2-4
+           Prisons Mbeya  v African Sports  1-0
+
+▪ Matchday 10
+  Sat Oct 31
+           Coastal Union  v Mbeya City      1-1
+           Kagera Sugar   v Young Africans  0-2
+           Mtibwa Sugar   v Mwadui          4-1
+           Simba SC       v Majimaji        6-1
+  Sun Nov 1
+           Prisons Mbeya  v Ndanda          2-2
+           Azam FC        v Toto Africans   5-0
+           African Sports v JKT Tanzania    0-2
+  Mon Nov 2
+           Mgambo JKT     v Stand United    0-1
+
+▪ Matchday 11
+  Sat Dec 12
+           Azam FC        v Simba SC        2-2
+           Kagera Sugar   v Ndanda          1-1
+           Majimaji       v Toto Africans   1-5
+           Mbeya City     v Mtibwa Sugar    2-2
+           Mgambo JKT     v Young Africans  0-0
+           Stand United   v Mwadui          0-2
+  Sun Dec 13
+           Coastal Union  v African Sports  1-1
+           JKT Tanzania   v Prisons Mbeya   4-1
+
+▪ Matchday 12
+  Sat Dec 19
+           Prisons Mbeya  v Mtibwa Sugar    0-0
+           Kagera Sugar   v African Sports  1-0
+           Mwadui         v Ndanda          2-1
+           Young Africans v Stand United    4-0
+           Toto Africans  v Simba SC        1-1
+  Sun Dec 20
+           Majimaji       v Azam FC         1-2
+           JKT Tanzania   v Coastal Union   2-2
+           Mbeya City     v Mgambo JKT      1-1
+
+▪ Matchday 13
+  Sat Dec 26
+           Ndanda         v JKT Tanzania    1-3
+           Young Africans v Mbeya City      3-0
+           Majimaji       v Prisons Mbeya   0-2
+           Mwadui         v Simba SC        1-1
+           Coastal Union  v Stand United    1-3
+           Mtibwa Sugar   v Mgambo JKT      3-0
+  Sun Dec 27
+           Azam FC        v Kagera Sugar    2-0
+           Toto Africans  v African Sports  0-1
+
+▪ Matchday 14
+  Sat Jan 16 2016
+           Mbeya City     v Mwadui          1-0
+           Stand United   v Kagera Sugar    1-0
+           Simba SC       v Mtibwa Sugar    1-0
+           Toto Africans  v Prisons Mbeya   0-1
+           JKT Tanzania   v Mgambo JKT      1-5
+           Coastal Union  v Majimaji        1-1
+           Azam FC        v African Sports  1-1
+  Sun Jan 17
+           Young Africans v Ndanda          1-0
+
+▪ Matchday 15
+  Wed Jan 20
+           Ndanda         v Mbeya City      4-1
+           JKT Tanzania   v Simba SC        0-2
+           Stand United   v Toto Africans   2-1
+           Mgambo JKT     v Azam FC         1-2
+           Prisons Mbeya  v Coastal Union   2-1
+  Thu Jan 21
+           Young Africans v Majimaji        5-0
+           African Sports v Mtibwa Sugar    0-0
+           Mwadui         v Kagera Sugar    2-1
+
+▪ Matchday 16
+  Sat Jan 30
+           Mwadui         v Toto Africans   1-0
+           JKT Tanzania   v Majimaji        0-0
+           Simba SC       v African Sports  4-0
+           Coastal Union  v Young Africans  2-0
+  Sun Jan 31
+           Mtibwa Sugar   v Stand United    1-0
+           Kagera Sugar   v Mbeya City      2-0
+           Mgambo JKT     v Ndanda          1-1
+  Wed Feb 24
+           Prisons Mbeya  v Azam FC         0-0
+
+▪ Matchday 17
+  Wed Feb 3
+           Kagera Sugar   v Majimaji        2-1
+           Prisons Mbeya  v Young Africans  2-2
+           Simba SC       v Mgambo JKT      5-1
+           African Sports v Mwadui          1-0
+           Mtibwa Sugar   v Toto Africans   2-2
+  Thu Feb 4
+           JKT Tanzania   v Mbeya City      1-2
+           Coastal Union  v Ndanda          0-1
+  Wed Mar 16
+           Azam FC        v Stand United    1-0
+
+▪ Matchday 18
+  Sat Feb 6
+           African Sports v Stand United    0-0
+  Sun Feb 7
+           Majimaji       v Mgambo JKT      1-0
+           Kagera Sugar   v Simba SC        0-1
+           Mbeya City     v Prisons Mbeya   0-0
+           JKT Tanzania   v Young Africans  0-4
+           Ndanda         v Mtibwa Sugar    1-1
+           Azam FC        v Mwadui          1-0
+           Toto Africans  v Coastal Union   2-1
+
+▪ Matchday 19
+  Sat Feb 13
+           Ndanda         v Majimaji        1-0
+           Mbeya City     v Toto Africans   5-1
+           Mgambo JKT     v African Sports  0-1
+           Stand United   v Simba SC        1-2
+           JKT Tanzania   v Kagera Sugar    1-1
+  Sun Feb 14
+           Mwadui         v Prisons Mbeya   0-0
+           Coastal Union  v Azam FC         1-0
+  Sat Apr 16
+           Young Africans v Mtibwa Sugar    1-0
+
+▪ Matchday 20
+  Sat Feb 20
+           Stand United   v JKT Tanzania    1-1
+           Toto Africans  v Kagera Sugar    1-1
+           Mbeya City     v Azam FC         3-0 [awarded]
+           Mgambo JKT     v Prisons Mbeya   1-1
+           Young Africans v Simba SC        2-0
+  Sun Feb 21
+           Ndanda         v African Sports  2-1
+           Majimaji       v Mtibwa Sugar    1-0
+           Mwadui         v Coastal Union   2-1
+
+▪ Matchday 21
+  Sat Mar 5
+           African Sports v Majimaji        0-0
+           Kagera Sugar   v Mgambo JKT      1-1
+           Azam FC        v Young Africans  2-2
+           Toto Africans  v Ndanda          0-0
+           JKT Tanzania   v Mwadui          1-0
+           Prisons Mbeya  v Stand United    1-0
+           Mtibwa Sugar   v Coastal Union   3-0
+  Sun Mar 6
+           Simba SC       v Mbeya City      2-0
+
+▪ Matchday 22
+  Tue Mar 8
+           Young Africans v African Sports  5-0
+  Wed Mar 9
+           Mwadui         v Majimaji        0-0
+           Coastal Union  v Mgambo JKT      1-0
+           Prisons Mbeya  v Kagera Sugar    1-1
+           JKT Tanzania   v Toto Africans   2-0
+  Thu Mar 10
+           Simba SC       v Ndanda          3-0
+           Mbeya City     v Stand United    2-0
+  Wed Apr 13
+           Mtibwa Sugar   v Azam FC         0-1
+
+▪ Matchday 23
+  Sat Mar 12
+           Mtibwa Sugar   v JKT Tanzania    2-1
+  Sun Mar 13
+           Majimaji       v Stand United    1-0
+           Kagera Sugar   v Coastal Union   3-0
+           Simba SC       v Prisons Mbeya   1-0
+           Mgambo JKT     v Mwadui          1-1
+  Mon Mar 14
+           African Sports v Mbeya City      2-0
+  Wed Apr 6
+           Azam FC        v Ndanda          2-2
+  Sat Apr 30
+           Toto Africans  v Young Africans  1-2
+
+▪ Matchday 24
+  Fri Mar 18
+           Kagera Sugar   v Mtibwa Sugar    1-0
+  Sat Mar 19
+           Coastal Union  v Simba SC        0-2
+           Stand United   v Ndanda          1-1
+           Majimaji       v Mbeya City      3-1
+  Sun Mar 20
+           African Sports v Prisons Mbeya   0-1
+  Mon Mar 21
+           Mgambo JKT     v Toto Africans   2-1
+  Wed Apr 13
+           Young Africans v Mwadui          2-1
+  Wed May 4
+           Azam FC        v JKT Tanzania    2-2
+
+▪ Matchday 25
+  Sat Apr 2
+           Mbeya City     v Coastal Union   4-0
+           Mwadui         v Mtibwa Sugar    1-2
+  Sun Apr 3
+           JKT Tanzania   v African Sports  1-0
+           Ndanda         v Prisons Mbeya   0-0
+           Stand United   v Mgambo JKT      2-0
+           Toto Africans  v Azam FC         1-1
+           Young Africans v Kagera Sugar    3-1
+  Wed May 11
+           Majimaji       v Simba SC        0-0
+
+▪ Matchday 26
+  Sat Apr 9
+           Ndanda         v Mwadui          2-1
+           African Sports v Kagera Sugar    1-0
+           Mtibwa Sugar   v Prisons Mbeya   1-1
+  Sun Apr 10
+           Mgambo JKT     v Mbeya City      0-1
+  Sat Apr 16
+           Coastal Union  v JKT Tanzania    1-0
+  Sun Apr 17
+           Simba SC       v Toto Africans   0-1
+  Wed Apr 27
+           Azam FC        v Majimaji        2-0
+  Tue May 3
+           Stand United   v Young Africans  1-3
+
+▪ Matchday 27
+  Mon Apr 11
+           Toto Africans  v Majimaji        1-2
+  Sat Apr 16
+           Ndanda         v Kagera Sugar    2-0
+  Wed Apr 27
+           Young Africans v Mgambo JKT      2-1
+  Sat Apr 30
+           Mwadui         v Stand United    2-1
+           African Sports v Coastal Union   1-0
+           Mtibwa Sugar   v Mbeya City      1-0
+           Prisons Mbeya  v JKT Tanzania    1-1
+  Sun May 1
+           Simba SC       v Azam FC         0-0
+
+▪ Matchday 28
+  Thu Mar 24
+           African Sports v Toto Africans   1-2
+  Sat May 7
+           JKT Tanzania   v Ndanda          2-0
+           Stand United   v Coastal Union   2-1
+           Mgambo JKT     v Mtibwa Sugar    1-1
+  Sun May 8
+           Kagera Sugar   v Azam FC         1-2
+           Simba SC       v Mwadui          0-1
+           Prisons Mbeya  v Majimaji        1-0
+  Tue May 10
+           Mbeya City     v Young Africans  0-2
+
+▪ Matchday 29
+  Wed Apr 6
+           Majimaji       v Coastal Union   2-0
+  Sat May 14
+           Mgambo JKT     v JKT Tanzania    1-0
+           Ndanda         v Young Africans  2-2
+  Sun May 15
+           Mtibwa Sugar   v Simba SC        0-1
+           African Sports v Azam FC         1-2
+           Prisons Mbeya  v Toto Africans   1-0
+           Mwadui         v Mbeya City      1-1
+           Kagera Sugar   v Stand United    2-1
+
+▪ Matchday 30
+  Sun May 22
+           Mtibwa Sugar   v African Sports  2-0
+           Kagera Sugar   v Mwadui          2-0
+           Azam FC        v Mgambo JKT      1-1
+           Toto Africans  v Stand United    0-1
+           Simba SC       v JKT Tanzania    1-2
+           Coastal Union  v Prisons Mbeya   0-2
+           Mbeya City     v Ndanda          0-0
+           Majimaji       v Young Africans  2-2
