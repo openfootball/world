@@ -1,0 +1,794 @@
+= DR Congo | Linafoot 2024/2025
+
+# Date       Fri Oct 04 2024 - Fri Jun 27 2025 (266d)
+# Teams      25
+# Matches    349
+# Stages     Group 2 (121)  Group 1 (132)  Playoff Stage (96)
+# Source     https://www.rsssf.org/tablesz/zaire2025.html
+# Left out   TP Mazembe v SM Sanga Balende  2024-11-20 (abandoned)
+# Left out   AS Maniema Union v Etoile du Kivu  2024-12-28 (cancelled)
+# Left out   AS Maniema Union v OC Bukavu Dawa  2024-12-22 (cancelled)
+# Left out   OC Bukavu Dawa v AS Vita Club  2025-02-16 (cancelled)
+# Left out   AC Rangers v AS Dauphin Noir  2025-02-16 (cancelled)
+# Left out   Etoile du Kivu v Céleste FC  2025-02-23 (cancelled)
+# Left out   AS Dauphin Noir v OC Bukavu Dawa  2025-02-23 (cancelled)
+# Left out   AF Anges Verts v AS Dauphin Noir  2025-02-28 (cancelled)
+# Left out   AC Kuya Sport v Etoile du Kivu  2025-02-28 (cancelled)
+# Left out   OC Bukavu Dawa v OC Renaissance du Congo  2025-02-28 (cancelled)
+# Left out   AS Dauphin Noir v FC New Jak  2025-03-06 (cancelled)
+# Left out   DC Motema Pembe v OC Bukavu Dawa  2025-03-06 (cancelled)
+# Left out   Etoile du Kivu v AC Rangers  2025-03-06 (cancelled)
+# Left out   Les Aigles du Congo v AS Vita Club  2025-03-09 (abandoned)
+# Left out   OC Bukavu Dawa v Etoile du Kivu  2025-03-19 (cancelled)
+# Left out   AS Maniema Union v AS Dauphin Noir  2025-03-19 (cancelled)
+# Left out   AS Dauphin Noir v Les Aigles du Congo  2025-04-06 (cancelled)
+# Left out   Céleste FC v OC Bukavu Dawa  2025-04-06 (cancelled)
+# Left out   Etoile du Kivu v AF Anges Verts  2025-04-06 (cancelled)
+# Left out   AS Vita Club v AS Dauphin Noir  2025-04-13 (cancelled)
+# Left out   OC Bukavu Dawa v AC Kuya Sport  2025-04-13 (cancelled)
+# Left out   FC New Jak v Etoile du Kivu  2025-04-13 (cancelled)
+# Left out   Etoile du Kivu v AS Maniema Union  2025-04-09 (cancelled)
+# Left out   AC Rangers v OC Bukavu Dawa  2025-04-09 (cancelled)
+# Left out   AS Dauphin Noir v OC Renaissance du Congo  2025-03-26 (cancelled)
+# Left out   Les Aigles du Congo v Etoile du Kivu  2025-03-26 (cancelled)
+# Left out   DC Motema Pembe v AS Dauphin Noir  2025-03-27 (cancelled)
+# Left out   Etoile du Kivu v AS Vita Club  2025-03-27 (cancelled)
+# Left out   OC Bukavu Dawa v AF Anges Verts  2025-03-27 (cancelled)
+# Left out   AS Dauphin Noir v Etoile du Kivu  2025-03-30 (cancelled)
+# Left out   FC New Jak v OC Bukavu Dawa  2025-03-30 (cancelled)
+# Left out   Etoile du Kivu v OC Renaissance du Congo  2025-04-13 (cancelled)
+# Left out   OC Bukavu Dawa v AS Maniema Union  2025-04-13 (cancelled)
+# Left out   Céleste FC v AS Dauphin Noir  2025-04-13 (cancelled)
+# Left out   AS Dauphin Noir v AC Kuya Sport  2025-04-13 (cancelled)
+# Left out   Les Aigles du Congo v OC Bukavu Dawa  2025-04-13 (cancelled)
+# Left out   DC Motema Pembe v Etoile du Kivu  2025-04-13 (cancelled)
+
+
+▪ Group 2, Matchday 1
+  Fri Oct 4 2024
+           OC Renaissance du Congo v AC Kuya Sport            3-1
+  Sat Oct 5
+           FC New Jak              v AS Maniema Union         0-2
+           Etoile du Kivu          v AS Dauphin Noir          2-3
+           DC Motema Pembe         v Céleste FC               0-3
+  Sun Oct 6
+           Les Aigles du Congo     v AF Anges Verts           1-1
+           AS Vita Club            v OC Bukavu Dawa           2-2
+
+▪ Group 2, Matchday 2
+  Fri Oct 11
+           FC New Jak              v Les Aigles du Congo      1-1
+           AC Kuya Sport           v DC Motema Pembe          1-1
+  Sat Oct 12
+           Céleste FC              v Etoile du Kivu           2-0
+  Sun Oct 13
+           AF Anges Verts          v AS Vita Club             1-1
+           AC Rangers              v OC Renaissance du Congo  0-1
+  Fri Oct 18
+           OC Bukavu Dawa          v AS Dauphin Noir          0-1
+
+▪ Group 2, Matchday 3
+  Wed Oct 9
+           OC Renaissance du Congo v OC Bukavu Dawa           1-1
+  Mon Oct 14
+           Les Aigles du Congo     v AS Maniema Union         0-0
+  Sun Oct 20
+           DC Motema Pembe         v AC Rangers               1-1
+  Wed Oct 23
+           AS Dauphin Noir         v AF Anges Verts           0-1
+           Etoile du Kivu          v AC Kuya Sport            0-2
+  Tue Dec 17
+           Céleste FC              v AS Vita Club             0-2
+
+▪ Group 2, Matchday 4
+  Wed Oct 16
+           AC Rangers              v Etoile du Kivu           0-1
+  Sat Oct 26
+           AS Maniema Union        v AS Vita Club             3-1
+  Sun Oct 27
+           FC New Jak              v AS Dauphin Noir          2-2
+           OC Bukavu Dawa          v DC Motema Pembe          0-1
+           AF Anges Verts          v OC Renaissance du Congo  0-0
+  Thu Oct 31
+           AC Kuya Sport           v Céleste FC               1-0
+
+▪ Group 2, Matchday 5
+  Sun Nov 3
+           Etoile du Kivu          v OC Bukavu Dawa           0-1
+           AS Vita Club            v Les Aigles du Congo      0-0
+  Mon Nov 4
+           Céleste FC              v AC Rangers               0-4
+           DC Motema Pembe         v AF Anges Verts           1-1
+  Wed Nov 6
+           AS Dauphin Noir         v AS Maniema Union         0-1
+           OC Renaissance du Congo v FC New Jak               0-4
+
+▪ Group 2, Matchday 6
+  Sat Oct 19
+           AF Anges Verts          v Etoile du Kivu           2-1
+  Thu Oct 31
+           Les Aigles du Congo     v AS Dauphin Noir          2-1
+  Sat Nov 9
+           OC Bukavu Dawa          v Céleste FC               3-0
+           FC New Jak              v DC Motema Pembe          1-2
+           AC Rangers              v AC Kuya Sport            0-0
+  Sun Nov 10
+           AS Maniema Union        v OC Renaissance du Congo  3-0 [awarded]
+
+▪ Group 2, Matchday 7
+  Mon Oct 14
+           AC Kuya Sport           v OC Bukavu Dawa           1-2
+  Thu Oct 17
+           DC Motema Pembe         v AS Maniema Union         1-1
+  Wed Nov 20
+           OC Renaissance du Congo v Les Aigles du Congo      1-0
+  Sat Nov 23
+           Céleste FC              v AF Anges Verts           0-0
+           Etoile du Kivu          v FC New Jak               1-0
+  Sat Dec 21
+           AC Rangers              v AS Vita Club             1-1
+
+▪ Group 2, Matchday 8
+  Sat Nov 23
+           Les Aigles du Congo     v DC Motema Pembe          4-1
+  Sun Nov 24
+           OC Bukavu Dawa          v AC Rangers               2-2
+  Wed Nov 27
+           AF Anges Verts          v AC Kuya Sport            0-0
+  Fri Nov 29
+           FC New Jak              v Céleste FC               1-2
+  Sat Dec 28
+           AS Dauphin Noir         v AS Vita Club             1-0
+
+▪ Group 2, Matchday 9
+  Sun Nov 3
+           OC Renaissance du Congo v AS Dauphin Noir          1-2
+  Fri Nov 15
+           AC Rangers              v AF Anges Verts           1-0
+  Wed Nov 20
+           Céleste FC              v AS Maniema Union         0-1
+  Sun Dec 1
+           Etoile du Kivu          v Les Aigles du Congo      1-0
+           DC Motema Pembe         v AS Vita Club             1-2
+  Wed Dec 4
+           AC Kuya Sport           v FC New Jak               1-0
+
+▪ Group 2, Matchday 10
+  Sun Nov 24
+           AS Vita Club            v OC Renaissance du Congo  1-0
+  Wed Dec 11
+           FC New Jak              v AC Rangers               1-1
+           Les Aigles du Congo     v Céleste FC               4-1
+           AS Dauphin Noir         v DC Motema Pembe          2-0
+  Thu Dec 12
+           AF Anges Verts          v OC Bukavu Dawa           4-3
+  Sun Dec 29
+           AS Maniema Union        v AC Kuya Sport            3-2
+
+▪ Group 2, Matchday 11
+  Wed Nov 20
+           OC Bukavu Dawa          v FC New Jak               0-0
+           AS Dauphin Noir         v AC Rangers               1-2
+  Sun Dec 8
+           AS Vita Club            v Etoile du Kivu           2-0
+  Sun Dec 15
+           AC Kuya Sport           v Les Aigles du Congo      1-2
+  Sun Dec 22
+           DC Motema Pembe         v OC Renaissance du Congo  2-1
+  Sun Jan 26 2025
+           AF Anges Verts          v AS Maniema Union         0-1
+
+▪ Group 2, Matchday 12
+  Sat Nov 16 2024
+           AS Dauphin Noir         v Céleste FC               1-0
+  Wed Dec 11
+           OC Renaissance du Congo v Etoile du Kivu           1-1
+  Thu Dec 12
+           AS Vita Club            v AC Kuya Sport            3-1
+  Wed Dec 18
+           Les Aigles du Congo     v AC Rangers               0-1
+  Sun Dec 22
+           FC New Jak              v AF Anges Verts           1-0
+
+▪ Group 2, Matchday 13
+  Sat Oct 19
+           AS Vita Club            v FC New Jak               1-0
+  Sat Nov 30
+           AC Rangers              v AS Maniema Union         2-1
+  Wed Dec 4
+           OC Bukavu Dawa          v Les Aigles du Congo      0-1
+  Sat Dec 21
+           AC Kuya Sport           v AS Dauphin Noir          2-0
+  Sat Dec 28
+           Etoile du Kivu          v DC Motema Pembe          1-0
+  Sun Dec 29
+           Céleste FC              v OC Renaissance du Congo  0-0
+
+▪ Group 2, Matchday 14
+  Sat Feb 15 2025
+           AS Maniema Union        v FC New Jak               3-0 [awarded]
+           AF Anges Verts          v Les Aigles du Congo      0-1
+           AC Kuya Sport           v OC Renaissance du Congo  0-2
+  Sun Feb 16
+           Céleste FC              v DC Motema Pembe          2-1
+
+▪ Group 2, Matchday 15
+  Wed Feb 19
+           OC Renaissance du Congo v AC Rangers               1-1
+  Thu Feb 20
+           DC Motema Pembe         v AC Kuya Sport            4-1
+  Sun Feb 23
+           Les Aigles du Congo     v FC New Jak               2-1
+           AS Vita Club            v AF Anges Verts           0-1
+
+▪ Group 2, Matchday 16
+  Thu Feb 27
+           AS Maniema Union        v Les Aigles du Congo      1-0
+           FC New Jak              v AS Vita Club             1-1
+  Fri Feb 28
+           AC Rangers              v DC Motema Pembe          4-1
+
+▪ Group 2, Matchday 17
+  Thu Feb 27
+           OC Renaissance du Congo v AF Anges Verts           2-2
+  Sun Mar 2
+           Céleste FC              v AC Kuya Sport            2-2
+  Thu Mar 6
+           AS Vita Club            v AS Maniema Union         1-1
+
+▪ Group 2, Matchday 18
+  Thu Mar 6
+           AF Anges Verts          v DC Motema Pembe          3-1
+  Sat Mar 8
+           FC New Jak              v OC Renaissance du Congo  1-1
+  Mon Mar 10
+           Les Aigles du Congo     v AS Vita Club             1-0
+  Wed Mar 19
+           AC Rangers              v Céleste FC               2-0
+
+▪ Group 2, Matchday 19
+  Sun Mar 2
+           OC Renaissance du Congo v AS Maniema Union         1-3
+  Fri Mar 14
+           AC Kuya Sport           v AC Rangers               1-0
+  Sun Apr 6
+           DC Motema Pembe         v FC New Jak               2-0
+
+▪ Group 2, Matchday 20
+  Sun Mar 9
+           AF Anges Verts          v Céleste FC               0-2
+  Thu Mar 13
+           Les Aigles du Congo     v OC Renaissance du Congo  2-1
+  Sun Apr 13
+           AS Maniema Union        v DC Motema Pembe          1-2
+
+▪ Group 2, Matchday 21
+  Wed Mar 19
+           AC Kuya Sport           v AF Anges Verts           1-2
+  Sat Mar 22
+           DC Motema Pembe         v Les Aigles du Congo      0-0
+  Wed Apr 2
+           OC Renaissance du Congo v AS Vita Club             0-0
+  Wed Apr 9
+           Céleste FC              v FC New Jak               2-0
+
+▪ Group 2, Matchday 22
+  Sun Mar 23
+           FC New Jak              v AC Kuya Sport            1-0
+           AS Maniema Union        v Céleste FC               0-0
+           AF Anges Verts          v AC Rangers               0-0
+  Wed Mar 26
+           AS Vita Club            v DC Motema Pembe          1-1
+
+▪ Group 2, Matchday 23
+  Sun Mar 9
+           AC Kuya Sport           v AS Maniema Union         0-1
+  Tue Mar 11
+           AC Rangers              v FC New Jak               2-0
+  Thu Mar 27
+           Céleste FC              v Les Aigles du Congo      0-1
+
+▪ Group 2, Matchday 24
+  Sat Mar 29
+           OC Renaissance du Congo v DC Motema Pembe          0-2
+  Sun Mar 30
+           AS Maniema Union        v AC Rangers               3-0 [awarded]
+           Les Aigles du Congo     v AC Kuya Sport            1-0
+           AS Vita Club            v Céleste FC               1-2
+
+▪ Group 2, Matchday 25
+  Sun Apr 6
+           AC Rangers              v Les Aigles du Congo      0-1
+           AC Kuya Sport           v AS Vita Club             0-5
+  Sun Apr 13
+           AF Anges Verts          v FC New Jak               3-1
+
+▪ Group 2, Matchday 26
+  Sun Apr 6
+           AS Maniema Union        v AF Anges Verts           3-0 [awarded]
+  Wed Apr 9
+           AS Vita Club            v AC Rangers               0-1
+  Sun Apr 13
+           OC Renaissance du Congo v Céleste FC               1-1
+
+▪ Group 1, Matchday 1
+  Sat Oct 5 2024
+           CS Don Bosco            v US Panda B52             1-0
+           AS Simba                v SM Sanga Balende         3-0 [awarded]
+           TP Mazembe              v AS Malole                1-1
+           Blessing FC             v FC Tanganyika            0-1
+  Sun Oct 6
+           FC Lubumbashi Sport     v JS Groupe Bazano         3-0 [awarded]
+           FC Saint-Eloi Lupopo    v US Tshinkunku            1-0
+
+▪ Group 1, Matchday 2
+  Tue Oct 15
+           FC Tanganyika           v TP Mazembe               0-3 [awarded]
+           JS Groupe Bazano        v AS Simba                 3-0 [awarded]
+           US Panda B52            v FC Lubumbashi Sport      2-0
+           US Tshinkunku           v CS Don Bosco             0-0
+  Thu Oct 17
+           SM Sanga Balende        v Blessing FC              3-2
+  Sun Dec 1
+           AS Malole               v FC Saint-Eloi Lupopo     0-1
+
+▪ Group 1, Matchday 3
+  Tue Oct 8
+           CS Don Bosco            v AS Malole                6-0
+  Wed Oct 9
+           FC Lubumbashi Sport     v US Tshinkunku            2-0
+  Sun Oct 20
+           AS Simba                v US Panda B52             2-1
+           FC Saint-Eloi Lupopo    v TP Mazembe               1-0
+  Tue Oct 22
+           SM Sanga Balende        v FC Tanganyika            2-0
+  Thu Oct 24
+           Blessing FC             v JS Groupe Bazano         0-2
+
+▪ Group 1, Matchday 4
+  Thu Oct 10
+           JS Groupe Bazano        v SM Sanga Balende         1-0
+  Thu Oct 24
+           TP Mazembe              v CS Don Bosco             3-0
+  Sat Oct 26
+           AS Malole               v FC Lubumbashi Sport      2-2
+  Sun Oct 27
+           US Panda B52            v Blessing FC              0-0
+  Wed Oct 30
+           US Tshinkunku           v AS Simba                 0-0
+  Thu Nov 21
+           FC Tanganyika           v FC Saint-Eloi Lupopo     2-0
+
+▪ Group 1, Matchday 5
+  Sat Oct 12
+           JS Groupe Bazano        v FC Tanganyika            1-2
+  Sat Nov 2
+           CS Don Bosco            v FC Saint-Eloi Lupopo     0-2
+  Wed Nov 13
+           Blessing FC             v US Tshinkunku            0-0
+  Sat Nov 30
+           FC Lubumbashi Sport     v TP Mazembe               0-3
+  Tue Dec 3
+           SM Sanga Balende        v US Panda B52             1-0
+  Tue Dec 10
+           AS Simba                v AS Malole                5-0
+
+▪ Group 1, Matchday 6
+  Sun Oct 20
+           AS Malole               v Blessing FC              0-0
+  Wed Nov 6
+           US Panda B52            v JS Groupe Bazano         0-1
+  Sun Nov 17
+           FC Saint-Eloi Lupopo    v FC Lubumbashi Sport      2-0
+  Sun Dec 1
+           FC Tanganyika           v CS Don Bosco             3-0 [awarded]
+  Sun Dec 8
+           US Tshinkunku           v SM Sanga Balende         0-1
+  Wed Jan 22 2025
+           TP Mazembe              v AS Simba                 1-0
+
+▪ Group 1, Matchday 7
+  Tue Oct 8 2024
+           US Panda B52            v FC Tanganyika            1-2
+  Sun Nov 3
+           SM Sanga Balende        v AS Malole                2-1
+  Sun Nov 10
+           JS Groupe Bazano        v US Tshinkunku            1-1
+  Wed Nov 13
+           FC Lubumbashi Sport     v CS Don Bosco             1-1
+           AS Simba                v FC Saint-Eloi Lupopo     0-3 [awarded]
+  Sun Jan 26 2025
+           Blessing FC             v TP Mazembe               1-3
+
+▪ Group 1, Matchday 8
+  Wed Oct 30 2024
+           FC Saint-Eloi Lupopo    v Blessing FC              2-1
+  Sun Nov 17
+           AS Malole               v JS Groupe Bazano         0-0
+  Wed Nov 20
+           CS Don Bosco            v AS Simba                 0-0
+  Thu Nov 21
+           TP Mazembe              v SM Sanga Balende         1-0
+  Sat Nov 30
+           US Tshinkunku           v US Panda B52             1-0
+  Wed Dec 4
+           FC Tanganyika           v FC Lubumbashi Sport      1-0
+
+▪ Group 1, Matchday 9
+  Sat Oct 12
+           US Panda B52            v AS Malole                0-2
+  Sat Oct 26
+           US Tshinkunku           v FC Tanganyika            2-1
+  Wed Nov 13
+           JS Groupe Bazano        v TP Mazembe               0-1
+  Sun Nov 24
+           AS Simba                v FC Lubumbashi Sport      1-1
+  Wed Nov 27
+           Blessing FC             v CS Don Bosco             2-1
+           SM Sanga Balende        v FC Saint-Eloi Lupopo     0-1
+
+▪ Group 1, Matchday 10
+  Wed Oct 30
+           TP Mazembe              v US Panda B52             3-0
+  Sat Nov 16
+           FC Tanganyika           v AS Simba                 4-0
+  Thu Nov 21
+           Blessing FC             v FC Lubumbashi Sport      1-1
+  Sat Nov 23
+           CS Don Bosco            v SM Sanga Balende         3-0
+  Sun Nov 24
+           AS Malole               v US Tshinkunku            0-0
+  Thu Dec 12
+           FC Saint-Eloi Lupopo    v JS Groupe Bazano         1-2
+
+▪ Group 1, Matchday 11
+  Wed Oct 30
+           JS Groupe Bazano        v CS Don Bosco             1-4
+           AS Malole               v FC Tanganyika            1-0
+  Thu Nov 7
+           SM Sanga Balende        v FC Lubumbashi Sport      1-0
+  Sun Dec 1
+           Blessing FC             v AS Simba                 0-4
+  Sat Dec 21
+           US Panda B52            v FC Saint-Eloi Lupopo     0-3
+  Wed Jan 29 2025
+           US Tshinkunku           v TP Mazembe               0-2
+
+▪ Group 1, Matchday 12
+  Thu Mar 13
+           SM Sanga Balende        v AS Simba                 1-0
+  Sun Mar 16
+           AS Malole               v TP Mazembe               0-1
+  Sun Mar 23
+           US Panda B52            v CS Don Bosco             0-1
+  Wed Mar 26
+           US Tshinkunku           v FC Saint-Eloi Lupopo     0-1
+  Wed Apr 2
+           FC Tanganyika           v Blessing FC              2-3
+  Thu Apr 10
+           JS Groupe Bazano        v FC Lubumbashi Sport      3-0
+
+▪ Group 1, Matchday 13
+  Sat Feb 22
+           FC Lubumbashi Sport     v US Panda B52             1-0
+           Blessing FC             v SM Sanga Balende         1-1
+  Wed Feb 26
+           TP Mazembe              v FC Tanganyika            2-1
+  Thu Feb 27
+           CS Don Bosco            v US Tshinkunku            2-0
+  Fri Mar 7
+           FC Saint-Eloi Lupopo    v AS Malole                1-0
+  Thu Mar 27
+           AS Simba                v JS Groupe Bazano         1-1
+
+▪ Group 1, Matchday 14
+  Sun Feb 23
+           TP Mazembe              v FC Saint-Eloi Lupopo     0-0
+           AS Malole               v CS Don Bosco             1-1
+  Sat Mar 1
+           JS Groupe Bazano        v Blessing FC              1-2
+  Wed Mar 5
+           FC Tanganyika           v SM Sanga Balende         3-0 [awarded]
+  Thu Mar 13
+           US Tshinkunku           v FC Lubumbashi Sport      0-0
+  Thu Apr 3
+           US Panda B52            v AS Simba                 1-2
+
+▪ Group 1, Matchday 15
+  Sat Feb 15
+           SM Sanga Balende        v JS Groupe Bazano         3-0 [awarded]
+  Wed Feb 19
+           CS Don Bosco            v TP Mazembe               0-1
+  Mon Feb 24
+           AS Simba                v US Tshinkunku            1-0
+  Thu Feb 27
+           FC Lubumbashi Sport     v AS Malole                1-0
+  Thu Mar 27
+           Blessing FC             v US Panda B52             2-0
+  Sat Apr 5
+           FC Saint-Eloi Lupopo    v FC Tanganyika            3-0 [awarded]
+
+▪ Group 1, Matchday 16
+  Sat Feb 15
+           TP Mazembe              v FC Lubumbashi Sport      4-0
+  Sun Feb 16
+           FC Saint-Eloi Lupopo    v CS Don Bosco             1-0
+  Sun Feb 23
+           FC Tanganyika           v JS Groupe Bazano         4-1
+  Wed Feb 26
+           US Panda B52            v SM Sanga Balende         1-1
+  Sat Mar 22
+           US Tshinkunku           v Blessing FC              1-0
+  Sun Mar 23
+           AS Malole               v AS Simba                 1-0
+
+▪ Group 1, Matchday 17
+  Mon Mar 10
+           Blessing FC             v AS Malole                3-0
+  Sun Mar 16
+           SM Sanga Balende        v US Tshinkunku            1-0
+  Wed Mar 19
+           JS Groupe Bazano        v US Panda B52             2-1
+           FC Lubumbashi Sport     v FC Saint-Eloi Lupopo     0-3
+  Thu Mar 20
+           CS Don Bosco            v FC Tanganyika            1-0
+  Sun Mar 30
+           AS Simba                v TP Mazembe               1-0
+
+▪ Group 1, Matchday 18
+  Sun Feb 16
+           FC Tanganyika           v US Panda B52             3-1
+  Sun Mar 2
+           CS Don Bosco            v FC Lubumbashi Sport      1-1
+  Tue Mar 4
+           FC Saint-Eloi Lupopo    v AS Simba                 1-1
+  Wed Mar 19
+           AS Malole               v SM Sanga Balende         0-0
+  Tue Apr 8
+           TP Mazembe              v Blessing FC              4-0
+  Sun Apr 13
+           US Tshinkunku           v JS Groupe Bazano         1-0
+
+▪ Group 1, Matchday 19
+  Sun Mar 2
+           US Panda B52            v US Tshinkunku            0-1
+  Fri Mar 7
+           AS Simba                v CS Don Bosco             1-0
+  Thu Mar 13
+           JS Groupe Bazano        v AS Malole                0-1
+  Fri Mar 14
+           Blessing FC             v FC Saint-Eloi Lupopo     2-0
+  Sun Mar 23
+           FC Lubumbashi Sport     v FC Tanganyika            2-0
+  Sun Apr 13
+           SM Sanga Balende        v TP Mazembe               3-0 [awarded]
+
+▪ Group 1, Matchday 20
+  Wed Feb 19
+           FC Lubumbashi Sport     v AS Simba                 0-2
+  Sat Mar 1
+           FC Saint-Eloi Lupopo    v SM Sanga Balende         1-0
+  Wed Mar 5
+           TP Mazembe              v JS Groupe Bazano         5-1
+  Mon Mar 17
+           CS Don Bosco            v Blessing FC              0-0
+  Sun Mar 30
+           FC Tanganyika           v US Tshinkunku            3-0 [awarded]
+  Tue Apr 1
+           AS Malole               v US Panda B52             3-0 [awarded]
+
+▪ Group 1, Matchday 21
+  Sat Feb 15
+           US Tshinkunku           v AS Malole                0-0
+  Wed Mar 5
+           FC Lubumbashi Sport     v Blessing FC              1-2
+  Mon Mar 10
+           AS Simba                v FC Tanganyika            1-0
+  Thu Mar 13
+           US Panda B52            v TP Mazembe               0-4
+  Sun Mar 30
+           JS Groupe Bazano        v FC Saint-Eloi Lupopo     0-1
+  Thu Apr 3
+           SM Sanga Balende        v CS Don Bosco             3-0 [awarded]
+
+▪ Group 1, Matchday 22
+  Sun Feb 16
+           AS Simba                v Blessing FC              0-0
+  Sat Mar 1
+           FC Tanganyika           v AS Malole                2-1
+  Sun Mar 9
+           FC Lubumbashi Sport     v SM Sanga Balende         1-1
+           TP Mazembe              v US Tshinkunku            3-0
+  Mon Mar 10
+           FC Saint-Eloi Lupopo    v US Panda B52             4-0
+           CS Don Bosco            v JS Groupe Bazano         2-0
+
+▪ Playoff Stage, Matchday 1
+  Wed Apr 23
+           AS Maniema Union        v AF Anges Verts           2-0
+           FC Saint-Eloi Lupopo    v FC Tanganyika            1-0
+           TP Mazembe              v CS Don Bosco             2-1
+           Les Aigles du Congo     v AS Vita Club             3-0 [awarded]
+  Thu Apr 24
+           AC Rangers              v DC Motema Pembe          2-3
+  Sun May 11
+           SM Sanga Balende        v AS Simba                 1-1
+
+▪ Playoff Stage, Matchday 2
+  Sat Apr 26
+           FC Tanganyika           v Les Aigles du Congo      1-2
+           AF Anges Verts          v FC Saint-Eloi Lupopo     0-4
+  Sun Apr 27
+           CS Don Bosco            v AS Maniema Union         0-1
+           AS Simba                v AC Rangers               0-0
+           DC Motema Pembe         v TP Mazembe               0-1
+  Tue Apr 29
+           AS Vita Club            v SM Sanga Balende         1-0
+
+▪ Playoff Stage, Matchday 3
+  Sat May 3
+           Les Aigles du Congo     v AF Anges Verts           4-1
+  Sun May 4
+           SM Sanga Balende        v FC Tanganyika            0-1
+           AS Maniema Union        v TP Mazembe               3-0 [awarded]
+  Mon May 5
+           AS Simba                v DC Motema Pembe          2-1
+  Thu May 8
+           AC Rangers              v AS Vita Club             1-1
+  Sun May 25
+           FC Saint-Eloi Lupopo    v CS Don Bosco             1-0
+
+▪ Playoff Stage, Matchday 4
+  Wed Apr 30
+           FC Tanganyika           v AC Rangers               1-3
+  Wed May 7
+           CS Don Bosco            v Les Aigles du Congo      2-1
+  Thu May 8
+           TP Mazembe              v FC Saint-Eloi Lupopo     0-1
+  Wed May 14
+           AF Anges Verts          v SM Sanga Balende         2-2
+           AS Vita Club            v AS Simba                 3-0
+  Wed Jun 4
+           DC Motema Pembe         v AS Maniema Union         2-1
+
+▪ Playoff Stage, Matchday 5
+  Wed Apr 30
+           FC Saint-Eloi Lupopo    v AS Maniema Union         0-1
+           Les Aigles du Congo     v TP Mazembe               3-0 [awarded]
+  Sat May 17
+           SM Sanga Balende        v CS Don Bosco             0-0
+           AS Vita Club            v DC Motema Pembe          0-0
+  Tue Jun 3
+           AS Simba                v FC Tanganyika            1-2
+  Sat Jun 7
+           AC Rangers              v AF Anges Verts           8-1
+
+▪ Playoff Stage, Matchday 6
+  Sun May 4
+           CS Don Bosco            v AC Rangers               2-0
+  Wed May 14
+           AS Maniema Union        v Les Aigles du Congo      0-1
+  Sun May 18
+           AF Anges Verts          v AS Simba                 2-2
+  Wed May 21
+           DC Motema Pembe         v FC Saint-Eloi Lupopo     1-0
+  Sat May 24
+           FC Tanganyika           v AS Vita Club             1-0
+  Wed Jun 4
+           TP Mazembe              v SM Sanga Balende         3-0
+
+▪ Playoff Stage, Matchday 7
+  Wed Apr 30
+           AS Simba                v CS Don Bosco             0-1
+  Thu May 8
+           FC Tanganyika           v DC Motema Pembe          0-1
+           SM Sanga Balende        v AS Maniema Union         0-1
+  Sun May 11
+           AS Vita Club            v AF Anges Verts           1-0
+  Sun May 18
+           Les Aigles du Congo     v FC Saint-Eloi Lupopo     2-1
+  Mon May 26
+           AC Rangers              v TP Mazembe               0-2
+
+▪ Playoff Stage, Matchday 8
+  Sun May 11
+           AS Maniema Union        v AC Rangers               2-0
+  Sun May 25
+           DC Motema Pembe         v Les Aigles du Congo      3-1
+  Wed May 28
+           AF Anges Verts          v FC Tanganyika            2-4
+           CS Don Bosco            v AS Vita Club             0-0
+  Sat May 31
+           TP Mazembe              v AS Simba                 2-1
+  Sat Jun 7
+           FC Saint-Eloi Lupopo    v SM Sanga Balende         2-0
+
+▪ Playoff Stage, Matchday 9
+  Wed May 14
+           AC Rangers              v FC Saint-Eloi Lupopo     0-2
+           FC Tanganyika           v CS Don Bosco             2-5
+  Tue May 20
+           AS Vita Club            v TP Mazembe               0-0
+  Thu May 22
+           AS Simba                v AS Maniema Union         0-0
+  Sat May 31
+           AF Anges Verts          v DC Motema Pembe          1-2
+  Sun Jun 1
+           SM Sanga Balende        v Les Aigles du Congo      2-3
+
+▪ Playoff Stage, Matchday 10
+  Sun May 11
+           TP Mazembe              v FC Tanganyika            1-2
+  Wed May 28
+           FC Saint-Eloi Lupopo    v AS Simba                 1-0
+           DC Motema Pembe         v SM Sanga Balende         1-0
+  Thu May 29
+           AC Rangers              v Les Aigles du Congo      0-0
+  Sun Jun 1
+           AS Maniema Union        v AS Vita Club             3-0
+  Tue Jun 3
+           CS Don Bosco            v AF Anges Verts           3-0 [awarded]
+
+▪ Playoff Stage, Matchday 11
+  Sun May 11
+           CS Don Bosco            v DC Motema Pembe          2-1
+  Sun May 18
+           FC Tanganyika           v AS Maniema Union         1-2
+  Fri May 23
+           AC Rangers              v SM Sanga Balende         0-0
+           AF Anges Verts          v TP Mazembe               1-3
+  Wed Jun 4
+           AS Vita Club            v FC Saint-Eloi Lupopo     1-2
+  Fri Jun 6
+           AS Simba                v Les Aigles du Congo      1-0
+
+▪ Playoff Stage, Matchday 12
+  Sun Jun 8
+           CS Don Bosco            v TP Mazembe               0-4
+  Mon Jun 9
+           AS Vita Club            v Les Aigles du Congo      0-1
+  Tue Jun 10
+           AS Simba                v SM Sanga Balende         1-0
+           AF Anges Verts          v AS Maniema Union         0-5
+           FC Tanganyika           v FC Saint-Eloi Lupopo     0-1
+           DC Motema Pembe         v AC Rangers               4-0
+
+▪ Playoff Stage, Matchday 13
+  Sun Jun 15
+           AC Rangers              v AS Simba                 1-0
+           FC Saint-Eloi Lupopo    v AF Anges Verts           4-0
+           Les Aigles du Congo     v FC Tanganyika            4-1
+  Mon Jun 16
+           AS Maniema Union        v CS Don Bosco             0-2
+           SM Sanga Balende        v AS Vita Club             0-0
+  Wed Jun 18
+           TP Mazembe              v DC Motema Pembe          2-0
+
+▪ Playoff Stage, Matchday 14
+  Sat Jun 21
+           CS Don Bosco            v FC Saint-Eloi Lupopo     1-1
+           AF Anges Verts          v Les Aigles du Congo      1-4
+           TP Mazembe              v AS Maniema Union         1-0
+           FC Tanganyika           v SM Sanga Balende         3-0 [awarded]
+           AS Vita Club            v AC Rangers               3-1
+           DC Motema Pembe         v AS Simba                 3-0 [awarded]
+
+▪ Playoff Stage, Matchday 15
+  Wed Jun 18
+           SM Sanga Balende        v AF Anges Verts           1-1
+           AC Rangers              v FC Tanganyika            1-1
+           Les Aigles du Congo     v CS Don Bosco             1-0
+  Tue Jun 24
+           FC Saint-Eloi Lupopo    v TP Mazembe               1-1
+           AS Simba                v AS Vita Club             0-0
+           AS Maniema Union        v DC Motema Pembe          3-0 [awarded]
+
+▪ Playoff Stage, Matchday 16
+  Tue Jun 24
+           CS Don Bosco            v SM Sanga Balende         3-0 [awarded]
+  Fri Jun 27
+           FC Tanganyika           v AS Simba                 0-2
+           AF Anges Verts          v AC Rangers               3-3
+           TP Mazembe              v Les Aigles du Congo      1-1
+           AS Maniema Union        v FC Saint-Eloi Lupopo     0-0
+           DC Motema Pembe         v AS Vita Club             1-0
