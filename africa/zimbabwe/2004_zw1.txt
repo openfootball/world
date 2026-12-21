@@ -1,0 +1,380 @@
+= Zimbabwe | Premier Soccer League 2004
+
+# Date       Sat Mar 06 2004 - Fri Dec 17 2004 (286d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesz/zimb04.html
+# Left out   CAPS United v Lancashire Steel  2004-03-21 (postponed)
+
+
+▪ Matchday 1
+  Sat Mar 6 2004
+           Highlanders      v Sporting Lions    3-1
+           Railstars        v Shabanie Mine     0-4
+           Kwekwe Cables    v Eiffel Flats      0-3
+  Sun Mar 7
+           CAPS United      v Black Rhinos      3-1
+           Masvingo United  v Njube Sundowns    1-0
+           Hwange           v Lancashire Steel  1-1
+  Wed Mar 10
+           AmaZulu          v Motor Action      1-1
+           Dynamos          v Zimbabwe Saints   2-4
+
+▪ Matchday 2
+  Sat Mar 13
+           Motor Action     v Kwekwe Cables     0-1
+           Sporting Lions   v Dynamos           0-3
+           Njube Sundowns   v CAPS United       1-2
+           Eiffel Flats     v Hwange            1-0
+  Sun Mar 14
+           Black Rhinos     v Highlanders       1-0
+           Lancashire Steel v Masvingo United   1-0
+           Shabanie Mine    v AmaZulu           4-1
+           Zimbabwe Saints  v Railstars         1-5
+
+▪ Matchday 3
+  Sat Mar 20
+           Kwekwe Cables    v Shabanie Mine     0-2
+           Black Rhinos     v Sporting Lions    2-0
+  Sun Mar 21
+           Hwange           v Motor Action      2-1
+           Masvingo United  v Eiffel Flats      3-0
+           Highlanders      v Njube Sundowns    2-1
+  Wed Mar 24
+           AmaZulu          v Zimbabwe Saints   4-1
+  Thu Mar 25
+           Railstars        v Dynamos           2-0
+  Wed Mar 31
+           CAPS United      v Lancashire Steel  3-0
+
+▪ Matchday 4
+  Sat Mar 27
+           Sporting Lions   v Railstars         2-4
+           Njube Sundowns   v Black Rhinos      3-1
+           Motor Action     v Masvingo United   1-1
+           Eiffel Flats     v CAPS United       0-1
+  Sun Mar 28
+           Dynamos          v AmaZulu           3-1
+           Lancashire Steel v Highlanders       0-0
+           Shabanie Mine    v Hwange            2-1
+           Zimbabwe Saints  v Kwekwe Cables     1-4
+
+▪ Matchday 5
+  Fri Apr 9
+           Njube Sundowns   v Sporting Lions    2-1
+           Black Rhinos     v Lancashire Steel  1-1
+           Hwange           v Zimbabwe Saints   3-1
+           Masvingo United  v Shabanie Mine     1-3
+           Highlanders      v Eiffel Flats      3-0
+           CAPS United      v Motor Action      2-1
+  Thu Apr 15
+           Kwekwe Cables    v Dynamos           0-3
+           AmaZulu          v Railstars         0-1
+
+▪ Matchday 6
+  Fri Apr 9
+           Railstars        v Kwekwe Cables     3-2
+  Mon Apr 12
+           Zimbabwe Saints  v Masvingo United   0-2
+           Lancashire Steel v Njube Sundowns    4-2
+           Eiffel Flats     v Black Rhinos      2-0
+           Motor Action     v Highlanders       0-0
+           Shabanie Mine    v CAPS United       0-1
+  Wed May 5
+           Sporting Lions   v AmaZulu           0-1
+  Thu May 6
+           Dynamos          v Hwange            0-0
+
+▪ Matchday 7
+  Sat Apr 24
+           Njube Sundowns   v Eiffel Flats      2-0
+           Black Rhinos     v Motor Action      2-5
+  Sun Apr 25
+           CAPS United      v Zimbabwe Saints   1-0
+           Highlanders      v Shabanie Mine     2-0
+           Lancashire Steel v Sporting Lions    4-1
+           Hwange           v Railstars         1-1
+  Thu May 13
+           Masvingo United  v Dynamos           3-3
+  Wed Jun 9
+           Kwekwe Cables    v AmaZulu           0-3
+
+▪ Matchday 8
+  Sat May 8
+           Motor Action     v Njube Sundowns    1-0
+           Railstars        v Masvingo United   0-0
+           Sporting Lions   v Kwekwe Cables     1-0
+  Sun May 9
+           AmaZulu          v Hwange            3-1
+           Dynamos          v CAPS United       1-2
+           Eiffel Flats     v Lancashire Steel  2-0
+           Zimbabwe Saints  v Highlanders       1-2
+           Shabanie Mine    v Black Rhinos      4-4
+
+▪ Matchday 9
+  Sat May 29
+           Njube Sundowns   v Shabanie Mine     0-3
+           Black Rhinos     v Zimbabwe Saints   1-1
+  Sun May 30
+           Eiffel Flats     v Sporting Lions    1-1
+           Hwange           v Kwekwe Cables     1-0
+           Masvingo United  v AmaZulu           1-2
+           CAPS United      v Railstars         2-1
+           Highlanders      v Dynamos           2-1
+           Lancashire Steel v Motor Action      0-1
+
+▪ Matchday 10
+  Sat Jun 5
+           Kwekwe Cables    v Masvingo United   1-3
+  Sun Jun 6
+           Dynamos          v Black Rhinos      0-0
+           Shabanie Mine    v Lancashire Steel  1-0
+           Zimbabwe Saints  v Njube Sundowns    0-3
+  Wed Jun 9
+           Sporting Lions   v Hwange            2-4
+  Thu Jun 10
+           Motor Action     v Eiffel Flats      0-1
+           Railstars        v Highlanders       0-1
+  Thu Jun 24
+           AmaZulu          v CAPS United       1-4
+
+▪ Matchday 11
+  Fri Jun 11
+           Njube Sundowns   v Dynamos           2-3
+  Sun Jun 13
+           Black Rhinos     v Railstars         1-2
+           CAPS United      v Kwekwe Cables     0-0
+           Eiffel Flats     v Shabanie Mine     0-2
+           Highlanders      v AmaZulu           0-1
+           Lancashire Steel v Zimbabwe Saints   1-1
+           Motor Action     v Sporting Lions    2-2
+           Masvingo United  v Hwange            2-0
+
+▪ Matchday 12
+  Sat Jun 26
+           Railstars        v Njube Sundowns    1-1
+           Sporting Lions   v Masvingo United   3-2
+           Dynamos          v Lancashire Steel  0-0
+  Sun Jun 27
+           AmaZulu          v Black Rhinos      0-2
+           Kwekwe Cables    v Highlanders       1-1
+           Shabanie Mine    v Motor Action      1-2
+           Hwange           v CAPS United       0-4
+           Zimbabwe Saints  v Eiffel Flats      0-2
+
+▪ Matchday 13
+  Sat Jul 3
+           Black Rhinos     v Kwekwe Cables     4-0
+  Sun Jul 4
+           CAPS United      v Masvingo United   5-0
+           Highlanders      v Hwange            1-0
+           Lancashire Steel v Railstars         2-0
+           Eiffel Flats     v Dynamos           1-2
+           Motor Action     v Zimbabwe Saints   3-0
+           Shabanie Mine    v Sporting Lions    2-0
+  Wed Jul 7
+           Njube Sundowns   v AmaZulu           2-1
+
+▪ Matchday 14
+  Sat Jul 10
+           Railstars        v Eiffel Flats      0-0
+           Sporting Lions   v CAPS United       0-2
+  Sun Jul 11
+           AmaZulu          v Lancashire Steel  3-0
+           Dynamos          v Motor Action      1-1
+           Kwekwe Cables    v Njube Sundowns    1-0
+           Masvingo United  v Highlanders       1-2
+           Hwange           v Black Rhinos      0-0
+           Zimbabwe Saints  v Shabanie Mine     2-5
+
+▪ Matchday 15
+  Sat Jul 17
+           Lancashire Steel v Kwekwe Cables     1-2
+           Motor Action     v Railstars         1-0
+           Sporting Lions   v Zimbabwe Saints   2-0
+           Njube Sundowns   v Hwange            3-2
+  Sun Jul 18
+           Black Rhinos     v Masvingo United   1-1
+           Eiffel Flats     v AmaZulu           1-2
+           Highlanders      v CAPS United       3-3
+           Shabanie Mine    v Dynamos           1-1
+
+▪ Matchday 16
+  Sat Jul 31
+           Dynamos          v Shabanie Mine     1-1
+           Kwekwe Cables    v Lancashire Steel  2-1
+           Railstars        v Motor Action      1-1
+  Sun Aug 1
+           AmaZulu          v Eiffel Flats      2-1
+           CAPS United      v Highlanders       3-4
+           Masvingo United  v Black Rhinos      2-2
+           Hwange           v Njube Sundowns    2-0
+           Zimbabwe Saints  v Sporting Lions    1-1
+
+▪ Matchday 17
+  Sat Aug 7
+           Eiffel Flats     v Kwekwe Cables     1-3
+           Motor Action     v AmaZulu           2-0 [awarded]
+           Sporting Lions   v Highlanders       0-1
+           Njube Sundowns   v Masvingo United   1-0
+  Sun Aug 8
+           Black Rhinos     v CAPS United       0-2
+           Lancashire Steel v Hwange            2-2
+           Shabanie Mine    v Railstars         4-3
+           Zimbabwe Saints  v Dynamos           0-2
+
+▪ Matchday 18
+  Sat Aug 14
+           Dynamos          v Sporting Lions    3-0
+           Railstars        v Zimbabwe Saints   2-1
+           Kwekwe Cables    v Motor Action      0-2
+  Sun Aug 15
+           AmaZulu          v Shabanie Mine     1-1
+           CAPS United      v Njube Sundowns    1-0
+           Highlanders      v Black Rhinos      0-0
+           Masvingo United  v Lancashire Steel  2-1
+           Hwange           v Eiffel Flats      1-1
+
+▪ Matchday 19
+  Sat Aug 28
+           Njube Sundowns   v Highlanders       0-1
+           Sporting Lions   v Black Rhinos      1-2
+           Motor Action     v Hwange            3-0
+           Eiffel Flats     v Masvingo United   0-0
+  Sun Aug 29
+           Zimbabwe Saints  v AmaZulu           0-5
+           Dynamos          v Railstars         2-2
+           Lancashire Steel v CAPS United       0-0
+           Shabanie Mine    v Kwekwe Cables     1-2
+
+▪ Matchday 20
+  Wed Sep 15
+           AmaZulu          v Dynamos           1-1
+           Black Rhinos     v Njube Sundowns    1-0
+           Kwekwe Cables    v Zimbabwe Saints   1-1
+           Railstars        v Sporting Lions    0-0
+           Hwange           v Shabanie Mine     1-0
+           CAPS United      v Eiffel Flats      1-0
+  Thu Sep 16
+           Highlanders      v Lancashire Steel  1-1
+  Sat Sep 18
+           Motor Action     v CAPS United       1-1
+           Sporting Lions   v Njube Sundowns    1-3
+           Zimbabwe Saints  v Hwange            1-1
+  Sun Sep 19
+           Dynamos          v Kwekwe Cables     1-1
+           Eiffel Flats     v Highlanders       1-0
+           Lancashire Steel v Black Rhinos      2-1
+           Shabanie Mine    v Masvingo United   0-0
+           Railstars        v AmaZulu           4-1
+  Wed Sep 22
+           Masvingo United  v Motor Action      [awarded]
+
+▪ Matchday 22
+  Sat Sep 25
+           Kwekwe Cables    v Railstars         0-0
+           Njube Sundowns   v Lancashire Steel  2-0
+           Black Rhinos     v Eiffel Flats      2-0
+  Sun Sep 26
+           AmaZulu          v Sporting Lions    2-1
+           CAPS United      v Shabanie Mine     3-0
+           Highlanders      v Motor Action      3-2
+           Masvingo United  v Zimbabwe Saints   0-0
+           Hwange           v Dynamos           0-0
+
+▪ Matchday 23
+  Sat Oct 16
+           Railstars        v Hwange            1-2
+           Eiffel Flats     v Njube Sundowns    3-0
+           Sporting Lions   v Lancashire Steel  0-1
+           Motor Action     v Black Rhinos      1-2
+  Sun Oct 17
+           Zimbabwe Saints  v CAPS United       1-5
+           Dynamos          v Masvingo United   2-0
+           Shabanie Mine    v Highlanders       0-2
+           AmaZulu          v Kwekwe Cables     6-1
+
+▪ Matchday 24
+  Sat Nov 6
+           Black Rhinos     v Shabanie Mine     0-1
+           Kwekwe Cables    v Sporting Lions    0-2
+           Njube Sundowns   v Motor Action      2-2
+  Sun Nov 7
+           CAPS United      v Dynamos           1-0
+           Highlanders      v Zimbabwe Saints   2-0
+           Lancashire Steel v Eiffel Flats      4-0
+           Masvingo United  v Railstars         2-1
+           Hwange           v AmaZulu           2-2
+
+▪ Matchday 25
+  Sat Nov 20
+           Motor Action     v Lancashire Steel  1-2
+           Kwekwe Cables    v Hwange            1-0
+           Railstars        v CAPS United       0-1
+           Sporting Lions   v Eiffel Flats      3-1
+  Sun Nov 21
+           AmaZulu          v Masvingo United   3-2
+           Shabanie Mine    v Njube Sundowns    1-5
+           Zimbabwe Saints  v Black Rhinos      2-2
+           Dynamos          v Highlanders       0-1
+
+▪ Matchday 26
+  Sat Nov 27
+           Black Rhinos     v Dynamos           1-0
+           Njube Sundowns   v Zimbabwe Saints   0-2
+           Eiffel Flats     v Motor Action      0-0
+  Sun Nov 28
+           Hwange           v Sporting Lions    2-1
+           CAPS United      v AmaZulu           4-1
+           Masvingo United  v Kwekwe Cables     6-1
+           Highlanders      v Railstars         2-1
+           Lancashire Steel v Shabanie Mine     1-1
+
+▪ Matchday 27
+  Wed Dec 1
+           Hwange           v Masvingo United   2-0
+           Kwekwe Cables    v CAPS United       1-5
+           Sporting Lions   v Motor Action      0-2 [awarded]
+           Dynamos          v Njube Sundowns    2-0
+           Railstars        v Black Rhinos      4-2
+           Shabanie Mine    v Eiffel Flats      4-2
+  Thu Dec 2
+           AmaZulu          v Highlanders       0-2
+           Zimbabwe Saints  v Lancashire Steel  0-1
+
+▪ Matchday 28
+  Sat Dec 4
+           CAPS United      v Hwange            5-1
+           Njube Sundowns   v Railstars         4-0
+           Motor Action     v Shabanie Mine     1-0
+  Sun Dec 5
+           Masvingo United  v Sporting Lions    2-0 [awarded]
+           Highlanders      v Kwekwe Cables     5-1
+           Black Rhinos     v AmaZulu           2-0
+           Lancashire Steel v Dynamos           1-1
+  Wed Dec 8
+           Eiffel Flats     v Zimbabwe Saints   2-1
+
+▪ Matchday 29
+  Sat Dec 11
+           Railstars        v Lancashire Steel  4-2
+           Sporting Lions   v Shabanie Mine     0-2 [awarded]
+  Sun Dec 12
+           AmaZulu          v Njube Sundowns    1-0
+           Kwekwe Cables    v Black Rhinos      3-2
+           Masvingo United  v CAPS United       1-2
+           Hwange           v Highlanders       1-0
+           Zimbabwe Saints  v Motor Action      0-3
+  Fri Dec 17
+           Dynamos          v Eiffel Flats      1-1
+
+▪ Matchday 30
+  Wed Dec 15
+           Eiffel Flats     v Railstars         2-1
+           CAPS United      v Sporting Lions    2-0 [awarded]
+           Lancashire Steel v AmaZulu           3-3
+           Motor Action     v Dynamos           0-1
+           Njube Sundowns   v Kwekwe Cables     1-2
+           Highlanders      v Masvingo United   0-0
+           Black Rhinos     v Hwange            3-1
+           Shabanie Mine    v Zimbabwe Saints   3-1

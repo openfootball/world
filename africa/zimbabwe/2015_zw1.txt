@@ -1,0 +1,376 @@
+= Zimbabwe | Premier Soccer League 2015
+
+# Date       Fri Mar 20 2015 - Sat Nov 28 2015 (253d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesz/zimb2015.html
+
+
+▪ Matchday 1
+  Fri Mar 20 2015
+           Harare City        v Tsholotsho Pirates  0-1
+  Sat Mar 21
+           FC Platinum        v Dongo Sawmills      2-2
+           Chicken Inn        v Flame Lily          2-1
+           Dynamos            v Buffaloes           3-0
+           ZPC Kariba FC      v Highlanders         2-0
+  Sun Mar 22
+           Triangle United FC v Hwange              5-2
+           How Mine           v Chapungu United     0-0
+           Whawha             v CAPS United         1-2
+
+▪ Matchday 2
+  Sat Mar 28
+           Harare City        v Chicken Inn         2-0
+           Flame Lily         v Whawha              1-1
+           Chapungu United    v Dynamos             0-1
+           Buffaloes          v Triangle United FC  1-1
+  Sun Mar 29
+           CAPS United        v FC Platinum         1-0
+           Dongo Sawmills     v How Mine            1-2
+           Tsholotsho Pirates v Highlanders         0-1
+           Hwange             v ZPC Kariba FC       3-3
+
+▪ Matchday 3
+  Thu Apr 2
+           How Mine           v CAPS United         3-0 [awarded]
+  Fri Apr 3
+           Whawha             v Harare City         1-1
+           Chicken Inn        v Tsholotsho Pirates  1-0
+           ZPC Kariba FC      v Buffaloes           5-2
+           Highlanders        v Hwange              1-0
+           Dynamos            v Dongo Sawmills      1-0
+           Triangle United FC v Chapungu United     3-0
+  Wed Apr 8
+           FC Platinum        v Flame Lily          3-0
+
+▪ Matchday 4
+  Sun Apr 5
+           Flame Lily         v How Mine            1-1
+  Mon Apr 6
+           Dongo Sawmills     v Triangle United FC  0-1
+           Chicken Inn        v Whawha              2-0
+           CAPS United        v Dynamos             1-1
+           Tsholotsho Pirates v Hwange              1-1
+           Buffaloes          v Highlanders         0-0
+  Wed Apr 22
+           Harare City        v FC Platinum         2-1
+           Chapungu United    v ZPC Kariba FC       2-1
+
+▪ Matchday 5
+  Sat Apr 11
+           FC Platinum        v Chicken Inn         1-3
+           How Mine           v Harare City         0-0
+           ZPC Kariba FC      v Dongo Sawmills      1-1
+  Sun Apr 12
+           Dynamos            v Flame Lily          1-0
+           Highlanders        v Chapungu United     0-1
+           Triangle United FC v CAPS United         4-0
+           Hwange             v Buffaloes           0-0
+           Whawha             v Tsholotsho Pirates  0-2
+
+▪ Matchday 6
+  Sat Apr 25
+           Chicken Inn        v How Mine            1-0
+           Harare City        v Dynamos             0-0
+           Flame Lily         v Triangle United FC  1-0
+           Whawha             v FC Platinum         2-1
+  Sun Apr 26
+           CAPS United        v ZPC Kariba FC       1-1
+           Dongo Sawmills     v Highlanders         0-1
+           Chapungu United    v Hwange              0-0
+           Tsholotsho Pirates v Buffaloes           0-0
+
+▪ Matchday 7
+  Fri May 1
+           FC Platinum        v Tsholotsho Pirates  3-0
+  Sat May 2
+           ZPC Kariba FC      v Flame Lily          1-1
+           How Mine           v Whawha              6-0
+  Sun May 3
+           Dynamos            v Chicken Inn         0-3
+           Highlanders        v CAPS United         0-1
+           Triangle United FC v Harare City         3-1
+           Buffaloes          v Chapungu United     2-2
+           Hwange             v Dongo Sawmills      2-2
+
+▪ Matchday 8
+  Wed May 6
+           Tsholotsho Pirates v Chapungu United     0-1
+           Harare City        v ZPC Kariba FC       2-1
+           FC Platinum        v How Mine            3-0
+           Flame Lily         v Highlanders         0-3
+           Dongo Sawmills     v Buffaloes           0-1
+           Chicken Inn        v Triangle United FC  0-0
+  Thu May 7
+           CAPS United        v Hwange              0-0
+           Whawha             v Dynamos             1-0
+
+▪ Matchday 9
+  Sat May 9
+           ZPC Kariba FC      v Chicken Inn         1-1
+           How Mine           v Tsholotsho Pirates  1-0
+           Chapungu United    v Dongo Sawmills      3-0
+  Sun May 10
+           Dynamos            v FC Platinum         1-0
+           Highlanders        v Harare City         1-1
+           Hwange             v Flame Lily          2-0
+           Triangle United FC v Whawha              6-0
+           Buffaloes          v CAPS United         0-0
+
+▪ Matchday 10
+  Fri May 15
+           Tsholotsho Pirates v Dongo Sawmills      1-1
+  Sat May 16
+           Chicken Inn        v Highlanders         2-1
+           Harare City        v Hwange              1-1
+           Flame Lily         v Buffaloes           2-0
+           Whawha             v ZPC Kariba FC       1-2
+  Sun May 17
+           FC Platinum        v Triangle United FC  3-2
+           CAPS United        v Chapungu United     0-2
+           How Mine           v Dynamos             0-1
+
+▪ Matchday 11
+  Sat May 23
+           ZPC Kariba FC      v FC Platinum         0-3
+           Hwange             v Chicken Inn         1-0
+           Chapungu United    v Flame Lily          1-0
+           Buffaloes          v Harare City         2-1
+  Sun May 24
+           Highlanders        v Whawha              2-0
+           Triangle United FC v How Mine            1-2
+           Dongo Sawmills     v CAPS United         0-2
+  Mon May 25
+           Dynamos            v Tsholotsho Pirates  0-0
+
+▪ Matchday 12
+  Fri May 29
+           Harare City        v Chapungu United     2-0
+  Sat May 30
+           Chicken Inn        v Buffaloes           3-0
+           FC Platinum        v Highlanders         2-2
+           Flame Lily         v Dongo Sawmills      1-2
+  Sun May 31
+           How Mine           v ZPC Kariba FC       2-1
+           Whawha             v Hwange              1-0
+           Tsholotsho Pirates v CAPS United         0-2
+           Dynamos            v Triangle United FC  1-1
+
+▪ Matchday 13
+  Sat Jun 6
+           ZPC Kariba FC      v Dynamos             1-1
+           Chapungu United    v Chicken Inn         1-2
+  Sun Jun 7
+           How Mine           v Highlanders         1-1
+           CAPS United        v Flame Lily          0-0
+           Dongo Sawmills     v Harare City         0-3
+           Hwange             v FC Platinum         1-1
+           Buffaloes          v Whawha              3-0
+           Triangle United FC v Tsholotsho Pirates  2-0
+
+▪ Matchday 14
+  Sat Jun 27
+           FC Platinum        v Buffaloes           4-1
+           Harare City        v CAPS United         0-0
+           Chicken Inn        v Dongo Sawmills      3-0 [awarded]
+  Sun Jun 28
+           Dynamos            v Highlanders         3-2
+           Triangle United FC v ZPC Kariba FC       1-0
+           How Mine           v Hwange              2-1
+           Whawha             v Chapungu United     0-0
+           Tsholotsho Pirates v Flame Lily          1-1
+
+▪ Matchday 15
+  Sat Jul 4
+           Chapungu United    v FC Platinum         0-0
+           ZPC Kariba FC      v Tsholotsho Pirates  0-1
+           Flame Lily         v Harare City         0-0
+  Sun Jul 5
+           CAPS United        v Chicken Inn         2-0
+           Hwange             v Dynamos             1-1
+           Highlanders        v Triangle United FC  1-1
+           Dongo Sawmills     v Whawha              1-0
+           Buffaloes          v How Mine            1-1
+
+▪ Matchday 16
+  Fri Jul 10
+           Tsholotsho Pirates v ZPC Kariba FC       0-0
+  Sat Jul 11
+           Chicken Inn        v CAPS United         0-0
+           FC Platinum        v Chapungu United     2-0
+           Harare City        v Flame Lily          2-2
+  Sun Jul 12
+           Dynamos            v Hwange              0-0
+           How Mine           v Buffaloes           1-0
+           Triangle United FC v Highlanders         0-0
+           Whawha             v Dongo Sawmills      0-0
+
+▪ Matchday 17
+  Sat Jul 25
+           ZPC Kariba FC      v Triangle United FC  1-2
+           Flame Lily         v Tsholotsho Pirates  2-2
+           Chapungu United    v Whawha              1-1
+  Sun Jul 26
+           Highlanders        v Dynamos             1-1
+           CAPS United        v Harare City         0-1
+           Buffaloes          v FC Platinum         0-3
+           Dongo Sawmills     v Chicken Inn         1-1
+           Hwange             v How Mine            2-0
+
+▪ Matchday 18
+  Sat Aug 15
+           Chicken Inn        v Chapungu United     2-0
+           FC Platinum        v Hwange              2-0
+           Flame Lily         v CAPS United         0-1
+           Harare City        v Dongo Sawmills      2-0
+           Tsholotsho Pirates v Triangle United FC  0-2
+  Sun Aug 16
+           Dynamos            v ZPC Kariba FC       2-1
+           Highlanders        v How Mine            5-1
+           Whawha             v Buffaloes           1-1
+
+▪ Matchday 19
+  Wed Aug 19
+           Triangle United FC v Dynamos             0-2
+           Buffaloes          v Chicken Inn         0-2
+           Chapungu United    v Harare City         1-1
+           ZPC Kariba FC      v How Mine            1-1
+           Hwange             v Whawha              3-0
+           Dongo Sawmills     v Flame Lily          0-0
+  Thu Aug 20
+           Highlanders        v FC Platinum         1-2
+           CAPS United        v Tsholotsho Pirates  1-1
+
+▪ Matchday 20
+  Sat Aug 22
+           Chicken Inn        v Hwange              0-1
+           Flame Lily         v Chapungu United     2-1
+  Sun Aug 23
+           Tsholotsho Pirates v Dynamos             1-1
+           Whawha             v Highlanders         1-0
+           CAPS United        v Dongo Sawmills      0-0
+           FC Platinum        v ZPC Kariba FC       0-0
+           How Mine           v Triangle United FC  0-0
+  Mon Aug 24
+           Harare City        v Buffaloes           1-1
+
+▪ Matchday 21
+  Sat Aug 29
+           ZPC Kariba FC      v Whawha              2-1
+  Sun Aug 30
+           Dynamos            v How Mine            1-0
+           Highlanders        v Chicken Inn         2-3
+           Chapungu United    v CAPS United         2-1
+           Triangle United FC v FC Platinum         0-1
+           Hwange             v Harare City         1-0
+           Buffaloes          v Flame Lily          2-0
+           Dongo Sawmills     v Tsholotsho Pirates  2-0
+
+▪ Matchday 22
+  Sat Sep 12
+           Harare City        v Highlanders         1-0
+           Chicken Inn        v ZPC Kariba FC       2-1
+           FC Platinum        v Dynamos             3-1
+           Flame Lily         v Hwange              2-2
+  Sun Sep 13
+           Whawha             v Triangle United FC  0-0
+           Dongo Sawmills     v Chapungu United     0-0
+           CAPS United        v Buffaloes           0-0
+           Tsholotsho Pirates v How Mine            2-1
+
+▪ Matchday 23
+  Wed Sep 16
+           Dynamos            v Whawha              5-1
+           How Mine           v FC Platinum         0-3
+           Hwange             v CAPS United         0-1
+           Triangle United FC v Chicken Inn         1-2
+           ZPC Kariba FC      v Harare City         2-0
+           Chapungu United    v Tsholotsho Pirates  2-1
+  Thu Sep 17
+           Highlanders        v Flame Lily          1-0
+           Buffaloes          v Dongo Sawmills      1-0
+
+▪ Matchday 24
+  Sat Sep 26
+           Tsholotsho Pirates v FC Platinum         0-0
+           Chapungu United    v Buffaloes           4-1
+           Flame Lily         v ZPC Kariba FC       0-1
+           Harare City        v Triangle United FC  0-0
+  Sun Sep 27
+           Chicken Inn        v Dynamos             0-1
+           Dongo Sawmills     v Hwange              0-1
+           Whawha             v How Mine            0-0
+           CAPS United        v Highlanders         3-1
+
+▪ Matchday 25
+  Sat Oct 10
+           How Mine           v Chicken Inn         1-2
+           ZPC Kariba FC      v CAPS United         2-1
+           FC Platinum        v Whawha              3-0
+           Buffaloes          v Tsholotsho Pirates  1-1
+  Sun Oct 11
+           Dynamos            v Harare City         0-0
+           Highlanders        v Dongo Sawmills      2-0
+           Triangle United FC v Flame Lily          0-3
+           Hwange             v Chapungu United     1-0
+
+▪ Matchday 26
+  Sat Oct 24
+           Flame Lily         v Dynamos             1-1
+           Harare City        v How Mine            2-2
+           Tsholotsho Pirates v Whawha              1-0
+  Sun Oct 25
+           Buffaloes          v Hwange              0-1
+           Dongo Sawmills     v ZPC Kariba FC       1-4
+  Wed Oct 28
+           Chapungu United    v Highlanders         1-1
+           Chicken Inn        v FC Platinum         1-1
+  Sun Nov 1
+           CAPS United        v Triangle United FC  1-1
+
+▪ Matchday 27
+  Sat Nov 7
+           FC Platinum        v Harare City         2-0
+           How Mine           v Flame Lily          0-0
+           ZPC Kariba FC      v Chapungu United     1-1
+           Whawha             v Chicken Inn         1-1
+  Sun Nov 8
+           Dynamos            v CAPS United         1-1
+           Highlanders        v Buffaloes           1-0
+           Triangle United FC v Dongo Sawmills      5-1
+           Hwange             v Tsholotsho Pirates  0-1
+
+▪ Matchday 28
+  Wed Nov 18
+           Dongo Sawmills     v Dynamos             1-2
+           Hwange             v Highlanders         2-4
+           Flame Lily         v FC Platinum         1-1
+           CAPS United        v How Mine            3-0
+           Buffaloes          v ZPC Kariba FC       2-1
+           Harare City        v Whawha              1-1
+           Tsholotsho Pirates v Chicken Inn         1-1
+           Chapungu United    v Triangle United FC  0-0
+
+▪ Matchday 29
+  Sat Nov 21
+           Chicken Inn        v Harare City         3-1
+           FC Platinum        v CAPS United         1-1
+           Dynamos            v Chapungu United     2-0
+           ZPC Kariba FC      v Hwange              2-2
+  Sun Nov 22
+           Triangle United FC v Buffaloes           2-1
+           Whawha             v Flame Lily          1-1
+           How Mine           v Dongo Sawmills      0-1
+           Highlanders        v Tsholotsho Pirates  2-1
+
+▪ Matchday 30
+  Sat Nov 28
+           Flame Lily         v Chicken Inn         1-2
+           Buffaloes          v Dynamos             0-1
+           Highlanders        v ZPC Kariba FC       0-1
+           CAPS United        v Whawha              3-1
+           Tsholotsho Pirates v Harare City         1-1
+           Hwange             v Triangle United FC  1-2
+           Dongo Sawmills     v FC Platinum         1-1
+           Chapungu United    v How Mine            0-0

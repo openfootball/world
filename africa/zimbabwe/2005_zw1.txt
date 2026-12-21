@@ -1,0 +1,386 @@
+= Zimbabwe | Premier Soccer League 2005
+
+# Date       Sat Mar 12 2005 - Sun Dec 11 2005 (274d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesz/zimb05.html
+# Left out   Lancashire Steel v Buymore  2005-10-22 (cancelled)
+# Left out   AmaZulu v Highlanders  2005-11-06 (cancelled)
+# Left out   Hwange v Masvingo United  2005-11-20 (abandoned)
+
+
+▪ Matchday 1
+  Sat Mar 12 2005
+           Njube Sundowns    v Motor Action       0-5
+  Sun Mar 13
+           Hwange            v Monomotapa United  0-1
+           Buymore           v AmaZulu            4-1
+           Lancashire Steel  v Chapungu United    4-0
+           Shabanie Mine     v Eiffel Wildcats    2-0
+           Highlanders       v Railstars          1-0
+           Dynamos           v Masvingo United    3-1
+  Sat Apr 30
+           Black Rhinos      v CAPS United        0-4
+
+▪ Matchday 2
+  Sat Mar 19
+           Motor Action      v Highlanders        0-0
+           Eiffel Wildcats   v Njube Sundowns     1-1
+           Railstars         v Dynamos            0-1
+  Sun Mar 20
+           Chapungu United   v Shabanie Mine      1-1
+           AmaZulu           v Lancashire Steel   6-1
+           Monomotapa United v Buymore            1-0
+           Masvingo United   v Black Rhinos       3-2
+  Wed May 18
+           CAPS United       v Hwange             0-1
+
+▪ Matchday 3
+  Sat Apr 2
+           Buymore           v CAPS United        0-2
+           Njube Sundowns    v Chapungu United    1-2
+           Railstars         v Masvingo United    0-1
+  Sun Apr 3
+           Hwange            v Black Rhinos       3-2
+           Lancashire Steel  v Monomotapa United  1-0
+           Shabanie Mine     v AmaZulu            4-2
+           Highlanders       v Eiffel Wildcats    0-0
+           Dynamos           v Motor Action       0-5
+
+▪ Matchday 4
+  Sat Apr 9
+           Black Rhinos      v Buymore            1-2
+           Motor Action      v Railstars          1-1
+           Eiffel Wildcats   v Dynamos            0-2
+  Sun Apr 10
+           Chapungu United   v Highlanders        0-0
+           AmaZulu           v Njube Sundowns     2-0
+           Monomotapa United v Shabanie Mine      2-1
+           Masvingo United   v Hwange             3-1
+  Wed Jun 22
+           CAPS United       v Lancashire Steel   3-0
+
+▪ Matchday 5
+  Sat Apr 23
+           Railstars         v Eiffel Wildcats    1-0
+           Njube Sundowns    v Monomotapa United  2-0
+           Motor Action      v Masvingo United    0-1
+           Buymore           v Hwange             1-1
+  Sun Apr 24
+           Dynamos           v Chapungu United    0-2
+           Lancashire Steel  v Black Rhinos       1-1
+           Shabanie Mine     v CAPS United        0-1
+           Highlanders       v AmaZulu            1-0
+
+▪ Matchday 6
+  Sat Apr 30
+           Eiffel Wildcats   v Motor Action       2-2
+           Chapungu United   v Railstars          0-2
+           Masvingo United   v Buymore            0-0
+  Sun May 1
+           Hwange            v Lancashire Steel   1-0
+           Monomotapa United v Highlanders        0-2
+  Mon May 2
+           CAPS United       v Njube Sundowns     1-0
+           Black Rhinos      v Shabanie Mine      2-3
+           AmaZulu           v Dynamos            3-2
+
+▪ Matchday 7
+  Fri May 6
+           Railstars         v AmaZulu            4-0
+  Sat May 7
+           Buymore           v Lancashire Steel   3-2
+           Njube Sundowns    v Black Rhinos       1-3
+           Motor Action      v Chapungu United    4-0
+           Eiffel Wildcats   v Masvingo United    1-1
+  Sun May 8
+           Shabanie Mine     v Hwange             2-1
+           Highlanders       v CAPS United        2-1
+           Dynamos           v Monomotapa United  0-1
+
+▪ Matchday 8
+  Sat May 21
+           Black Rhinos      v Highlanders        0-1
+           Buymore           v Shabanie Mine      2-0
+           Lancashire Steel  v Masvingo United    0-0
+  Sun May 22
+           CAPS United       v Dynamos            2-1
+           Hwange            v Njube Sundowns     1-1
+           Chapungu United   v Eiffel Wildcats    5-1
+           AmaZulu           v Motor Action       0-1
+           Monomotapa United v Railstars          3-2
+
+▪ Matchday 9
+  Wed May 25
+           Shabanie Mine     v Lancashire Steel   1-1
+           Njube Sundowns    v Buymore            1-0
+           Highlanders       v Hwange             1-1
+           Black Rhinos      v Dynamos            1-3
+           Motor Action      v Monomotapa United  1-0
+           Eiffel Wildcats   v AmaZulu            0-1
+           Masvingo United   v Chapungu United    1-2
+  Thu May 26
+           Railstars         v CAPS United        2-4
+
+▪ Matchday 10
+  Sat May 28
+           Buymore           v Highlanders        1-0
+  Sun May 29
+           CAPS United       v Motor Action       0-0
+           Shabanie Mine     v Masvingo United    1-2
+           Monomotapa United v Eiffel Wildcats    0-1
+           AmaZulu           v Chapungu United    2-0
+           Lancashire Steel  v Njube Sundowns     1-0
+           Hwange            v Dynamos            1-1
+           Black Rhinos      v Railstars          1-1
+
+▪ Matchday 11
+  Sat Jun 11
+           Njube Sundowns    v Shabanie Mine      2-0
+           Railstars         v Hwange             0-1
+           Motor Action      v Black Rhinos       3-1
+           Eiffel Wildcats   v CAPS United        0-1
+  Sun Jun 12
+           Highlanders       v Lancashire Steel   0-1
+           Dynamos           v Buymore            1-1
+           Chapungu United   v Monomotapa United  0-1
+           Masvingo United   v AmaZulu            1-0
+
+▪ Matchday 12
+  Wed May 18
+           Buymore           v Railstars          2-3
+           Njube Sundowns    v Masvingo United    1-2
+  Thu May 19
+           Black Rhinos      v Eiffel Wildcats    2-0
+           Hwange            v Motor Action       1-1
+           Lancashire Steel  v Dynamos            1-0
+           Shabanie Mine     v Highlanders        2-2
+           Monomotapa United v AmaZulu            3-2
+  Wed Jul 6
+           CAPS United       v Chapungu United    3-2
+
+▪ Matchday 13
+  Sat Jun 25
+           Railstars         v Lancashire Steel   1-3
+           Motor Action      v Buymore            2-1
+           Eiffel Wildcats   v Hwange             0-2
+  Sun Jun 26
+           Highlanders       v Njube Sundowns     0-0
+           Dynamos           v Shabanie Mine      1-0
+           Chapungu United   v Black Rhinos       0-2
+           AmaZulu           v CAPS United        1-2
+           Masvingo United   v Monomotapa United  1-2
+
+▪ Matchday 14
+  Sat Jul 2
+           Buymore           v Eiffel Wildcats    4-0
+           Njube Sundowns    v Dynamos            2-1
+  Sun Jul 3
+           Highlanders       v Masvingo United    0-0
+           Black Rhinos      v AmaZulu            2-0
+           Hwange            v Chapungu United    1-2
+           Lancashire Steel  v Motor Action       2-1
+           Shabanie Mine     v Railstars          1-3
+           CAPS United       v Monomotapa United  2-1
+
+▪ Matchday 15
+  Sat Jul 9
+           Eiffel Wildcats   v Lancashire Steel   0-2 [awarded]
+           Motor Action      v Shabanie Mine      0-1
+           Railstars         v Njube Sundowns     0-1
+  Sun Jul 10
+           Masvingo United   v CAPS United        0-1
+           Monomotapa United v Black Rhinos       2-3
+           AmaZulu           v Hwange             3-1
+           Chapungu United   v Buymore            1-2
+           Dynamos           v Highlanders        0-0
+
+▪ Matchday 16
+  Sat Jul 16
+           Black Rhinos      v Monomotapa United  1-1
+           Buymore           v Chapungu United    3-0
+           Njube Sundowns    v Railstars          2-0
+  Sun Jul 17
+           CAPS United       v Masvingo United    2-0
+           Hwange            v AmaZulu            1-2
+           Lancashire Steel  v Eiffel Wildcats    2-1
+           Highlanders       v Dynamos            1-1
+           Shabanie Mine     v Motor Action       0-1
+
+▪ Matchday 17
+  Sat Jul 23
+           Eiffel Wildcats   v Buymore            0-3
+           Motor Action      v Lancashire Steel   3-2
+           Railstars         v Shabanie Mine      3-2
+  Sun Jul 24
+           Masvingo United   v Highlanders        3-2
+           AmaZulu           v Black Rhinos       2-3
+           Chapungu United   v Hwange             1-2
+           Dynamos           v Njube Sundowns     0-0
+           Monomotapa United v CAPS United        0-0
+
+▪ Matchday 18
+  Sat Jul 30
+           Njube Sundowns    v Highlanders        0-1
+           Buymore           v Motor Action       2-0
+  Sun Jul 31
+           Shabanie Mine     v Dynamos            3-1
+           Lancashire Steel  v Railstars          2-0
+           Black Rhinos      v Chapungu United    1-2
+           CAPS United       v AmaZulu            1-0
+           Monomotapa United v Masvingo United    1-1
+  Sun Aug 14
+           Hwange            v Eiffel Wildcats    0-0
+
+▪ Matchday 19
+  Sat Aug 6
+           Eiffel Wildcats   v Black Rhinos       2-1
+           Motor Action      v Hwange             1-0
+           Railstars         v Buymore            1-0
+  Sun Aug 7
+           Chapungu United   v CAPS United        0-0
+           Dynamos           v Lancashire Steel   1-1
+           Highlanders       v Shabanie Mine      2-1
+           AmaZulu           v Monomotapa United  1-1
+           Masvingo United   v Njube Sundowns     3-1
+
+▪ Matchday 20
+  Sat Sep 10
+           Buymore           v Dynamos            2-0
+           Monomotapa United v Chapungu United    0-2
+  Sun Sep 11
+           Shabanie Mine     v Njube Sundowns     3-2
+           Hwange            v Railstars          1-0
+  Sun Oct 9
+           Lancashire Steel  v Highlanders        3-1
+           AmaZulu           v Masvingo United    0-3
+  Wed Oct 12
+           CAPS United       v Eiffel Wildcats    1-2
+  Wed Nov 2
+           Black Rhinos      v Motor Action       1-1
+
+▪ Matchday 21
+  Sat Sep 17
+           Eiffel Wildcats   v Monomotapa United  1-1
+           Njube Sundowns    v Lancashire Steel   2-1
+           Railstars         v Black Rhinos       4-2
+  Sun Sep 18
+           Masvingo United   v Shabanie Mine      3-1
+           Chapungu United   v AmaZulu            1-3
+           Dynamos           v Hwange             2-0
+  Thu Nov 3
+           Highlanders       v Buymore            2-0
+  Sun Nov 13
+           Motor Action      v CAPS United        2-0
+
+▪ Matchday 22
+  Sat Sep 24
+           Buymore           v Njube Sundowns     3-1
+  Sun Sep 25
+           Lancashire Steel  v Shabanie Mine      1-2
+           Dynamos           v Black Rhinos       0-0
+           Monomotapa United v Motor Action       0-0
+           AmaZulu           v Eiffel Wildcats    1-0
+           Chapungu United   v Masvingo United    2-3
+  Wed Sep 28
+           CAPS United       v Railstars          1-0
+  Sun Nov 13
+           Hwange            v Highlanders        0-0
+
+▪ Matchday 23
+  Sat Oct 15
+           Njube Sundowns    v Hwange             1-1
+           Motor Action      v AmaZulu            2-0 [awarded]
+           Railstars         v Monomotapa United  1-0
+  Sun Oct 16
+           Dynamos           v CAPS United        1-2
+           Highlanders       v Black Rhinos       1-0
+           Shabanie Mine     v Buymore            2-0
+           Eiffel Wildcats   v Chapungu United    0-1
+           Masvingo United   v Lancashire Steel   1-0
+
+▪ Matchday 24
+  Sat Oct 22
+           Black Rhinos      v Njube Sundowns     3-0
+           Monomotapa United v Dynamos            3-0
+  Sun Oct 23
+           Hwange            v Shabanie Mine      0-0
+           CAPS United       v Highlanders        0-0
+           AmaZulu           v Railstars          1-4
+           Chapungu United   v Motor Action       3-1
+           Masvingo United   v Eiffel Wildcats    1-0
+  Wed Oct 26
+           Lancashire Steel  v Buymore            2-0
+
+▪ Matchday 25
+  Sat Oct 29
+           Njube Sundowns    v CAPS United        2-0
+           Motor Action      v Eiffel Wildcats    0-1
+           Railstars         v Chapungu United    1-0
+           Buymore           v Masvingo United    1-0
+  Sun Oct 30
+           Shabanie Mine     v Black Rhinos       1-0
+           Lancashire Steel  v Hwange             0-1
+           Dynamos           v AmaZulu            2-0
+           Highlanders       v Monomotapa United  1-0
+
+▪ Matchday 26
+  Sat Nov 5
+           Eiffel Wildcats   v Railstars          1-0
+  Sun Nov 6
+           Monomotapa United v Njube Sundowns     0-0
+           Black Rhinos      v Lancashire Steel   1-0
+           Chapungu United   v Dynamos            3-1
+           Masvingo United   v Motor Action       2-1
+           Hwange            v Buymore            3-1
+           CAPS United       v Shabanie Mine      2-0
+  Thu Dec 1
+           AmaZulu           v Highlanders        2-4
+
+▪ Matchday 27
+  Sat Nov 19
+           Buymore           v Black Rhinos       1-1
+           Railstars         v Motor Action       2-1
+           Njube Sundowns    v AmaZulu            2-0 [awarded]
+           Lancashire Steel  v CAPS United        1-1
+  Sun Nov 20
+           Dynamos           v Eiffel Wildcats    2-1
+           Highlanders       v Chapungu United    1-0
+           Shabanie Mine     v Monomotapa United  1-0
+  Wed Nov 30
+           Hwange            v Masvingo United    1-2
+
+▪ Matchday 28
+  Sat Nov 26
+           Monomotapa United v Lancashire Steel   1-0
+  Sun Nov 27
+           Black Rhinos      v Hwange             2-1
+           CAPS United       v Buymore            0-0
+           AmaZulu           v Shabanie Mine      4-1
+           Chapungu United   v Njube Sundowns     1-0
+           Eiffel Wildcats   v Highlanders        1-1
+           Motor Action      v Dynamos            1-4
+           Masvingo United   v Railstars          4-1
+
+▪ Matchday 29
+  Sat Dec 3
+           Buymore           v Monomotapa United  1-2
+  Sun Dec 4
+           Njube Sundowns    v Eiffel Wildcats    1-0
+           Black Rhinos      v Masvingo United    1-0
+           Hwange            v CAPS United        0-0
+           Dynamos           v Railstars          5-0
+           Highlanders       v Motor Action       2-1
+           Shabanie Mine     v Chapungu United    1-0
+           Lancashire Steel  v AmaZulu            3-1
+
+▪ Matchday 30
+  Sun Dec 11
+           CAPS United       v Black Rhinos       0-3
+           Monomotapa United v Hwange             0-1
+           AmaZulu           v Buymore            1-0
+           Chapungu United   v Lancashire Steel   2-1
+           Eiffel Wildcats   v Shabanie Mine      0-0
+           Motor Action      v Njube Sundowns     5-2
+           Railstars         v Highlanders        2-1
+           Masvingo United   v Dynamos            1-2
