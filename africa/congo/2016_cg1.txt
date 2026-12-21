@@ -1,0 +1,633 @@
+= Congo | Ligue 1 2016
+
+# Date       Sat Jan 09 2016 - Sun Oct 23 2016 (288d)
+# Teams      20
+# Matches    377
+# Source     https://www.rsssf.org/tablesk/kong2016.html
+# No date    Nico-Nicoyé de Pointe-Noire v Tongo FC Jambon  2-1
+# No date    Jeunes Fauves de Dolisie v FC Kondzo  1-1
+# No date    AS Ponténégrine v V.Club Mokanda  2-2
+# Left out   Munisport Atlantic v Étoile du Congo  2016-02-20 (abandoned)
+
+
+▪ Matchday 1
+  Sat Jan 9 2016
+           AS Cheminots                 v Tongo FC Jambon               1-0
+           CARA de Brazzaville          v JS Poto-Poto                  2-1
+           FC Kondzo                    v Saint Michel de Ouénzé        2-2
+           V.Club Mokanda               v Munisport Atlantic            0-3 [awarded]
+  Sun Jan 10
+           Étoile du Congo              v Inter Club de Brazzaville     2-2
+           Pigeon Vert de Pointe-Noire  v Jeunes Fauves de Dolisie      0-0
+           AS Kimbonguéla de Kinkala    v Diables Noirs de Brazzaville  0-1
+           AC Léopards de Dolisie       v Nico-Nicoyé de Pointe-Noire   0-0
+           Patronage Sainte-Anne        v JS Talangaï                   1-2
+           AS Ponténégrine              v La Mancha de Pointe-Noire     0-0
+
+▪ Matchday 2
+  Tue Jan 12
+           V.Club Mokanda               v Saint Michel de Ouénzé        1-1
+  Wed Jan 13
+           AC Léopards de Dolisie       v Jeunes Fauves de Dolisie      1-1
+           Pigeon Vert de Pointe-Noire  v Tongo FC Jambon               0-2
+           Munisport Atlantic           v AS Cheminots                  2-2
+           Inter Club de Brazzaville    v Patronage Sainte-Anne         0-2
+           JS Poto-Poto                 v Étoile du Congo               2-2
+           AS Kimbonguéla de Kinkala    v CARA de Brazzaville           0-1
+  Thu Jan 14
+           AS Ponténégrine              v FC Kondzo                     1-1
+           Nico-Nicoyé de Pointe-Noire  v La Mancha de Pointe-Noire     0-2
+           Diables Noirs de Brazzaville v JS Talangaï                   2-0
+
+▪ Matchday 3
+  Sat Jan 16
+           Inter Club de Brazzaville    v AS Cheminots                  3-1
+           Étoile du Congo              v CARA de Brazzaville           2-3
+           Pigeon Vert de Pointe-Noire  v AS Ponténégrine               1-2
+           Munisport Atlantic           v Jeunes Fauves de Dolisie      0-4
+  Sun Jan 17
+           Tongo FC Jambon              v JS Poto-Poto                  0-3
+           Diables Noirs de Brazzaville v V.Club Mokanda                3-0
+           Nico-Nicoyé de Pointe-Noire  v Patronage Sainte-Anne         0-1
+           La Mancha de Pointe-Noire    v Saint Michel de Ouénzé        2-0
+           AS Kimbonguéla de Kinkala    v JS Talangaï                   0-0
+           AC Léopards de Dolisie       v FC Kondzo                     3-0
+
+▪ Matchday 4
+  Wed Jan 20
+           JS Talangaï                  v V.Club Mokanda                0-0
+           Tongo FC Jambon              v Étoile du Congo               0-1
+           Nico-Nicoyé de Pointe-Noire  v FC Kondzo                     2-1
+           Pigeon Vert de Pointe-Noire  v Saint Michel de Ouénzé        0-2
+  Thu Jan 21
+           JS Poto-Poto                 v AS Cheminots                  1-0
+           Inter Club de Brazzaville    v La Mancha de Pointe-Noire     2-3
+           Munisport Atlantic           v Diables Noirs de Brazzaville  0-2
+           AS Ponténégrine              v CARA de Brazzaville           0-1
+           AS Kimbonguéla de Kinkala    v AC Léopards de Dolisie        0-3
+           Jeunes Fauves de Dolisie     v Patronage Sainte-Anne         0-0
+
+▪ Matchday 5
+  Sat Jan 23
+           Étoile du Congo              v Saint Michel de Ouénzé        1-0
+           Pigeon Vert de Pointe-Noire  v JS Talangaï                   0-4
+  Sun Jan 24
+           JS Poto-Poto                 v La Mancha de Pointe-Noire     0-0
+           Inter Club de Brazzaville    v AC Léopards de Dolisie        0-3
+           Nico-Nicoyé de Pointe-Noire  v CARA de Brazzaville           0-0
+           AS Ponténégrine              v Patronage Sainte-Anne         0-3 [awarded]
+           AS Kimbonguéla de Kinkala    v AS Cheminots                  1-0
+           Jeunes Fauves de Dolisie     v Diables Noirs de Brazzaville  0-1
+  Mon Jan 25
+           FC Kondzo                    v Munisport Atlantic            3-1
+           Tongo FC Jambon              v V.Club Mokanda                1-2
+
+▪ Matchday 6
+  Thu Jan 28
+           FC Kondzo                    v Pigeon Vert de Pointe-Noire   5-0
+           JS Talangaï                  v Saint Michel de Ouénzé        2-1
+           AS Ponténégrine              v Inter Club de Brazzaville     2-3
+           Nico-Nicoyé de Pointe-Noire  v Munisport Atlantic            2-0
+  Sat Jan 30
+           CARA de Brazzaville          v Jeunes Fauves de Dolisie      1-0
+           JS Poto-Poto                 v AS Kimbonguéla de Kinkala     1-0
+  Sun Jan 31
+           Tongo FC Jambon              v Diables Noirs de Brazzaville  1-2
+           La Mancha de Pointe-Noire    v Étoile du Congo               1-2
+           V.Club Mokanda               v AS Cheminots                  2-0
+           Patronage Sainte-Anne        v AC Léopards de Dolisie        1-3
+
+▪ Matchday 7
+  Tue Feb 2
+           CARA de Brazzaville          v FC Kondzo                     1-1
+           AS Ponténégrine              v Saint Michel de Ouénzé        0-0
+  Wed Feb 3
+           JS Poto-Poto                 v Diables Noirs de Brazzaville  0-1
+           JS Talangaï                  v Tongo FC Jambon               3-0
+           La Mancha de Pointe-Noire    v Pigeon Vert de Pointe-Noire   2-0
+           Nico-Nicoyé de Pointe-Noire  v Étoile du Congo               1-1
+           Patronage Sainte-Anne        v AS Kimbonguéla de Kinkala     0-2
+  Thu Feb 4
+           V.Club Mokanda               v Inter Club de Brazzaville     0-2
+           Jeunes Fauves de Dolisie     v AS Cheminots                  0-0
+           AC Léopards de Dolisie       v Munisport Atlantic            2-0
+
+▪ Matchday 8
+  Sat Feb 6
+           Tongo FC Jambon              v AS Ponténégrine               0-2
+           FC Kondzo                    v JS Poto-Poto                  0-5
+           La Mancha de Pointe-Noire    v AS Kimbonguéla de Kinkala     2-0
+  Sun Feb 7
+           JS Talangaï                  v AC Léopards de Dolisie        2-2
+           Diables Noirs de Brazzaville v Étoile du Congo               0-0
+           Nico-Nicoyé de Pointe-Noire  v V.Club Mokanda                1-1
+           AS Cheminots                 v Patronage Sainte-Anne         2-0
+           Jeunes Fauves de Dolisie     v Saint Michel de Ouénzé        1-0
+  Mon Feb 8
+           CARA de Brazzaville          v Pigeon Vert de Pointe-Noire   1-0
+           Munisport Atlantic           v Inter Club de Brazzaville     1-2
+
+▪ Matchday 9
+  Wed Feb 10
+           Tongo FC Jambon              v AC Léopards de Dolisie        1-2
+           Jeunes Fauves de Dolisie     v AS Kimbonguéla de Kinkala     1-1
+  Thu Feb 11
+           Patronage Sainte-Anne        v FC Kondzo                     0-0
+           Munisport Atlantic           v JS Talangaï                   0-1
+  Fri Feb 12
+           Inter Club de Brazzaville    v JS Poto-Poto                  0-1
+           CARA de Brazzaville          v Saint Michel de Ouénzé        5-0
+  Sun Mar 6
+           Nico-Nicoyé de Pointe-Noire  v Pigeon Vert de Pointe-Noire   1-1
+  Wed Apr 20
+           Étoile du Congo              v AS Ponténégrine               3-0
+  Mon Apr 25
+           La Mancha de Pointe-Noire    v V.Club Mokanda                0-1
+           Diables Noirs de Brazzaville v AS Cheminots                  3-0
+
+▪ Matchday 10
+  Sun Feb 14
+           AS Ponténégrine              v JS Talangaï                   1-3
+  Tue Feb 16
+           Munisport Atlantic           v Tongo FC Jambon               1-1
+           FC Kondzo                    v La Mancha de Pointe-Noire     0-0
+  Wed Feb 17
+           Diables Noirs de Brazzaville v Patronage Sainte-Anne         0-1
+           Étoile du Congo              v AS Cheminots                  4-0
+           Nico-Nicoyé de Pointe-Noire  v JS Poto-Poto                  1-0
+           AS Kimbonguéla de Kinkala    v Saint Michel de Ouénzé        2-2
+           AC Léopards de Dolisie       v Pigeon Vert de Pointe-Noire   4-0
+           Jeunes Fauves de Dolisie     v Inter Club de Brazzaville     2-1
+  Thu Feb 18
+           CARA de Brazzaville          v V.Club Mokanda                0-0
+
+▪ Matchday 11
+  Sat Feb 20
+           JS Talangaï                  v AS Cheminots                  5-1
+           Saint Michel de Ouénzé       v Nico-Nicoyé de Pointe-Noire   1-1
+           AS Ponténégrine              v AC Léopards de Dolisie        0-2
+  Sun Feb 21
+           Patronage Sainte-Anne        v La Mancha de Pointe-Noire     0-0
+           CARA de Brazzaville          v Diables Noirs de Brazzaville  1-2
+           V.Club Mokanda               v JS Poto-Poto                  1-2
+           Pigeon Vert de Pointe-Noire  v Inter Club de Brazzaville     0-3
+           AS Kimbonguéla de Kinkala    v FC Kondzo                     0-1
+           Jeunes Fauves de Dolisie     v Tongo FC Jambon               0-0
+  Mon Feb 22
+           Munisport Atlantic           v Étoile du Congo               0-2
+
+▪ Matchday 12
+  Wed Feb 24
+           AS Cheminots                 v CARA de Brazzaville           0-2
+           AS Kimbonguéla de Kinkala    v Pigeon Vert de Pointe-Noire   2-0
+           Saint Michel de Ouénzé       v Inter Club de Brazzaville     3-2
+           AC Léopards de Dolisie       v JS Poto-Poto                  2-0
+  Thu Feb 25
+           FC Kondzo                    v Jeunes Fauves de Dolisie      3-3
+           Munisport Atlantic           v Patronage Sainte-Anne         1-1
+  Thu Mar 3
+           V.Club Mokanda               v AS Ponténégrine               0-2
+  Sun Mar 6
+           Étoile du Congo              v JS Talangaï                   1-0
+           La Mancha de Pointe-Noire    v Diables Noirs de Brazzaville  1-0
+           Tongo FC Jambon              v Nico-Nicoyé de Pointe-Noire   2-1
+
+▪ Matchday 13
+  Sat Feb 27
+           AS Ponténégrine              v JS Poto-Poto                  0-1
+  Sun Feb 28
+           La Mancha de Pointe-Noire    v Munisport Atlantic            0-0
+           AS Kimbonguéla de Kinkala    v Tongo FC Jambon               0-0
+  Mon Feb 29
+           Nico-Nicoyé de Pointe-Noire  v Jeunes Fauves de Dolisie      2-0
+           Inter Club de Brazzaville    v JS Talangaï                   0-1
+           Saint Michel de Ouénzé       v AS Cheminots                  2-0
+  Thu Mar 3
+           Pigeon Vert de Pointe-Noire  v Diables Noirs de Brazzaville  1-3
+           Étoile du Congo              v FC Kondzo                     1-0
+  Sun Mar 6
+           Patronage Sainte-Anne        v V.Club Mokanda                2-1
+           AC Léopards de Dolisie       v CARA de Brazzaville           2-1
+
+▪ Matchday 14
+  Wed Mar 9
+           Patronage Sainte-Anne        v CARA de Brazzaville           1-1
+           FC Kondzo                    v JS Talangaï                   2-4
+  Thu Mar 10
+           Pigeon Vert de Pointe-Noire  v Munisport Atlantic            3-1
+           AS Cheminots                 v AS Ponténégrine               1-1
+           Diables Noirs de Brazzaville v Nico-Nicoyé de Pointe-Noire   1-1
+  Fri Mar 11
+           Tongo FC Jambon              v Inter Club de Brazzaville     1-2
+           Saint Michel de Ouénzé       v JS Poto-Poto                  0-1
+  Sun Apr 3
+           La Mancha de Pointe-Noire    v AC Léopards de Dolisie        0-2
+  Sun May 1
+           Étoile du Congo              v Jeunes Fauves de Dolisie      5-0
+           AS Kimbonguéla de Kinkala    v V.Club Mokanda                1-2
+
+▪ Matchday 15
+  Mon Mar 14
+           Tongo FC Jambon              v Patronage Sainte-Anne         1-0
+           JS Talangaï                  v Nico-Nicoyé de Pointe-Noire   1-0
+  Tue Mar 15
+           Inter Club de Brazzaville    v CARA de Brazzaville           1-3
+           AS Cheminots                 v La Mancha de Pointe-Noire     1-0
+           JS Poto-Poto                 v Pigeon Vert de Pointe-Noire   1-0
+  Wed Mar 16
+           Jeunes Fauves de Dolisie     v AS Ponténégrine               1-1
+           Saint Michel de Ouénzé       v Munisport Atlantic            2-1
+           FC Kondzo                    v Diables Noirs de Brazzaville  0-5
+  Sun Apr 10
+           Étoile du Congo              v AS Kimbonguéla de Kinkala     5-0
+  Thu Apr 28
+           V.Club Mokanda               v AC Léopards de Dolisie        0-2
+
+▪ Matchday 16
+  Wed Mar 30
+           Pigeon Vert de Pointe-Noire  v V.Club Mokanda                0-1
+           AS Cheminots                 v FC Kondzo                     0-2
+           Inter Club de Brazzaville    v Diables Noirs de Brazzaville  3-0 [awarded]
+           Saint Michel de Ouénzé       v Patronage Sainte-Anne         1-1
+  Thu Mar 31
+           Munisport Atlantic           v AS Ponténégrine               0-1
+           JS Poto-Poto                 v JS Talangaï                   1-1
+           CARA de Brazzaville          v Tongo FC Jambon               0-0
+  Sun Apr 17
+           AS Kimbonguéla de Kinkala    v Nico-Nicoyé de Pointe-Noire   3-1
+  Sun Apr 24
+           AC Léopards de Dolisie       v Étoile du Congo               1-0
+  Fri Apr 29
+           Jeunes Fauves de Dolisie     v La Mancha de Pointe-Noire     2-1
+
+▪ Matchday 17
+  Sun Apr 3
+           CARA de Brazzaville          v JS Talangaï                   0-1
+           Patronage Sainte-Anne        v JS Poto-Poto                  0-1
+           Jeunes Fauves de Dolisie     v V.Club Mokanda                1-0
+           Pigeon Vert de Pointe-Noire  v Étoile du Congo               0-2
+  Mon Apr 4
+           AS Cheminots                 v Nico-Nicoyé de Pointe-Noire   2-0
+  Sat Apr 9
+           Saint Michel de Ouénzé       v AC Léopards de Dolisie        0-1
+           Tongo FC Jambon              v La Mancha de Pointe-Noire     1-1
+  Sun Apr 10
+           FC Kondzo                    v Inter Club de Brazzaville     1-0
+  Sun Apr 17
+           Diables Noirs de Brazzaville v AS Ponténégrine               3-0
+  Thu Apr 28
+           AS Kimbonguéla de Kinkala    v Munisport Atlantic            3-2
+
+▪ Matchday 18
+  Fri Apr 8
+           Pigeon Vert de Pointe-Noire  v AS Cheminots                  2-2
+  Tue Apr 12
+           CARA de Brazzaville          v La Mancha de Pointe-Noire     0-0
+           Tongo FC Jambon              v Saint Michel de Ouénzé        2-0
+  Wed Apr 13
+           Diables Noirs de Brazzaville v AC Léopards de Dolisie        0-2
+           Inter Club de Brazzaville    v Nico-Nicoyé de Pointe-Noire   1-2
+           Jeunes Fauves de Dolisie     v JS Talangaï                   0-5
+           Munisport Atlantic           v JS Poto-Poto                  0-1
+  Thu Apr 14
+           AS Kimbonguéla de Kinkala    v AS Ponténégrine               0-0
+  Fri Apr 15
+           Étoile du Congo              v Patronage Sainte-Anne         2-0
+  Wed May 4
+           FC Kondzo                    v V.Club Mokanda                1-0
+
+▪ Matchday 19
+  Sat Apr 16
+           La Mancha de Pointe-Noire    v JS Talangaï                   1-2
+  Sun Apr 17
+           AS Cheminots                 v AC Léopards de Dolisie        3-0 [awarded]
+           Jeunes Fauves de Dolisie     v JS Poto-Poto                  0-1
+  Mon Apr 18
+           Munisport Atlantic           v CARA de Brazzaville           1-0
+  Tue Apr 19
+           FC Kondzo                    v Tongo FC Jambon               0-1
+  Wed Apr 20
+           Diables Noirs de Brazzaville v Saint Michel de Ouénzé        0-2
+  Sun Apr 24
+           Patronage Sainte-Anne        v Pigeon Vert de Pointe-Noire   2-0
+           AS Kimbonguéla de Kinkala    v Inter Club de Brazzaville     1-0
+  Thu Apr 28
+           Nico-Nicoyé de Pointe-Noire  v AS Ponténégrine               0-1
+  Sun May 8
+           Étoile du Congo              v V.Club Mokanda                2-1
+
+▪ Matchday 20
+  Fri Jun 17
+           Tongo FC Jambon              v FC Kondzo                     2-0
+           Inter Club de Brazzaville    v AS Kimbonguéla de Kinkala     0-0
+  Sat Jun 18
+           CARA de Brazzaville          v Munisport Atlantic            2-1
+           JS Poto-Poto                 v Jeunes Fauves de Dolisie      3-0
+           AS Ponténégrine              v Nico-Nicoyé de Pointe-Noire   0-1
+  Sun Jun 19
+           Pigeon Vert de Pointe-Noire  v Patronage Sainte-Anne         1-0
+           JS Talangaï                  v La Mancha de Pointe-Noire     1-0
+           Saint Michel de Ouénzé       v Diables Noirs de Brazzaville  1-1
+           V.Club Mokanda               v Étoile du Congo               0-0
+           AC Léopards de Dolisie       v AS Cheminots                  0-0
+
+▪ Matchday 21
+  Tue Jun 21
+           Nico-Nicoyé de Pointe-Noire  v Inter Club de Brazzaville     0-1
+  Wed Jun 22
+           JS Talangaï                  v Jeunes Fauves de Dolisie      3-0
+           JS Poto-Poto                 v Munisport Atlantic            3-1
+           AS Cheminots                 v Pigeon Vert de Pointe-Noire   3-1
+           AS Ponténégrine              v AS Kimbonguéla de Kinkala     0-0
+  Thu Jun 23
+           Saint Michel de Ouénzé       v Tongo FC Jambon               0-1
+           Patronage Sainte-Anne        v Étoile du Congo               1-4
+           V.Club Mokanda               v FC Kondzo                     1-1
+           La Mancha de Pointe-Noire    v CARA de Brazzaville           0-1
+           AC Léopards de Dolisie       v Diables Noirs de Brazzaville  3-0
+
+▪ Matchday 22
+  Sun Jun 26
+           JS Poto-Poto                 v Patronage Sainte-Anne         2-0
+           JS Talangaï                  v CARA de Brazzaville           1-4
+           AC Léopards de Dolisie       v Saint Michel de Ouénzé        2-0
+           Nico-Nicoyé de Pointe-Noire  v AS Cheminots                  0-2
+           AS Ponténégrine              v Diables Noirs de Brazzaville  1-1
+  Mon Jun 27
+           Étoile du Congo              v Pigeon Vert de Pointe-Noire   4-0
+           Inter Club de Brazzaville    v FC Kondzo                     0-1
+           La Mancha de Pointe-Noire    v Tongo FC Jambon               2-1
+           V.Club Mokanda               v Jeunes Fauves de Dolisie      1-1
+  Thu Jul 7
+           Munisport Atlantic           v AS Kimbonguéla de Kinkala     1-3
+
+▪ Matchday 23
+  Sat Jul 2
+           Nico-Nicoyé de Pointe-Noire  v AS Kimbonguéla de Kinkala     1-0
+  Sun Jul 3
+           FC Kondzo                    v AS Cheminots                  2-0
+           Étoile du Congo              v AC Léopards de Dolisie        0-2
+  Mon Jul 4
+           JS Talangaï                  v JS Poto-Poto                  2-1
+           Tongo FC Jambon              v CARA de Brazzaville           0-1
+           La Mancha de Pointe-Noire    v Jeunes Fauves de Dolisie      2-0
+           AS Ponténégrine              v Munisport Atlantic            2-1
+  Tue Jul 5
+           Diables Noirs de Brazzaville v Inter Club de Brazzaville     2-0
+           Patronage Sainte-Anne        v Saint Michel de Ouénzé        1-2
+           V.Club Mokanda               v Pigeon Vert de Pointe-Noire   1-0
+
+▪ Matchday 24
+  Sat Jul 9
+           Patronage Sainte-Anne        v Tongo FC Jambon               1-0
+           Pigeon Vert de Pointe-Noire  v JS Poto-Poto                  1-2
+           AS Ponténégrine              v Jeunes Fauves de Dolisie      2-1
+  Sun Jul 10
+           CARA de Brazzaville          v Inter Club de Brazzaville     4-0
+           Nico-Nicoyé de Pointe-Noire  v JS Talangaï                   0-0
+           Munisport Atlantic           v Saint Michel de Ouénzé        0-0
+           AS Kimbonguéla de Kinkala    v Étoile du Congo               1-1
+           AC Léopards de Dolisie       v V.Club Mokanda                2-1
+           La Mancha de Pointe-Noire    v AS Cheminots                  0-0
+           Diables Noirs de Brazzaville v FC Kondzo                     4-1
+
+▪ Matchday 25
+  Wed Jul 13
+           JS Poto-Poto                 v Saint Michel de Ouénzé        1-0
+           Inter Club de Brazzaville    v Tongo FC Jambon               0-0
+           Munisport Atlantic           v Pigeon Vert de Pointe-Noire   0-0
+  Thu Jul 14
+           AS Ponténégrine              v AS Cheminots                  0-1
+           Jeunes Fauves de Dolisie     v Étoile du Congo               1-1
+  Wed Aug 31
+           Nico-Nicoyé de Pointe-Noire  v Diables Noirs de Brazzaville  0-1
+  Sun Sep 25
+           JS Talangaï                  v FC Kondzo                     2-2
+           V.Club Mokanda               v AS Kimbonguéla de Kinkala     1-0
+  Tue Oct 4
+           CARA de Brazzaville          v Patronage Sainte-Anne         1-1
+  Sat Oct 8
+           AC Léopards de Dolisie       v La Mancha de Pointe-Noire     3-0
+
+▪ Matchday 26
+  Wed Jul 20
+           JS Poto-Poto                 v AS Ponténégrine               0-0
+  Sat Jul 23
+           AS Cheminots                 v Saint Michel de Ouénzé        1-1
+  Sun Jul 24
+           CARA de Brazzaville          v AC Léopards de Dolisie        0-1
+           Munisport Atlantic           v La Mancha de Pointe-Noire     0-4
+           V.Club Mokanda               v Patronage Sainte-Anne         0-2
+           Jeunes Fauves de Dolisie     v Nico-Nicoyé de Pointe-Noire   2-0
+  Tue Aug 23
+           FC Kondzo                    v Étoile du Congo               1-2
+  Wed Aug 24
+           Tongo FC Jambon              v AS Kimbonguéla de Kinkala     0-2
+  Wed Sep 14
+           Diables Noirs de Brazzaville v Pigeon Vert de Pointe-Noire   1-0
+  Wed Sep 28
+           JS Talangaï                  v Inter Club de Brazzaville     1-2
+
+▪ Matchday 27
+  Wed Aug 24
+           Diables Noirs de Brazzaville v La Mancha de Pointe-Noire     1-0
+  Wed Aug 31
+           JS Talangaï                  v Étoile du Congo               1-0
+           CARA de Brazzaville          v AS Cheminots                  1-1
+  Wed Sep 28
+           Pigeon Vert de Pointe-Noire  v AS Kimbonguéla de Kinkala     2-0
+  Mon Oct 3
+           JS Poto-Poto                 v AC Léopards de Dolisie        2-2
+  Tue Oct 4
+           Inter Club de Brazzaville    v Saint Michel de Ouénzé        3-2
+  Sat Oct 8
+           Patronage Sainte-Anne        v Munisport Atlantic            3-1
+
+▪ Matchday 28
+  Mon Aug 1
+           Étoile du Congo              v Munisport Atlantic            5-0
+           Inter Club de Brazzaville    v Pigeon Vert de Pointe-Noire   3-0 [awarded]
+  Wed Aug 3
+           Nico-Nicoyé de Pointe-Noire  v Saint Michel de Ouénzé        0-1
+           La Mancha de Pointe-Noire    v Patronage Sainte-Anne         1-0
+  Thu Aug 4
+           JS Poto-Poto                 v V.Club Mokanda                0-1
+  Mon Aug 8
+           Tongo FC Jambon              v Jeunes Fauves de Dolisie      1-0
+  Wed Aug 24
+           AS Cheminots                 v JS Talangaï                   2-1
+  Sun Sep 25
+           Diables Noirs de Brazzaville v CARA de Brazzaville           1-3
+           AC Léopards de Dolisie       v AS Ponténégrine               5-1
+  Thu Oct 6
+           FC Kondzo                    v AS Kimbonguéla de Kinkala     0-0
+
+▪ Matchday 29
+  Thu Aug 4
+           Tongo FC Jambon              v Munisport Atlantic            5-0
+           La Mancha de Pointe-Noire    v FC Kondzo                     0-0
+  Fri Aug 5
+           Inter Club de Brazzaville    v Jeunes Fauves de Dolisie      4-0
+  Sat Aug 6
+           AS Cheminots                 v Étoile du Congo               1-1
+  Mon Aug 8
+           Patronage Sainte-Anne        v Diables Noirs de Brazzaville  1-5
+  Tue Aug 9
+           JS Poto-Poto                 v Nico-Nicoyé de Pointe-Noire   0-0
+  Wed Aug 24
+           V.Club Mokanda               v CARA de Brazzaville           0-1
+  Wed Aug 31
+           Pigeon Vert de Pointe-Noire  v AC Léopards de Dolisie        0-2
+  Wed Sep 7
+           JS Talangaï                  v AS Ponténégrine               2-1
+  Mon Oct 10
+           Saint Michel de Ouénzé       v AS Kimbonguéla de Kinkala     2-1
+
+▪ Matchday 30
+  Wed Aug 10
+           AS Ponténégrine              v Étoile du Congo               2-1
+  Thu Aug 11
+           AS Kimbonguéla de Kinkala    v Jeunes Fauves de Dolisie      1-0
+           FC Kondzo                    v Patronage Sainte-Anne         3-0
+           V.Club Mokanda               v La Mancha de Pointe-Noire     1-1
+  Fri Aug 12
+           JS Talangaï                  v Munisport Atlantic            3-3
+           JS Poto-Poto                 v Inter Club de Brazzaville     0-1
+  Sat Aug 13
+           Pigeon Vert de Pointe-Noire  v Nico-Nicoyé de Pointe-Noire   0-1
+  Wed Aug 17
+           AC Léopards de Dolisie       v Tongo FC Jambon               1-1
+           Saint Michel de Ouénzé       v CARA de Brazzaville           1-5
+  Sat Sep 3
+           AS Cheminots                 v Diables Noirs de Brazzaville  0-1
+
+▪ Matchday 31
+  Sat Aug 20
+           AS Ponténégrine              v Tongo FC Jambon               1-2
+  Sun Aug 21
+           Pigeon Vert de Pointe-Noire  v CARA de Brazzaville           0-1
+           V.Club Mokanda               v Nico-Nicoyé de Pointe-Noire   1-2
+           AS Kimbonguéla de Kinkala    v La Mancha de Pointe-Noire     0-1
+           AC Léopards de Dolisie       v JS Talangaï                   2-1
+  Mon Aug 22
+           Inter Club de Brazzaville    v Munisport Atlantic            3-1
+           Saint Michel de Ouénzé       v Jeunes Fauves de Dolisie      0-3 [awarded]
+  Sun Aug 28
+           JS Poto-Poto                 v FC Kondzo                     0-0
+           Étoile du Congo              v Diables Noirs de Brazzaville  2-0
+           Patronage Sainte-Anne        v AS Cheminots                  2-0
+
+▪ Matchday 32
+  Fri Sep 2
+           AS Kimbonguéla de Kinkala    v Patronage Sainte-Anne         2-1
+           Inter Club de Brazzaville    v V.Club Mokanda                1-0
+  Sat Sep 3
+           Munisport Atlantic           v AC Léopards de Dolisie        1-5
+  Tue Sep 6
+           FC Kondzo                    v CARA de Brazzaville           2-2
+           Étoile du Congo              v Nico-Nicoyé de Pointe-Noire   1-0
+  Wed Sep 7
+           Pigeon Vert de Pointe-Noire  v La Mancha de Pointe-Noire     0-1
+           AS Cheminots                 v Jeunes Fauves de Dolisie      0-0
+           Diables Noirs de Brazzaville v JS Poto-Poto                  2-1
+  Tue Sep 13
+           Saint Michel de Ouénzé       v AS Ponténégrine               2-1
+  Wed Sep 14
+           Tongo FC Jambon              v JS Talangaï                   2-1
+
+▪ Matchday 33
+  Sat Sep 10
+           Saint Michel de Ouénzé       v JS Talangaï                   1-2
+           Inter Club de Brazzaville    v AS Ponténégrine               5-1
+           Pigeon Vert de Pointe-Noire  v FC Kondzo                     2-2
+  Sun Sep 11
+           Diables Noirs de Brazzaville v Tongo FC Jambon               1-1
+           Étoile du Congo              v La Mancha de Pointe-Noire     1-1
+           AC Léopards de Dolisie       v Patronage Sainte-Anne         1-0
+           Jeunes Fauves de Dolisie     v CARA de Brazzaville           1-0
+           AS Kimbonguéla de Kinkala    v JS Poto-Poto                  1-1
+           Munisport Atlantic           v Nico-Nicoyé de Pointe-Noire   0-2
+           AS Cheminots                 v V.Club Mokanda                1-1
+
+▪ Matchday 34
+  Wed Sep 14
+           Munisport Atlantic           v FC Kondzo                     1-3
+  Fri Sep 16
+           CARA de Brazzaville          v Nico-Nicoyé de Pointe-Noire   2-3
+           Patronage Sainte-Anne        v AS Ponténégrine               3-1
+  Sat Sep 17
+           JS Talangaï                  v Pigeon Vert de Pointe-Noire   2-0
+           Saint Michel de Ouénzé       v Étoile du Congo               0-0
+           La Mancha de Pointe-Noire    v JS Poto-Poto                  0-0
+  Sun Sep 18
+           Diables Noirs de Brazzaville v Jeunes Fauves de Dolisie      2-0
+           AS Cheminots                 v AS Kimbonguéla de Kinkala     2-2
+           V.Club Mokanda               v Tongo FC Jambon               1-0
+           AC Léopards de Dolisie       v Inter Club de Brazzaville     1-0
+
+▪ Matchday 35
+  Mon Sep 19
+           FC Kondzo                    v Nico-Nicoyé de Pointe-Noire   0-0
+  Tue Sep 20
+           Saint Michel de Ouénzé       v Pigeon Vert de Pointe-Noire   3-3
+           CARA de Brazzaville          v AS Ponténégrine               2-3
+  Wed Sep 21
+           Diables Noirs de Brazzaville v Munisport Atlantic            3-1
+           Patronage Sainte-Anne        v Jeunes Fauves de Dolisie      0-0
+           AS Cheminots                 v JS Poto-Poto                  0-0
+           V.Club Mokanda               v JS Talangaï                   1-4
+  Thu Sep 22
+           Étoile du Congo              v Tongo FC Jambon               2-0
+           La Mancha de Pointe-Noire    v Inter Club de Brazzaville     1-1
+           AC Léopards de Dolisie       v AS Kimbonguéla de Kinkala     3-0
+
+▪ Matchday 36
+  Sat Sep 24
+           Patronage Sainte-Anne        v Nico-Nicoyé de Pointe-Noire   3-1
+  Sun Sep 25
+           AS Cheminots                 v Inter Club de Brazzaville     1-0
+  Tue Sep 27
+           JS Poto-Poto                 v Tongo FC Jambon               0-0
+           Saint Michel de Ouénzé       v La Mancha de Pointe-Noire     0-2
+  Wed Sep 28
+           Jeunes Fauves de Dolisie     v Munisport Atlantic            3-1
+  Thu Sep 29
+           FC Kondzo                    v AC Léopards de Dolisie        3-5
+           CARA de Brazzaville          v Étoile du Congo               1-0
+  Mon Oct 3
+           AS Ponténégrine              v Pigeon Vert de Pointe-Noire   3-0
+           JS Talangaï                  v AS Kimbonguéla de Kinkala     1-0
+  Sat Oct 22
+           V.Club Mokanda               v Diables Noirs de Brazzaville  2-0
+
+▪ Matchday 37
+  Mon Oct 10
+           Tongo FC Jambon              v Pigeon Vert de Pointe-Noire   3-0
+  Tue Oct 11
+           AS Cheminots                 v Munisport Atlantic            1-0
+           Étoile du Congo              v JS Poto-Poto                  4-3
+           FC Kondzo                    v AS Ponténégrine               6-1
+           La Mancha de Pointe-Noire    v Nico-Nicoyé de Pointe-Noire   0-3
+  Wed Oct 12
+           Patronage Sainte-Anne        v Inter Club de Brazzaville     2-1
+           JS Talangaï                  v Diables Noirs de Brazzaville  1-5
+  Thu Oct 13
+           Saint Michel de Ouénzé       v V.Club Mokanda                2-1
+           CARA de Brazzaville          v AS Kimbonguéla de Kinkala     0-1
+  Sun Oct 23
+           Jeunes Fauves de Dolisie     v AC Léopards de Dolisie        1-0
+
+▪ Matchday 38
+  Sat Oct 15
+           Inter Club de Brazzaville    v Étoile du Congo               3-2
+           JS Talangaï                  v Patronage Sainte-Anne         0-1
+  Sun Oct 16
+           JS Poto-Poto                 v CARA de Brazzaville           2-1
+           Saint Michel de Ouénzé       v FC Kondzo                     2-1
+           Munisport Atlantic           v V.Club Mokanda                2-4
+           Jeunes Fauves de Dolisie     v Pigeon Vert de Pointe-Noire   2-0
+           Nico-Nicoyé de Pointe-Noire  v AC Léopards de Dolisie        1-3
+  Mon Oct 17
+           Diables Noirs de Brazzaville v AS Kimbonguéla de Kinkala     1-0
+           Tongo FC Jambon              v AS Cheminots                  0-2
+           La Mancha de Pointe-Noire    v AS Ponténégrine               2-3
