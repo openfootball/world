@@ -1,0 +1,326 @@
+= Malawi | Super League of Malawi 2016
+
+# Date       Sat Apr 16 2016 - Sat Dec 31 2016 (259d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesm/malaw2016.html
+
+
+  Sat Apr 16 2016
+           MAFCO             v Mzuzu University   1-0
+           Kamuzu Barracks   v CIVO United        2-2
+           Nyasa Big Bullets v Moyale Barracks    0-0
+  Sun Apr 17
+           Red Lions         v EPAC United        1-0
+           Dwangwa United    v Blue Eagles        0-1
+           Mighty Tigers     v Max Bullets        2-2
+           Silver Strikers   v Mighty Wanderers   1-2
+  Sat Apr 23
+           Mighty Wanderers  v Dwangwa United     1-1
+           Moyale Barracks   v Kamuzu Barracks    3-1
+           Blue Eagles       v EPAC United        2-1
+           Silver Strikers   v Mighty Tigers      0-1
+  Sun Apr 24
+           Red Lions         v Nyasa Big Bullets  1-2
+           CIVO United       v MAFCO              3-2
+           Max Bullets       v Dwangwa United     0-0
+           Mzuzu University  v Kamuzu Barracks    3-1
+  Sat Apr 30
+           Mighty Tigers     v Blue Eagles        0-1
+           Nyasa Big Bullets v Mighty Wanderers   1-1
+  Sun May 1
+           Dwangwa United    v MAFCO              2-2
+           Mzuzu University  v Moyale Barracks    1-0
+           Max Bullets       v Blue Eagles        3-5
+           CIVO United       v Silver Strikers    1-2
+  Mon May 2
+           EPAC United       v Kamuzu Barracks    4-1
+           FISD Wizards      v Red Lions          1-0
+  Sat May 7
+           Silver Strikers   v FISD Wizards       2-1
+           Mzuzu University  v Max Bullets        2-0
+           EPAC United       v Dwangwa United     3-0
+           Mighty Wanderers  v CIVO United        0-0
+  Sun May 8
+           Moyale Barracks   v Max Bullets        3-2
+           Mighty Tigers     v CIVO United        0-0
+           Blue Eagles       v Red Lions          3-0
+           Kamuzu Barracks   v FISD Wizards       2-0
+           MAFCO             v Nyasa Big Bullets  2-2
+  Sat May 14
+           Mzuzu University  v Silver Strikers    0-0
+           FISD Wizards      v MAFCO              1-3
+           Nyasa Big Bullets v EPAC United        2-0
+           CIVO United       v Moyale Barracks    1-2
+           Red Lions         v Mighty Tigers      0-3
+  Sun May 15
+           Mighty Wanderers  v MAFCO              2-3
+           Karonga United    v Silver Strikers    0-3
+           Blue Eagles       v Moyale Barracks    1-0
+           Kamuzu Barracks   v Dwangwa United     5-1
+           Max Bullets       v EPAC United        0-0
+  Sat May 21
+           Nyasa Big Bullets v Mzuzu University   2-0
+           MAFCO             v Red Lions          1-0
+           EPAC United       v CIVO United        0-1
+  Sun May 22
+           Karonga United    v Mighty Wanderers   0-0
+           Silver Strikers   v Blue Eagles        2-1
+           Mighty Tigers     v Mzuzu University   2-0
+           Dwangwa United    v Red Lions          0-1
+           FISD Wizards      v Max Bullets        2-0
+  Mon May 23
+           Moyale Barracks   v Mighty Wanderers   2-2
+  Sat May 28
+           Max Bullets       v Karonga United     1-1
+           Red Lions         v Silver Strikers    1-2
+           Mzuzu University  v CIVO United        1-0
+  Sun May 29
+           FISD Wizards      v Karonga United     0-0
+           Kamuzu Barracks   v Blue Eagles        4-0
+  Sat Jun 4
+           Mighty Tigers     v Dwangwa United     1-2
+           Moyale Barracks   v Karonga United     4-0
+           Kamuzu Barracks   v Max Bullets        2-0
+           Silver Strikers   v EPAC United        2-0
+  Sun Jun 5
+           Mzuzu University  v Karonga United     1-0
+           FISD Wizards      v Dwangwa United     1-0
+           CIVO United       v Max Bullets        1-0
+  Sat Jun 11
+           Mighty Tigers     v Kamuzu Barracks    1-0
+           Mzuzu University  v EPAC United        0-1
+           MAFCO             v Moyale Barracks    1-0
+           Blue Eagles       v CIVO United        2-0
+  Sun Jun 12
+           Red Lions         v Kamuzu Barracks    1-1
+           Dwangwa United    v Moyale Barracks    1-2
+           Karonga United    v EPAC United        0-1
+  Sat Jun 18
+           Karonga United    v Mighty Tigers      0-1
+           Silver Strikers   v Kamuzu Barracks    0-0
+           EPAC United       v MAFCO              1-0
+  Sun Jun 19
+           Moyale Barracks   v Mighty Tigers      0-0
+           CIVO United       v FISD Wizards       1-0
+           Red Lions         v Max Bullets        2-1
+  Sat Jun 25
+           Mighty Wanderers  v Red Lions          3-1
+           Silver Strikers   v Moyale Barracks    3-1
+           Blue Eagles       v Mzuzu University   1-1
+           MAFCO             v Kamuzu Barracks    1-1
+  Sun Jun 26
+           EPAC United       v Moyale Barracks    3-5
+           Karonga United    v Nyasa Big Bullets  1-0
+           Mighty Tigers     v FISD Wizards       0-0
+           Dwangwa United    v Mzuzu University   1-2
+  Sat Jul 2
+           Blue Eagles       v Karonga United     3-1
+           Red Lions         v CIVO United        4-0
+  Sun Jul 3
+           Mighty Tigers     v MAFCO              1-1
+           Kamuzu Barracks   v Karonga United     4-1
+           Nyasa Big Bullets v FISD Wizards       1-1
+  Wed Jul 6
+           Mighty Wanderers  v Max Bullets        2-0
+  Sat Jul 9
+           Kamuzu Barracks   v Nyasa Big Bullets  1-0
+           FISD Wizards      v EPAC United        0-1
+  Sun Jul 10
+           CIVO United       v Nyasa Big Bullets  0-2
+           Karonga United    v MAFCO              0-5
+           Mighty Wanderers  v Mighty Tigers      2-1
+  Sat Jul 16
+           Red Lions         v Mzuzu University   2-2
+           Dwangwa United    v Silver Strikers    0-1
+  Sun Jul 17
+           MAFCO             v Blue Eagles        2-1
+           FISD Wizards      v Mighty Wanderers   0-4
+  Wed Jul 20
+           Nyasa Big Bullets v Max Bullets        5-1
+  Sat Jul 23
+           Mzuzu University  v FISD Wizards       1-0
+           Mighty Wanderers  v Blue Eagles        1-2
+           Max Bullets       v Silver Strikers    0-3
+           CIVO United       v Karonga United     2-2
+  Sun Jul 24
+           Nyasa Big Bullets v Silver Strikers    2-1
+           Moyale Barracks   v FISD Wizards       2-0
+           Dwangwa United    v Karonga United     1-1
+           EPAC United       v Mighty Tigers      0-0
+  Sat Jul 30
+           Mighty Wanderers  v Kamuzu Barracks    2-1
+           CIVO United       v Dwangwa United     1-2
+           Moyale Barracks   v Red Lions          1-0
+  Sun Jul 31
+           Blue Eagles       v Nyasa Big Bullets  0-0
+           Karonga United    v Red Lions          2-1
+           Max Bullets       v MAFCO              3-2
+  Sat Aug 6
+           EPAC United       v Mighty Wanderers   2-2
+  Sun Aug 7
+           MAFCO             v Silver Strikers    3-0
+           Nyasa Big Bullets v Mighty Tigers      1-1
+  Wed Aug 10
+           Blue Eagles       v FISD Wizards       6-0
+  Sun Aug 14
+           Mighty Wanderers  v Mzuzu University   2-4
+           Dwangwa United    v Nyasa Big Bullets  0-0
+  Sat Sep 3
+           Mighty Tigers     v Moyale Barracks    1-0
+           Mzuzu University  v Blue Eagles        0-0
+           CIVO United       v EPAC United        0-0
+  Mon Sep 5
+           Karonga United    v Dwangwa United     3-2
+           Kamuzu Barracks   v MAFCO              1-0
+  Wed Sep 7
+           FISD Wizards      v Nyasa Big Bullets  0-2
+  Sat Sep 10
+           Dwangwa United    v Mighty Tigers      0-0
+           FISD Wizards      v CIVO United        1-0
+           Max Bullets       v Kamuzu Barracks    0-2
+  Sun Sep 11
+           Moyale Barracks   v Mzuzu University   1-1
+           EPAC United       v Blue Eagles        0-0
+           Nyasa Big Bullets v Kamuzu Barracks    4-1
+           MAFCO             v Mighty Tigers      2-1
+  Wed Sep 14
+           Red Lions         v Mighty Wanderers   1-1
+           Silver Strikers   v Max Bullets        4-0
+  Sat Sep 17
+           Mighty Wanderers  v Karonga United     4-0
+           Moyale Barracks   v Nyasa Big Bullets  0-0
+           Blue Eagles       v Silver Strikers    0-0
+           Dwangwa United    v EPAC United        3-1
+           CIVO United       v Red Lions          1-1
+  Sun Sep 18
+           Kamuzu Barracks   v Red Lions          2-0
+           Mighty Tigers     v Karonga United     7-1
+           MAFCO             v EPAC United        1-0
+           Mzuzu University  v Nyasa Big Bullets  0-0
+           Max Bullets       v FISD Wizards       1-2
+  Sat Sep 24
+           Karonga United    v CIVO United        1-0
+           MAFCO             v Mighty Wanderers   2-1
+           Silver Strikers   v Mzuzu University   2-1
+           EPAC United       v FISD Wizards       2-1
+  Sun Sep 25
+           Dwangwa United    v Mighty Wanderers   0-0
+           Kamuzu Barracks   v Mzuzu University   1-0
+           Mighty Tigers     v Red Lions          0-1
+           Moyale Barracks   v CIVO United        0-0
+  Sat Oct 8
+           Mighty Wanderers  v Nyasa Big Bullets  0-1
+           EPAC United       v Max Bullets        3-0 [awarded]
+  Sun Oct 9
+           Mighty Tigers     v Silver Strikers    1-1
+           Red Lions         v Dwangwa United     1-0
+           Blue Eagles       v Max Bullets        1-1
+           Karonga United    v FISD Wizards       1-1
+  Sat Oct 15
+           Silver Strikers   v Dwangwa United     3-0
+           Mzuzu University  v MAFCO              2-2
+           CIVO United       v Mighty Wanderers   1-2
+           Max Bullets       v Nyasa Big Bullets  0-3
+           Red Lions         v Blue Eagles        2-1
+  Sun Oct 16
+           Kamuzu Barracks   v Mighty Wanderers   2-1
+           Moyale Barracks   v MAFCO              3-0
+           FISD Wizards      v Blue Eagles        0-2
+  Mon Oct 17
+           Nyasa Big Bullets v Red Lions          3-3
+           Karonga United    v Mzuzu University   0-1
+           Dwangwa United    v CIVO United        3-1
+           EPAC United       v Silver Strikers    0-0
+  Sat Oct 22
+           Mighty Wanderers  v FISD Wizards       2-0
+           Kamuzu Barracks   v EPAC United        1-0
+  Sun Oct 23
+           Max Bullets       v Red Lions          0-2
+           MAFCO             v Karonga United     3-1
+           Mighty Tigers     v Nyasa Big Bullets  0-0
+           Silver Strikers   v CIVO United        0-0
+  Sat Oct 29
+           Moyale Barracks   v Blue Eagles        0-1
+           MAFCO             v Max Bullets        2-0 [awarded]
+           CIVO United       v Mzuzu University   1-1
+           FISD Wizards      v Kamuzu Barracks    1-0
+  Sun Oct 30
+           Mighty Tigers     v Mighty Wanderers   0-2
+           Silver Strikers   v Nyasa Big Bullets  0-0
+           EPAC United       v Mzuzu University   3-2
+           Dwangwa United    v Max Bullets        2-0 [awarded]
+           Karonga United    v Blue Eagles        2-1
+  Wed Nov 9
+           Blue Eagles       v Dwangwa United     2-1
+  Sat Nov 12
+           Nyasa Big Bullets v Karonga United     4-3
+           Mighty Tigers     v EPAC United        1-1
+           Max Bullets       v Mzuzu University   0-2 [awarded]
+           Kamuzu Barracks   v Moyale Barracks    2-0
+  Sun Nov 13
+           Mighty Wanderers  v EPAC United        4-1
+           Dwangwa United    v MAFCO              2-2
+           FISD Wizards      v Mzuzu University   2-1
+           Red Lions         v Karonga United     2-1
+  Sat Nov 19
+           Max Bullets       v Moyale Barracks    0-2 [awarded]
+  Sun Nov 20
+           Red Lions         v Moyale Barracks    2-1
+           Mzuzu University  v Dwangwa United     1-3
+  Wed Nov 23
+           Kamuzu Barracks   v Silver Strikers    4-2
+  Thu Nov 24
+           Blue Eagles       v Mighty Wanderers   2-1
+  Sat Nov 26
+           Kamuzu Barracks   v Mighty Tigers      3-1
+           Red Lions         v MAFCO              1-1
+           Karonga United    v Max Bullets        2-0 [awarded]
+  Sun Nov 27
+           Moyale Barracks   v Dwangwa United     0-0
+           Blue Eagles       v Mighty Tigers      0-1
+           Nyasa Big Bullets v MAFCO              2-0
+           FISD Wizards      v Silver Strikers    0-0
+  Wed Nov 30
+           CIVO United       v Blue Eagles        0-1
+  Sat Dec 3
+           CIVO United       v Kamuzu Barracks    0-1
+           FISD Wizards      v Mighty Tigers      0-5
+           Silver Strikers   v Red Lions          2-1
+  Sun Dec 4
+           Max Bullets       v Mighty Wanderers   0-2 [awarded]
+           EPAC United       v Red Lions          0-1
+           Karonga United    v Moyale Barracks    0-2
+  Sat Dec 10
+           Dwangwa United    v FISD Wizards       2-0
+           Mzuzu University  v Mighty Tigers      0-0
+  Sun Dec 11
+           Moyale Barracks   v Silver Strikers    0-1
+           EPAC United       v Nyasa Big Bullets  0-1
+           MAFCO             v FISD Wizards       0-0
+  Sat Dec 17
+           MAFCO             v CIVO United        1-0
+           EPAC United       v Karonga United     2-4
+           Mighty Wanderers  v Moyale Barracks    1-1
+  Sun Dec 18
+           Nyasa Big Bullets v Dwangwa United     1-0
+           Max Bullets       v Mighty Tigers      0-2 [awarded]
+           Mzuzu University  v Red Lions          0-0
+           Silver Strikers   v Karonga United     5-0
+           FISD Wizards      v Moyale Barracks    1-2
+           Blue Eagles       v Kamuzu Barracks    0-2
+  Fri Dec 23
+           Nyasa Big Bullets v CIVO United        1-0
+           Karonga United    v Kamuzu Barracks    0-3
+           Red Lions         v FISD Wizards       0-1
+  Sat Dec 24
+           Blue Eagles       v MAFCO              1-0
+           Max Bullets       v CIVO United        0-2 [awarded]
+           Mighty Wanderers  v Silver Strikers    3-2
+           Moyale Barracks   v EPAC United        4-0
+  Sat Dec 31
+           Dwangwa United    v Kamuzu Barracks    1-4
+           CIVO United       v Mighty Tigers      1-1
+           Silver Strikers   v MAFCO              1-0
+           Nyasa Big Bullets v Blue Eagles        1-0
+           Mzuzu University  v Mighty Wanderers   1-1

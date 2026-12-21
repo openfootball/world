@@ -1,0 +1,291 @@
+= Malawi | Super League of Malawi 2015
+
+# Date       Sat Apr 18 2015 - Sun Dec 27 2015 (253d)
+# Teams      15
+# Matches    210
+# Source     https://ng.soccerway.com/malawi/super-league-2015/results/
+
+
+  Sat Apr 18 2015
+           Airborne Rangers     v Mighty Tigers         1-2
+           Dedza Young          v Moyale Barracks       1-1
+           Red Lions            v Civo Utd              2-0
+           Silver Strikers      v Nyasa Big Bullets     1-2
+           Surestream           v Blue Eagles           2-4
+  Sun Apr 19
+           Kamuzu Barracks      v Moyale Barracks       0-1
+           MAFCO                v Mighty Tigers         1-0
+           Mighty Wanderers     v Civil Service United  3-1
+  Sat Apr 25
+           Blue Eagles          v Moyale Barracks       2-0
+           Dedza Young          v Mzuzu Warriors        3-0
+           MAFCO                v Silver Strikers       3-1
+           Mighty Tigers        v Mighty Wanderers      2-2
+  Sun Apr 26
+           Airborne Rangers     v Red Lions             1-4
+           Nyasa Big Bullets    v Surestream            3-1
+           Civil Service United v Moyale Barracks       2-1
+           Kamuzu Barracks      v Mzuzu Warriors        1-0
+  Fri May 1
+           Airborne Rangers     v Civo Utd              0-0
+           Blue Eagles          v Red Lions             1-1
+  Sat May 2
+           Civil Service United v Mzuzu Warriors        0-1
+           Kamuzu Barracks      v Nyasa Big Bullets     1-1
+           Surestream           v Mighty Wanderers      0-1
+  Sun May 3
+           Civo Utd             v Mighty Tigers         0-1
+           MAFCO                v Dedza Young           2-0
+           Silver Strikers      v Mzuzu Warriors        2-0
+  Sat May 9
+           Mighty Tigers        v Blue Eagles           1-1
+  Sun May 10
+           Airborne Rangers     v Kamuzu Barracks       2-1
+           Civo Utd             v MAFCO                 0-1
+           Dedza Young          v Civil Service United  2-1
+           Moyale Barracks      v Mzuzu Warriors        2-3
+           Surestream           v Red Lions             2-2
+  Thu May 14
+           Nyasa Big Bullets    v Dedza Young           5-2
+           Blue Eagles          v MAFCO                 1-0
+           Red Lions            v Kamuzu Barracks       0-3
+           Silver Strikers      v Airborne Rangers      1-0
+  Sat May 16
+           MAFCO                v Mighty Wanderers      1-2
+           Mighty Tigers        v Surestream            2-0
+           Silver Strikers      v Moyale Barracks       3-1
+  Sun May 17
+           Civo Utd             v Mighty Wanderers      0-1
+           Red Lions            v Nyasa Big Bullets     1-1
+  Sat May 23
+           Nyasa Big Bullets    v MAFCO                 1-0
+           Civo Utd             v Civil Service United  1-1
+           Kamuzu Barracks      v Mighty Wanderers      1-1
+           Moyale Barracks      v Airborne Rangers      2-0
+  Sun May 24
+           Blue Eagles          v Mighty Wanderers      1-1
+           Mzuzu Warriors       v Airborne Rangers      0-0
+           Red Lions            v Silver Strikers       1-2
+           Surestream           v MAFCO                 1-1
+  Sat May 30
+           Airborne Rangers     v Surestream            2-1
+           Blue Eagles          v Dedza Young           3-1
+           Kamuzu Barracks      v Silver Strikers       0-0
+           Mzuzu Warriors       v Nyasa Big Bullets     1-1
+           Red Lions            v Mighty Tigers         1-2
+  Sun May 31
+           Civil Service United v Surestream            0-0
+           Moyale Barracks      v Nyasa Big Bullets     1-1
+  Sat Jun 6
+           Civil Service United v Kamuzu Barracks       3-5
+           Dedza Young          v Silver Strikers       0-4
+           Mighty Tigers        v Nyasa Big Bullets     1-2
+           Surestream           v Mzuzu Warriors        2-0
+  Sun Jun 7
+           Airborne Rangers     v MAFCO                 0-0
+           Blue Eagles          v Civo Utd              1-1
+           Mighty Wanderers     v Mzuzu Warriors        2-1
+  Sun Jun 14
+           Nyasa Big Bullets    v Blue Eagles           1-1
+           Civil Service United v Silver Strikers       1-0
+           Mighty Wanderers     v Dedza Young           3-0
+  Sat Jun 20
+           Nyasa Big Bullets    v Civo Utd              2-1
+           Civil Service United v Airborne Rangers      1-0
+           Mighty Tigers        v Silver Strikers       1-0
+           Moyale Barracks      v Red Lions             1-2
+  Sun Jun 21
+           Dedza Young          v Kamuzu Barracks       1-0
+           Mighty Wanderers     v Silver Strikers       0-2
+           Mzuzu Warriors       v Red Lions             1-2
+  Sat Jun 27
+           Blue Eagles          v Civil Service United  2-1
+           Mighty Wanderers     v Nyasa Big Bullets     1-2
+           Mzuzu Warriors       v MAFCO                 0-2
+  Sun Jun 28
+           Airborne Rangers     v Blue Eagles           2-0
+           Mighty Tigers        v Kamuzu Barracks       0-1
+           Moyale Barracks      v MAFCO                 0-0
+           Red Lions            v Dedza Young           1-1
+           Silver Strikers      v Civo Utd              0-2
+  Sat Jul 4
+           Civo Utd             v Dedza Young           3-1
+           MAFCO                v Red Lions             3-3
+           Mighty Wanderers     v Airborne Rangers      1-0
+           Moyale Barracks      v Mighty Tigers         4-0
+  Sun Jul 5
+           Civil Service United v Red Lions             2-3
+           Mzuzu Warriors       v Mighty Tigers         1-2
+           Silver Strikers      v Blue Eagles           2-3
+  Sat Jul 11
+           Nyasa Big Bullets    v Airborne Rangers      1-0
+           Civo Utd             v Kamuzu Barracks       2-1
+           Mzuzu Warriors       v Blue Eagles           2-0
+           Surestream           v Moyale Barracks       0-1
+  Sun Jul 12
+           MAFCO                v Civil Service United  3-2
+           Mighty Tigers        v Dedza Young           4-1
+           Mighty Wanderers     v Moyale Barracks       1-1
+  Wed Jul 15
+           Dedza Young          v Airborne Rangers      1-1
+           Kamuzu Barracks      v Blue Eagles           1-0
+  Sat Jul 18
+           Nyasa Big Bullets    v Civil Service United  4-1
+           Dedza Young          v Surestream            3-2
+           Mzuzu Warriors       v Civo Utd              0-1
+           Red Lions            v Mighty Wanderers      1-1
+  Sun Jul 19
+           MAFCO                v Kamuzu Barracks       1-3
+           Mighty Tigers        v Civil Service United  4-0
+           Moyale Barracks      v Civo Utd              1-0
+           Silver Strikers      v Surestream            1-1
+  Sat Jul 25
+           Kamuzu Barracks      v Surestream            0-0
+  Sun Jul 26
+           Civo Utd             v Surestream            0-0
+  Sat Sep 12
+           Kamuzu Barracks      v Mighty Tigers         0-0
+           MAFCO                v Nyasa Big Bullets     0-1
+           Surestream           v Civo Utd              0-1
+  Sun Sep 13
+           Blue Eagles          v Airborne Rangers      3-0
+           Civil Service United v Mighty Tigers         1-1
+           Dedza Young          v Red Lions             0-2
+           Mighty Wanderers     v Civo Utd              0-1
+           Mzuzu Warriors       v Silver Strikers       0-2
+  Mon Sep 14
+           Moyale Barracks      v Silver Strikers       0-1
+  Sat Sep 19
+           Moyale Barracks      v Surestream            0-0
+           Airborne Rangers     v Civil Service United  0-1
+           Civo Utd             v Blue Eagles           1-4
+           Mighty Tigers        v MAFCO                 0-1
+           Mighty Wanderers     v Kamuzu Barracks       0-1
+  Sun Sep 20
+           Nyasa Big Bullets    v Red Lions             4-2
+           Mzuzu Warriors       v Surestream            0-0
+           Silver Strikers      v Dedza Young           2-1
+  Sat Sep 26
+           Mighty Tigers        v Mzuzu Warriors        0-0
+  Sun Sep 27
+           MAFCO                v Airborne Rangers      2-1
+  Sat Oct 3
+           Nyasa Big Bullets    v Mighty Wanderers      1-0
+           MAFCO                v Blue Eagles           4-1
+           Mzuzu Warriors       v Dedza Young           2-1
+           Red Lions            v Civil Service United  2-1
+  Sun Oct 4
+           Kamuzu Barracks      v Civo Utd              0-0
+           Moyale Barracks      v Dedza Young           0-1
+           Surestream           v Civil Service United  0-1
+  Fri Oct 9
+           Airborne Rangers     v Moyale Barracks       1-1
+           Civo Utd             v Mzuzu Warriors        2-0
+  Sat Oct 10
+           Blue Eagles          v Mzuzu Warriors        1-1
+           MAFCO                v Moyale Barracks       0-3
+           Red Lions            v Surestream            2-1
+           Silver Strikers      v Civil Service United  4-0
+  Sun Oct 11
+           Dedza Young          v Mighty Tigers         1-1
+  Thu Oct 15
+           Silver Strikers      v MAFCO                 0-1
+  Sat Oct 17
+           Moyale Barracks      v Kamuzu Barracks       1-1
+  Sun Oct 18
+           Airborne Rangers     v Nyasa Big Bullets     2-1
+           Civil Service United v Civo Utd              1-1
+           Mighty Tigers        v Red Lions             0-0
+           Mzuzu Warriors       v Kamuzu Barracks       0-1
+  Sat Oct 24
+           Mighty Wanderers     v Mighty Tigers         1-1
+           Red Lions            v Moyale Barracks       1-2
+           Civo Utd             v Silver Strikers       1-2
+  Sun Oct 25
+           Nyasa Big Bullets    v Moyale Barracks       3-1
+           Blue Eagles          v Kamuzu Barracks       2-1
+           Dedza Young          v MAFCO                 0-1
+           Surestream           v Airborne Rangers      2-0
+  Fri Oct 30
+           Kamuzu Barracks      v Civil Service United  2-1
+  Sat Oct 31
+           Nyasa Big Bullets    v Silver Strikers       2-0
+  Sun Nov 1
+           Airborne Rangers     v Dedza Young           2-1
+           Mzuzu Warriors       v Moyale Barracks       2-1
+           Surestream           v Silver Strikers       2-2
+  Fri Nov 6
+           Civo Utd             v Airborne Rangers      0-0
+  Sat Nov 7
+           Civil Service United v Nyasa Big Bullets     0-1
+           Mighty Wanderers     v MAFCO                 2-1
+  Sun Nov 8
+           Blue Eagles          v Mighty Tigers         3-1
+           Dedza Young          v Nyasa Big Bullets     1-1
+           Red Lions            v MAFCO                 1-3
+           Silver Strikers      v Kamuzu Barracks       2-2
+  Sat Nov 14
+           Civo Utd             v Red Lions             4-1
+           Dedza Young          v Blue Eagles           1-0
+           Mzuzu Warriors       v Mighty Wanderers      3-0
+           Surestream           v Kamuzu Barracks       1-0
+  Sun Nov 15
+           Nyasa Big Bullets    v Kamuzu Barracks       2-0
+           Civil Service United v Blue Eagles           1-0
+           Moyale Barracks      v Mighty Wanderers      1-1
+           Silver Strikers      v Red Lions             1-1
+  Wed Nov 18
+           Airborne Rangers     v Silver Strikers       0-0
+           Nyasa Big Bullets    v Mighty Tigers         2-1
+  Sat Nov 21
+           MAFCO                v Surestream            3-2
+           Mighty Wanderers     v Blue Eagles           2-2
+  Sun Nov 22
+           Dedza Young          v Civo Utd              1-0
+           Kamuzu Barracks      v Airborne Rangers      1-2
+  Sat Nov 28
+           Airborne Rangers     v Mzuzu Warriors        1-2
+           Silver Strikers      v Mighty Wanderers      1-0
+           Surestream           v Dedza Young           3-0
+  Sun Nov 29
+           Civil Service United v Mighty Wanderers      1-1
+           MAFCO                v Civo Utd              3-0
+           Mighty Tigers        v Moyale Barracks       0-1
+  Sat Dec 5
+           Kamuzu Barracks      v MAFCO                 0-0
+           Moyale Barracks      v Civil Service United  0-0
+           Red Lions            v Airborne Rangers      3-0
+  Sun Dec 6
+           Blue Eagles          v Nyasa Big Bullets     3-0
+           Dedza Young          v Mighty Wanderers      0-2
+           Mighty Tigers        v Surestream            1-0
+           Mzuzu Warriors       v Civil Service United  2-1
+  Wed Dec 9
+           Red Lions            v Blue Eagles           0-1
+  Fri Dec 11
+           Kamuzu Barracks      v Dedza Young           0-2
+           Mighty Tigers        v Airborne Rangers      2-1
+  Sat Dec 12
+           Nyasa Big Bullets    v Mzuzu Warriors        2-0
+           Civo Utd             v Moyale Barracks       1-0
+  Sun Dec 13
+           Blue Eagles          v Silver Strikers       0-0
+           Civil Service United v MAFCO                 4-3
+           Mighty Wanderers     v Surestream            3-1
+           Red Lions            v Mzuzu Warriors        1-0
+  Wed Dec 16
+           Surestream           v Nyasa Big Bullets     0-2
+  Sat Dec 19
+           Civil Service United v Dedza Young           2-1
+           MAFCO                v Mzuzu Warriors        2-0
+  Sun Dec 20
+           Airborne Rangers     v Mighty Wanderers      2-3
+           Blue Eagles          v Surestream            5-1
+           Kamuzu Barracks      v Red Lions             0-2
+           Mighty Tigers        v Civo Utd              2-1
+  Thu Dec 24
+           Mighty Wanderers     v Red Lions             1-0
+           Moyale Barracks      v Blue Eagles           0-0
+           Silver Strikers      v Mighty Tigers         1-1
+  Sun Dec 27
+           Civo Utd             v Nyasa Big Bullets     1-3

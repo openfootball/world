@@ -1,0 +1,281 @@
+= Malawi | Super League of Malawi 2011/2012
+
+# Date       Sat Jul 09 2011 - Sat Jan 28 2012 (203d)
+# Teams      15
+# Matches    210
+# Source     https://ng.soccerway.com/malawi/super-league-2011-2012/results/
+
+
+  Sat Jul 9 2011
+           Blantyre United      v Civo Utd              0-0
+           Embangweni           v Nyasa Big Bullets     0-0
+           MAFCO                v Mighty Wanderers      1-0
+           Silver Strikers      v ESCOM United          1-3
+           Zomba United         v Civil Service United  1-2
+  Sun Jul 10
+           Blue Eagles          v Mighty Wanderers      1-1
+           Mighty Tigers        v Civil Service United  2-1
+           Moyale Barracks      v Nyasa Big Bullets     1-2
+           Red Lions            v Civo Utd              0-0
+  Sat Jul 16
+           Nyasa Big Bullets    v ESCOM United          1-2
+           Civo Utd             v Moyale Barracks       3-1
+           MAFCO                v Blantyre United       0-0
+           Mighty Tigers        v Silver Strikers       1-2
+           Zomba United         v Embangweni            2-1
+  Sun Jul 17
+           Blue Eagles          v Moyale Barracks       1-1
+           Civil Service United v Blantyre United       2-2
+           Cobbe Barracks       v Silver Strikers       2-0
+           Mighty Wanderers     v Embangweni            0-0
+  Wed Jul 27
+           Cobbe Barracks       v Mighty Wanderers      0-1
+           ESCOM United         v Blue Eagles           3-1
+           MAFCO                v Zomba United          2-0
+           Moyale Barracks      v Mighty Tigers         0-0
+           Silver Strikers      v Red Lions             0-0
+  Thu Jul 28
+           Nyasa Big Bullets    v Blue Eagles           1-0
+           Civil Service United v Red Lions             0-1
+           Civo Utd             v Zomba United          2-1
+           Embangweni           v Mighty Tigers         1-0
+           ESCOM United         v Cobbe Barracks        2-0
+  Sat Jul 30
+           Civil Service United v MAFCO                 1-1
+           Civo Utd             v Silver Strikers       2-2
+           Embangweni           v Blantyre United       0-2
+  Sun Jul 31
+           Blue Eagles          v Civil Service United  1-0
+           Cobbe Barracks       v Red Lions             0-2
+           Mighty Wanderers     v Nyasa Big Bullets     2-1
+           Moyale Barracks      v Blantyre United       1-1
+  Wed Aug 3
+           Mighty Tigers        v ESCOM United          1-2
+  Sat Aug 6
+           Civil Service United v Civo Utd              2-4
+           Mighty Tigers        v MAFCO                 0-0
+           Mighty Wanderers     v Silver Strikers       1-0
+           Moyale Barracks      v ESCOM United          1-0
+           Red Lions            v Blue Eagles           1-1
+  Sun Aug 7
+           Blantyre United      v Blue Eagles           0-1
+           Cobbe Barracks       v MAFCO                 1-2
+           Embangweni           v ESCOM United          2-1
+           Zomba United         v Silver Strikers       1-1
+  Sat Aug 13
+           MAFCO                v Embangweni            1-0
+           Mighty Wanderers     v Moyale Barracks       0-1
+           Silver Strikers      v Nyasa Big Bullets     0-1
+  Sun Aug 14
+           Blantyre United      v Cobbe Barracks        2-0
+           Civil Service United v Nyasa Big Bullets     2-1
+           Civo Utd             v Embangweni            1-0
+           Mighty Tigers        v Red Lions             0-3
+           Zomba United         v Moyale Barracks       1-0
+  Sat Aug 20
+           Nyasa Big Bullets    v Mighty Tigers         0-3
+           Civo Utd             v Cobbe Barracks        1-0
+           Embangweni           v Civil Service United  0-1
+           ESCOM United         v Blantyre United       1-2
+           MAFCO                v Silver Strikers       0-3
+           Zomba United         v Red Lions             1-1
+  Sun Aug 21
+           Blue Eagles          v Cobbe Barracks        2-0
+           Mighty Wanderers     v Red Lions             0-1
+           Moyale Barracks      v Civil Service United  1-0
+  Sat Aug 27
+           Blue Eagles          v Mighty Tigers         0-1
+           Mighty Wanderers     v Zomba United          2-0
+           Moyale Barracks      v Silver Strikers       1-1
+           Red Lions            v MAFCO                 0-1
+  Sun Aug 28
+           Nyasa Big Bullets    v MAFCO                 0-0
+           Civo Utd             v Mighty Tigers         0-1
+           Embangweni           v Silver Strikers       0-4
+           Zomba United         v Blantyre United       2-2
+  Sun Sep 4
+           Nyasa Big Bullets    v Red Lions             1-1
+           Civo Utd             v Blue Eagles           1-2
+           Embangweni           v Moyale Barracks       0-4
+           ESCOM United         v Zomba United          2-0
+           Mighty Wanderers     v Blantyre United       1-1
+           Silver Strikers      v Civil Service United  3-2
+  Sat Sep 10
+           Nyasa Big Bullets    v Cobbe Barracks        2-1
+           Embangweni           v Red Lions             1-0
+           MAFCO                v ESCOM United          0-0
+           Mighty Tigers        v Mighty Wanderers      1-2
+           Silver Strikers      v Blantyre United       3-1
+  Sun Sep 11
+           Blue Eagles          v Zomba United          1-0
+           Civil Service United v ESCOM United          4-1
+           Cobbe Barracks       v Mighty Tigers         0-0
+           Moyale Barracks      v Red Lions             3-0
+  Sat Sep 17
+           Nyasa Big Bullets    v Civo Utd              1-3
+           Blue Eagles          v MAFCO                 1-1
+           Mighty Wanderers     v Civil Service United  0-1
+           Red Lions            v Blantyre United       0-1
+  Sun Sep 18
+           Cobbe Barracks       v Civil Service United  3-0
+           ESCOM United         v Civo Utd              2-1
+           Mighty Tigers        v Zomba United          3-1
+  Sat Sep 24
+           Blantyre United      v Mighty Tigers         2-1
+           Moyale Barracks      v Cobbe Barracks        4-0
+           Silver Strikers      v Blue Eagles           4-1
+           Zomba United         v Nyasa Big Bullets     1-0
+  Sun Sep 25
+           Civo Utd             v MAFCO                 1-2
+           Embangweni           v Cobbe Barracks        2-2
+           ESCOM United         v Mighty Wanderers      0-0
+  Sat Oct 1
+           Blantyre United      v Nyasa Big Bullets     2-2
+           Civo Utd             v Mighty Wanderers      2-1
+           MAFCO                v Moyale Barracks       0-3
+           Zomba United         v Cobbe Barracks        0-1
+  Sun Oct 2
+           Blue Eagles          v Embangweni            1-0
+           ESCOM United         v Red Lions             1-1
+  Sat Oct 15
+           Blantyre United      v Embangweni            4-1
+           Civil Service United v Silver Strikers       3-2
+           MAFCO                v Civo Utd              1-0
+           Red Lions            v Moyale Barracks       3-2
+           Zomba United         v Blue Eagles           1-0
+  Sun Oct 16
+           Nyasa Big Bullets    v Embangweni            1-0
+           Cobbe Barracks       v Moyale Barracks       3-2
+           Mighty Wanderers     v Blue Eagles           3-0
+  Mon Oct 17
+           ESCOM United         v Mighty Tigers         1-2
+           Silver Strikers      v MAFCO                 3-0
+  Fri Oct 21
+           ESCOM United         v Nyasa Big Bullets     1-1
+  Sat Oct 22
+           Blue Eagles          v Civo Utd              0-1
+           Civil Service United v Mighty Tigers         0-1
+           Embangweni           v Zomba United          3-0
+           Mighty Wanderers     v MAFCO                 0-0
+           Red Lions            v Cobbe Barracks        2-0
+  Sun Oct 23
+           Blantyre United      v MAFCO                 2-0
+           Moyale Barracks      v Zomba United          1-0
+           Silver Strikers      v Mighty Tigers         1-1
+  Sat Oct 29
+           Blantyre United      v Silver Strikers       2-0
+           Civo Utd             v ESCOM United          1-0
+           Cobbe Barracks       v Embangweni            2-0
+  Sun Oct 30
+           Nyasa Big Bullets    v Civil Service United  1-0
+           Blue Eagles          v ESCOM United          1-0
+           Mighty Tigers        v Embangweni            4-1
+           Red Lions            v Silver Strikers       0-1
+           Zomba United         v Mighty Wanderers      1-3
+  Sat Nov 5
+           Blantyre United      v Civil Service United  0-1
+  Sun Nov 6
+           Blue Eagles          v Silver Strikers       2-0
+           ESCOM United         v Civil Service United  1-1
+           MAFCO                v Nyasa Big Bullets     1-1
+           Red Lions            v Mighty Wanderers      0-0
+  Mon Nov 7
+           Cobbe Barracks       v Zomba United          2-1
+  Sat Nov 12
+           Nyasa Big Bullets    v Zomba United          0-0
+           Mighty Tigers        v Cobbe Barracks        2-3
+  Sun Nov 13
+           Blantyre United      v Red Lions             1-1
+           Civo Utd             v Civil Service United  1-0
+           Cobbe Barracks       v ESCOM United          0-2
+           Embangweni           v Mighty Wanderers      1-2
+  Sat Nov 19
+           Nyasa Big Bullets    v Blantyre United       1-2
+           MAFCO                v Cobbe Barracks        1-1
+           Zomba United         v Mighty Tigers         3-2
+  Sun Nov 20
+           Civil Service United v Cobbe Barracks        4-0
+           Mighty Wanderers     v ESCOM United          2-1
+  Sat Nov 26
+           Silver Strikers      v Embangweni            9-0
+           Zomba United         v MAFCO                 0-1
+  Sun Nov 27
+           Civil Service United v Embangweni            5-1
+           ESCOM United         v MAFCO                 2-1
+           Red Lions            v Nyasa Big Bullets     1-1
+  Sat Dec 3
+           Nyasa Big Bullets    v Moyale Barracks       3-0
+           Civil Service United v Zomba United          2-0
+           MAFCO                v Red Lions             1-2
+  Sun Dec 4
+           Cobbe Barracks       v Nyasa Big Bullets     0-1
+           ESCOM United         v Moyale Barracks       2-1
+           Silver Strikers      v Zomba United          8-0
+  Sat Dec 10
+           MAFCO                v Civil Service United  0-3
+           Red Lions            v ESCOM United          0-2
+           Silver Strikers      v Cobbe Barracks        4-0
+  Sat Dec 17
+           Mighty Tigers        v Blue Eagles           4-1
+           Moyale Barracks      v Civo Utd              0-1
+  Sun Dec 18
+           Nyasa Big Bullets    v Mighty Wanderers      1-2
+           Blantyre United      v ESCOM United          0-2
+           Cobbe Barracks       v Blue Eagles           2-2
+           Embangweni           v Civo Utd              1-0
+  Fri Dec 23
+           Blantyre United      v Moyale Barracks       2-1
+           ESCOM United         v Embangweni            2-0
+           Mighty Wanderers     v Mighty Tigers         1-2
+  Sat Dec 24
+           Mighty Tigers        v Moyale Barracks       3-6
+           Red Lions            v Embangweni            0-0
+           Silver Strikers      v Civo Utd              2-1
+  Mon Dec 26
+           Cobbe Barracks       v Blantyre United       2-2
+           MAFCO                v Blue Eagles           0-2
+           Red Lions            v Civil Service United  3-1
+  Fri Dec 30
+           Blue Eagles          v Nyasa Big Bullets     1-1
+  Sat Dec 31
+           Blantyre United      v Zomba United          4-1
+           Civil Service United v Blue Eagles           1-0
+           Mighty Wanderers     v Civo Utd              0-0
+           Moyale Barracks      v Embangweni            5-0
+  Sun Jan 1 2012
+           Red Lions            v Mighty Tigers         3-1
+  Sat Jan 7
+           Nyasa Big Bullets    v Silver Strikers       1-1
+           Blue Eagles          v Red Lions             1-0
+           Civo Utd             v Blantyre United       3-1
+           Mighty Wanderers     v Cobbe Barracks        0-0
+           Moyale Barracks      v MAFCO                 5-1
+  Sun Jan 8
+           Blue Eagles          v Blantyre United       1-0
+           Civo Utd             v Red Lions             2-2
+           Embangweni           v MAFCO                 0-1
+           Zomba United         v ESCOM United          0-2
+  Sat Jan 14
+           Embangweni           v Blue Eagles           2-4
+           Mighty Tigers        v Civo Utd              1-0
+           Red Lions            v Zomba United          2-1
+           Silver Strikers      v Mighty Wanderers      0-1
+  Sun Jan 15
+           Civil Service United v Mighty Wanderers      1-1
+           Moyale Barracks      v Blue Eagles           3-1
+  Mon Jan 16
+           Mighty Tigers        v Nyasa Big Bullets     1-2
+  Sat Jan 21
+           Blantyre United      v Mighty Wanderers      0-2
+           Cobbe Barracks       v Civo Utd              2-4
+           MAFCO                v Mighty Tigers         1-0
+           Silver Strikers      v Moyale Barracks       4-1
+  Sun Jan 22
+           Civil Service United v Moyale Barracks       1-0
+           Zomba United         v Civo Utd              2-1
+  Fri Jan 27
+           Mighty Tigers        v Blantyre United       3-2
+  Sat Jan 28
+           Civo Utd             v Nyasa Big Bullets     0-1
+           ESCOM United         v Silver Strikers       0-1
+           Moyale Barracks      v Mighty Wanderers      2-1

@@ -1,0 +1,289 @@
+= Malawi | Super League of Malawi 2014
+
+# Date       Sat Apr 19 2014 - Sat Dec 06 2014 (231d)
+# Teams      15
+# Matches    210
+# Source     https://ng.soccerway.com/malawi/super-league-2014/results/
+
+
+  Sat Apr 19 2014
+           Civo Utd             v Mighty Tigers         1-2
+           MAFCO                v Chikwawa United       3-0
+           Mighty Wanderers     v Silver Strikers       0-2
+  Sun Apr 20
+           Airborne Rangers     v Chikwawa United       2-1
+           Blantyre United      v Red Lions             1-1
+           Kamuzu Barracks      v Mighty Tigers         4-2
+           Moyale Barracks      v Nyasa Big Bullets     1-2
+  Mon Apr 21
+           Blue Eagles          v Civil Service United  2-0
+           Karonga United       v Nyasa Big Bullets     0-1
+  Sat Apr 26
+           Nyasa Big Bullets    v Kamuzu Barracks       1-0
+           Chikwawa United      v Civil Service United  0-3
+           Karonga United       v Airborne Rangers      3-1
+           Silver Strikers      v MAFCO                 2-2
+  Sun Apr 27
+           Blantyre United      v Mighty Wanderers      0-1
+           Civo Utd             v Blue Eagles           1-2
+           Mighty Tigers        v Civil Service United  4-1
+           Moyale Barracks      v Airborne Rangers      2-0
+           Red Lions            v Kamuzu Barracks       2-0
+  Fri May 2
+           Mighty Tigers        v Red Lions             1-2
+  Sat May 3
+           Civil Service United v Moyale Barracks       1-1
+           Chikwawa United      v Blue Eagles           1-2
+           Mighty Wanderers     v Karonga United        4-1
+  Sun May 4
+           Blantyre United      v Karonga United        1-1
+           Civo Utd             v Moyale Barracks       2-0
+           MAFCO                v Airborne Rangers      3-1
+           Red Lions            v Blue Eagles           0-2
+  Wed May 7
+           Silver Strikers      v Kamuzu Barracks       0-2 [awarded]
+  Sat May 10
+           Chikwawa United      v Civo Utd              1-2
+           MAFCO                v Civil Service United  1-3
+           Moyale Barracks      v Red Lions             2-1
+           Silver Strikers      v Blantyre United       1-0
+  Sun May 11
+           Airborne Rangers     v Blue Eagles           2-2
+           Nyasa Big Bullets    v Civo Utd              2-2
+           Kamuzu Barracks      v Blantyre United       1-0
+           Karonga United       v Red Lions             1-2
+           Mighty Wanderers     v Mighty Tigers         1-1
+  Wed May 14
+           Civo Utd             v Airborne Rangers      1-1
+  Sat May 17
+           Blue Eagles          v Mighty Wanderers      2-0
+           MAFCO                v Kamuzu Barracks       1-4
+           Moyale Barracks      v Chikwawa United       3-1
+  Sun May 18
+           Airborne Rangers     v Civil Service United  0-0
+           Civo Utd             v Mighty Wanderers      1-0
+           Karonga United       v Chikwawa United       3-1
+           Mighty Tigers        v Silver Strikers       0-1
+           Red Lions            v Nyasa Big Bullets     0-2
+  Sat May 31
+           Blantyre United      v Moyale Barracks       0-2
+           Blue Eagles          v MAFCO                 1-4
+           Civil Service United v Karonga United        1-1
+  Sun Jun 1
+           Chikwawa United      v Nyasa Big Bullets     1-1
+           Civo Utd             v MAFCO                 0-1
+           Kamuzu Barracks      v Karonga United        1-1
+           Mighty Tigers        v Moyale Barracks       0-1
+  Wed Jun 4
+           Mighty Wanderers     v Red Lions             0-1
+  Sat Jun 7
+           Airborne Rangers     v Blantyre United       2-3
+           Chikwawa United      v Red Lions             1-0
+           Moyale Barracks      v Karonga United        2-0
+           Silver Strikers      v Civo Utd              0-0
+  Sun Jun 8
+           Nyasa Big Bullets    v Mighty Wanderers      2-0
+           Blue Eagles          v Silver Strikers       0-1
+           Civil Service United v Kamuzu Barracks       1-1
+           MAFCO                v Blantyre United       4-0
+  Sat Jun 14
+           Karonga United       v Blue Eagles           1-6
+           MAFCO                v Mighty Tigers         1-1
+           Mighty Wanderers     v Chikwawa United       3-0
+           Silver Strikers      v Nyasa Big Bullets     1-2
+  Sun Jun 15
+           Airborne Rangers     v Mighty Tigers         3-0
+           Blantyre United      v Chikwawa United       1-2
+           Civil Service United v Nyasa Big Bullets     1-0
+           Kamuzu Barracks      v Civo Utd              1-2
+           Moyale Barracks      v Blue Eagles           2-2
+  Sat Jun 21
+           Chikwawa United      v Silver Strikers       0-2
+           Civo Utd             v Karonga United        1-0
+  Sun Jun 22
+           Nyasa Big Bullets    v Mighty Tigers         1-1
+           Kamuzu Barracks      v Moyale Barracks       2-3
+           Mighty Wanderers     v Civil Service United  1-0
+           Red Lions            v Silver Strikers       5-2
+  Sat Jun 28
+           Blantyre United      v Civo Utd              0-0
+           Moyale Barracks      v MAFCO                 0-1
+           Red Lions            v Airborne Rangers      2-1
+  Sun Jun 29
+           Nyasa Big Bullets    v Airborne Rangers      3-0
+           Blantyre United      v Mighty Tigers         1-0
+           Blue Eagles          v Kamuzu Barracks       1-0
+           Karonga United       v MAFCO                 1-1
+           Red Lions            v Civo Utd              2-0
+  Sat Jul 5
+           Kamuzu Barracks      v Chikwawa United       1-2
+           Mighty Tigers        v Karonga United        2-0
+  Mon Jul 7
+           Nyasa Big Bullets    v Blantyre United       2-1
+           Civil Service United v Silver Strikers       1-0
+           Mighty Wanderers     v Moyale Barracks       0-2
+  Thu Jul 10
+           Silver Strikers      v Airborne Rangers      5-1
+  Sat Jul 12
+           Blue Eagles          v Blantyre United       4-0
+           Kamuzu Barracks      v Mighty Wanderers      0-0
+           Red Lions            v MAFCO                 1-1
+  Sun Jul 13
+           Nyasa Big Bullets    v MAFCO                 1-1
+           Chikwawa United      v Mighty Tigers         1-1
+           Civil Service United v Blantyre United       1-1
+  Fri Jul 18
+           Airborne Rangers     v Kamuzu Barracks       1-0
+  Sat Jul 19
+           Civil Service United v Civo Utd              1-1
+           MAFCO                v Mighty Wanderers      0-1
+           Mighty Tigers        v Blue Eagles           1-0
+  Sun Jul 20
+           Airborne Rangers     v Mighty Wanderers      0-1
+           Nyasa Big Bullets    v Blue Eagles           1-1
+  Sat Jul 26
+           Karonga United       v Silver Strikers       0-2
+           Red Lions            v Civil Service United  1-0
+  Sun Jul 27
+           Moyale Barracks      v Silver Strikers       3-0 [awarded]
+  Sat Aug 23
+           Airborne Rangers     v Karonga United        2-1
+           Chikwawa United      v Moyale Barracks       0-2
+           Civo Utd             v Nyasa Big Bullets     0-2
+  Sun Aug 24
+           Blue Eagles          v Karonga United        4-1
+           Kamuzu Barracks      v Civil Service United  1-1
+           Red Lions            v Moyale Barracks       0-0
+  Sat Aug 30
+           Mighty Wanderers     v MAFCO                 3-1
+           Moyale Barracks      v Blantyre United       2-0
+  Sun Aug 31
+           Nyasa Big Bullets    v Red Lions             2-1
+           Blue Eagles          v Civo Utd              2-2
+           Chikwawa United      v MAFCO                 0-0
+           Kamuzu Barracks      v Airborne Rangers      1-1
+           Karonga United       v Blantyre United       0-1
+  Sat Sep 6
+           Blantyre United      v Civil Service United  1-1
+           Blue Eagles          v Chikwawa United       4-1
+           MAFCO                v Red Lions             0-1
+           Mighty Tigers        v Mighty Wanderers      1-0
+  Sun Sep 7
+           Airborne Rangers     v Red Lions             3-0
+           Nyasa Big Bullets    v Civil Service United  0-0
+           Civo Utd             v Chikwawa United       2-1
+           Kamuzu Barracks      v Silver Strikers       0-2
+  Sat Sep 13
+           Airborne Rangers     v Civo Utd              1-2
+           Blantyre United      v Silver Strikers       1-3
+           Mighty Wanderers     v Blue Eagles           1-0
+           Moyale Barracks      v Mighty Tigers         1-1
+  Sun Sep 14
+           Nyasa Big Bullets    v Silver Strikers       2-2
+           Blantyre United      v Blue Eagles           1-2
+           Civil Service United v MAFCO                 0-2
+           Karonga United       v Mighty Tigers         0-4
+  Sat Sep 20
+           Airborne Rangers     v MAFCO                 1-3
+           Civil Service United v Blue Eagles           1-3
+           Mighty Wanderers     v Nyasa Big Bullets     0-1
+  Sun Sep 21
+           Civo Utd             v Silver Strikers       1-1
+           Mighty Tigers        v Blantyre United       1-0
+           Moyale Barracks      v Karonga United        2-0
+           Red Lions            v Chikwawa United       0-0
+  Sat Sep 27
+           Karonga United       v Kamuzu Barracks       1-2
+           Mighty Tigers        v Airborne Rangers      3-0
+  Sun Sep 28
+           Blantyre United      v Airborne Rangers      1-2
+           MAFCO                v Civo Utd              2-3
+           Moyale Barracks      v Kamuzu Barracks       4-0
+           Red Lions            v Mighty Tigers         1-1
+  Sat Oct 4
+           Airborne Rangers     v Nyasa Big Bullets     1-2
+           Civo Utd             v Red Lions             4-1
+           Moyale Barracks      v Mighty Wanderers      0-0
+           Silver Strikers      v Chikwawa United       4-0
+  Sun Oct 5
+           Civil Service United v Chikwawa United       2-1
+           Kamuzu Barracks      v Red Lions             1-0
+           Karonga United       v Mighty Wanderers      2-1
+           MAFCO                v Nyasa Big Bullets     1-1
+  Sun Oct 12
+           Airborne Rangers     v Moyale Barracks       5-1
+           Chikwawa United      v Karonga United        2-1
+           Kamuzu Barracks      v MAFCO                 0-1
+           Mighty Wanderers     v Civo Utd              1-0
+  Mon Oct 13
+           Mighty Tigers        v Civo Utd              0-0
+           Red Lions            v Karonga United        1-0
+  Wed Oct 15
+           Civil Service United v Airborne Rangers      0-0
+           Red Lions            v Blantyre United       1-0
+  Sat Oct 18
+           Airborne Rangers     v Silver Strikers       1-3
+           Nyasa Big Bullets    v Chikwawa United       4-1
+           Blue Eagles          v Mighty Tigers         0-2
+           Karonga United       v Civo Utd              2-1
+  Sun Oct 19
+           Civil Service United v Mighty Tigers         0-3
+           Moyale Barracks      v Civo Utd              1-2
+           Red Lions            v Mighty Wanderers      1-2
+  Fri Oct 24
+           Civo Utd             v Civil Service United  0-0
+  Sat Oct 25
+           Blue Eagles          v Nyasa Big Bullets     0-1
+           MAFCO                v Silver Strikers       1-3
+           Mighty Wanderers     v Blantyre United       0-1
+  Sun Oct 26
+           Kamuzu Barracks      v Nyasa Big Bullets     1-0
+           MAFCO                v Blue Eagles           0-3
+           Mighty Tigers        v Chikwawa United       0-1
+           Silver Strikers      v Moyale Barracks       0-1
+  Wed Oct 29
+           Silver Strikers      v Civil Service United  2-0
+  Sat Nov 1
+           Nyasa Big Bullets    v Karonga United        3-1
+           Civil Service United v Mighty Wanderers      0-0
+  Sun Nov 2
+           Chikwawa United      v Blantyre United       0-2
+           Kamuzu Barracks      v Blue Eagles           1-0
+           Silver Strikers      v Mighty Wanderers      1-0
+  Sat Nov 8
+           Chikwawa United      v Kamuzu Barracks       0-3
+           Mighty Tigers        v Nyasa Big Bullets     0-2
+           Silver Strikers      v Blue Eagles           1-1
+  Sun Nov 9
+           Civo Utd             v Blantyre United       3-0
+           MAFCO                v Moyale Barracks       2-3
+           Mighty Wanderers     v Kamuzu Barracks       1-0
+  Sat Nov 15
+           Blue Eagles          v Red Lions             2-1
+  Sun Nov 16
+           Civil Service United v Red Lions             0-2
+  Sat Nov 22
+           Blue Eagles          v Airborne Rangers      1-2
+           Chikwawa United      v Mighty Wanderers      2-3
+           Mighty Tigers        v MAFCO                 0-2
+           Moyale Barracks      v Civil Service United  2-0
+  Sun Nov 23
+           Blantyre United      v MAFCO                 2-2
+           Karonga United       v Civil Service United  1-2
+  Fri Nov 28
+           Mighty Tigers        v Kamuzu Barracks       1-1
+  Sat Nov 29
+           Nyasa Big Bullets    v Moyale Barracks       1-0
+           Blantyre United      v Kamuzu Barracks       0-2
+           Mighty Wanderers     v Airborne Rangers      2-0
+           Silver Strikers      v Karonga United        6-0
+  Sun Nov 30
+           Chikwawa United      v Airborne Rangers      2-2
+           MAFCO                v Karonga United        9-2
+           Silver Strikers      v Red Lions             1-1
+  Fri Dec 5
+           Civo Utd             v Kamuzu Barracks       1-0
+  Sat Dec 6
+           Blantyre United      v Nyasa Big Bullets     0-3
+           Blue Eagles          v Moyale Barracks       2-1
+           Silver Strikers      v Mighty Tigers         0-1
