@@ -1,0 +1,318 @@
+= Eswatini | Premier League of Eswatini 2022/2023
+
+# Date       Sat Oct 01 2022 - Sun May 14 2023 (225d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tabless/swaz2023.html
+# Left out   Nsingizini Hotspurs v Tambuti  2022-10-25 (abandoned)
+# Left out   Young Buffaloes v Royal Leopards  2022-12-17 (abandoned)
+# Left out   Tambuti v Denver Sundowns  2022-12-17 (abandoned)
+# Left out   Madlenya v Manzini Sea Birds  2023-02-03 (abandoned)
+# Left out   Young Buffaloes v Nsingizini Hotspurs  2023-02-26 (abandoned)
+# Left out   Young Buffaloes v Green Mamba FC  2023-04-29 (abandoned)
+
+
+▪ Matchday 1
+  Sat Oct 1 2022
+           Green Mamba FC      v Seven Dreams         1-0
+           Denver Sundowns     v Nsingizini Hotspurs  0-2
+           Moneni Pirates      v Tambuti              1-1
+  Sun Oct 2
+           Madlenya            v Manzini Wanderers    1-0
+           Mbabane Highlanders v Tambankulu Callies   3-0
+           Royal Leopards      v Manzini Sea Birds    1-1
+           Mbabane Swallows    v Young Buffaloes      1-1
+
+▪ Matchday 2
+  Sat Oct 15
+           Seven Dreams        v Madlenya             0-4
+           Manzini Sea Birds   v Tambuti              4-2
+           Green Mamba FC      v Young Buffaloes      1-3
+           Tambankulu Callies  v Manzini Wanderers    1-0
+           Moneni Pirates      v Mbabane Highlanders  1-0
+           Denver Sundowns     v Mbabane Swallows     2-2
+  Wed Nov 16
+           Nsingizini Hotspurs v Royal Leopards       1-0
+
+▪ Matchday 3
+  Sat Oct 22
+           Seven Dreams        v Moneni Pirates       1-1
+           Young Buffaloes     v Tambankulu Callies   2-0
+  Sun Oct 23
+           Royal Leopards      v Green Mamba FC       0-2
+  Wed Oct 26
+           Mbabane Swallows    v Manzini Sea Birds    0-0
+           Madlenya            v Denver Sundowns      1-3
+           Manzini Wanderers   v Mbabane Highlanders  0-2
+  Wed Nov 30
+           Nsingizini Hotspurs v Tambuti              3-0 [awarded]
+
+▪ Matchday 4
+  Sun Oct 30
+           Mbabane Highlanders v Denver Sundowns      0-0
+           Tambuti             v Seven Dreams         0-1
+           Manzini Sea Birds   v Tambankulu Callies   2-2
+           Mbabane Swallows    v Green Mamba FC       2-0
+  Sat Nov 5
+           Young Buffaloes     v Manzini Wanderers    1-0
+  Wed Nov 9
+           Madlenya            v Nsingizini Hotspurs  1-2
+  Wed Dec 7
+           Royal Leopards      v Moneni Pirates       2-0
+
+▪ Matchday 5
+  Sat Nov 12
+           Seven Dreams        v Mbabane Swallows     0-3
+           Mbabane Highlanders v Madlenya             1-0
+           Tambankulu Callies  v Moneni Pirates       1-1
+           Green Mamba FC      v Manzini Wanderers    3-1
+           Nsingizini Hotspurs v Young Buffaloes      1-1
+  Sun Nov 13
+           Denver Sundowns     v Manzini Sea Birds    2-2
+  Wed Nov 23
+           Tambuti             v Royal Leopards       2-1
+
+▪ Matchday 6
+  Sat Nov 19
+           Young Buffaloes     v Denver Sundowns      1-0
+           Manzini Wanderers   v Manzini Sea Birds    2-2
+           Madlenya            v Tambuti              4-2
+  Sun Nov 20
+           Green Mamba FC      v Tambankulu Callies   1-0
+           Mbabane Highlanders v Nsingizini Hotspurs  1-0
+           Royal Leopards      v Seven Dreams         1-0
+           Moneni Pirates      v Mbabane Swallows     0-1
+
+▪ Matchday 7
+  Sun Nov 27
+           Tambankulu Callies  v Mbabane Swallows     0-4
+           Manzini Wanderers   v Royal Leopards       0-2
+           Green Mamba FC      v Madlenya             3-2
+           Young Buffaloes     v Tambuti              3-1
+           Nsingizini Hotspurs v Moneni Pirates       1-0
+           Manzini Sea Birds   v Mbabane Highlanders  2-1
+  Tue Nov 29
+           Seven Dreams        v Denver Sundowns      1-1
+
+▪ Matchday 8
+  Wed Nov 30
+           Manzini Sea Birds   v Green Mamba FC       0-0
+  Sat Dec 3
+           Madlenya            v Royal Leopards       3-2
+           Tambankulu Callies  v Denver Sundowns      0-0
+  Sun Dec 4
+           Moneni Pirates      v Young Buffaloes      0-0
+           Tambuti             v Manzini Wanderers    1-3
+           Mbabane Swallows    v Nsingizini Hotspurs  1-2
+  Wed Jan 4 2023
+           Seven Dreams        v Mbabane Highlanders  0-2
+
+▪ Matchday 9
+  Fri Dec 9 2022
+           Mbabane Highlanders v Tambuti              0-0
+  Sat Dec 10
+           Denver Sundowns     v Green Mamba FC       2-1
+           Mbabane Swallows    v Royal Leopards       2-2
+           Young Buffaloes     v Madlenya             1-1
+           Tambankulu Callies  v Seven Dreams         1-1
+           Moneni Pirates      v Manzini Wanderers    1-0
+  Sun Dec 11
+           Nsingizini Hotspurs v Manzini Sea Birds    1-1
+
+▪ Matchday 10
+  Sat Dec 17
+           Manzini Wanderers   v Nsingizini Hotspurs  2-2
+           Green Mamba FC      v Moneni Pirates       2-0
+           Mbabane Highlanders v Mbabane Swallows     2-1
+  Sun Dec 18
+           Seven Dreams        v Manzini Sea Birds    0-2
+           Madlenya            v Tambankulu Callies   1-0
+  Wed Jan 4 2023
+           Young Buffaloes     v Royal Leopards       3-2
+           Tambuti             v Denver Sundowns      0-1
+
+▪ Matchday 11
+  Sat Jan 14
+           Moneni Pirates      v Madlenya             1-0
+           Manzini Sea Birds   v Young Buffaloes      1-4
+           Green Mamba FC      v Mbabane Highlanders  3-0
+           Seven Dreams        v Nsingizini Hotspurs  2-2
+           Denver Sundowns     v Royal Leopards       1-0
+           Tambankulu Callies  v Tambuti              1-0
+           Mbabane Swallows    v Manzini Wanderers    2-0
+
+▪ Matchday 12
+  Sat Jan 21
+           Denver Sundowns     v Moneni Pirates       1-2
+           Manzini Sea Birds   v Madlenya             1-2
+           Nsingizini Hotspurs v Green Mamba FC       0-1
+           Tambankulu Callies  v Royal Leopards       0-1
+           Tambuti             v Mbabane Swallows     1-0
+           Manzini Wanderers   v Seven Dreams         2-1
+           Mbabane Highlanders v Young Buffaloes      0-0
+
+▪ Matchday 13
+  Sat Jan 28
+           Madlenya            v Mbabane Swallows     0-1
+           Manzini Wanderers   v Denver Sundowns      1-0
+           Young Buffaloes     v Seven Dreams         3-0
+           Tambuti             v Green Mamba FC       0-3
+  Sun Jan 29
+           Moneni Pirates      v Manzini Sea Birds    2-1
+           Nsingizini Hotspurs v Tambankulu Callies   1-1
+           Royal Leopards      v Mbabane Highlanders  2-3
+
+▪ Matchday 14
+  Thu Feb 2
+           Mbabane Swallows    v Tambuti              3-1
+  Sat Feb 4
+           Seven Dreams        v Manzini Wanderers    0-1
+           Royal Leopards      v Tambankulu Callies   0-0
+  Sun Feb 5
+           Moneni Pirates      v Denver Sundowns      2-1
+           Green Mamba FC      v Nsingizini Hotspurs  3-1
+           Young Buffaloes     v Mbabane Highlanders  0-0
+  Wed Mar 1
+           Madlenya            v Manzini Sea Birds    2-1
+
+▪ Matchday 15
+  Thu Feb 9
+           Mbabane Swallows    v Moneni Pirates       2-0
+  Sat Feb 11
+           Seven Dreams        v Royal Leopards       1-5
+           Denver Sundowns     v Young Buffaloes      1-2
+  Sun Feb 12
+           Manzini Sea Birds   v Manzini Wanderers    1-0
+           Nsingizini Hotspurs v Mbabane Highlanders  0-1
+  Tue Feb 14
+           Tambuti             v Madlenya             1-0
+  Wed Feb 15
+           Tambankulu Callies  v Green Mamba FC       2-4
+
+▪ Matchday 16
+  Fri Feb 17
+           Mbabane Highlanders v Seven Dreams         2-0
+  Sat Feb 18
+           Manzini Wanderers   v Tambuti              1-3
+           Royal Leopards      v Madlenya             2-0
+           Denver Sundowns     v Tambankulu Callies   0-0
+           Young Buffaloes     v Moneni Pirates       2-1
+  Sun Feb 19
+           Green Mamba FC      v Manzini Sea Birds    3-1
+           Nsingizini Hotspurs v Mbabane Swallows     0-2
+
+▪ Matchday 17
+  Thu Feb 23
+           Royal Leopards      v Tambuti              3-1
+  Fri Feb 24
+           Mbabane Swallows    v Seven Dreams         4-0
+  Sat Feb 25
+           Manzini Sea Birds   v Denver Sundowns      1-0
+           Madlenya            v Mbabane Highlanders  1-2
+           Moneni Pirates      v Tambankulu Callies   1-0
+           Manzini Wanderers   v Green Mamba FC       0-1
+  Wed Mar 8
+           Young Buffaloes     v Nsingizini Hotspurs  2-0
+
+▪ Matchday 18
+  Fri Mar 3
+           Green Mamba FC      v Tambuti              2-1
+  Sat Mar 4
+           Mbabane Swallows    v Madlenya             3-1
+           Tambankulu Callies  v Nsingizini Hotspurs  1-3
+           Seven Dreams        v Young Buffaloes      1-1
+  Sun Mar 5
+           Denver Sundowns     v Manzini Wanderers    5-0
+           Manzini Sea Birds   v Moneni Pirates       0-0
+           Mbabane Highlanders v Royal Leopards       1-2
+
+▪ Matchday 19
+  Fri Mar 10
+           Royal Leopards      v Denver Sundowns      1-2
+  Sat Mar 11
+           Tambuti             v Tambankulu Callies   1-0
+           Nsingizini Hotspurs v Seven Dreams         4-0
+           Young Buffaloes     v Manzini Sea Birds    6-2
+           Madlenya            v Moneni Pirates       0-2
+  Sun Mar 12
+           Manzini Wanderers   v Mbabane Swallows     0-4
+           Mbabane Highlanders v Green Mamba FC       0-3
+
+▪ Matchday 20
+  Sat Apr 1
+           Seven Dreams        v Green Mamba FC       0-3
+           Tambuti             v Moneni Pirates       1-1
+           Manzini Sea Birds   v Royal Leopards       0-1
+           Manzini Wanderers   v Madlenya             2-1
+  Sun Apr 2
+           Nsingizini Hotspurs v Denver Sundowns      0-0
+           Tambankulu Callies  v Mbabane Highlanders  0-1
+           Young Buffaloes     v Mbabane Swallows     1-1
+
+▪ Matchday 21
+  Sat Apr 8
+           Seven Dreams        v Tambuti              0-0
+           Moneni Pirates      v Royal Leopards       0-1
+           Tambankulu Callies  v Manzini Sea Birds    2-2
+           Green Mamba FC      v Mbabane Swallows     1-2
+           Nsingizini Hotspurs v Madlenya             2-1
+           Denver Sundowns     v Mbabane Highlanders  0-2
+           Manzini Wanderers   v Young Buffaloes      1-3
+
+▪ Matchday 22
+  Sat Apr 15
+           Royal Leopards      v Manzini Wanderers    0-0
+           Mbabane Swallows    v Tambankulu Callies   6-0
+           Mbabane Highlanders v Manzini Sea Birds    2-1
+           Moneni Pirates      v Nsingizini Hotspurs  1-0
+           Tambuti             v Young Buffaloes      1-2
+  Sun Apr 16
+           Madlenya            v Green Mamba FC       1-2
+           Denver Sundowns     v Seven Dreams         1-1
+
+▪ Matchday 23
+  Fri Apr 21
+           Denver Sundowns     v Tambuti              3-0
+  Sat Apr 22
+           Nsingizini Hotspurs v Manzini Wanderers    1-2
+  Sun Apr 23
+           Tambankulu Callies  v Madlenya             0-0
+           Manzini Sea Birds   v Seven Dreams         8-0
+           Mbabane Swallows    v Mbabane Highlanders  1-1
+           Moneni Pirates      v Green Mamba FC       1-3
+           Royal Leopards      v Young Buffaloes      1-1
+
+▪ Matchday 24
+  Sat Apr 29
+           Madlenya            v Seven Dreams         0-0
+           Mbabane Swallows    v Denver Sundowns      1-0
+  Sun Apr 30
+           Royal Leopards      v Nsingizini Hotspurs  0-0
+           Manzini Wanderers   v Tambankulu Callies   2-1
+           Tambuti             v Manzini Sea Birds    2-0
+           Mbabane Highlanders v Moneni Pirates       3-0
+  Wed May 3
+           Young Buffaloes     v Green Mamba FC       1-0
+
+▪ Matchday 25
+  Fri May 5
+           Seven Dreams        v Tambankulu Callies   1-0
+           Manzini Sea Birds   v Nsingizini Hotspurs  0-0
+  Sat May 6
+           Tambuti             v Mbabane Highlanders  0-0
+  Sun May 7
+           Manzini Wanderers   v Moneni Pirates       2-0
+           Royal Leopards      v Mbabane Swallows     4-2
+           Madlenya            v Young Buffaloes      1-1
+           Green Mamba FC      v Denver Sundowns      2-1
+
+▪ Matchday 26
+  Fri May 12
+           Denver Sundowns     v Madlenya             1-0
+  Sun May 14
+           Moneni Pirates      v Seven Dreams         2-2
+           Tambankulu Callies  v Young Buffaloes      0-4
+           Green Mamba FC      v Royal Leopards       2-1
+           Tambuti             v Nsingizini Hotspurs  0-3
+           Manzini Sea Birds   v Mbabane Swallows     0-2
+           Mbabane Highlanders v Manzini Wanderers    3-0

@@ -1,0 +1,371 @@
+= Eswatini | Premier League of Eswatini 2020/2021
+
+# Date       Sat Dec 12 2020 - Wed Aug 11 2021 (242d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tabless/swaz2021.html
+
+
+▪ Matchday 1
+  Sat Dec 12 2020
+           Green Mamba FC      v Milling Hotspurs     1-1
+           Mhlume Peacemakers  v Moneni Pirates       3-0 [awarded]
+  Sun Dec 13
+           Manzini Sea Birds   v Black Swallows       3-0 [awarded]
+           Denver Sundowns     v Manzini Wanderers    2-2
+           Mbabane Swallows    v Young Buffaloes      0-0
+           Malanti Chiefs      v Tinyosi              0-2
+           Royal Leopards      v Mbabane Highlanders  2-2
+           Tambuti             v Tambankulu Callies   3-0
+
+▪ Matchday 2
+  Thu Dec 17
+           Denver Sundowns     v Mhlume Peacemakers   5-0
+           Milling Hotspurs    v Young Buffaloes      1-3
+  Fri Dec 18
+           Moneni Pirates      v Black Swallows       0-1
+           Manzini Wanderers   v Mbabane Swallows     2-1
+  Sat Dec 19
+           Tambankulu Callies  v Mbabane Highlanders  1-2
+           Tinyosi             v Tambuti              1-1
+  Sun Dec 20
+           Manzini Sea Birds   v Malanti Chiefs       1-1
+  Wed May 12 2021
+           Royal Leopards      v Green Mamba FC       2-0
+
+▪ Matchday 3
+  Fri Apr 2
+           Mbabane Highlanders v Tinyosi              2-2
+           Black Swallows      v Denver Sundowns      2-2
+           Tambuti             v Manzini Sea Birds    0-0
+           Mhlume Peacemakers  v Manzini Wanderers    1-2
+           Green Mamba FC      v Tambankulu Callies   1-0
+           Mbabane Swallows    v Milling Hotspurs     3-0
+           Malanti Chiefs      v Moneni Pirates       0-2
+  Wed May 19
+           Young Buffaloes     v Royal Leopards       1-1
+
+▪ Matchday 4
+  Mon Apr 5
+           Manzini Wanderers   v Young Buffaloes      1-3
+           Moneni Pirates      v Denver Sundowns      0-0
+           Tambankulu Callies  v Malanti Chiefs       3-0
+           Royal Leopards      v Tambuti              2-2
+           Manzini Sea Birds   v Mhlume Peacemakers   3-1
+           Green Mamba FC      v Mbabane Swallows     0-3
+           Tinyosi             v Black Swallows       2-0
+  Tue Apr 6
+           Milling Hotspurs    v Mbabane Highlanders  0-1
+
+▪ Matchday 5
+  Sat Apr 10
+           Mbabane Highlanders v Manzini Sea Birds    0-0
+           Tambuti             v Moneni Pirates       2-1
+           Manzini Wanderers   v Milling Hotspurs     2-1
+           Young Buffaloes     v Tambankulu Callies   2-0
+  Sun Apr 11
+           Tinyosi             v Green Mamba FC       2-3
+           Malanti Chiefs      v Denver Sundowns      1-2
+           Royal Leopards      v Mbabane Swallows     3-0 [awarded]
+           Black Swallows      v Mhlume Peacemakers   2-0
+
+▪ Matchday 6
+  Wed Apr 14
+           Tambankulu Callies  v Moneni Pirates       2-1
+           Black Swallows      v Mbabane Swallows     1-3
+           Young Buffaloes     v Malanti Chiefs       2-1
+           Royal Leopards      v Denver Sundowns      2-0
+           Milling Hotspurs    v Mhlume Peacemakers   4-0
+           Manzini Wanderers   v Mbabane Highlanders  0-0
+  Thu Apr 15
+           Tinyosi             v Manzini Sea Birds    0-2
+           Tambuti             v Green Mamba FC       0-2
+
+▪ Matchday 7
+  Sat Apr 17
+           Denver Sundowns     v Milling Hotspurs     1-2
+           Manzini Sea Birds   v Tambankulu Callies   1-0
+           Young Buffaloes     v Black Swallows       2-0
+           Mbabane Swallows    v Mhlume Peacemakers   4-1
+  Sun Apr 18
+           Tinyosi             v Manzini Wanderers    1-1
+           Royal Leopards      v Moneni Pirates       2-0
+           Malanti Chiefs      v Green Mamba FC       0-1
+           Mbabane Highlanders v Tambuti              2-2
+
+▪ Matchday 8
+  Wed Apr 21
+           Milling Hotspurs    v Tinyosi              1-1
+           Moneni Pirates      v Young Buffaloes      0-1
+           Manzini Sea Birds   v Mbabane Swallows     0-0
+           Black Swallows      v Tambuti              2-2
+           Mhlume Peacemakers  v Mbabane Highlanders  1-1
+           Royal Leopards      v Tambankulu Callies   4-0
+           Manzini Wanderers   v Malanti Chiefs       1-2
+           Denver Sundowns     v Green Mamba FC       0-1
+
+▪ Matchday 9
+  Sat Apr 24
+           Moneni Pirates      v Manzini Wanderers    1-1
+           Mbabane Swallows    v Mbabane Highlanders  0-0
+           Milling Hotspurs    v Tambuti              1-0
+           Manzini Sea Birds   v Denver Sundowns      2-1
+           Green Mamba FC      v Young Buffaloes      0-1
+           Malanti Chiefs      v Royal Leopards       1-3
+  Sun Apr 25
+           Tambankulu Callies  v Black Swallows       2-0
+           Mhlume Peacemakers  v Tinyosi              1-0
+
+▪ Matchday 10
+  Wed Apr 28
+           Mbabane Highlanders v Young Buffaloes      2-0
+           Milling Hotspurs    v Malanti Chiefs       3-1
+           Tambuti             v Mbabane Swallows     0-3
+           Tambankulu Callies  v Mhlume Peacemakers   0-3
+           Tinyosi             v Denver Sundowns      0-1
+           Black Swallows      v Royal Leopards       2-4
+           Manzini Wanderers   v Green Mamba FC       0-0
+           Moneni Pirates      v Manzini Sea Birds    3-2
+
+▪ Matchday 11
+  Sat May 1
+           Mbabane Swallows    v Malanti Chiefs       2-1
+           Manzini Sea Birds   v Manzini Wanderers    1-2
+           Mhlume Peacemakers  v Royal Leopards       1-2
+           Green Mamba FC      v Mbabane Highlanders  1-0
+           Denver Sundowns     v Tambankulu Callies   2-1
+           Young Buffaloes     v Tambuti              3-2
+           Black Swallows      v Milling Hotspurs     1-4
+  Sun May 2
+           Tinyosi             v Moneni Pirates       0-1
+
+▪ Matchday 12
+  Wed May 5
+           Manzini Wanderers   v Tambuti              1-0
+           Mhlume Peacemakers  v Young Buffaloes      0-4
+           Royal Leopards      v Manzini Sea Birds    1-0
+           Black Swallows      v Green Mamba FC       2-0
+           Denver Sundowns     v Mbabane Swallows     0-2
+           Tambankulu Callies  v Tinyosi              0-1
+           Malanti Chiefs      v Mbabane Highlanders  0-1
+  Thu May 6
+           Milling Hotspurs    v Moneni Pirates       1-4
+
+▪ Matchday 13
+  Sat May 8
+           Tambuti             v Malanti Chiefs       2-1
+  Sun May 9
+           Manzini Sea Birds   v Milling Hotspurs     1-0
+           Young Buffaloes     v Denver Sundowns      1-0
+           Mbabane Highlanders v Black Swallows       5-0
+           Tambankulu Callies  v Manzini Wanderers    1-1
+           Tinyosi             v Royal Leopards       1-2
+           Green Mamba FC      v Mhlume Peacemakers   2-1
+  Wed Jul 28
+           Mbabane Swallows    v Moneni Pirates       2-1
+
+▪ Matchday 14
+  Fri May 14
+           Denver Sundowns     v Tambuti              1-1
+  Sat May 15
+           Manzini Wanderers   v Black Swallows       1-1
+           Moneni Pirates      v Mbabane Highlanders  1-1
+  Sun May 16
+           Milling Hotspurs    v Royal Leopards       0-2
+           Tinyosi             v Young Buffaloes      0-8
+           Mhlume Peacemakers  v Malanti Chiefs       1-1
+           Manzini Sea Birds   v Green Mamba FC       1-1
+           Mbabane Swallows    v Tambankulu Callies   1-1
+
+▪ Matchday 15
+  Fri May 21
+           Mbabane Swallows    v Tinyosi              1-0
+  Sat May 22
+           Mbabane Highlanders v Denver Sundowns      1-0
+           Tambuti             v Mhlume Peacemakers   2-0
+           Malanti Chiefs      v Black Swallows       0-0
+           Royal Leopards      v Manzini Wanderers    0-0
+           Green Mamba FC      v Moneni Pirates       2-1
+           Tambankulu Callies  v Milling Hotspurs     1-1
+           Young Buffaloes     v Manzini Sea Birds    2-0
+
+▪ Matchday 16
+  Tue May 25
+           Black Swallows      v Tambankulu Callies   0-2
+           Manzini Sea Birds   v Tambuti              1-1
+           Tinyosi             v Malanti Chiefs       2-3
+  Wed May 26
+           Young Buffaloes     v Manzini Wanderers    0-1
+           Milling Hotspurs    v Denver Sundowns      1-0
+           Moneni Pirates      v Mbabane Swallows     0-2
+  Thu May 27
+           Mbabane Highlanders v Green Mamba FC       2-1
+           Royal Leopards      v Mhlume Peacemakers   4-0
+
+▪ Matchday 17
+  Sat May 29
+           Moneni Pirates      v Green Mamba FC       0-2
+           Young Buffaloes     v Mbabane Swallows     1-1
+           Black Swallows      v Tinyosi              1-1
+           Tambuti             v Manzini Wanderers    0-2
+           Malanti Chiefs      v Manzini Sea Birds    1-1
+  Sun May 30
+           Denver Sundowns     v Royal Leopards       0-2
+           Mbabane Highlanders v Milling Hotspurs     1-0
+           Mhlume Peacemakers  v Tambankulu Callies   0-0
+
+▪ Matchday 18
+  Sat Jun 5
+           Malanti Chiefs      v Manzini Wanderers    1-1
+           Black Swallows      v Manzini Sea Birds    3-1
+           Tinyosi             v Mhlume Peacemakers   3-0
+           Tambankulu Callies  v Denver Sundowns      2-1
+  Sun Jun 6
+           Mbabane Swallows    v Tambuti              2-0
+  Thu Jun 10
+           Young Buffaloes     v Moneni Pirates       3-0
+           Milling Hotspurs    v Green Mamba FC       1-1
+           Mbabane Highlanders v Royal Leopards       1-2
+
+▪ Matchday 19
+  Sat Jun 12
+           Malanti Chiefs      v Mbabane Swallows     1-1
+           Black Swallows      v Manzini Wanderers    0-3
+  Sun Jun 13
+           Denver Sundowns     v Tinyosi              1-2
+           Mbabane Highlanders v Tambankulu Callies   2-1
+           Green Mamba FC      v Royal Leopards       0-1
+           Mhlume Peacemakers  v Manzini Sea Birds    0-1
+           Moneni Pirates      v Milling Hotspurs     1-1
+           Tambuti             v Young Buffaloes      0-0
+
+▪ Matchday 20
+  Wed Jun 16
+           Manzini Wanderers   v Mhlume Peacemakers   1-0
+           Tinyosi             v Mbabane Highlanders  0-1
+           Malanti Chiefs      v Young Buffaloes      0-1
+           Mbabane Swallows    v Black Swallows       4-1
+           Royal Leopards      v Milling Hotspurs     5-2
+           Tambankulu Callies  v Green Mamba FC       0-0
+           Moneni Pirates      v Tambuti              1-0
+           Denver Sundowns     v Manzini Sea Birds    1-1
+
+▪ Matchday 21
+  Sat Jun 19
+           Milling Hotspurs    v Tambankulu Callies   1-0
+  Sun Jun 20
+           Mhlume Peacemakers  v Mbabane Swallows     0-2
+           Manzini Wanderers   v Denver Sundowns      2-0
+           Green Mamba FC      v Tinyosi              1-0
+           Moneni Pirates      v Royal Leopards       0-1
+           Black Swallows      v Young Buffaloes      0-3
+           Manzini Sea Birds   v Mbabane Highlanders  1-1
+  Wed Jul 14
+           Malanti Chiefs      v Tambuti              2-0
+
+▪ Matchday 22
+  Wed Jun 23
+           Green Mamba FC      v Manzini Sea Birds    2-0
+           Mbabane Highlanders v Manzini Wanderers    2-0
+           Mbabane Swallows    v Denver Sundowns      1-0
+           Moneni Pirates      v Malanti Chiefs       0-2
+           Tambankulu Callies  v Royal Leopards       1-2
+           Tambuti             v Black Swallows       1-3
+           Tinyosi             v Milling Hotspurs     0-0
+           Young Buffaloes     v Mhlume Peacemakers   3-0
+
+▪ Matchday 23
+  Sat Jun 26
+           Moneni Pirates      v Tambankulu Callies   2-1
+           Mhlume Peacemakers  v Tambuti              1-1
+           Denver Sundowns     v Young Buffaloes      0-1
+           Green Mamba FC      v Manzini Wanderers    1-1
+           Milling Hotspurs    v Manzini Sea Birds    1-0
+           Royal Leopards      v Tinyosi              2-0
+           Mbabane Highlanders v Mbabane Swallows     1-2
+  Wed Jul 28
+           Black Swallows      v Malanti Chiefs       0-1
+
+▪ Matchday 24
+  Sat Jul 10
+           Black Swallows      v Moneni Pirates       1-1
+  Sun Jul 11
+           Tambuti             v Denver Sundowns      2-2
+           Tinyosi             v Tambankulu Callies   0-3
+           Malanti Chiefs      v Mhlume Peacemakers   1-2
+  Tue Jul 13
+           Milling Hotspurs    v Manzini Wanderers    0-1
+  Thu Jul 22
+           Manzini Sea Birds   v Royal Leopards       1-2
+           Young Buffaloes     v Mbabane Highlanders  1-0
+           Mbabane Swallows    v Green Mamba FC       3-2
+
+▪ Matchday 25
+  Sat Jul 17
+           Tambankulu Callies  v Manzini Sea Birds    2-2
+  Sun Jul 18
+           Milling Hotspurs    v Mbabane Swallows     0-4
+           Moneni Pirates      v Tinyosi              0-3
+           Tambuti             v Mbabane Highlanders  1-1
+           Mhlume Peacemakers  v Black Swallows       2-1
+  Wed Jul 21
+           Denver Sundowns     v Malanti Chiefs       3-1
+  Wed Jul 28
+           Manzini Wanderers   v Royal Leopards       1-3
+           Young Buffaloes     v Green Mamba FC       2-1
+
+▪ Matchday 26
+  Sat Jul 24
+           Manzini Wanderers   v Tambankulu Callies   1-0
+           Moneni Pirates      v Mhlume Peacemakers   1-1
+           Denver Sundowns     v Black Swallows       3-2
+  Sun Jul 25
+           Manzini Sea Birds   v Tinyosi              1-1
+           Mbabane Highlanders v Malanti Chiefs       0-1
+           Mbabane Swallows    v Royal Leopards       0-2
+           Green Mamba FC      v Tambuti              0-0
+           Young Buffaloes     v Milling Hotspurs     3-0
+
+▪ Matchday 27
+  Sat Jul 31
+           Mhlume Peacemakers  v Denver Sundowns      1-1
+           Royal Leopards      v Young Buffaloes      1-1
+           Manzini Sea Birds   v Moneni Pirates       1-2
+           Black Swallows      v Mbabane Highlanders  3-1
+           Manzini Wanderers   v Tinyosi              0-1
+           Green Mamba FC      v Malanti Chiefs       0-0
+           Tambuti             v Milling Hotspurs     3-1
+           Tambankulu Callies  v Mbabane Swallows     1-2
+
+▪ Matchday 28
+  Wed Aug 4
+           Denver Sundowns     v Moneni Pirates       3-1
+           Green Mamba FC      v Black Swallows       3-1
+           Manzini Wanderers   v Manzini Sea Birds    0-1
+           Malanti Chiefs      v Milling Hotspurs     0-1
+           Mbabane Highlanders v Mhlume Peacemakers   5-0
+           Tinyosi             v Mbabane Swallows     0-1
+           Tambuti             v Royal Leopards       0-2
+           Tambankulu Callies  v Young Buffaloes      0-0
+
+▪ Matchday 29
+  Sat Aug 7
+           Mhlume Peacemakers  v Green Mamba FC       1-2
+           Denver Sundowns     v Mbabane Highlanders  1-1
+           Milling Hotspurs    v Black Swallows       1-1
+           Tambankulu Callies  v Tambuti              0-1
+           Manzini Wanderers   v Moneni Pirates       0-0
+           Royal Leopards      v Malanti Chiefs       0-1
+           Young Buffaloes     v Tinyosi              2-0
+           Mbabane Swallows    v Manzini Sea Birds    3-0
+
+▪ Matchday 30
+  Wed Aug 11
+           Green Mamba FC      v Denver Sundowns      3-0
+           Malanti Chiefs      v Tambankulu Callies   0-4
+           Manzini Sea Birds   v Young Buffaloes      2-4
+           Mbabane Highlanders v Moneni Pirates       2-0
+           Mbabane Swallows    v Manzini Wanderers    1-0
+           Mhlume Peacemakers  v Milling Hotspurs     0-3
+           Royal Leopards      v Black Swallows       1-0
+           Tambuti             v Tinyosi              1-3
