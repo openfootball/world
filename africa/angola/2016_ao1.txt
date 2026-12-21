@@ -1,0 +1,402 @@
+= Angola | Girabola 2016
+
+# Date       Fri Feb 19 2016 - Sat Nov 05 2016 (260d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesa/ango2016.html
+# Left out   4 de Abril do Cuando Cubango v Progresso do Sambizanga  2016-03-12 (abandoned)
+# Left out   Estrela Clube 1º de Maio v ASA  2016-04-17 (cancelled)
+
+
+▪ Matchday 1
+  Fri Feb 19 2016
+           Benfica de Luanda             v Clube Desportivo 1º de Agosto  0-2
+  Sat Feb 20
+           Kabuscorp SC                  v Recreativo da Caála            3-1
+           Grupo Desportivo Interclube   v Progresso da Lunda Sul         1-0
+           Desportivo da Huíla           v Sagrada Esperança              1-0
+  Sun Feb 21
+           Estrela Clube 1º de Maio      v Libolo                         2-4
+           ASA                           v Académica do Lobito            3-1
+           Progresso do Sambizanga       v Porcelana FC                   0-0
+           Petro de Luanda               v 4 de Abril do Cuando Cubango   1-0
+
+▪ Matchday 2
+  Sat Feb 27
+           4 de Abril do Cuando Cubango  v Benfica de Luanda              2-0
+           Progresso da Lunda Sul        v ASA                            1-0
+           Recreativo da Caála           v Grupo Desportivo Interclube    0-1
+  Sun Feb 28
+           Académica do Lobito           v Petro de Luanda                2-0
+           Porcelana FC                  v Desportivo da Huíla            0-1
+           Clube Desportivo 1º de Agosto v Progresso do Sambizanga        3-0
+  Wed Mar 2
+           Libolo                        v Kabuscorp SC                   1-1
+  Wed Mar 9
+           Sagrada Esperança             v Estrela Clube 1º de Maio       3-0
+
+▪ Matchday 3
+  Fri Mar 4
+           Benfica de Luanda             v Académica do Lobito            1-0
+  Sat Mar 5
+           Clube Desportivo 1º de Agosto v 4 de Abril do Cuando Cubango   2-0
+           ASA                           v Recreativo da Caála            3-1
+           Estrela Clube 1º de Maio      v Porcelana FC                   1-0
+           Grupo Desportivo Interclube   v Libolo                         1-2
+  Sun Mar 6
+           Petro de Luanda               v Progresso da Lunda Sul         1-0
+           Kabuscorp SC                  v Sagrada Esperança              1-0
+           Progresso do Sambizanga       v Desportivo da Huíla            0-1
+
+▪ Matchday 4
+  Fri Mar 11
+           Porcelana FC                  v Kabuscorp SC                   2-1
+  Sat Mar 12
+           Académica do Lobito           v Clube Desportivo 1º de Agosto  1-3
+           Progresso da Lunda Sul        v Benfica de Luanda              0-1
+  Sun Mar 13
+           4 de Abril do Cuando Cubango  v Progresso do Sambizanga        1-2
+           Recreativo da Caála           v Petro de Luanda                1-2
+           Desportivo da Huíla           v Estrela Clube 1º de Maio       2-2
+  Wed Apr 27
+           Sagrada Esperança             v Grupo Desportivo Interclube    0-2
+           Libolo                        v ASA                            4-0
+
+▪ Matchday 5
+  Wed Mar 16
+           ASA                           v Sagrada Esperança              1-2
+  Fri Mar 18
+           Benfica de Luanda             v Recreativo da Caála            1-0
+  Sat Mar 19
+           4 de Abril do Cuando Cubango  v Académica do Lobito            3-0
+           Kabuscorp SC                  v Desportivo da Huíla            2-1
+           Progresso do Sambizanga       v Estrela Clube 1º de Maio       2-1
+  Sun Mar 20
+           Grupo Desportivo Interclube   v Porcelana FC                   0-1
+           Clube Desportivo 1º de Agosto v Progresso da Lunda Sul         3-1
+  Wed Apr 13
+           Petro de Luanda               v Libolo                         1-1
+
+▪ Matchday 6
+  Sat Apr 2
+           Académica do Lobito           v Progresso do Sambizanga        0-0
+           Sagrada Esperança             v Petro de Luanda                1-0
+           Progresso da Lunda Sul        v 4 de Abril do Cuando Cubango   1-0
+  Sun Apr 3
+           Porcelana FC                  v ASA                            1-2
+           Recreativo da Caála           v Clube Desportivo 1º de Agosto  2-0
+           Desportivo da Huíla           v Grupo Desportivo Interclube    2-0
+  Mon Apr 4
+           Estrela Clube 1º de Maio      v Kabuscorp SC                   1-1
+           Libolo                        v Benfica de Luanda              1-0
+
+▪ Matchday 7
+  Sat Apr 9
+           Grupo Desportivo Interclube   v Estrela Clube 1º de Maio       0-0
+           ASA                           v Desportivo da Huíla            1-2
+           4 de Abril do Cuando Cubango  v Recreativo da Caála            0-0
+           Progresso do Sambizanga       v Kabuscorp SC                   0-0
+           Petro de Luanda               v Porcelana FC                   1-0
+           Académica do Lobito           v Progresso da Lunda Sul         1-2
+  Sun Apr 10
+           Clube Desportivo 1º de Agosto v Libolo                         3-1
+  Wed Apr 13
+           Benfica de Luanda             v Sagrada Esperança              1-0
+
+▪ Matchday 8
+  Sat Apr 16
+           Progresso da Lunda Sul        v Progresso do Sambizanga        0-0
+           Kabuscorp SC                  v Grupo Desportivo Interclube    0-1
+  Sun Apr 17
+           Recreativo da Caála           v Académica do Lobito            1-0
+           Libolo                        v 4 de Abril do Cuando Cubango   2-2
+           Porcelana FC                  v Benfica de Luanda              0-2
+  Mon Apr 18
+           Desportivo da Huíla           v Petro de Luanda                0-0
+           Estrela Clube 1º de Maio      v ASA                            2-1
+  Wed Jun 15
+           Sagrada Esperança             v Clube Desportivo 1º de Agosto  0-0
+
+▪ Matchday 9
+  Fri Apr 22
+           Benfica de Luanda             v Desportivo da Huíla            4-0
+           ASA                           v Kabuscorp SC                   0-1
+  Sat Apr 23
+           Petro de Luanda               v Estrela Clube 1º de Maio       3-1
+           4 de Abril do Cuando Cubango  v Sagrada Esperança              0-0
+           Progresso do Sambizanga       v Grupo Desportivo Interclube    2-1
+           Progresso da Lunda Sul        v Recreativo da Caála            2-1
+           Académica do Lobito           v Libolo                         1-1
+  Sun Apr 24
+           Clube Desportivo 1º de Agosto v Porcelana FC                   2-1
+
+▪ Matchday 10
+  Fri Apr 29
+           Kabuscorp SC                  v Petro de Luanda                0-1
+  Sat Apr 30
+           Grupo Desportivo Interclube   v ASA                            1-0
+           Porcelana FC                  v 4 de Abril do Cuando Cubango   2-1
+           Estrela Clube 1º de Maio      v Benfica de Luanda              2-1
+  Sun May 1
+           Recreativo da Caála           v Progresso do Sambizanga        2-1
+           Sagrada Esperança             v Académica do Lobito            1-0
+           Desportivo da Huíla           v Clube Desportivo 1º de Agosto  1-2
+  Mon May 2
+           Libolo                        v Progresso da Lunda Sul         2-1
+
+▪ Matchday 11
+  Fri May 6
+           Benfica de Luanda             v Kabuscorp SC                   0-1
+  Sat May 7
+           Académica do Lobito           v Porcelana FC                   1-0
+           4 de Abril do Cuando Cubango  v Desportivo da Huíla            0-0
+           Petro de Luanda               v Grupo Desportivo Interclube    1-2
+           Progresso do Sambizanga       v ASA                            1-0
+  Sun May 8
+           Recreativo da Caála           v Libolo                         0-0
+           Clube Desportivo 1º de Agosto v Estrela Clube 1º de Maio       3-1
+  Sun Jun 5
+           Progresso da Lunda Sul        v Sagrada Esperança              0-0
+
+▪ Matchday 12
+  Sat May 14
+           Kabuscorp SC                  v Clube Desportivo 1º de Agosto  2-0
+           Porcelana FC                  v Progresso da Lunda Sul         0-0
+           Sagrada Esperança             v Recreativo da Caála            0-0
+  Sun May 15
+           Desportivo da Huíla           v Académica do Lobito            1-2
+           Grupo Desportivo Interclube   v Benfica de Luanda              1-0
+           Estrela Clube 1º de Maio      v 4 de Abril do Cuando Cubango   0-0
+           ASA                           v Petro de Luanda                0-0
+  Mon May 16
+           Libolo                        v Progresso do Sambizanga        2-2
+
+▪ Matchday 13
+  Fri May 20
+           Benfica de Luanda             v ASA                            0-1
+           Académica do Lobito           v Estrela Clube 1º de Maio       3-1
+  Sat May 21
+           Progresso da Lunda Sul        v Desportivo da Huíla            1-0
+           4 de Abril do Cuando Cubango  v Kabuscorp SC                   3-1
+           Progresso do Sambizanga       v Petro de Luanda                0-2
+  Sun May 22
+           Recreativo da Caála           v Porcelana FC                   2-0
+           Libolo                        v Sagrada Esperança              2-0
+           Clube Desportivo 1º de Agosto v Grupo Desportivo Interclube    3-3
+
+▪ Matchday 14
+  Fri May 27
+           ASA                           v Clube Desportivo 1º de Agosto  0-3
+  Sat May 28
+           Sagrada Esperança             v Progresso do Sambizanga        1-0
+           Kabuscorp SC                  v Académica do Lobito            2-0
+           Grupo Desportivo Interclube   v 4 de Abril do Cuando Cubango   1-1
+  Sun May 29
+           Petro de Luanda               v Benfica de Luanda              2-0
+           Porcelana FC                  v Libolo                         1-4
+           Desportivo da Huíla           v Recreativo da Caála            1-3
+           Estrela Clube 1º de Maio      v Progresso da Lunda Sul         1-1
+
+▪ Matchday 15
+  Wed May 25
+           Libolo                        v Desportivo da Huíla            1-0
+  Fri Jun 10
+           Benfica de Luanda             v Progresso do Sambizanga        0-0
+  Sat Jun 11
+           Sagrada Esperança             v Porcelana FC                   3-0
+           4 de Abril do Cuando Cubango  v ASA                            1-1
+           Progresso da Lunda Sul        v Kabuscorp SC                   0-1
+           Académica do Lobito           v Grupo Desportivo Interclube    0-0
+           Clube Desportivo 1º de Agosto v Petro de Luanda                1-0
+  Sun Jun 12
+           Recreativo da Caála           v Estrela Clube 1º de Maio       0-0
+
+▪ Matchday 16
+  Sat Jul 9
+           Sagrada Esperança             v Desportivo da Huíla            3-0 [awarded]
+           Progresso da Lunda Sul        v Grupo Desportivo Interclube    1-0
+           Libolo                        v Estrela Clube 1º de Maio       3-0
+           Porcelana FC                  v Progresso do Sambizanga        0-2
+           Clube Desportivo 1º de Agosto v Benfica de Luanda              2-1
+  Sun Jul 10
+           Recreativo da Caála           v Kabuscorp SC                   3-0
+           Académica do Lobito           v ASA                            0-1
+  Tue Jul 12
+           4 de Abril do Cuando Cubango  v Petro de Luanda                0-1
+
+▪ Matchday 17
+  Fri Jul 15
+           Benfica de Luanda             v 4 de Abril do Cuando Cubango   1-0
+  Sat Jul 16
+           Grupo Desportivo Interclube   v Recreativo da Caála            1-1
+           Kabuscorp SC                  v Libolo                         0-1
+  Sun Jul 17
+           ASA                           v Progresso da Lunda Sul         0-1
+           Desportivo da Huíla           v Porcelana FC                   0-1
+           Petro de Luanda               v Académica do Lobito            1-0
+           Progresso do Sambizanga       v Clube Desportivo 1º de Agosto  1-1
+           Estrela Clube 1º de Maio      v Sagrada Esperança              1-0
+
+▪ Matchday 18
+  Sat Jul 23
+           Progresso da Lunda Sul        v Petro de Luanda                2-2
+           Sagrada Esperança             v Kabuscorp SC                   1-1
+           4 de Abril do Cuando Cubango  v Clube Desportivo 1º de Agosto  0-0
+           Porcelana FC                  v Estrela Clube 1º de Maio       1-0
+  Sun Jul 24
+           Libolo                        v Grupo Desportivo Interclube    2-1
+           Desportivo da Huíla           v Progresso do Sambizanga        1-2
+           Recreativo da Caála           v ASA                            2-0
+           Académica do Lobito           v Benfica de Luanda              0-0
+
+▪ Matchday 19
+  Fri Jul 29
+           Benfica de Luanda             v Progresso da Lunda Sul         2-1
+  Sat Jul 30
+           Kabuscorp SC                  v Porcelana FC                   3-0
+           Grupo Desportivo Interclube   v Sagrada Esperança              2-1
+           Petro de Luanda               v Recreativo da Caála            1-1
+  Sun Jul 31
+           ASA                           v Libolo                         1-0
+           Progresso do Sambizanga       v 4 de Abril do Cuando Cubango   1-1
+           Estrela Clube 1º de Maio      v Desportivo da Huíla            1-1
+           Clube Desportivo 1º de Agosto v Académica do Lobito            5-0
+
+▪ Matchday 20
+  Sat Aug 6
+           Porcelana FC                  v Grupo Desportivo Interclube    0-1
+           Progresso da Lunda Sul        v Clube Desportivo 1º de Agosto  1-0
+           Recreativo da Caála           v Benfica de Luanda              0-1
+           Sagrada Esperança             v ASA                            0-2
+  Sun Aug 7
+           Académica do Lobito           v 4 de Abril do Cuando Cubango   2-0
+           Estrela Clube 1º de Maio      v Progresso do Sambizanga        0-0
+           Libolo                        v Petro de Luanda                1-1
+  Mon Aug 8
+           Desportivo da Huíla           v Kabuscorp SC                   1-1
+
+▪ Matchday 21
+  Fri Aug 12
+           Benfica de Luanda             v Libolo                         2-3
+  Sat Aug 13
+           4 de Abril do Cuando Cubango  v Progresso da Lunda Sul         1-0
+           ASA                           v Porcelana FC                   2-0
+           Grupo Desportivo Interclube   v Desportivo da Huíla            1-0
+           Petro de Luanda               v Sagrada Esperança              3-0
+  Sun Aug 14
+           Kabuscorp SC                  v Estrela Clube 1º de Maio       1-0
+           Clube Desportivo 1º de Agosto v Recreativo da Caála            1-0
+           Progresso do Sambizanga       v Académica do Lobito            0-0
+
+▪ Matchday 22
+  Sat Aug 20
+           Libolo                        v Clube Desportivo 1º de Agosto  0-0
+           Sagrada Esperança             v Benfica de Luanda              0-0
+           Kabuscorp SC                  v Progresso do Sambizanga        0-0
+           Progresso da Lunda Sul        v Académica do Lobito            1-0
+  Sun Aug 21
+           Porcelana FC                  v Petro de Luanda                0-1
+           Desportivo da Huíla           v ASA                            3-1
+           Estrela Clube 1º de Maio      v Grupo Desportivo Interclube    1-0
+           Recreativo da Caála           v 4 de Abril do Cuando Cubango   0-0
+
+▪ Matchday 23
+  Fri Sep 9
+           Benfica de Luanda             v Porcelana FC                   0-0
+  Sat Sep 10
+           Grupo Desportivo Interclube   v Kabuscorp SC                   0-0
+           ASA                           v Estrela Clube 1º de Maio       3-0
+           Petro de Luanda               v Desportivo da Huíla            2-0
+  Sun Sep 11
+           Académica do Lobito           v Recreativo da Caála            2-2
+           Progresso do Sambizanga       v Progresso da Lunda Sul         1-1
+           Clube Desportivo 1º de Agosto v Sagrada Esperança              1-1
+  Wed Sep 14
+           4 de Abril do Cuando Cubango  v Libolo                         0-0
+
+▪ Matchday 24
+  Fri Sep 16
+           Estrela Clube 1º de Maio      v Petro de Luanda                0-2
+  Sat Sep 17
+           Sagrada Esperança             v 4 de Abril do Cuando Cubango   0-0
+           Grupo Desportivo Interclube   v Progresso do Sambizanga        0-0
+  Sun Sep 18
+           Porcelana FC                  v Clube Desportivo 1º de Agosto  1-2
+           Desportivo da Huíla           v Benfica de Luanda              1-0
+           Recreativo da Caála           v Progresso da Lunda Sul         0-1
+           Kabuscorp SC                  v ASA                            2-0
+  Mon Sep 19
+           Libolo                        v Académica do Lobito            2-0
+
+▪ Matchday 25
+  Fri Sep 23
+           Benfica de Luanda             v Estrela Clube 1º de Maio       1-0
+  Sat Sep 24
+           Petro de Luanda               v Kabuscorp SC                   1-0
+           Progresso da Lunda Sul        v Libolo                         0-1
+           4 de Abril do Cuando Cubango  v Porcelana FC                   2-0
+           Clube Desportivo 1º de Agosto v Desportivo da Huíla            4-1
+  Sun Sep 25
+           Progresso do Sambizanga       v Recreativo da Caála            0-0
+           Académica do Lobito           v Sagrada Esperança              1-2
+           ASA                           v Grupo Desportivo Interclube    1-3
+
+▪ Matchday 26
+  Sat Oct 8
+           ASA                           v Progresso do Sambizanga        1-1
+           Sagrada Esperança             v Progresso da Lunda Sul         0-0
+           Estrela Clube 1º de Maio      v Clube Desportivo 1º de Agosto  1-3
+  Sun Oct 9
+           Grupo Desportivo Interclube   v Petro de Luanda                1-2
+           Kabuscorp SC                  v Benfica de Luanda              1-0
+           Desportivo da Huíla           v 4 de Abril do Cuando Cubango   3-1
+           Porcelana FC                  v Académica do Lobito            1-2
+  Mon Oct 10
+           Libolo                        v Recreativo da Caála            1-0
+
+▪ Matchday 27
+  Fri Oct 14
+           Benfica de Luanda             v Grupo Desportivo Interclube    3-1
+  Sat Oct 15
+           Petro de Luanda               v ASA                            3-0
+           4 de Abril do Cuando Cubango  v Estrela Clube 1º de Maio       2-1
+           Progresso da Lunda Sul        v Porcelana FC                   3-0
+           Académica do Lobito           v Desportivo da Huíla            2-2
+  Sun Oct 16
+           Recreativo da Caála           v Sagrada Esperança              0-0
+           Progresso do Sambizanga       v Libolo                         1-0
+           Clube Desportivo 1º de Agosto v Kabuscorp SC                   2-0
+
+▪ Matchday 28
+  Sun Oct 23
+           Estrela Clube 1º de Maio      v Académica do Lobito            0-1
+           Grupo Desportivo Interclube   v Clube Desportivo 1º de Agosto  1-6
+           Petro de Luanda               v Progresso do Sambizanga        1-0
+           ASA                           v Benfica de Luanda              1-4
+           Sagrada Esperança             v Libolo                         1-2
+           Porcelana FC                  v Recreativo da Caála            0-2
+           Kabuscorp SC                  v 4 de Abril do Cuando Cubango   3-0
+           Desportivo da Huíla           v Progresso da Lunda Sul         0-1
+
+▪ Matchday 29
+  Sat Oct 29
+           Clube Desportivo 1º de Agosto v ASA                            3-0
+           Progresso do Sambizanga       v Sagrada Esperança              2-0
+           4 de Abril do Cuando Cubango  v Grupo Desportivo Interclube    0-0
+           Académica do Lobito           v Kabuscorp SC                   2-1
+           Libolo                        v Porcelana FC                   4-2
+           Recreativo da Caála           v Desportivo da Huíla            0-1
+           Progresso da Lunda Sul        v Estrela Clube 1º de Maio       0-1
+           Benfica de Luanda             v Petro de Luanda                0-0
+
+▪ Matchday 30
+  Fri Nov 4
+           Kabuscorp SC                  v Progresso da Lunda Sul         0-2
+  Sat Nov 5
+           Desportivo da Huíla           v Libolo                         2-1
+           Progresso do Sambizanga       v Benfica de Luanda              2-3
+           Porcelana FC                  v Sagrada Esperança              0-3
+           ASA                           v 4 de Abril do Cuando Cubango   2-0
+           Grupo Desportivo Interclube   v Académica do Lobito            1-2
+           Petro de Luanda               v Clube Desportivo 1º de Agosto  1-0
+           Estrela Clube 1º de Maio      v Recreativo da Caála            3-2
