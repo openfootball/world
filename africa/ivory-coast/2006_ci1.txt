@@ -1,0 +1,306 @@
+= Ivory Coast | Ligue 1 2006
+
+# Date       Sun Jan 29 2006 - Fri Oct 06 2006 (250d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesi/ivo06.html
+# Left out   Sporting Club de Gagnoa v Stella Club d'Adjamé  2006-04-29 (abandoned)
+
+
+▪ Matchday 1
+  Sun Jan 29 2006
+           ASEC Mimosas                        v Stella Club d'Adjamé                 3-1
+           Issia Wazi FC                       v ES Bingerville                       1-0
+           AS Denguélé d'Odienné               v Africa Sports d'Abidjan              0-1
+           Lakota FC                           v Réveil Club de Daloa                 1-0
+           Sabé Sports de Bouna                v Sporting Club de Gagnoa              1-0
+           Jeunesse Club d'Abidjan Treichville v École de Football Yéo Martial        0-0
+           Séwé Sport de San Pédro             v Stade d'Abidjan                      1-0
+
+▪ Matchday 2
+  Sun Feb 5
+           Séwé Sport de San Pédro             v ASEC Mimosas                         0-1
+           École de Football Yéo Martial       v Issia Wazi FC                        0-1
+           Sporting Club de Gagnoa             v Lakota FC                            1-2
+           Sabé Sports de Bouna                v Réveil Club de Daloa                 1-0
+           Africa Sports d'Abidjan             v Jeunesse Club d'Abidjan Treichville  2-3
+           ES Bingerville                      v Stella Club d'Adjamé                 2-0
+           AS Denguélé d'Odienné               v Stade d'Abidjan                      1-3
+
+▪ Matchday 3
+  Sat Feb 11
+           Sporting Club de Gagnoa             v Séwé Sport de San Pédro              1-2
+           Issia Wazi FC                       v Africa Sports d'Abidjan              0-0
+  Sun Feb 12
+           ES Bingerville                      v ASEC Mimosas                         1-1
+           Réveil Club de Daloa                v AS Denguélé d'Odienné                1-1
+           Lakota FC                           v Stade d'Abidjan                      0-0
+           École de Football Yéo Martial       v Sabé Sports de Bouna                 0-1
+           Stella Club d'Adjamé                v Jeunesse Club d'Abidjan Treichville  3-0
+
+▪ Matchday 4
+  Sat Feb 18
+           Issia Wazi FC                       v Lakota FC                            0-0
+           Stade d'Abidjan                     v Sporting Club de Gagnoa              1-0
+           Réveil Club de Daloa                v ES Bingerville                       1-1
+  Wed Mar 8
+           Sabé Sports de Bouna                v Jeunesse Club d'Abidjan Treichville  1-1
+           Africa Sports d'Abidjan             v Stella Club d'Adjamé                 0-3 [awarded]
+           Séwé Sport de San Pédro             v École de Football Yéo Martial        0-1
+  Thu Mar 9
+           ASEC Mimosas                        v AS Denguélé d'Odienné                3-1
+
+▪ Matchday 5
+  Sat Feb 25
+           Stella Club d'Adjamé                v Issia Wazi FC                        0-0
+           AS Denguélé d'Odienné               v ES Bingerville                       0-0
+           Lakota FC                           v École de Football Yéo Martial        2-0
+           Jeunesse Club d'Abidjan Treichville v Sporting Club de Gagnoa              0-1
+  Sun Feb 26
+           Africa Sports d'Abidjan             v ASEC Mimosas                         0-1
+           Réveil Club de Daloa                v Séwé Sport de San Pédro              1-5
+           Stade d'Abidjan                     v Sabé Sports de Bouna                 0-0
+
+▪ Matchday 6
+  Sat Mar 11
+           Africa Sports d'Abidjan             v Séwé Sport de San Pédro              0-0
+           ES Bingerville                      v École de Football Yéo Martial        1-0
+           Sporting Club de Gagnoa             v Réveil Club de Daloa                 1-0
+  Sun Mar 12
+           ASEC Mimosas                        v Lakota FC                            2-0
+           AS Denguélé d'Odienné               v Jeunesse Club d'Abidjan Treichville  3-0
+           Stella Club d'Adjamé                v Stade d'Abidjan                      0-1
+           Issia Wazi FC                       v Sabé Sports de Bouna                 3-1
+
+▪ Matchday 7
+  Thu Mar 16
+           École de Football Yéo Martial       v AS Denguélé d'Odienné                0-1
+           Stade d'Abidjan                     v Africa Sports d'Abidjan              2-2
+  Sat Mar 18
+           Sporting Club de Gagnoa             v Issia Wazi FC                        0-0
+           Lakota FC                           v Sabé Sports de Bouna                 0-0
+  Wed Mar 22
+           Jeunesse Club d'Abidjan Treichville v ES Bingerville                       3-1
+           ASEC Mimosas                        v Réveil Club de Daloa                 0-1
+           Séwé Sport de San Pédro             v Stella Club d'Adjamé                 2-1
+
+▪ Matchday 8
+  Sat Mar 25
+           École de Football Yéo Martial       v Sporting Club de Gagnoa              1-1
+           Jeunesse Club d'Abidjan Treichville v Stade d'Abidjan                      3-0
+           Sabé Sports de Bouna                v Séwé Sport de San Pédro              1-1
+           AS Denguélé d'Odienné               v Lakota FC                            0-0
+           Réveil Club de Daloa                v Stella Club d'Adjamé                 0-0
+           Issia Wazi FC                       v ASEC Mimosas                         1-0
+  Sun Mar 26
+           Africa Sports d'Abidjan             v ES Bingerville                       1-0
+
+▪ Matchday 9
+  Sat Apr 1
+           Lakota FC                           v Africa Sports d'Abidjan              0-3
+           Stella Club d'Adjamé                v École de Football Yéo Martial        0-0
+  Sun Apr 2
+           Sabé Sports de Bouna                v AS Denguélé d'Odienné                0-2
+           Stade d'Abidjan                     v Issia Wazi FC                        1-0
+  Wed Apr 12
+           ES Bingerville                      v Séwé Sport de San Pédro              0-0
+           Réveil Club de Daloa                v Jeunesse Club d'Abidjan Treichville  2-1
+           ASEC Mimosas                        v Sporting Club de Gagnoa              2-0
+
+▪ Matchday 10
+  Sat Apr 8
+           Stade d'Abidjan                     v École de Football Yéo Martial        0-2
+           Stella Club d'Adjamé                v AS Denguélé d'Odienné                0-2
+           ES Bingerville                      v Sporting Club de Gagnoa              2-0
+  Sun Apr 9
+           Africa Sports d'Abidjan             v Réveil Club de Daloa                 1-0
+           Sabé Sports de Bouna                v ASEC Mimosas                         1-2
+           Séwé Sport de San Pédro             v Issia Wazi FC                        1-1
+           Lakota FC                           v Jeunesse Club d'Abidjan Treichville  0-0
+
+▪ Matchday 11
+  Sat Apr 15
+           Stella Club d'Adjamé                v Lakota FC                            3-2
+           ES Bingerville                      v Stade d'Abidjan                      1-1
+           Sporting Club de Gagnoa             v AS Denguélé d'Odienné                4-3
+           Séwé Sport de San Pédro             v Jeunesse Club d'Abidjan Treichville  1-0
+  Sun Apr 16
+           Réveil Club de Daloa                v Issia Wazi FC                        1-2
+           Africa Sports d'Abidjan             v Sabé Sports de Bouna                 1-1
+           École de Football Yéo Martial       v ASEC Mimosas                         0-1
+
+▪ Matchday 12
+  Sat Apr 22
+           Sporting Club de Gagnoa             v Africa Sports d'Abidjan              1-1
+           AS Denguélé d'Odienné               v Séwé Sport de San Pédro              1-0
+           Lakota FC                           v ES Bingerville                       0-0
+           École de Football Yéo Martial       v Réveil Club de Daloa                 2-0
+  Sun Apr 23
+           Issia Wazi FC                       v Jeunesse Club d'Abidjan Treichville  2-0
+           Sabé Sports de Bouna                v Stella Club d'Adjamé                 1-1
+  Wed Apr 26
+           ASEC Mimosas                        v Stade d'Abidjan                      4-0
+
+▪ Matchday 13
+  Sat Apr 29
+           Issia Wazi FC                       v AS Denguélé d'Odienné                1-1
+           Séwé Sport de San Pédro             v Lakota FC                            1-0
+           ES Bingerville                      v Sabé Sports de Bouna                 1-2
+           École de Football Yéo Martial       v Africa Sports d'Abidjan              0-0
+  Sun Apr 30
+           Stade d'Abidjan                     v Réveil Club de Daloa                 0-1
+           Jeunesse Club d'Abidjan Treichville v ASEC Mimosas                         0-1
+  Mon May 1
+           Sporting Club de Gagnoa             v Stella Club d'Adjamé                 0-0
+
+▪ Matchday 14
+  Thu Jun 22
+           ES Bingerville                      v Issia Wazi FC                        1-3
+           Africa Sports d'Abidjan             v AS Denguélé d'Odienné                0-2
+           Réveil Club de Daloa                v Lakota FC                            1-1
+           École de Football Yéo Martial       v Jeunesse Club d'Abidjan Treichville  1-2
+  Fri Jun 23
+           Stella Club d'Adjamé                v ASEC Mimosas                         0-0
+           Sporting Club de Gagnoa             v Sabé Sports de Bouna                 0-1
+           Stade d'Abidjan                     v Séwé Sport de San Pédro              1-2
+
+▪ Matchday 15
+  Wed Jun 28
+           ASEC Mimosas                        v Séwé Sport de San Pédro              1-1
+           Lakota FC                           v Sporting Club de Gagnoa              1-3
+           Réveil Club de Daloa                v Sabé Sports de Bouna                 1-0
+           Stella Club d'Adjamé                v ES Bingerville                       1-2
+  Thu Jun 29
+           Issia Wazi FC                       v École de Football Yéo Martial        1-0
+           Jeunesse Club d'Abidjan Treichville v Africa Sports d'Abidjan              1-2
+           Stade d'Abidjan                     v AS Denguélé d'Odienné                0-1
+
+▪ Matchday 16
+  Thu Jul 6
+           Séwé Sport de San Pédro             v Sporting Club de Gagnoa              1-0
+           ASEC Mimosas                        v ES Bingerville                       3-0
+           AS Denguélé d'Odienné               v Réveil Club de Daloa                 0-0
+           Jeunesse Club d'Abidjan Treichville v Stella Club d'Adjamé                 1-1
+  Fri Jul 7
+           Africa Sports d'Abidjan             v Issia Wazi FC                        2-0
+  Sat Jul 8
+           Stade d'Abidjan                     v Lakota FC                            2-0
+           Sabé Sports de Bouna                v École de Football Yéo Martial        3-1
+
+▪ Matchday 17
+  Wed Jul 12
+           AS Denguélé d'Odienné               v ASEC Mimosas                         2-1
+  Sat Jul 15
+           Lakota FC                           v Issia Wazi FC                        1-0
+           Sporting Club de Gagnoa             v Stade d'Abidjan                      0-2
+           ES Bingerville                      v Réveil Club de Daloa                 0-0
+           Stella Club d'Adjamé                v Africa Sports d'Abidjan              0-1
+  Sun Jul 16
+           Jeunesse Club d'Abidjan Treichville v Sabé Sports de Bouna                 1-1
+           École de Football Yéo Martial       v Séwé Sport de San Pédro              1-1
+
+▪ Matchday 18
+  Sat Jul 22
+           Issia Wazi FC                       v Stella Club d'Adjamé                 1-1
+           École de Football Yéo Martial       v Lakota FC                            2-0
+           Sporting Club de Gagnoa             v Jeunesse Club d'Abidjan Treichville  1-0
+           Sabé Sports de Bouna                v Stade d'Abidjan                      0-1
+  Sun Jul 23
+           ES Bingerville                      v AS Denguélé d'Odienné                0-1
+           ASEC Mimosas                        v Africa Sports d'Abidjan              1-1
+           Séwé Sport de San Pédro             v Réveil Club de Daloa                 1-0
+
+▪ Matchday 19
+  Thu Jul 27
+           École de Football Yéo Martial       v ES Bingerville                       0-1
+  Fri Jul 28
+           Jeunesse Club d'Abidjan Treichville v AS Denguélé d'Odienné                2-3
+  Sat Jul 29
+           Séwé Sport de San Pédro             v Africa Sports d'Abidjan              2-1
+           Réveil Club de Daloa                v Sporting Club de Gagnoa              2-1
+           Stade d'Abidjan                     v Stella Club d'Adjamé                 1-0
+           Sabé Sports de Bouna                v Issia Wazi FC                        1-1
+  Sat Aug 5
+           Lakota FC                           v ASEC Mimosas                         0-2
+
+▪ Matchday 20
+  Fri Aug 11
+           Sabé Sports de Bouna                v Lakota FC                            1-0
+           Stella Club d'Adjamé                v Séwé Sport de San Pédro              1-2
+  Sat Aug 12
+           AS Denguélé d'Odienné               v École de Football Yéo Martial        0-0
+           Africa Sports d'Abidjan             v Stade d'Abidjan                      2-2
+           Issia Wazi FC                       v Sporting Club de Gagnoa              0-1
+           ES Bingerville                      v Jeunesse Club d'Abidjan Treichville  2-0
+  Thu Aug 17
+           Réveil Club de Daloa                v ASEC Mimosas                         2-0
+
+▪ Matchday 21
+  Sat Aug 19
+           Stade d'Abidjan                     v Jeunesse Club d'Abidjan Treichville  2-2
+           Séwé Sport de San Pédro             v Sabé Sports de Bouna                 0-1
+           Lakota FC                           v AS Denguélé d'Odienné                0-0
+           ES Bingerville                      v Africa Sports d'Abidjan              0-0
+  Sun Aug 20
+           Sporting Club de Gagnoa             v École de Football Yéo Martial        2-0
+  Mon Aug 21
+           Stella Club d'Adjamé                v Réveil Club de Daloa                 2-0
+           ASEC Mimosas                        v Issia Wazi FC                        2-1
+
+▪ Matchday 22
+  Sat Aug 26
+           Issia Wazi FC                       v Stade d'Abidjan                      0-0
+           Séwé Sport de San Pédro             v ES Bingerville                       1-2
+           Jeunesse Club d'Abidjan Treichville v Réveil Club de Daloa                 1-0
+  Sun Aug 27
+           Africa Sports d'Abidjan             v Lakota FC                            3-1
+           École de Football Yéo Martial       v Stella Club d'Adjamé                 0-1
+           AS Denguélé d'Odienné               v Sabé Sports de Bouna                 0-1
+  Thu Aug 31
+           Sporting Club de Gagnoa             v ASEC Mimosas                         2-4
+
+▪ Matchday 23
+  Sat Sep 2
+           École de Football Yéo Martial       v Stade d'Abidjan                      1-2
+           AS Denguélé d'Odienné               v Stella Club d'Adjamé                 1-1
+           Sporting Club de Gagnoa             v ES Bingerville                       1-3
+           Issia Wazi FC                       v Séwé Sport de San Pédro              0-1
+  Sun Sep 3
+           Réveil Club de Daloa                v Africa Sports d'Abidjan              1-0
+           ASEC Mimosas                        v Sabé Sports de Bouna                 4-0
+           Jeunesse Club d'Abidjan Treichville v Lakota FC                            1-1
+
+▪ Matchday 24
+  Fri Sep 8
+           Stade d'Abidjan                     v ES Bingerville                       0-2
+  Sat Sep 9
+           Lakota FC                           v Stella Club d'Adjamé                 0-0
+           AS Denguélé d'Odienné               v Sporting Club de Gagnoa              1-0
+           Jeunesse Club d'Abidjan Treichville v Séwé Sport de San Pédro              0-0
+           Issia Wazi FC                       v Réveil Club de Daloa                 1-0
+           Sabé Sports de Bouna                v Africa Sports d'Abidjan              0-0
+  Wed Sep 20
+           ASEC Mimosas                        v École de Football Yéo Martial        1-0
+
+▪ Matchday 25
+  Sat Sep 23
+           Stade d'Abidjan                     v ASEC Mimosas                         0-1
+           Séwé Sport de San Pédro             v AS Denguélé d'Odienné                1-0
+           Stella Club d'Adjamé                v Sabé Sports de Bouna                 1-1
+  Sun Sep 24
+           Africa Sports d'Abidjan             v Sporting Club de Gagnoa              0-1
+           ES Bingerville                      v Lakota FC                            2-1
+           Réveil Club de Daloa                v École de Football Yéo Martial        0-1
+           Jeunesse Club d'Abidjan Treichville v Issia Wazi FC                        2-1
+
+▪ Matchday 26
+  Sat Sep 30
+           Stella Club d'Adjamé                v Sporting Club de Gagnoa              1-1
+           AS Denguélé d'Odienné               v Issia Wazi FC                        2-0
+           Lakota FC                           v Séwé Sport de San Pédro              0-2
+           Sabé Sports de Bouna                v ES Bingerville                       0-0
+           Réveil Club de Daloa                v Stade d'Abidjan                      0-1
+  Sun Oct 1
+           Africa Sports d'Abidjan             v École de Football Yéo Martial        0-0
+  Fri Oct 6
+           ASEC Mimosas                        v Jeunesse Club d'Abidjan Treichville  1-1

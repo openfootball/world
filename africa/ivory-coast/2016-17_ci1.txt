@@ -1,0 +1,322 @@
+= Ivory Coast | Ligue 1 2016/2017
+
+# Date       Sat Nov 19 2016 - Mon Jul 03 2017 (226d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesi/ivo2017.html
+
+
+▪ Matchday 1
+  Sat Nov 19 2016
+           SO Armée                            v Séwé Sport de San Pédro              0-1
+           AS Indénié d'Abengourou             v Stade d'Abidjan                      0-0
+           AS Tanda                            v Williamsville Athletic Club          1-3
+  Sun Nov 20
+           FC Moossou                          v Sporting Club de Gagnoa              1-0
+           ASEC Mimosas                        v AS Denguélé d'Odienné                4-1
+  Mon Nov 21
+           Académie de Football Amadou Diallo  v Jeunesse Club d'Abidjan Treichville  1-0
+           Africa Sports d'Abidjan             v FC San-Pédro                         1-0
+
+▪ Matchday 2
+  Fri Nov 25
+           ASEC Mimosas                        v FC Moossou                           0-0
+  Sat Nov 26
+           AS Tanda                            v SO Armée                             0-1
+           Séwé Sport de San Pédro             v FC San-Pédro                         1-1
+           Africa Sports d'Abidjan             v AS Denguélé d'Odienné                1-0
+  Sun Nov 27
+           Stade d'Abidjan                     v Jeunesse Club d'Abidjan Treichville  0-2
+           Sporting Club de Gagnoa             v AS Indénié d'Abengourou              1-1
+  Mon Nov 28
+           Williamsville Athletic Club         v Académie de Football Amadou Diallo   1-1
+
+▪ Matchday 3
+  Fri Dec 2
+           Africa Sports d'Abidjan             v AS Tanda                             1-2
+  Sat Dec 3
+           SO Armée                            v FC Moossou                           0-2
+           AS Denguélé d'Odienné               v AS Indénié d'Abengourou              0-0
+           ASEC Mimosas                        v Jeunesse Club d'Abidjan Treichville  4-0
+           Williamsville Athletic Club         v FC San-Pédro                         3-2
+  Sun Dec 4
+           Académie de Football Amadou Diallo  v Stade d'Abidjan                      2-0
+           Sporting Club de Gagnoa             v Séwé Sport de San Pédro              0-1
+
+▪ Matchday 4
+  Fri Dec 9
+           Académie de Football Amadou Diallo  v Africa Sports d'Abidjan              1-2
+  Sat Dec 10
+           Sporting Club de Gagnoa             v SO Armée                             0-0
+           AS Indénié d'Abengourou             v Jeunesse Club d'Abidjan Treichville  2-0
+           FC San-Pédro                        v AS Denguélé d'Odienné                2-2
+           Séwé Sport de San Pédro             v ASEC Mimosas                         0-1
+  Sun Dec 11
+           FC Moossou                          v Williamsville Athletic Club          0-2
+           AS Tanda                            v Stade d'Abidjan                      0-0
+
+▪ Matchday 5
+  Fri Dec 16
+           FC Moossou                          v AS Indénié d'Abengourou              0-0
+           Stade d'Abidjan                     v Africa Sports d'Abidjan              1-0
+  Sat Dec 17
+           Académie de Football Amadou Diallo  v FC San-Pédro                         2-2
+           ASEC Mimosas                        v Sporting Club de Gagnoa              1-1
+           SO Armée                            v AS Denguélé d'Odienné                3-0
+  Sun Dec 18
+           Jeunesse Club d'Abidjan Treichville v Williamsville Athletic Club          1-1
+           Séwé Sport de San Pédro             v AS Tanda                             0-2
+
+▪ Matchday 6
+  Wed Dec 21
+           AS Indénié d'Abengourou             v Williamsville Athletic Club          2-1
+           FC San-Pédro                        v FC Moossou                           0-1
+           Stade d'Abidjan                     v Séwé Sport de San Pédro              0-1
+           SO Armée                            v Académie de Football Amadou Diallo   0-0
+           AS Tanda                            v ASEC Mimosas                         1-1
+  Thu Dec 22
+           Jeunesse Club d'Abidjan Treichville v AS Denguélé d'Odienné                1-2
+           Sporting Club de Gagnoa             v Africa Sports d'Abidjan              1-1
+
+▪ Matchday 7
+  Wed Dec 28
+           FC San-Pédro                        v ASEC Mimosas                         0-1
+           FC Moossou                          v Séwé Sport de San Pédro              0-1
+           SO Armée                            v AS Indénié d'Abengourou              0-0
+           AS Denguélé d'Odienné               v Stade d'Abidjan                      1-1
+           Jeunesse Club d'Abidjan Treichville v Africa Sports d'Abidjan              0-1
+  Thu Dec 29
+           Williamsville Athletic Club         v Sporting Club de Gagnoa              0-0
+           AS Tanda                            v Académie de Football Amadou Diallo   0-0
+
+▪ Matchday 8
+  Tue Jan 3 2017
+           Jeunesse Club d'Abidjan Treichville v FC Moossou                           2-1
+  Wed Jan 4
+           AS Indénié d'Abengourou             v FC San-Pédro                         0-0
+           AS Denguélé d'Odienné               v Williamsville Athletic Club          1-0
+           Séwé Sport de San Pédro             v Africa Sports d'Abidjan              1-0
+           Académie de Football Amadou Diallo  v ASEC Mimosas                         2-1
+  Thu Jan 5
+           Stade d'Abidjan                     v SO Armée                             2-1
+           Sporting Club de Gagnoa             v AS Tanda                             0-0
+
+▪ Matchday 9
+  Tue Jan 10
+           Africa Sports d'Abidjan             v ASEC Mimosas                         0-1
+  Wed Jan 11
+           AS Indénié d'Abengourou             v Académie de Football Amadou Diallo   0-0
+           Stade d'Abidjan                     v FC Moossou                           3-4
+           Séwé Sport de San Pédro             v Jeunesse Club d'Abidjan Treichville  2-1
+  Thu Jan 12
+           AS Denguélé d'Odienné               v Sporting Club de Gagnoa              1-1
+           FC San-Pédro                        v AS Tanda                             0-0
+           Williamsville Athletic Club         v SO Armée                             2-2
+
+▪ Matchday 10
+  Sat Feb 18
+           FC San-Pédro                        v Jeunesse Club d'Abidjan Treichville  2-1
+  Mon Feb 20
+           ASEC Mimosas                        v SO Armée                             0-1
+           Africa Sports d'Abidjan             v FC Moossou                           0-1
+  Tue Feb 21
+           Williamsville Athletic Club         v Stade d'Abidjan                      1-1
+  Wed Feb 22
+           Académie de Football Amadou Diallo  v Sporting Club de Gagnoa              0-3
+  Thu Feb 23
+           AS Denguélé d'Odienné               v AS Tanda                             1-1
+           Séwé Sport de San Pédro             v AS Indénié d'Abengourou              2-3
+
+▪ Matchday 11
+  Sat Feb 25
+           SO Armée                            v Jeunesse Club d'Abidjan Treichville  3-0
+           Africa Sports d'Abidjan             v Williamsville Athletic Club          0-0
+  Sun Feb 26
+           FC San-Pédro                        v Sporting Club de Gagnoa              4-0
+           FC Moossou                          v AS Denguélé d'Odienné                1-2
+           AS Indénié d'Abengourou             v AS Tanda                             0-2
+           ASEC Mimosas                        v Stade d'Abidjan                      0-0
+  Mon Feb 27
+           Séwé Sport de San Pédro             v Académie de Football Amadou Diallo   1-1
+
+▪ Matchday 12
+  Wed Mar 1
+           FC San-Pédro                        v SO Armée                             2-0
+           Jeunesse Club d'Abidjan Treichville v AS Tanda                             0-2
+           Africa Sports d'Abidjan             v AS Indénié d'Abengourou              1-0
+  Thu Mar 2
+           AS Denguélé d'Odienné               v Séwé Sport de San Pédro              1-1
+           Sporting Club de Gagnoa             v Stade d'Abidjan                      2-1
+           Williamsville Athletic Club         v ASEC Mimosas                         1-2
+  Fri Mar 3
+           FC Moossou                          v Académie de Football Amadou Diallo   0-3
+
+▪ Matchday 13
+  Sat Mar 4
+           SO Armée                            v Africa Sports d'Abidjan              0-2
+  Sun Mar 5
+           Sporting Club de Gagnoa             v Jeunesse Club d'Abidjan Treichville  1-0
+           Williamsville Athletic Club         v Séwé Sport de San Pédro              0-0
+           AS Indénié d'Abengourou             v ASEC Mimosas                         0-0
+  Mon Mar 6
+           AS Denguélé d'Odienné               v Académie de Football Amadou Diallo   1-1
+           Stade d'Abidjan                     v FC San-Pédro                         3-0
+           AS Tanda                            v FC Moossou                           3-3
+
+▪ Matchday 14
+  Sat Mar 11
+           Séwé Sport de San Pédro             v SO Armée                             1-1
+  Sun Mar 12
+           FC San-Pédro                        v Africa Sports d'Abidjan              0-0
+  Mon Mar 13
+           Jeunesse Club d'Abidjan Treichville v Académie de Football Amadou Diallo   1-1
+           Stade d'Abidjan                     v AS Indénié d'Abengourou              3-1
+  Wed Mar 22
+           Sporting Club de Gagnoa             v FC Moossou                           1-0
+  Thu Mar 23
+           Williamsville Athletic Club         v AS Tanda                             2-0
+           AS Denguélé d'Odienné               v ASEC Mimosas                         0-0
+
+▪ Matchday 15
+  Sat Mar 25
+           AS Indénié d'Abengourou             v Sporting Club de Gagnoa              0-1
+           Jeunesse Club d'Abidjan Treichville v Stade d'Abidjan                      1-1
+           FC San-Pédro                        v Séwé Sport de San Pédro              3-0
+  Sun Mar 26
+           Académie de Football Amadou Diallo  v Williamsville Athletic Club          0-2
+           AS Denguélé d'Odienné               v Africa Sports d'Abidjan              0-0
+           SO Armée                            v AS Tanda                             1-1
+  Mon Mar 27
+           FC Moossou                          v ASEC Mimosas                         0-1
+
+▪ Matchday 16
+  Wed Mar 29
+           Séwé Sport de San Pédro             v Sporting Club de Gagnoa              2-0
+           AS Tanda                            v Africa Sports d'Abidjan              2-1
+  Thu Mar 30
+           AS Indénié d'Abengourou             v AS Denguélé d'Odienné                1-3
+           FC San-Pédro                        v Williamsville Athletic Club          2-3
+           FC Moossou                          v SO Armée                             0-1
+           Jeunesse Club d'Abidjan Treichville v ASEC Mimosas                         0-2
+  Fri Mar 31
+           Stade d'Abidjan                     v Académie de Football Amadou Diallo   1-0
+
+▪ Matchday 17
+  Sun Apr 2
+           SO Armée                            v Sporting Club de Gagnoa              1-0
+           ASEC Mimosas                        v Séwé Sport de San Pédro              1-0
+  Mon Apr 3
+           AS Denguélé d'Odienné               v FC San-Pédro                         0-1
+           Jeunesse Club d'Abidjan Treichville v AS Indénié d'Abengourou              1-2
+           Williamsville Athletic Club         v FC Moossou                           2-1
+           Africa Sports d'Abidjan             v Académie de Football Amadou Diallo   1-0
+  Fri Apr 21
+           Stade d'Abidjan                     v AS Tanda                             1-0
+
+▪ Matchday 18
+  Sat Apr 15
+           FC San-Pédro                        v Académie de Football Amadou Diallo   1-1
+           AS Denguélé d'Odienné               v SO Armée                             0-1
+  Mon Apr 17
+           Williamsville Athletic Club         v Jeunesse Club d'Abidjan Treichville  1-0
+           AS Indénié d'Abengourou             v FC Moossou                           1-1
+           Africa Sports d'Abidjan             v Stade d'Abidjan                      0-0
+  Thu Apr 27
+           AS Tanda                            v Séwé Sport de San Pédro              1-0
+           Sporting Club de Gagnoa             v ASEC Mimosas                         0-2
+
+▪ Matchday 19
+  Sat Apr 29
+           AS Denguélé d'Odienné               v Jeunesse Club d'Abidjan Treichville  1-1
+           FC Moossou                          v FC San-Pédro                         1-0
+           Williamsville Athletic Club         v AS Indénié d'Abengourou              0-0
+  Sun Apr 30
+           Séwé Sport de San Pédro             v Stade d'Abidjan                      1-1
+           ASEC Mimosas                        v AS Tanda                             1-1
+  Mon May 1
+           Académie de Football Amadou Diallo  v SO Armée                             2-0
+           Africa Sports d'Abidjan             v Sporting Club de Gagnoa              0-1
+
+▪ Matchday 20
+  Sat May 6
+           Stade d'Abidjan                     v AS Denguélé d'Odienné                0-1
+           AS Indénié d'Abengourou             v SO Armée                             0-0
+           Séwé Sport de San Pédro             v FC Moossou                           2-1
+           Sporting Club de Gagnoa             v Williamsville Athletic Club          1-0
+           ASEC Mimosas                        v FC San-Pédro                         0-1
+  Sun May 7
+           Académie de Football Amadou Diallo  v AS Tanda                             0-0
+           Africa Sports d'Abidjan             v Jeunesse Club d'Abidjan Treichville  2-1
+
+▪ Matchday 21
+  Sat May 13
+           AS Tanda                            v Sporting Club de Gagnoa              1-0
+           SO Armée                            v Stade d'Abidjan                      1-0
+           FC San-Pédro                        v AS Indénié d'Abengourou              0-0
+           Africa Sports d'Abidjan             v Séwé Sport de San Pédro              3-0
+  Sun May 14
+           Williamsville Athletic Club         v AS Denguélé d'Odienné                2-0
+           ASEC Mimosas                        v Académie de Football Amadou Diallo   3-3
+  Thu Jun 1
+           FC Moossou                          v Jeunesse Club d'Abidjan Treichville  2-0
+
+▪ Matchday 22
+  Fri May 19
+           AS Tanda                            v FC San-Pédro                         1-0
+  Sat May 20
+           Sporting Club de Gagnoa             v AS Denguélé d'Odienné                2-1
+           SO Armée                            v Williamsville Athletic Club          0-2
+           ASEC Mimosas                        v Africa Sports d'Abidjan              2-1
+  Sun May 21
+           FC Moossou                          v Stade d'Abidjan                      1-2
+  Mon May 22
+           Jeunesse Club d'Abidjan Treichville v Séwé Sport de San Pédro              0-3
+           Académie de Football Amadou Diallo  v AS Indénié d'Abengourou              0-0
+
+▪ Matchday 23
+  Sat May 27
+           AS Tanda                            v AS Denguélé d'Odienné                1-0
+           Sporting Club de Gagnoa             v Académie de Football Amadou Diallo   0-1
+           FC Moossou                          v Africa Sports d'Abidjan              0-0
+  Sun May 28
+           Stade d'Abidjan                     v Williamsville Athletic Club          0-2
+           AS Indénié d'Abengourou             v Séwé Sport de San Pédro              1-0
+           SO Armée                            v ASEC Mimosas                         0-0
+  Mon May 29
+           Jeunesse Club d'Abidjan Treichville v FC San-Pédro                         1-2
+
+▪ Matchday 24
+  Sat Jun 3
+           AS Denguélé d'Odienné               v FC Moossou                           0-1
+           AS Tanda                            v AS Indénié d'Abengourou              0-0
+           Sporting Club de Gagnoa             v FC San-Pédro                         1-1
+           Stade d'Abidjan                     v ASEC Mimosas                         1-0
+  Sun Jun 4
+           Académie de Football Amadou Diallo  v Séwé Sport de San Pédro              1-0
+           Williamsville Athletic Club         v Africa Sports d'Abidjan              0-1
+  Mon Jun 5
+           Jeunesse Club d'Abidjan Treichville v SO Armée                             0-2
+
+▪ Matchday 25
+  Sat Jun 17
+           Académie de Football Amadou Diallo  v FC Moossou                           2-0
+           ASEC Mimosas                        v Williamsville Athletic Club          1-0
+           AS Indénié d'Abengourou             v Africa Sports d'Abidjan              0-1
+           Séwé Sport de San Pédro             v AS Denguélé d'Odienné                3-2
+           SO Armée                            v FC San-Pédro                         0-0
+  Sun Jun 18
+           AS Tanda                            v Jeunesse Club d'Abidjan Treichville  2-0
+           Stade d'Abidjan                     v Sporting Club de Gagnoa              2-0
+
+▪ Matchday 26
+  Fri Jun 30
+           Jeunesse Club d'Abidjan Treichville v Sporting Club de Gagnoa              1-0
+  Sat Jul 1
+           Séwé Sport de San Pédro             v Williamsville Athletic Club          1-3
+           FC Moossou                          v AS Tanda                             1-0
+           Africa Sports d'Abidjan             v SO Armée                             2-2
+  Sun Jul 2
+           FC San-Pédro                        v Stade d'Abidjan                      0-0
+           ASEC Mimosas                        v AS Indénié d'Abengourou              1-2
+  Mon Jul 3
+           Académie de Football Amadou Diallo  v AS Denguélé d'Odienné                3-2

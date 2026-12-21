@@ -1,0 +1,312 @@
+= Ivory Coast | Ligue 1 2018/2019
+
+# Date       Fri Sep 07 2018 - Sun May 05 2019 (240d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesi/ivo2019.html
+
+
+▪ Matchday 1
+  Fri Sep 7 2018
+           USC Bassam                         v Africa Sports d'Abidjan             2-0
+  Sat Sep 8
+           Sporting Club de Gagnoa            v SO Armée                            0-1
+           FC Moossou                         v Williamsville Athletic Club         3-1
+           Racing Club d'Abidjan              v FC San-Pédro                        2-2
+  Sun Sep 9
+           AS Indénié d'Abengourou            v Bouaké FC                           1-1
+  Mon Sep 10
+           Limane Yacouba Sylla FC Sassandra  v Académie de Football Amadou Diallo  0-0
+           ASEC Mimosas                       v AS Tanda                            1-0
+
+▪ Matchday 2
+  Sat Sep 15
+           Sporting Club de Gagnoa            v Williamsville Athletic Club         2-1
+           AS Indénié d'Abengourou            v ASEC Mimosas                        1-1
+           FC San-Pédro                       v Académie de Football Amadou Diallo  1-1
+           AS Tanda                           v Racing Club d'Abidjan               1-0
+           USC Bassam                         v SO Armée                            1-4
+           Limane Yacouba Sylla FC Sassandra  v Africa Sports d'Abidjan             4-0
+  Sun Sep 16
+           Bouaké FC                          v FC Moossou                          2-1
+
+▪ Matchday 3
+  Sat Sep 22
+           FC Moossou                         v Racing Club d'Abidjan               1-3
+           AS Indénié d'Abengourou            v Africa Sports d'Abidjan             1-1
+           SO Armée                           v AS Tanda                            2-0
+           Bouaké FC                          v Limane Yacouba Sylla FC Sassandra   2-1
+           FC San-Pédro                       v USC Bassam                          1-1
+           Académie de Football Amadou Diallo v Sporting Club de Gagnoa             0-0
+  Sun Sep 23
+           ASEC Mimosas                       v Williamsville Athletic Club         2-1
+
+▪ Matchday 4
+  Fri Sep 28
+           SO Armée                           v AS Indénié d'Abengourou             2-1
+  Sat Sep 29
+           Académie de Football Amadou Diallo v FC Moossou                          3-0
+           Sporting Club de Gagnoa            v ASEC Mimosas                        1-0
+           Africa Sports d'Abidjan            v AS Tanda                            0-0
+  Sun Sep 30
+           Limane Yacouba Sylla FC Sassandra  v FC San-Pédro                        0-1
+           Racing Club d'Abidjan              v Bouaké FC                           3-2
+           USC Bassam                         v Williamsville Athletic Club         1-1
+
+▪ Matchday 5
+  Fri Oct 5
+           FC Moossou                         v FC San-Pédro                        1-2
+  Sat Oct 6
+           Sporting Club de Gagnoa            v Africa Sports d'Abidjan             2-1
+           AS Tanda                           v AS Indénié d'Abengourou             1-1
+           SO Armée                           v Limane Yacouba Sylla FC Sassandra   0-1
+           Racing Club d'Abidjan              v USC Bassam                          3-0
+           Williamsville Athletic Club        v Bouaké FC                           1-2
+  Sun Oct 7
+           ASEC Mimosas                       v Académie de Football Amadou Diallo  1-2
+
+▪ Matchday 6
+  Wed Oct 17
+           AS Tanda                           v Williamsville Athletic Club         1-1
+           Sporting Club de Gagnoa            v Limane Yacouba Sylla FC Sassandra   1-2
+           AS Indénié d'Abengourou            v FC San-Pédro                        0-1
+           Bouaké FC                          v SO Armée                            1-2
+  Thu Oct 18
+           Académie de Football Amadou Diallo v USC Bassam                          0-2
+           Africa Sports d'Abidjan            v FC Moossou                          1-0
+  Wed Oct 24
+           ASEC Mimosas                       v Racing Club d'Abidjan               0-1
+
+▪ Matchday 7
+  Sat Oct 20
+           Limane Yacouba Sylla FC Sassandra  v ASEC Mimosas                        0-1
+           Williamsville Athletic Club        v AS Indénié d'Abengourou             0-1
+           Racing Club d'Abidjan              v Sporting Club de Gagnoa             1-1
+  Sun Oct 21
+           Bouaké FC                          v Académie de Football Amadou Diallo  1-0
+           FC Moossou                         v USC Bassam                          0-0
+           Africa Sports d'Abidjan            v SO Armée                            0-1
+  Mon Oct 22
+           FC San-Pédro                       v AS Tanda                            2-2
+
+▪ Matchday 8
+  Sat Oct 27
+           FC San-Pédro                       v Bouaké FC                           0-0
+           Sporting Club de Gagnoa            v AS Indénié d'Abengourou             1-1
+           SO Armée                           v ASEC Mimosas                        3-0
+           AS Tanda                           v FC Moossou                          1-0
+           USC Bassam                         v Limane Yacouba Sylla FC Sassandra   1-1
+           Williamsville Athletic Club        v Racing Club d'Abidjan               1-1
+  Sun Oct 28
+           Académie de Football Amadou Diallo v Africa Sports d'Abidjan             0-0
+
+▪ Matchday 9
+  Sat Nov 3
+           SO Armée                           v Williamsville Athletic Club         2-1
+           AS Indénié d'Abengourou            v Limane Yacouba Sylla FC Sassandra   1-0
+           USC Bassam                         v AS Tanda                            0-2
+           Africa Sports d'Abidjan            v Bouaké FC                           2-2
+  Sun Nov 4
+           ASEC Mimosas                       v FC San-Pédro                        1-3
+  Mon Nov 5
+           Racing Club d'Abidjan              v Académie de Football Amadou Diallo  1-0
+           FC Moossou                         v Sporting Club de Gagnoa             0-1
+
+▪ Matchday 10
+  Sat Nov 10
+           Williamsville Athletic Club        v FC San-Pédro                        0-0
+           AS Tanda                           v Sporting Club de Gagnoa             1-1
+           USC Bassam                         v Bouaké FC                           2-1
+  Sun Nov 11
+           Limane Yacouba Sylla FC Sassandra  v Racing Club d'Abidjan               1-2
+           Africa Sports d'Abidjan            v ASEC Mimosas                        1-3
+  Mon Nov 12
+           FC Moossou                         v SO Armée                            3-0
+           Académie de Football Amadou Diallo v AS Indénié d'Abengourou             1-0
+
+▪ Matchday 11
+  Fri Nov 23
+           FC San-Pédro                       v Africa Sports d'Abidjan             1-2
+           Sporting Club de Gagnoa            v USC Bassam                          2-1
+  Sat Nov 24
+           ASEC Mimosas                       v FC Moossou                          6-0
+           AS Indénié d'Abengourou            v Racing Club d'Abidjan               1-0
+           Bouaké FC                          v AS Tanda                            1-2
+           Limane Yacouba Sylla FC Sassandra  v Williamsville Athletic Club         0-2
+  Sun Nov 25
+           SO Armée                           v Académie de Football Amadou Diallo  1-1
+
+▪ Matchday 12
+  Sat Dec 1
+           AS Tanda                           v Limane Yacouba Sylla FC Sassandra   1-0
+           FC Moossou                         v AS Indénié d'Abengourou             3-4
+           Académie de Football Amadou Diallo v Williamsville Athletic Club         0-0
+  Sun Dec 2
+           Africa Sports d'Abidjan            v Racing Club d'Abidjan               0-0
+  Mon Dec 17
+           Bouaké FC                          v Sporting Club de Gagnoa             1-0
+  Fri Dec 28
+           FC San-Pédro                       v SO Armée                            2-0
+           USC Bassam                         v ASEC Mimosas                        2-0
+
+▪ Matchday 13
+  Sat Dec 8
+           Limane Yacouba Sylla FC Sassandra  v FC Moossou                          1-0
+           AS Indénié d'Abengourou            v USC Bassam                          1-1
+           Racing Club d'Abidjan              v SO Armée                            1-3
+           Académie de Football Amadou Diallo v AS Tanda                            2-1
+  Sun Dec 9
+           Williamsville Athletic Club        v Africa Sports d'Abidjan             0-1
+  Mon Dec 10
+           Bouaké FC                          v ASEC Mimosas                        1-2
+           FC San-Pédro                       v Sporting Club de Gagnoa             2-0
+
+▪ Matchday 14
+  Sat Jan 26 2019
+           FC San-Pédro                       v Racing Club d'Abidjan               1-0
+           SO Armée                           v Sporting Club de Gagnoa             2-1
+           AS Tanda                           v ASEC Mimosas                        0-0
+           Williamsville Athletic Club        v FC Moossou                          0-0
+           Académie de Football Amadou Diallo v Limane Yacouba Sylla FC Sassandra   1-1
+  Sun Jan 27
+           Africa Sports d'Abidjan            v USC Bassam                          2-1
+  Tue Jan 29
+           Bouaké FC                          v AS Indénié d'Abengourou             1-0
+
+▪ Matchday 15
+  Sat Feb 2
+           SO Armée                           v USC Bassam                          1-0
+           Williamsville Athletic Club        v Sporting Club de Gagnoa             3-0
+           Académie de Football Amadou Diallo v FC San-Pédro                        1-0
+  Sun Feb 3
+           Racing Club d'Abidjan              v AS Tanda                            3-1
+           Africa Sports d'Abidjan            v Limane Yacouba Sylla FC Sassandra   1-2
+  Mon Feb 4
+           FC Moossou                         v Bouaké FC                           1-3
+  Wed Feb 6
+           ASEC Mimosas                       v AS Indénié d'Abengourou             2-0
+
+▪ Matchday 16
+  Sat Feb 9
+           Sporting Club de Gagnoa            v Académie de Football Amadou Diallo  3-0
+           AS Tanda                           v SO Armée                            0-1
+           Racing Club d'Abidjan              v FC Moossou                          4-1
+           USC Bassam                         v FC San-Pédro                        1-0
+  Sun Feb 10
+           Limane Yacouba Sylla FC Sassandra  v Bouaké FC                           3-4
+           Africa Sports d'Abidjan            v AS Indénié d'Abengourou             2-1
+  Wed Feb 20
+           Williamsville Athletic Club        v ASEC Mimosas                        1-0
+
+▪ Matchday 17
+  Sat Feb 16
+           Bouaké FC                          v Racing Club d'Abidjan               1-1
+           AS Indénié d'Abengourou            v SO Armée                            0-0
+           FC San-Pédro                       v Limane Yacouba Sylla FC Sassandra   1-0
+           AS Tanda                           v Africa Sports d'Abidjan             0-1
+           FC Moossou                         v Académie de Football Amadou Diallo  0-1
+           Williamsville Athletic Club        v USC Bassam                          0-0
+  Sun Feb 17
+           ASEC Mimosas                       v Sporting Club de Gagnoa             0-0
+
+▪ Matchday 18
+  Sat Feb 23
+           AS Indénié d'Abengourou            v AS Tanda                            1-1
+           FC San-Pédro                       v FC Moossou                          3-0
+           Bouaké FC                          v Williamsville Athletic Club         0-2
+           USC Bassam                         v Racing Club d'Abidjan               0-1
+           Africa Sports d'Abidjan            v Sporting Club de Gagnoa             0-0
+  Sun Feb 24
+           Limane Yacouba Sylla FC Sassandra  v SO Armée                            1-1
+           Académie de Football Amadou Diallo v ASEC Mimosas                        2-3
+
+▪ Matchday 19
+  Sat Mar 2
+           SO Armée                           v Bouaké FC                           1-0
+           Limane Yacouba Sylla FC Sassandra  v Sporting Club de Gagnoa             1-1
+           USC Bassam                         v Académie de Football Amadou Diallo  1-1
+           Racing Club d'Abidjan              v ASEC Mimosas                        0-0
+  Sun Mar 3
+           FC San-Pédro                       v AS Indénié d'Abengourou             1-0
+           Williamsville Athletic Club        v AS Tanda                            1-0
+           FC Moossou                         v Africa Sports d'Abidjan             2-0
+
+▪ Matchday 20
+  Sat Mar 9
+           SO Armée                           v Africa Sports d'Abidjan             3-0 [awarded]
+           AS Tanda                           v FC San-Pédro                        1-2
+           AS Indénié d'Abengourou            v Williamsville Athletic Club         1-1
+           Sporting Club de Gagnoa            v Racing Club d'Abidjan               0-1
+  Sun Mar 10
+           Académie de Football Amadou Diallo v Bouaké FC                           0-0
+           USC Bassam                         v FC Moossou                          1-2
+  Wed Apr 10
+           ASEC Mimosas                       v Limane Yacouba Sylla FC Sassandra   2-0
+
+▪ Matchday 21
+  Fri Mar 29
+           FC Moossou                         v AS Tanda                            2-1
+  Sat Mar 30
+           Bouaké FC                          v FC San-Pédro                        1-1
+           AS Indénié d'Abengourou            v Sporting Club de Gagnoa             2-0
+           Racing Club d'Abidjan              v Williamsville Athletic Club         0-2
+           Africa Sports d'Abidjan            v Académie de Football Amadou Diallo  1-2
+  Sun Mar 31
+           Limane Yacouba Sylla FC Sassandra  v USC Bassam                          0-1
+           ASEC Mimosas                       v SO Armée                            3-0
+
+▪ Matchday 22
+  Sat Apr 6
+           AS Tanda                           v USC Bassam                          0-1
+           Sporting Club de Gagnoa            v FC Moossou                          3-0
+           Williamsville Athletic Club        v SO Armée                            1-1
+           Académie de Football Amadou Diallo v Racing Club d'Abidjan               2-1
+  Sun Apr 7
+           FC San-Pédro                       v ASEC Mimosas                        1-1
+           Bouaké FC                          v Africa Sports d'Abidjan             1-2
+           Limane Yacouba Sylla FC Sassandra  v AS Indénié d'Abengourou             1-2
+
+▪ Matchday 23
+  Sat Apr 13
+           AS Indénié d'Abengourou            v Académie de Football Amadou Diallo  1-1
+           Sporting Club de Gagnoa            v AS Tanda                            2-3
+           FC San-Pédro                       v Williamsville Athletic Club         2-0
+           SO Armée                           v FC Moossou                          2-0
+           Racing Club d'Abidjan              v Limane Yacouba Sylla FC Sassandra   0-1
+  Sun Apr 14
+           Bouaké FC                          v USC Bassam                          1-0
+           ASEC Mimosas                       v Africa Sports d'Abidjan             1-1
+
+▪ Matchday 24
+  Sat Apr 20
+           Williamsville Athletic Club        v Limane Yacouba Sylla FC Sassandra   3-1
+           Africa Sports d'Abidjan            v FC San-Pédro                        2-1
+  Sun Apr 21
+           AS Tanda                           v Bouaké FC                           2-0
+           USC Bassam                         v Sporting Club de Gagnoa             0-1
+           FC Moossou                         v ASEC Mimosas                        1-0
+  Mon Apr 22
+           Académie de Football Amadou Diallo v SO Armée                            1-2
+           Racing Club d'Abidjan              v AS Indénié d'Abengourou             1-2
+
+▪ Matchday 25
+  Sat Apr 27
+           Sporting Club de Gagnoa            v Bouaké FC                           1-2
+           AS Indénié d'Abengourou            v FC Moossou                          2-0
+  Sun Apr 28
+           Williamsville Athletic Club        v Académie de Football Amadou Diallo  2-1
+           Limane Yacouba Sylla FC Sassandra  v AS Tanda                            1-2
+           ASEC Mimosas                       v USC Bassam                          2-1
+           SO Armée                           v FC San-Pédro                        1-2
+           Racing Club d'Abidjan              v Africa Sports d'Abidjan             0-1
+
+▪ Matchday 26
+  Sat May 4
+           AS Tanda                           v Académie de Football Amadou Diallo  1-0
+           Sporting Club de Gagnoa            v FC San-Pédro                        1-2
+           FC Moossou                         v Limane Yacouba Sylla FC Sassandra   3-2
+           Africa Sports d'Abidjan            v Williamsville Athletic Club         1-1
+  Sun May 5
+           USC Bassam                         v AS Indénié d'Abengourou             1-0
+           ASEC Mimosas                       v Bouaké FC                           2-2
+           SO Armée                           v Racing Club d'Abidjan               2-3
