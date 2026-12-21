@@ -1,0 +1,368 @@
+= Tunisia | Tunisian Ligue Professionnelle 1 2015/2016
+
+# Date       Sat Sep 12 2015 - Sun Jun 12 2016 (274d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablest/tun2016.html
+
+
+▪ Matchday 1
+  Sat Sep 12 2015
+           Club Sportif de Hammam-Lif      v Étoile Olympique de Sidi Bouzid  1-0
+  Sun Sep 13
+           Avenir de Kasserine             v Club Athlétique Bizertin         0-2
+           Club Africain                   v Stade Tunisien Tunis             4-0
+           El-Gawafel de Gafsa             v Espérance Sportive de Zarzis     2-3
+           US Ben Guerdane                 v Jeunesse Sportive Kairouanaise   2-0
+  Wed Sep 16
+           Avenir Sportif de La Marsa      v Espérance Sportive de Tunis      3-1
+           ES Metlaoui                     v Étoile Sportive du Sahel         2-0
+  Thu Sep 17
+           Club Sportif Sfaxien            v Stade Gabésien                   2-1
+
+▪ Matchday 2
+  Sat Sep 19
+           Étoile Olympique de Sidi Bouzid v Club Africain                    2-0
+           Stade Tunisien Tunis            v Avenir de Kasserine              0-0
+  Sun Sep 20
+           Club Athlétique Bizertin        v Club Sportif Sfaxien             0-1
+           Espérance Sportive de Zarzis    v Avenir Sportif de La Marsa       0-0
+           Espérance Sportive de Tunis     v ES Metlaoui                      1-0
+           Étoile Sportive du Sahel        v US Ben Guerdane                  4-0
+           Jeunesse Sportive Kairouanaise  v Club Sportif de Hammam-Lif       1-1
+           Stade Gabésien                  v El-Gawafel de Gafsa              1-0
+
+▪ Matchday 3
+  Sat Sep 26
+           Avenir Sportif de La Marsa      v Stade Gabésien                   0-2
+           Club Athlétique Bizertin        v Stade Tunisien Tunis             1-0
+           US Ben Guerdane                 v Espérance Sportive de Tunis      0-2
+  Sun Sep 27
+           Avenir de Kasserine             v Étoile Olympique de Sidi Bouzid  0-1
+           Club Africain                   v Jeunesse Sportive Kairouanaise   5-0
+           Club Sportif Sfaxien            v El-Gawafel de Gafsa              3-1
+           ES Metlaoui                     v Espérance Sportive de Zarzis     1-0
+  Wed Oct 28
+           Club Sportif de Hammam-Lif      v Étoile Sportive du Sahel         0-1
+
+▪ Matchday 4
+  Fri Oct 2
+           Étoile Olympique de Sidi Bouzid v Club Athlétique Bizertin         2-0
+           Espérance Sportive de Tunis     v Club Sportif de Hammam-Lif       2-1
+  Sat Oct 3
+           El-Gawafel de Gafsa             v Avenir Sportif de La Marsa       1-2
+           Espérance Sportive de Zarzis    v US Ben Guerdane                  2-1
+           Jeunesse Sportive Kairouanaise  v Avenir de Kasserine              1-2
+           Stade Gabésien                  v ES Metlaoui                      0-0
+           Stade Tunisien Tunis            v Club Sportif Sfaxien             0-1
+  Sun Dec 13
+           Étoile Sportive du Sahel        v Club Africain                    1-0
+
+▪ Matchday 5
+  Tue Oct 13
+           Club Sportif de Hammam-Lif      v Espérance Sportive de Zarzis     3-1
+           ES Metlaoui                     v El-Gawafel de Gafsa              1-0
+           Stade Tunisien Tunis            v Étoile Olympique de Sidi Bouzid  1-2
+  Wed Oct 14
+           Avenir de Kasserine             v Étoile Sportive du Sahel         0-1
+           Club Sportif Sfaxien            v Avenir Sportif de La Marsa       3-0
+           US Ben Guerdane                 v Stade Gabésien                   1-0
+           Club Africain                   v Espérance Sportive de Tunis      0-2
+  Fri Oct 16
+           Club Athlétique Bizertin        v Jeunesse Sportive Kairouanaise   2-0 [awarded]
+
+▪ Matchday 6
+  Sat Oct 31
+           Avenir Sportif de La Marsa      v ES Metlaoui                      0-0
+           El-Gawafel de Gafsa             v US Ben Guerdane                  0-0
+           Espérance Sportive de Zarzis    v Club Africain                    1-0
+  Sun Nov 1
+           Étoile Olympique de Sidi Bouzid v Club Sportif Sfaxien             0-1
+           Espérance Sportive de Tunis     v Avenir de Kasserine              5-0
+           Étoile Sportive du Sahel        v Club Athlétique Bizertin         2-1
+           Jeunesse Sportive Kairouanaise  v Stade Tunisien Tunis             0-1
+           Stade Gabésien                  v Club Sportif de Hammam-Lif       2-0
+
+▪ Matchday 7
+  Sat Nov 7
+           Club Athlétique Bizertin        v Espérance Sportive de Tunis      1-3
+           Club Africain                   v Stade Gabésien                   1-1
+           Club Sportif Sfaxien            v ES Metlaoui                      3-1
+           Étoile Olympique de Sidi Bouzid v Jeunesse Sportive Kairouanaise   0-2
+           Stade Tunisien Tunis            v Étoile Sportive du Sahel         0-0
+  Sun Nov 8
+           Avenir de Kasserine             v Espérance Sportive de Zarzis     1-1
+           Club Sportif de Hammam-Lif      v El-Gawafel de Gafsa              2-0
+           US Ben Guerdane                 v Avenir Sportif de La Marsa       0-0
+
+▪ Matchday 8
+  Fri Nov 20
+           Avenir Sportif de La Marsa      v Club Sportif de Hammam-Lif       1-0
+           El-Gawafel de Gafsa             v Club Africain                    1-1
+           ES Metlaoui                     v US Ben Guerdane                  0-1
+           Espérance Sportive de Zarzis    v Club Athlétique Bizertin         0-0
+           Jeunesse Sportive Kairouanaise  v Club Sportif Sfaxien             2-2
+           Stade Gabésien                  v Avenir de Kasserine              0-1
+           Espérance Sportive de Tunis     v Stade Tunisien Tunis             4-1
+  Wed Dec 9
+           Étoile Sportive du Sahel        v Étoile Olympique de Sidi Bouzid  1-0
+
+▪ Matchday 9
+  Wed Dec 16
+           Club Sportif de Hammam-Lif      v ES Metlaoui                      0-1
+           Club Sportif Sfaxien            v US Ben Guerdane                  1-0
+           Étoile Olympique de Sidi Bouzid v Espérance Sportive de Tunis      0-2 [awarded]
+           Jeunesse Sportive Kairouanaise  v Étoile Sportive du Sahel         1-3
+           Stade Tunisien Tunis            v Espérance Sportive de Zarzis     1-1
+  Thu Dec 17
+           Avenir de Kasserine             v El-Gawafel de Gafsa              1-1
+           Club Athlétique Bizertin        v Stade Gabésien                   1-0
+           Club Africain                   v Avenir Sportif de La Marsa       1-0
+
+▪ Matchday 10
+  Sun Dec 20
+           Avenir Sportif de La Marsa      v Avenir de Kasserine              2-0
+           El-Gawafel de Gafsa             v Club Athlétique Bizertin         0-0
+           ES Metlaoui                     v Club Africain                    1-0
+           Espérance Sportive de Zarzis    v Étoile Olympique de Sidi Bouzid  0-2
+           Espérance Sportive de Tunis     v Jeunesse Sportive Kairouanaise   2-1
+           Étoile Sportive du Sahel        v Club Sportif Sfaxien             3-1
+           Stade Gabésien                  v Stade Tunisien Tunis             1-0
+           US Ben Guerdane                 v Club Sportif de Hammam-Lif       2-0
+
+▪ Matchday 11
+  Wed Dec 23
+           Club Sportif Sfaxien            v Club Sportif de Hammam-Lif       2-1
+           Stade Tunisien Tunis            v El-Gawafel de Gafsa              1-1
+  Thu Dec 24
+           Avenir de Kasserine             v ES Metlaoui                      1-2
+           Club Athlétique Bizertin        v Avenir Sportif de La Marsa       1-0
+           Club Africain                   v US Ben Guerdane                  2-1
+           Étoile Olympique de Sidi Bouzid v Stade Gabésien                   0-3
+           Étoile Sportive du Sahel        v Espérance Sportive de Tunis      3-0
+           Jeunesse Sportive Kairouanaise  v Espérance Sportive de Zarzis     1-0
+
+▪ Matchday 12
+  Sun Dec 27
+           Avenir Sportif de La Marsa      v Stade Tunisien Tunis             1-0
+           Club Sportif de Hammam-Lif      v Club Africain                    2-2
+           El-Gawafel de Gafsa             v Étoile Olympique de Sidi Bouzid  2-1
+           ES Metlaoui                     v Club Athlétique Bizertin         0-1
+           Espérance Sportive de Zarzis    v Étoile Sportive du Sahel         0-1
+           Espérance Sportive de Tunis     v Club Sportif Sfaxien             2-1
+           Stade Gabésien                  v Jeunesse Sportive Kairouanaise   0-1
+           US Ben Guerdane                 v Avenir de Kasserine              2-2
+
+▪ Matchday 13
+  Wed Dec 30
+           Avenir de Kasserine             v Club Sportif de Hammam-Lif       0-0
+           Club Athlétique Bizertin        v US Ben Guerdane                  0-0
+           Club Sportif Sfaxien            v Club Africain                    3-1
+           Étoile Olympique de Sidi Bouzid v Avenir Sportif de La Marsa       3-2
+           Espérance Sportive de Tunis     v Espérance Sportive de Zarzis     1-2
+           Étoile Sportive du Sahel        v Stade Gabésien                   5-2
+           Jeunesse Sportive Kairouanaise  v El-Gawafel de Gafsa              1-0
+           Stade Tunisien Tunis            v ES Metlaoui                      2-0
+
+▪ Matchday 14
+  Sun Jan 3 2016
+           Stade Gabésien                  v Espérance Sportive de Tunis      0-1
+           Avenir Sportif de La Marsa      v Jeunesse Sportive Kairouanaise   0-2
+           Club Africain                   v Avenir de Kasserine              2-0
+           Club Sportif de Hammam-Lif      v Club Athlétique Bizertin         0-0
+           El-Gawafel de Gafsa             v Étoile Sportive du Sahel         1-1
+           ES Metlaoui                     v Étoile Olympique de Sidi Bouzid  3-1
+           US Ben Guerdane                 v Stade Tunisien Tunis             1-0
+           Club Sportif Sfaxien            v Espérance Sportive de Zarzis     2-0
+
+▪ Matchday 15
+  Wed Jan 6
+           Avenir de Kasserine             v Club Sportif Sfaxien             0-3
+           Espérance Sportive de Tunis     v El-Gawafel de Gafsa              3-0
+           Club Athlétique Bizertin        v Club Africain                    0-0
+           Étoile Olympique de Sidi Bouzid v US Ben Guerdane                  1-0
+           Espérance Sportive de Zarzis    v Stade Gabésien                   3-3
+           Jeunesse Sportive Kairouanaise  v ES Metlaoui                      1-0
+           Stade Tunisien Tunis            v Club Sportif de Hammam-Lif       0-1
+           Étoile Sportive du Sahel        v Avenir Sportif de La Marsa       3-0
+
+▪ Matchday 16
+  Sat Feb 13
+           Espérance Sportive de Tunis     v Avenir Sportif de La Marsa       1-0
+           Étoile Sportive du Sahel        v ES Metlaoui                      1-0
+  Sun Feb 14
+           Étoile Olympique de Sidi Bouzid v Club Sportif de Hammam-Lif       0-1
+           Jeunesse Sportive Kairouanaise  v US Ben Guerdane                  0-0
+           Espérance Sportive de Zarzis    v El-Gawafel de Gafsa              1-1
+           Club Athlétique Bizertin        v Avenir de Kasserine              1-0
+  Wed Feb 17
+           Stade Gabésien                  v Club Sportif Sfaxien             0-2
+           Stade Tunisien Tunis            v Club Africain                    4-2
+
+▪ Matchday 17
+  Sat Feb 20
+           Club Sportif de Hammam-Lif      v Jeunesse Sportive Kairouanaise   1-0
+           ES Metlaoui                     v Espérance Sportive de Tunis      1-2
+  Sun Feb 21
+           Club Africain                   v Étoile Olympique de Sidi Bouzid  1-0
+           Avenir Sportif de La Marsa      v Espérance Sportive de Zarzis     2-0
+           El-Gawafel de Gafsa             v Stade Gabésien                   2-0
+           Avenir de Kasserine             v Stade Tunisien Tunis             0-0
+           Club Sportif Sfaxien            v Club Athlétique Bizertin         1-0
+  Thu Feb 25
+           US Ben Guerdane                 v Étoile Sportive du Sahel         0-2
+
+▪ Matchday 18
+  Sun Feb 28
+           Espérance Sportive de Tunis     v US Ben Guerdane                  2-1
+           Étoile Sportive du Sahel        v Club Sportif de Hammam-Lif       2-0
+           Stade Tunisien Tunis            v Club Athlétique Bizertin         1-0
+           El-Gawafel de Gafsa             v Club Sportif Sfaxien             1-4
+           Espérance Sportive de Zarzis    v ES Metlaoui                      1-3
+           Étoile Olympique de Sidi Bouzid v Avenir de Kasserine              0-0
+  Wed Mar 2
+           Stade Gabésien                  v Avenir Sportif de La Marsa       1-1
+           Jeunesse Sportive Kairouanaise  v Club Africain                    2-1
+
+▪ Matchday 19
+  Sat Mar 5
+           Club Athlétique Bizertin        v Étoile Olympique de Sidi Bouzid  0-1
+           Club Sportif de Hammam-Lif      v Espérance Sportive de Tunis      0-1
+  Sun Mar 6
+           Avenir Sportif de La Marsa      v El-Gawafel de Gafsa              2-2
+           Club Sportif Sfaxien            v Stade Tunisien Tunis             3-1
+           Club Africain                   v Étoile Sportive du Sahel         1-2
+           US Ben Guerdane                 v Espérance Sportive de Zarzis     1-0
+           Avenir de Kasserine             v Jeunesse Sportive Kairouanaise   1-0
+           ES Metlaoui                     v Stade Gabésien                   1-0
+
+▪ Matchday 20
+  Sun Mar 13
+           El-Gawafel de Gafsa             v ES Metlaoui                      2-2
+           Avenir Sportif de La Marsa      v Club Sportif Sfaxien             0-1
+           Étoile Olympique de Sidi Bouzid v Stade Tunisien Tunis             0-0
+           Jeunesse Sportive Kairouanaise  v Club Athlétique Bizertin         0-1
+  Sat Apr 2
+           Étoile Sportive du Sahel        v Avenir de Kasserine              1-0
+           Espérance Sportive de Zarzis    v Club Sportif de Hammam-Lif       2-1
+           Stade Gabésien                  v US Ben Guerdane                  2-1
+  Sun Apr 3
+           Espérance Sportive de Tunis     v Club Africain                    2-1
+
+▪ Matchday 21
+  Sun Apr 10
+           ES Metlaoui                     v Avenir Sportif de La Marsa       1-0
+           Club Africain                   v Espérance Sportive de Zarzis     1-1
+           Club Sportif Sfaxien            v Étoile Olympique de Sidi Bouzid  3-1
+           Stade Tunisien Tunis            v Jeunesse Sportive Kairouanaise   1-1
+  Mon Apr 11
+           US Ben Guerdane                 v El-Gawafel de Gafsa              1-1
+  Thu Apr 14
+           Avenir de Kasserine             v Espérance Sportive de Tunis      0-4
+           Club Athlétique Bizertin        v Étoile Sportive du Sahel         0-2
+           Club Sportif de Hammam-Lif      v Stade Gabésien                   1-1
+
+▪ Matchday 22
+  Sun Apr 17
+           ES Metlaoui                     v Club Sportif Sfaxien             0-1
+           Jeunesse Sportive Kairouanaise  v Étoile Olympique de Sidi Bouzid  1-1
+           Espérance Sportive de Zarzis    v Avenir de Kasserine              3-1
+           El-Gawafel de Gafsa             v Club Sportif de Hammam-Lif       2-1
+           Avenir Sportif de La Marsa      v US Ben Guerdane                  1-0
+  Wed Apr 27
+           Espérance Sportive de Tunis     v Club Athlétique Bizertin         2-0
+           Stade Gabésien                  v Club Africain                    1-3
+           Étoile Sportive du Sahel        v Stade Tunisien Tunis             4-1
+
+▪ Matchday 23
+  Sat Apr 23
+           Club Sportif de Hammam-Lif      v Avenir Sportif de La Marsa       1-1
+           Club Athlétique Bizertin        v Espérance Sportive de Zarzis     1-1
+           Stade Tunisien Tunis            v Espérance Sportive de Tunis      0-0
+  Sun Apr 24
+           Club Africain                   v El-Gawafel de Gafsa              2-1
+           US Ben Guerdane                 v ES Metlaoui                      2-2
+           Club Sportif Sfaxien            v Jeunesse Sportive Kairouanaise   1-0
+           Avenir de Kasserine             v Stade Gabésien                   3-2
+           Étoile Olympique de Sidi Bouzid v Étoile Sportive du Sahel         1-2
+
+▪ Matchday 24
+  Sun May 1
+           ES Metlaoui                     v Club Sportif de Hammam-Lif       1-0
+           US Ben Guerdane                 v Club Sportif Sfaxien             0-0
+           Espérance Sportive de Tunis     v Étoile Olympique de Sidi Bouzid  5-1
+           Étoile Sportive du Sahel        v Jeunesse Sportive Kairouanaise   2-1
+           Espérance Sportive de Zarzis    v Stade Tunisien Tunis             3-1
+           El-Gawafel de Gafsa             v Avenir de Kasserine              2-1
+           Stade Gabésien                  v Club Athlétique Bizertin         0-0
+           Avenir Sportif de La Marsa      v Club Africain                    2-3
+
+▪ Matchday 25
+  Sat May 7
+           Club Sportif de Hammam-Lif      v US Ben Guerdane                  2-0
+  Sun May 8
+           Avenir de Kasserine             v Avenir Sportif de La Marsa       0-2 [awarded]
+           Club Athlétique Bizertin        v El-Gawafel de Gafsa              1-1
+           Club Africain                   v ES Metlaoui                      0-2
+           Étoile Olympique de Sidi Bouzid v Espérance Sportive de Zarzis     1-0
+  Wed May 11
+           Club Sportif Sfaxien            v Étoile Sportive du Sahel         1-1
+           Jeunesse Sportive Kairouanaise  v Espérance Sportive de Tunis      0-4
+  Thu May 12
+           Stade Tunisien Tunis            v Stade Gabésien                   0-1
+
+▪ Matchday 26
+  Sun May 15
+           Club Sportif de Hammam-Lif      v Club Sportif Sfaxien             2-1
+           El-Gawafel de Gafsa             v Stade Tunisien Tunis             2-0
+           ES Metlaoui                     v Avenir de Kasserine              2-1
+           Avenir Sportif de La Marsa      v Club Athlétique Bizertin         1-0
+           US Ben Guerdane                 v Club Africain                    0-2
+           Espérance Sportive de Zarzis    v Jeunesse Sportive Kairouanaise   0-2 [awarded]
+  Wed May 25
+           Stade Gabésien                  v Étoile Olympique de Sidi Bouzid  1-0
+           Espérance Sportive de Tunis     v Étoile Sportive du Sahel         2-2
+
+▪ Matchday 27
+  Sun May 22
+           Stade Tunisien Tunis            v Avenir Sportif de La Marsa       1-1
+           Club Africain                   v Club Sportif de Hammam-Lif       3-1
+           Étoile Olympique de Sidi Bouzid v El-Gawafel de Gafsa              2-1
+           Club Athlétique Bizertin        v ES Metlaoui                      3-2
+           Étoile Sportive du Sahel        v Espérance Sportive de Zarzis     1-0
+           Club Sportif Sfaxien            v Espérance Sportive de Tunis      1-0
+           Jeunesse Sportive Kairouanaise  v Stade Gabésien                   0-0
+           Avenir de Kasserine             v US Ben Guerdane                  1-0
+
+▪ Matchday 28
+  Sun May 29
+           Club Sportif de Hammam-Lif      v Avenir de Kasserine              2-0
+           US Ben Guerdane                 v Club Athlétique Bizertin         1-0
+           Club Africain                   v Club Sportif Sfaxien             2-3
+           Avenir Sportif de La Marsa      v Étoile Olympique de Sidi Bouzid  0-1
+           Espérance Sportive de Zarzis    v Espérance Sportive de Tunis      1-2
+           Stade Gabésien                  v Étoile Sportive du Sahel         1-1
+           El-Gawafel de Gafsa             v Jeunesse Sportive Kairouanaise   2-1
+           ES Metlaoui                     v Stade Tunisien Tunis             2-0 [awarded]
+
+▪ Matchday 29
+  Thu Jun 9
+           Espérance Sportive de Tunis     v Stade Gabésien                   2-0
+           Jeunesse Sportive Kairouanaise  v Avenir Sportif de La Marsa       3-1
+           Avenir de Kasserine             v Club Africain                    1-1
+           Club Athlétique Bizertin        v Club Sportif de Hammam-Lif       3-0
+           Étoile Sportive du Sahel        v El-Gawafel de Gafsa              2-1
+           Étoile Olympique de Sidi Bouzid v ES Metlaoui                      0-4
+           Stade Tunisien Tunis            v US Ben Guerdane                  0-2 [awarded]
+           Espérance Sportive de Zarzis    v Club Sportif Sfaxien             1-0
+
+▪ Matchday 30
+  Sun Jun 12
+           Club Sportif Sfaxien            v Avenir de Kasserine              6-0
+           El-Gawafel de Gafsa             v Espérance Sportive de Tunis      0-0
+           Club Africain                   v Club Athlétique Bizertin         0-1
+           US Ben Guerdane                 v Étoile Olympique de Sidi Bouzid  1-1
+           Stade Gabésien                  v Espérance Sportive de Zarzis     2-2
+           ES Metlaoui                     v Jeunesse Sportive Kairouanaise   1-2
+           Club Sportif de Hammam-Lif      v Stade Tunisien Tunis             2-0 [awarded]
+           Avenir Sportif de La Marsa      v Étoile Sportive du Sahel         0-3

@@ -1,0 +1,381 @@
+= Tunisia | Tunisian Ligue Professionnelle 1 2024/2025
+
+# Date       Sat Aug 31 2024 - Thu May 15 2025 (257d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablest/tun2025.html
+# Left out   El-Gawafel de Gafsa v Étoile Sportive du Sahel  2024-12-29 (cancelled)
+
+
+▪ Matchday 1
+  Sat Aug 31 2024
+           ES Metlaoui                  v AS Solimane                   2-0
+           Étoile Sportive du Sahel     v Olympique de Béja             0-1
+           US Ben Guerdane              v Club Africain                 0-2 [awarded]
+           Espérance Sportive de Tunis  v US Tataouine                  3-0
+  Sun Sep 1
+           AS Gabès                     v Club Sportif Sfaxien          2-2
+           Club Athlétique Bizertin     v Union Sportive Monastirienne  0-0
+           Espérance Sportive de Zarzis v Stade Tunisien Tunis          2-0 [awarded]
+           JS Omrane                    v El-Gawafel de Gafsa           2-1
+
+▪ Matchday 2
+  Sat Sep 14
+           El-Gawafel de Gafsa          v Espérance Sportive de Zarzis  1-3
+           Olympique de Béja            v AS Gabès                      1-0
+  Sun Sep 15
+           US Tataouine                 v Club Athlétique Bizertin      2-0
+  Sun Sep 22
+           Club Africain                v JS Omrane                     2-0
+  Wed Sep 25
+           AS Solimane                  v Espérance Sportive de Tunis   1-2
+           Club Sportif Sfaxien         v US Ben Guerdane               1-0
+  Thu Sep 26
+           Stade Tunisien Tunis         v ES Metlaoui                   1-0
+           Union Sportive Monastirienne v Étoile Sportive du Sahel      1-0
+
+▪ Matchday 3
+  Sat Sep 28
+           Club Athlétique Bizertin     v AS Solimane                   0-0
+           El-Gawafel de Gafsa          v Club Africain                 0-3
+  Sun Sep 29
+           AS Gabès                     v Union Sportive Monastirienne  0-0
+           Espérance Sportive de Zarzis v ES Metlaoui                   1-0
+           Étoile Sportive du Sahel     v US Tataouine                  2-0
+           JS Omrane                    v Club Sportif Sfaxien          1-0
+           US Ben Guerdane              v Olympique de Béja             0-1
+           Espérance Sportive de Tunis  v Stade Tunisien Tunis          2-2
+
+▪ Matchday 4
+  Thu Oct 3
+           AS Solimane                  v Étoile Sportive du Sahel      0-0
+           Club Sportif Sfaxien         v El-Gawafel de Gafsa           2-0
+           ES Metlaoui                  v Espérance Sportive de Tunis   1-1
+           Olympique de Béja            v JS Omrane                     2-1
+           Stade Tunisien Tunis         v Club Athlétique Bizertin      1-0
+           Union Sportive Monastirienne v US Ben Guerdane               2-1
+           US Tataouine                 v AS Gabès                      1-2
+           Club Africain                v Espérance Sportive de Zarzis  1-0
+
+▪ Matchday 5
+  Sat Oct 19
+           JS Omrane                    v Union Sportive Monastirienne  1-2
+           Club Athlétique Bizertin     v ES Metlaoui                   1-1
+           Club Africain                v Club Sportif Sfaxien          0-0
+  Sun Oct 20
+           AS Gabès                     v AS Solimane                   1-2
+           El-Gawafel de Gafsa          v Olympique de Béja             0-2
+           Espérance Sportive de Zarzis v Espérance Sportive de Tunis   1-0
+           Étoile Sportive du Sahel     v Stade Tunisien Tunis          0-1
+           US Ben Guerdane              v US Tataouine                  2-0
+
+▪ Matchday 6
+  Sat Oct 26
+           ES Metlaoui                  v Étoile Sportive du Sahel      0-0
+           Olympique de Béja            v Club Africain                 1-1
+           US Tataouine                 v JS Omrane                     2-4
+           Espérance Sportive de Tunis  v Club Athlétique Bizertin      0-0
+  Sun Oct 27
+           AS Solimane                  v US Ben Guerdane               0-0
+           Club Sportif Sfaxien         v Espérance Sportive de Zarzis  1-1
+           Stade Tunisien Tunis         v AS Gabès                      2-1
+           Union Sportive Monastirienne v El-Gawafel de Gafsa           2-0
+
+▪ Matchday 7
+  Sat Nov 2
+           JS Omrane                    v AS Solimane                   0-0
+           AS Gabès                     v ES Metlaoui                   1-0
+           US Ben Guerdane              v Stade Tunisien Tunis          0-0
+           Club Africain                v Union Sportive Monastirienne  0-0
+  Sun Nov 3
+           Club Sportif Sfaxien         v Olympique de Béja             0-0
+           El-Gawafel de Gafsa          v US Tataouine                  2-0
+           Espérance Sportive de Zarzis v Club Athlétique Bizertin      1-0
+           Étoile Sportive du Sahel     v Espérance Sportive de Tunis   0-2
+
+▪ Matchday 8
+  Sat Nov 9
+           Olympique de Béja            v Espérance Sportive de Zarzis  1-2
+           Stade Tunisien Tunis         v JS Omrane                     0-0
+           US Tataouine                 v Club Africain                 0-1
+           Espérance Sportive de Tunis  v AS Gabès                      2-1
+  Sun Nov 10
+           AS Solimane                  v El-Gawafel de Gafsa           1-1
+           Club Athlétique Bizertin     v Étoile Sportive du Sahel      1-2
+           ES Metlaoui                  v US Ben Guerdane               1-1
+           Union Sportive Monastirienne v Club Sportif Sfaxien          1-1
+
+▪ Matchday 9
+  Fri Nov 22
+           US Ben Guerdane              v Espérance Sportive de Tunis   1-1
+  Sat Nov 23
+           AS Gabès                     v Club Athlétique Bizertin      2-1
+           Club Sportif Sfaxien         v US Tataouine                  2-0
+           JS Omrane                    v ES Metlaoui                   0-0
+           Club Africain                v AS Solimane                   4-2
+  Sun Nov 24
+           El-Gawafel de Gafsa          v Stade Tunisien Tunis          0-1
+           Espérance Sportive de Zarzis v Étoile Sportive du Sahel      2-3
+           Olympique de Béja            v Union Sportive Monastirienne  1-3
+
+▪ Matchday 10
+  Sat Nov 30
+           Club Athlétique Bizertin     v US Ben Guerdane               0-1
+           Étoile Sportive du Sahel     v AS Gabès                      2-0
+           Stade Tunisien Tunis         v Club Africain                 1-0
+           US Tataouine                 v Olympique de Béja             1-0
+  Sun Dec 1
+           AS Solimane                  v Club Sportif Sfaxien          1-4
+           ES Metlaoui                  v El-Gawafel de Gafsa           2-1
+           Union Sportive Monastirienne v Espérance Sportive de Zarzis  0-0
+           Espérance Sportive de Tunis  v JS Omrane                     2-0
+
+▪ Matchday 11
+  Sat Dec 14
+           Espérance Sportive de Zarzis v AS Gabès                      2-0
+           JS Omrane                    v Club Athlétique Bizertin      1-1
+  Sun Dec 15
+           Olympique de Béja            v AS Solimane                   0-0
+           US Ben Guerdane              v Étoile Sportive du Sahel      1-3
+           Union Sportive Monastirienne v US Tataouine                  4-1
+           Club Africain                v ES Metlaoui                   3-0
+  Wed Dec 25
+           El-Gawafel de Gafsa          v Espérance Sportive de Tunis   0-3
+  Thu Dec 26
+           Club Sportif Sfaxien         v Stade Tunisien Tunis          1-2
+
+▪ Matchday 12
+  Fri Dec 20
+           AS Gabès                     v US Ben Guerdane               1-1
+           AS Solimane                  v Union Sportive Monastirienne  0-1
+           Club Athlétique Bizertin     v El-Gawafel de Gafsa           1-0
+           Stade Tunisien Tunis         v Olympique de Béja             3-0
+  Sun Dec 22
+           Étoile Sportive du Sahel     v JS Omrane                     3-0
+           ES Metlaoui                  v Club Sportif Sfaxien          2-1
+           US Tataouine                 v Espérance Sportive de Zarzis  1-1
+           Espérance Sportive de Tunis  v Club Africain                 2-2
+
+▪ Matchday 13
+  Sat Dec 28
+           Espérance Sportive de Zarzis v US Ben Guerdane               2-2
+           JS Omrane                    v AS Gabès                      2-2
+           US Tataouine                 v AS Solimane                   0-3
+           Club Africain                v Club Athlétique Bizertin      1-0
+  Sun Dec 29
+           Club Sportif Sfaxien         v Espérance Sportive de Tunis   0-1
+           Olympique de Béja            v ES Metlaoui                   0-1
+           Union Sportive Monastirienne v Stade Tunisien Tunis          1-0
+  Wed Apr 23 2025
+           El-Gawafel de Gafsa          v Étoile Sportive du Sahel      2-3
+
+▪ Matchday 14
+  Sat Jan 4
+           ES Metlaoui                  v Union Sportive Monastirienne  0-0
+           Espérance Sportive de Zarzis v AS Solimane                   1-0
+           Stade Tunisien Tunis         v US Tataouine                  3-1
+  Sun Jan 5
+           AS Gabès                     v El-Gawafel de Gafsa           0-0
+           Étoile Sportive du Sahel     v Club Africain                 2-2
+           US Ben Guerdane              v JS Omrane                     1-1
+  Wed Jan 22
+           Club Athlétique Bizertin     v Club Sportif Sfaxien          1-1
+           Espérance Sportive de Tunis  v Olympique de Béja             1-1
+
+▪ Matchday 15
+  Sat Jan 11
+           AS Solimane                  v Stade Tunisien Tunis          0-2
+           Club Africain                v AS Gabès                      1-0
+           US Tataouine                 v ES Metlaoui                   0-3
+  Sun Jan 12
+           El-Gawafel de Gafsa          v US Ben Guerdane               2-1
+           JS Omrane                    v Espérance Sportive de Zarzis  0-1
+           Olympique de Béja            v Club Athlétique Bizertin      0-0
+  Sun Jan 26
+           Club Sportif Sfaxien         v Étoile Sportive du Sahel      0-1
+           Union Sportive Monastirienne v Espérance Sportive de Tunis   0-2
+
+▪ Matchday 16
+  Sat Jan 18
+           AS Solimane                  v ES Metlaoui                   1-0
+           Olympique de Béja            v Étoile Sportive du Sahel      0-2
+  Sun Jan 19
+           El-Gawafel de Gafsa          v JS Omrane                     0-0
+           Stade Tunisien Tunis         v Espérance Sportive de Zarzis  1-1
+           Union Sportive Monastirienne v Club Athlétique Bizertin      3-1
+  Sun Jan 26
+           Club Africain                v US Ben Guerdane               0-0
+  Wed Jan 29
+           Club Sportif Sfaxien         v AS Gabès                      1-0
+           US Tataouine                 v Espérance Sportive de Tunis   0-2
+
+▪ Matchday 17
+  Sat Feb 1
+           ES Metlaoui                  v Stade Tunisien Tunis          0-0
+           Espérance Sportive de Zarzis v El-Gawafel de Gafsa           1-0
+           JS Omrane                    v Club Africain                 1-1
+  Sun Feb 2
+           AS Gabès                     v Olympique de Béja             0-1
+           Club Athlétique Bizertin     v US Tataouine                  3-1
+           Espérance Sportive de Tunis  v AS Solimane                   4-2
+           Étoile Sportive du Sahel     v Union Sportive Monastirienne  1-0
+           US Ben Guerdane              v Club Sportif Sfaxien          0-2
+
+▪ Matchday 18
+  Sat Feb 8
+           AS Solimane                  v Club Athlétique Bizertin      0-2
+           Olympique de Béja            v US Ben Guerdane               0-0
+           Stade Tunisien Tunis         v Espérance Sportive de Tunis   0-1
+           US Tataouine                 v Étoile Sportive du Sahel      1-2
+  Sun Feb 9
+           Club Africain                v El-Gawafel de Gafsa           2-1
+           Club Sportif Sfaxien         v JS Omrane                     0-0
+           ES Metlaoui                  v Espérance Sportive de Zarzis  1-0
+           Union Sportive Monastirienne v AS Gabès                      5-0
+
+▪ Matchday 19
+  Tue Feb 11
+           Club Athlétique Bizertin     v Stade Tunisien Tunis          1-1
+  Wed Feb 12
+           El-Gawafel de Gafsa          v Club Sportif Sfaxien          0-2 [awarded]
+           Espérance Sportive de Zarzis v Club Africain                 1-0
+           Espérance Sportive de Tunis  v ES Metlaoui                   3-2
+  Thu Feb 13
+           AS Gabès                     v US Tataouine                  0-1
+           Étoile Sportive du Sahel     v AS Solimane                   2-0
+           JS Omrane                    v Olympique de Béja             2-2
+           US Ben Guerdane              v Union Sportive Monastirienne  0-0
+
+▪ Matchday 20
+  Tue Feb 18
+           AS Solimane                  v AS Gabès                      0-0
+           ES Metlaoui                  v Club Athlétique Bizertin      2-0
+           Olympique de Béja            v El-Gawafel de Gafsa           3-1
+  Wed Feb 19
+           Espérance Sportive de Tunis  v Espérance Sportive de Zarzis  4-2
+           Stade Tunisien Tunis         v Étoile Sportive du Sahel      1-3
+           US Tataouine                 v US Ben Guerdane               2-1
+  Thu Feb 20
+           Club Sportif Sfaxien         v Club Africain                 0-1
+           Union Sportive Monastirienne v JS Omrane                     7-0
+
+▪ Matchday 21
+  Sat Feb 22
+           AS Gabès                     v Stade Tunisien Tunis          1-0
+           Club Athlétique Bizertin     v Espérance Sportive de Tunis   2-1
+           Étoile Sportive du Sahel     v ES Metlaoui                   2-1
+           US Ben Guerdane              v AS Solimane                   0-1
+  Sun Feb 23
+           Club Africain                v Olympique de Béja             2-0
+           El-Gawafel de Gafsa          v Union Sportive Monastirienne  0-1
+           Espérance Sportive de Zarzis v Club Sportif Sfaxien          1-0
+           JS Omrane                    v US Tataouine                  1-1
+
+▪ Matchday 22
+  Wed Feb 26
+           AS Solimane                  v JS Omrane                     1-0
+           Club Athlétique Bizertin     v Espérance Sportive de Zarzis  4-1
+           ES Metlaoui                  v AS Gabès                      2-1
+           Espérance Sportive de Tunis  v Étoile Sportive du Sahel      3-0
+  Thu Feb 27
+           Olympique de Béja            v Club Sportif Sfaxien          1-2
+           Stade Tunisien Tunis         v US Ben Guerdane               1-0
+           Union Sportive Monastirienne v Club Africain                 1-0
+           US Tataouine                 v El-Gawafel de Gafsa           0-1
+
+▪ Matchday 23
+  Sat Mar 1
+           AS Gabès                     v Espérance Sportive de Tunis   0-2
+           Étoile Sportive du Sahel     v Club Athlétique Bizertin      1-0
+  Sun Mar 2
+           Club Africain                v US Tataouine                  1-0
+           Club Sportif Sfaxien         v Union Sportive Monastirienne  0-0
+           Espérance Sportive de Zarzis v Olympique de Béja             1-0
+  Mon Mar 3
+           El-Gawafel de Gafsa          v AS Solimane                   4-0
+           JS Omrane                    v Stade Tunisien Tunis          1-1
+           US Ben Guerdane              v ES Metlaoui                   2-2
+
+▪ Matchday 24
+  Sat Mar 8
+           AS Solimane                  v Club Africain                 0-0
+           Club Athlétique Bizertin     v AS Gabès                      2-0
+           Espérance Sportive de Tunis  v US Ben Guerdane               1-1
+           US Tataouine                 v Club Sportif Sfaxien          0-0
+  Sun Mar 9
+           ES Metlaoui                  v JS Omrane                     1-0
+           Étoile Sportive du Sahel     v Espérance Sportive de Zarzis  0-1
+           Stade Tunisien Tunis         v El-Gawafel de Gafsa           2-1
+           Union Sportive Monastirienne v Olympique de Béja             1-0
+
+▪ Matchday 25
+  Wed Mar 12
+           AS Gabès                     v Étoile Sportive du Sahel      0-2
+           Club Sportif Sfaxien         v AS Solimane                   4-0
+           JS Omrane                    v Espérance Sportive de Tunis   2-2
+           US Ben Guerdane              v Club Athlétique Bizertin      1-0
+  Thu Mar 13
+           Club Africain                v Stade Tunisien Tunis          1-0
+           El-Gawafel de Gafsa          v ES Metlaoui                   2-0
+           Espérance Sportive de Zarzis v Union Sportive Monastirienne  1-2
+           Olympique de Béja            v US Tataouine                  1-2
+
+▪ Matchday 26
+  Sat Apr 12
+           AS Gabès                     v Espérance Sportive de Zarzis  2-0
+           ES Metlaoui                  v Club Africain                 1-2
+           Étoile Sportive du Sahel     v US Ben Guerdane               2-1
+           Stade Tunisien Tunis         v Club Sportif Sfaxien          1-1
+  Sun Apr 13
+           AS Solimane                  v Olympique de Béja             1-0
+           Club Athlétique Bizertin     v JS Omrane                     4-1
+           Espérance Sportive de Tunis  v El-Gawafel de Gafsa           1-0
+           US Tataouine                 v Union Sportive Monastirienne  0-1
+
+▪ Matchday 27
+  Sat Apr 19
+           Club Sportif Sfaxien         v ES Metlaoui                   1-1
+           Espérance Sportive de Zarzis v US Tataouine                  3-0
+           JS Omrane                    v Étoile Sportive du Sahel      1-4
+           Olympique de Béja            v Stade Tunisien Tunis          0-0
+  Sun Apr 20
+           El-Gawafel de Gafsa          v Club Athlétique Bizertin      2-0
+           US Ben Guerdane              v AS Gabès                      3-0
+           Union Sportive Monastirienne v AS Solimane                   3-0
+           Club Africain                v Espérance Sportive de Tunis   1-3
+
+▪ Matchday 28
+  Sat May 3
+           ES Metlaoui                  v Olympique de Béja             2-0
+           Espérance Sportive de Tunis  v Club Sportif Sfaxien          1-0
+           Stade Tunisien Tunis         v Union Sportive Monastirienne  0-0
+           US Ben Guerdane              v Espérance Sportive de Zarzis  3-2
+  Sun May 4
+           AS Gabès                     v JS Omrane                     0-0
+           AS Solimane                  v US Tataouine                  0-0
+           Club Athlétique Bizertin     v Club Africain                 1-0
+           Étoile Sportive du Sahel     v El-Gawafel de Gafsa           1-1
+
+▪ Matchday 29
+  Sat May 10
+           AS Solimane                  v Espérance Sportive de Zarzis  1-1
+           El-Gawafel de Gafsa          v AS Gabès                      0-1
+           JS Omrane                    v US Ben Guerdane               2-1
+           US Tataouine                 v Stade Tunisien Tunis          1-2
+  Sun May 11
+           Club Africain                v Étoile Sportive du Sahel      0-2
+           Club Sportif Sfaxien         v Club Athlétique Bizertin      1-0
+           Olympique de Béja            v Espérance Sportive de Tunis   0-5
+           Union Sportive Monastirienne v ES Metlaoui                   1-1
+
+▪ Matchday 30
+  Wed May 14
+           AS Gabès                     v Club Africain                 0-0
+           ES Metlaoui                  v US Tataouine                  3-1
+           Espérance Sportive de Zarzis v JS Omrane                     2-1
+           US Ben Guerdane              v El-Gawafel de Gafsa           3-1
+  Thu May 15
+           Club Athlétique Bizertin     v Olympique de Béja             3-0
+           Espérance Sportive de Tunis  v Union Sportive Monastirienne  0-0
+           Étoile Sportive du Sahel     v Club Sportif Sfaxien          0-1
+           Stade Tunisien Tunis         v AS Solimane                   0-1
