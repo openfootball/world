@@ -1,0 +1,284 @@
+= Guinea | Ligue 1 2010/2011
+
+# Date       Thu Feb 03 2011 - Sun Aug 28 2011 (206d)
+# Teams      12
+# Matches    132
+# Source     https://www.rsssf.org/tablesg/guinea2011.html
+# Left out   Espoir de Labé v Atlético Coléah  2011-06-19 (abandoned)
+# Left out   Hafia FC v Horoya AC  2011-08-14 (abandoned)
+# Left out   AS Baté Nafadji v Espoir de Labé  2011-08-14 (postponed)
+# Left out   Étoile de Guinée v Sankaran  2011-08-14 (postponed)
+
+
+▪ Matchday 1
+  Thu Feb 3 2011
+           Sankaran            v FC Séquence          0-0
+  Fri Feb 4
+           Ashanti Golden Boys v Étoile de Guinée     0-3 [awarded]
+           ASFAG               v Atlético Coléah      3-0
+  Sat Feb 5
+           Espoir de Labé      v Horoya AC            3-1
+           AS Baté Nafadji     v Fello Star           2-2
+  Sun Feb 6
+           Hafia FC            v AS Baraka Djoma      1-1
+
+▪ Matchday 2
+  Tue Feb 8
+           Fello Star          v Horoya AC            1-1
+  Wed Feb 9
+           Ashanti Golden Boys v FC Séquence          2-0
+  Sat Feb 12
+           Sankaran            v AS Baté Nafadji      0-0
+           Hafia FC            v Atlético Coléah      0-1
+  Sun Feb 13
+           Espoir de Labé      v AS Baraka Djoma      0-0
+  Sun Feb 20
+           Étoile de Guinée    v ASFAG                0-1
+
+▪ Matchday 3
+  Wed Feb 9
+           FC Séquence         v ASFAG                0-0
+  Wed Feb 16
+           Ashanti Golden Boys v AS Baté Nafadji      1-0
+  Thu Feb 17
+           Étoile de Guinée    v Atlético Coléah      2-2
+  Fri Feb 18
+           Hafia FC            v Espoir de Labé       0-0
+  Sat Feb 19
+           Horoya AC           v Sankaran             1-1
+  Wed Apr 6
+           Fello Star          v AS Baraka Djoma      1-1
+
+▪ Matchday 4
+  Sun Feb 13
+           Hafia FC            v Fello Star           1-2
+  Mon Feb 21
+           Atlético Coléah     v Espoir de Labé       3-2
+           Sankaran            v AS Baraka Djoma      0-0
+  Thu Feb 24
+           Horoya AC           v Ashanti Golden Boys  1-1
+  Fri Feb 25
+           AS Baté Nafadji     v ASFAG                1-1
+  Sat Mar 5
+           FC Séquence         v Étoile de Guinée     0-1
+
+▪ Matchday 5
+  Sun Feb 27
+           Espoir de Labé      v Fello Star           1-1
+  Tue Mar 1
+           AS Baraka Djoma     v Ashanti Golden Boys  1-1
+  Fri Mar 4
+           Étoile de Guinée    v AS Baté Nafadji      1-1
+           Atlético Coléah     v FC Séquence          2-0
+  Sat Mar 5
+           Sankaran            v Hafia FC             3-0
+  Sun Mar 6
+           ASFAG               v Horoya AC            0-1
+
+▪ Matchday 6
+  Thu Mar 10
+           Étoile de Guinée    v AS Baraka Djoma      1-4
+  Fri Mar 11
+           Hafia FC            v ASFAG                1-0
+  Sat Mar 12
+           AS Baté Nafadji     v Atlético Coléah      0-3
+  Sun Mar 13
+           Fello Star          v Sankaran             3-1
+           FC Séquence         v Horoya AC            0-1
+           Ashanti Golden Boys v Espoir de Labé       1-1
+
+▪ Matchday 7
+  Fri Mar 18
+           Hafia FC            v Étoile de Guinée     0-0
+  Sat Mar 19
+           AS Baraka Djoma     v FC Séquence          1-0
+  Sun Mar 20
+           Ashanti Golden Boys v Fello Star           0-1
+           Horoya AC           v AS Baté Nafadji      0-1
+           Atlético Coléah     v Sankaran             0-0
+           Espoir de Labé      v ASFAG                1-1
+
+▪ Matchday 8
+  Sun Feb 6
+           Espoir de Labé      v Étoile de Guinée     1-0
+  Fri Mar 25
+           AS Baté Nafadji     v AS Baraka Djoma      1-2
+  Sat Mar 26
+           Hafia FC            v FC Séquence          1-0
+  Sun Mar 27
+           Ashanti Golden Boys v Sankaran             3-0
+           Atlético Coléah     v Horoya AC            1-3
+  Sun Apr 3
+           Fello Star          v ASFAG                2-1
+
+▪ Matchday 9
+  Sun Apr 10
+           Espoir de Labé      v Sankaran             1-1
+           Hafia FC            v Ashanti Golden Boys  0-0
+  Sun Apr 24
+           Atlético Coléah     v Fello Star           1-2
+           AS Baraka Djoma     v ASFAG                3-2
+           Horoya AC           v Étoile de Guinée     1-0
+           AS Baté Nafadji     v FC Séquence          2-1
+
+▪ Matchday 10
+  Thu Apr 14
+           AS Baraka Djoma     v Atlético Coléah      1-0
+  Fri Apr 15
+           ASFAG               v Ashanti Golden Boys  1-2
+  Sat Apr 16
+           FC Séquence         v Fello Star           0-0
+  Sun Apr 17
+           Horoya AC           v Hafia FC             1-0
+           Espoir de Labé      v AS Baté Nafadji      0-3 [awarded]
+           Sankaran            v Étoile de Guinée     0-0
+
+▪ Matchday 11
+  Wed Mar 23
+           Ashanti Golden Boys v Atlético Coléah      2-0
+  Fri Apr 29
+           Hafia FC            v AS Baté Nafadji      1-0
+  Sat Apr 30
+           Étoile de Guinée    v Fello Star           0-1
+           Sankaran            v ASFAG                0-0
+           Espoir de Labé      v FC Séquence          2-0
+  Sun May 1
+           Horoya AC           v AS Baraka Djoma      3-1
+
+▪ Matchday 12
+  Thu May 19
+           Atlético Coléah     v ASFAG                0-1
+  Fri May 20
+           Fello Star          v AS Baté Nafadji      4-0
+  Sat May 21
+           AS Baraka Djoma     v Hafia FC             1-0
+           Étoile de Guinée    v Ashanti Golden Boys  0-1
+  Sun May 29
+           Horoya AC           v Espoir de Labé       3-0
+  Tue Jun 28
+           FC Séquence         v Sankaran             0-1
+
+▪ Matchday 13
+  Wed May 25
+           AS Baraka Djoma     v Espoir de Labé       1-3
+  Thu May 26
+           FC Séquence         v Ashanti Golden Boys  0-0
+  Fri May 27
+           AS Baté Nafadji     v Sankaran             0-0
+  Sat May 28
+           ASFAG               v Étoile de Guinée     0-0
+  Tue Jun 7
+           Atlético Coléah     v Hafia FC             1-0
+  Wed Jun 8
+           Horoya AC           v Fello Star           2-0
+
+▪ Matchday 14
+  Fri Jun 10
+           ASFAG               v FC Séquence          0-2
+  Sat Jun 11
+           AS Baraka Djoma     v Fello Star           0-1
+  Sun Jun 12
+           Atlético Coléah     v Étoile de Guinée     2-1
+           Espoir de Labé      v Hafia FC             1-1
+           Sankaran            v Horoya AC            1-0
+           AS Baté Nafadji     v Ashanti Golden Boys  0-0
+
+▪ Matchday 15
+  Wed Jun 15
+           Ashanti Golden Boys v Horoya AC            2-1
+  Fri Jun 17
+           ASFAG               v AS Baté Nafadji      1-0
+  Sat Jun 18
+           Étoile de Guinée    v FC Séquence          0-0
+  Sun Jun 19
+           Fello Star          v Hafia FC             0-2
+  Mon Jun 20
+           Espoir de Labé      v Atlético Coléah      1-3
+           AS Baraka Djoma     v Sankaran             1-0
+
+▪ Matchday 16
+  Thu Jun 23
+           Hafia FC            v Sankaran             3-2
+  Fri Jun 24
+           AS Baté Nafadji     v Étoile de Guinée     4-1
+  Sun Jun 26
+           Fello Star          v Espoir de Labé       1-0
+           Ashanti Golden Boys v AS Baraka Djoma      1-1
+           Horoya AC           v ASFAG                2-2
+  Wed Jul 6
+           FC Séquence         v Atlético Coléah      2-0
+
+▪ Matchday 17
+  Sat Jul 2
+           Horoya AC           v FC Séquence          1-0
+  Sun Jul 3
+           Sankaran            v Fello Star           3-0 [awarded]
+           Espoir de Labé      v Ashanti Golden Boys  2-0
+           ASFAG               v Hafia FC             1-0
+           Atlético Coléah     v AS Baté Nafadji      1-0
+  Thu Aug 4
+           AS Baraka Djoma     v Étoile de Guinée     3-1
+
+▪ Matchday 18
+  Wed Jul 6
+           Fello Star          v Ashanti Golden Boys  2-0
+  Wed Jul 13
+           FC Séquence         v AS Baraka Djoma      2-3
+  Thu Jul 14
+           AS Baté Nafadji     v Horoya AC            0-1
+  Sat Jul 16
+           ASFAG               v Espoir de Labé       1-1
+  Sun Jul 17
+           Étoile de Guinée    v Hafia FC             2-1
+           Sankaran            v Atlético Coléah      0-1
+
+▪ Matchday 19
+  Wed Jul 20
+           Étoile de Guinée    v Espoir de Labé       1-0
+  Thu Jul 21
+           AS Baraka Djoma     v AS Baté Nafadji      0-1
+           Sankaran            v Ashanti Golden Boys  1-0
+  Fri Jul 22
+           FC Séquence         v Hafia FC             0-1
+  Wed Jul 27
+           Horoya AC           v Atlético Coléah      1-0
+  Sat Jul 30
+           ASFAG               v Fello Star           1-0
+
+▪ Matchday 20
+  Wed Jun 22
+           Fello Star          v Atlético Coléah      2-1
+  Sun Jul 31
+           Étoile de Guinée    v Horoya AC            1-5
+  Fri Aug 5
+           Sankaran            v Espoir de Labé       1-1
+           FC Séquence         v AS Baté Nafadji      0-1
+  Sat Aug 6
+           ASFAG               v AS Baraka Djoma      1-1
+  Sun Aug 7
+           Ashanti Golden Boys v Hafia FC             2-1
+
+▪ Matchday 21
+  Thu Aug 11
+           Atlético Coléah     v AS Baraka Djoma      2-0
+  Sun Aug 14
+           Ashanti Golden Boys v ASFAG                0-0
+           Fello Star          v FC Séquence          3-0 [awarded]
+  Sun Aug 21
+           Étoile de Guinée    v Sankaran             1-0
+           AS Baté Nafadji     v Espoir de Labé       4-1
+  Thu Aug 25
+           Hafia FC            v Horoya AC            2-2
+
+▪ Matchday 22
+  Wed Aug 24
+           ASFAG               v Sankaran             2-1
+  Thu Aug 25
+           FC Séquence         v Espoir de Labé       0-3
+  Fri Aug 26
+           AS Baté Nafadji     v Hafia FC             1-2
+  Sat Aug 27
+           Atlético Coléah     v Ashanti Golden Boys  1-0
+  Sun Aug 28
+           Fello Star          v Étoile de Guinée     9-1
+           AS Baraka Djoma     v Horoya AC            0-3
