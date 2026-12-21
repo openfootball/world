@@ -1,0 +1,390 @@
+= Burundi | Primus League 2021/2022
+
+# Date       Sat Aug 14 2021 - Sat May 14 2022 (273d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesb/buru2022.html
+
+
+▪ Matchday 1
+  Sat Aug 14 2021
+           Bumamuru Standard FC Cibitoke  v Bujumbura City Bujumbura        3-2
+           Flambeau de l'Est Ruyigi       v BS Dynamik Bujumbura            1-0
+           Les Crocos FC Rumonge          v Aigle Noir CS Makamba           1-2
+           Olympic Star Muyinga           v Kayanza United Kayanza          1-0
+  Sun Aug 15
+           Musongati FC Gitega            v Vital'ô Bujumbura               0-0
+           Athlético New Oil FC Bujumbura v Royal FC Muramvya               1-0
+           Top Junior FC Kayanza          v Flambeau du Centre Gitega       0-3
+  Wed Sep 29
+           Rukinzo FC Bujumbura           v Le Messager Ngozi               0-0
+
+▪ Matchday 2
+  Wed Aug 18
+           Bujumbura City Bujumbura       v Vital'ô Bujumbura               1-2
+           Royal FC Muramvya              v Top Junior FC Kayanza           2-0
+           Aigle Noir CS Makamba          v Athlético New Oil FC Bujumbura  2-2
+           Kayanza United Kayanza         v Les Crocos FC Rumonge           1-0
+           Le Messager Ngozi              v Flambeau de l'Est Ruyigi        3-0
+  Thu Aug 19
+           BS Dynamik Bujumbura           v Olympic Star Muyinga            2-1
+           Bumamuru Standard FC Cibitoke  v Rukinzo FC Bujumbura            0-0
+           Flambeau du Centre Gitega      v Musongati FC Gitega             1-0
+
+▪ Matchday 3
+  Sat Aug 21
+           Athlético New Oil FC Bujumbura v Kayanza United Kayanza          1-0
+  Sun Aug 22
+           Rukinzo FC Bujumbura           v Bujumbura City Bujumbura        1-1
+           Les Crocos FC Rumonge          v BS Dynamik Bujumbura            0-1
+           Musongati FC Gitega            v Royal FC Muramvya               2-1
+           Olympic Star Muyinga           v Le Messager Ngozi               1-0
+           Flambeau de l'Est Ruyigi       v Bumamuru Standard FC Cibitoke   0-1
+           Vital'ô Bujumbura              v Flambeau du Centre Gitega       1-0
+  Tue Sep 28
+           Top Junior FC Kayanza          v Aigle Noir CS Makamba           2-1
+
+▪ Matchday 4
+  Fri Sep 17
+           Bujumbura City Bujumbura       v Flambeau du Centre Gitega       2-1
+           Royal FC Muramvya              v Vital'ô Bujumbura               1-0
+  Sat Sep 18
+           Kayanza United Kayanza         v Top Junior FC Kayanza           3-3
+           BS Dynamik Bujumbura           v Athlético New Oil FC Bujumbura  3-1
+  Sun Sep 19
+           Rukinzo FC Bujumbura           v Flambeau de l'Est Ruyigi        1-2
+           Aigle Noir CS Makamba          v Musongati FC Gitega             2-1
+  Thu Sep 23
+           Le Messager Ngozi              v Les Crocos FC Rumonge           1-0
+           Bumamuru Standard FC Cibitoke  v Olympic Star Muyinga            2-0
+
+▪ Matchday 5
+  Fri Sep 24
+           Vital'ô Bujumbura              v Aigle Noir CS Makamba           1-2
+           Top Junior FC Kayanza          v BS Dynamik Bujumbura            0-1
+  Sat Sep 25
+           Flambeau de l'Est Ruyigi       v Bujumbura City Bujumbura        2-1
+           Musongati FC Gitega            v Kayanza United Kayanza          3-0
+  Sun Sep 26
+           Athlético New Oil FC Bujumbura v Le Messager Ngozi               1-0
+           Les Crocos FC Rumonge          v Bumamuru Standard FC Cibitoke   1-2
+           Flambeau du Centre Gitega      v Royal FC Muramvya               1-0
+  Wed Oct 6
+           Olympic Star Muyinga           v Rukinzo FC Bujumbura            0-0
+
+▪ Matchday 6
+  Fri Oct 1
+           Bujumbura City Bujumbura       v Royal FC Muramvya               1-1
+  Sat Oct 2
+           Rukinzo FC Bujumbura           v Les Crocos FC Rumonge           1-0
+           Kayanza United Kayanza         v Vital'ô Bujumbura               1-2
+           BS Dynamik Bujumbura           v Musongati FC Gitega             1-2
+  Sun Oct 3
+           Le Messager Ngozi              v Top Junior FC Kayanza           1-0
+           Bumamuru Standard FC Cibitoke  v Athlético New Oil FC Bujumbura  3-1
+           Flambeau de l'Est Ruyigi       v Olympic Star Muyinga            0-0
+           Aigle Noir CS Makamba          v Flambeau du Centre Gitega       0-1
+
+▪ Matchday 7
+  Fri Oct 8
+           Royal FC Muramvya              v Aigle Noir CS Makamba           1-1
+  Sat Oct 9
+           Les Crocos FC Rumonge          v Flambeau de l'Est Ruyigi        0-0
+           Athlético New Oil FC Bujumbura v Rukinzo FC Bujumbura            0-0
+           Flambeau du Centre Gitega      v Kayanza United Kayanza          2-0
+           Top Junior FC Kayanza          v Bumamuru Standard FC Cibitoke   0-0
+  Sun Oct 10
+           Vital'ô Bujumbura              v BS Dynamik Bujumbura            0-0
+           Musongati FC Gitega            v Le Messager Ngozi               2-0
+           Olympic Star Muyinga           v Bujumbura City Bujumbura        0-0
+
+▪ Matchday 8
+  Fri Oct 15
+           Kayanza United Kayanza         v Royal FC Muramvya               0-0
+           Bujumbura City Bujumbura       v Aigle Noir CS Makamba           1-1
+  Sat Oct 16
+           Bumamuru Standard FC Cibitoke  v Musongati FC Gitega             1-2
+           BS Dynamik Bujumbura           v Flambeau du Centre Gitega       2-1
+  Sun Oct 17
+           Olympic Star Muyinga           v Les Crocos FC Rumonge           1-1
+           Rukinzo FC Bujumbura           v Top Junior FC Kayanza           1-1
+           Flambeau de l'Est Ruyigi       v Athlético New Oil FC Bujumbura  0-5
+           Le Messager Ngozi              v Vital'ô Bujumbura               2-1
+
+▪ Matchday 9
+  Fri Oct 22
+           Royal FC Muramvya              v BS Dynamik Bujumbura            4-3
+  Sat Oct 23
+           Top Junior FC Kayanza          v Flambeau de l'Est Ruyigi        3-2
+           Les Crocos FC Rumonge          v Bujumbura City Bujumbura        0-0
+           Vital'ô Bujumbura              v Bumamuru Standard FC Cibitoke   1-4
+           Flambeau du Centre Gitega      v Le Messager Ngozi               2-2
+  Sun Oct 24
+           Aigle Noir CS Makamba          v Kayanza United Kayanza          1-1
+           Musongati FC Gitega            v Rukinzo FC Bujumbura            0-0
+           Athlético New Oil FC Bujumbura v Olympic Star Muyinga            2-2
+
+▪ Matchday 10
+  Fri Oct 29
+           Rukinzo FC Bujumbura           v Vital'ô Bujumbura               0-1
+  Sat Oct 30
+           Bujumbura City Bujumbura       v Kayanza United Kayanza          1-0
+           Bumamuru Standard FC Cibitoke  v Flambeau du Centre Gitega       2-1
+           Les Crocos FC Rumonge          v Athlético New Oil FC Bujumbura  0-0
+  Sun Oct 31
+           Olympic Star Muyinga           v Top Junior FC Kayanza           0-1
+           BS Dynamik Bujumbura           v Aigle Noir CS Makamba           2-2
+           Flambeau de l'Est Ruyigi       v Musongati FC Gitega             0-0
+           Le Messager Ngozi              v Royal FC Muramvya               1-0
+
+▪ Matchday 11
+  Fri Nov 5
+           Royal FC Muramvya              v Bumamuru Standard FC Cibitoke   0-1
+  Sat Nov 6
+           Vital'ô Bujumbura              v Flambeau de l'Est Ruyigi        1-1
+           Top Junior FC Kayanza          v Les Crocos FC Rumonge           3-2
+           Musongati FC Gitega            v Olympic Star Muyinga            0-0
+  Sun Nov 7
+           Aigle Noir CS Makamba          v Le Messager Ngozi               2-1
+           Kayanza United Kayanza         v BS Dynamik Bujumbura            3-3
+           Athlético New Oil FC Bujumbura v Bujumbura City Bujumbura        2-0
+           Flambeau du Centre Gitega      v Rukinzo FC Bujumbura            1-2
+
+▪ Matchday 12
+  Sat Nov 13
+           Bujumbura City Bujumbura       v BS Dynamik Bujumbura            2-0
+           Bumamuru Standard FC Cibitoke  v Aigle Noir CS Makamba           2-1
+           Athlético New Oil FC Bujumbura v Top Junior FC Kayanza           0-1
+           Les Crocos FC Rumonge          v Musongati FC Gitega             0-0
+  Sun Nov 14
+           Flambeau de l'Est Ruyigi       v Flambeau du Centre Gitega       0-2
+           Olympic Star Muyinga           v Vital'ô Bujumbura               3-2
+           Rukinzo FC Bujumbura           v Royal FC Muramvya               1-0
+           Le Messager Ngozi              v Kayanza United Kayanza          0-1
+
+▪ Matchday 13
+  Fri Nov 19
+           Flambeau du Centre Gitega      v Olympic Star Muyinga            2-0
+  Sat Nov 20
+           Aigle Noir CS Makamba          v Rukinzo FC Bujumbura            2-1
+           Royal FC Muramvya              v Flambeau de l'Est Ruyigi        0-0
+           Top Junior FC Kayanza          v Bujumbura City Bujumbura        1-1
+           Vital'ô Bujumbura              v Les Crocos FC Rumonge           2-1
+  Sun Nov 21
+           Kayanza United Kayanza         v Bumamuru Standard FC Cibitoke   1-4
+           BS Dynamik Bujumbura           v Le Messager Ngozi               1-2
+           Musongati FC Gitega            v Athlético New Oil FC Bujumbura  2-1
+
+▪ Matchday 14
+  Sat Nov 27
+           Bujumbura City Bujumbura       v Le Messager Ngozi               0-2
+           Rukinzo FC Bujumbura           v Kayanza United Kayanza          1-1
+           Top Junior FC Kayanza          v Musongati FC Gitega             1-0
+           Olympic Star Muyinga           v Royal FC Muramvya               2-2
+           Les Crocos FC Rumonge          v Flambeau du Centre Gitega       0-0
+  Sun Nov 28
+           Athlético New Oil FC Bujumbura v Vital'ô Bujumbura               1-0
+           Bumamuru Standard FC Cibitoke  v BS Dynamik Bujumbura            0-0
+           Flambeau de l'Est Ruyigi       v Aigle Noir CS Makamba           0-4
+
+▪ Matchday 15
+  Fri Dec 3
+           Royal FC Muramvya              v Les Crocos FC Rumonge           0-3
+  Sat Dec 4
+           Vital'ô Bujumbura              v Top Junior FC Kayanza           0-0
+           Musongati FC Gitega            v Bujumbura City Bujumbura        0-0
+           Aigle Noir CS Makamba          v Olympic Star Muyinga            1-1
+           Kayanza United Kayanza         v Flambeau de l'Est Ruyigi        2-3
+  Sun Dec 5
+           BS Dynamik Bujumbura           v Rukinzo FC Bujumbura            0-0
+           Le Messager Ngozi              v Bumamuru Standard FC Cibitoke   0-1
+           Flambeau du Centre Gitega      v Athlético New Oil FC Bujumbura  1-0
+
+▪ Matchday 16
+  Fri Jan 7 2022
+           Bujumbura City Bujumbura       v Bumamuru Standard FC Cibitoke   2-1
+  Sat Jan 8
+           BS Dynamik Bujumbura           v Flambeau de l'Est Ruyigi        2-0
+           Kayanza United Kayanza         v Olympic Star Muyinga            0-1
+           Royal FC Muramvya              v Athlético New Oil FC Bujumbura  0-1
+  Sun Jan 9
+           Flambeau du Centre Gitega      v Top Junior FC Kayanza           0-1
+           Vital'ô Bujumbura              v Musongati FC Gitega             2-1
+           Aigle Noir CS Makamba          v Les Crocos FC Rumonge           1-1
+           Le Messager Ngozi              v Rukinzo FC Bujumbura            2-0
+
+▪ Matchday 17
+  Fri Jan 14
+           Olympic Star Muyinga           v BS Dynamik Bujumbura            0-1
+  Sat Jan 15
+           Top Junior FC Kayanza          v Royal FC Muramvya               4-0
+           Les Crocos FC Rumonge          v Kayanza United Kayanza          0-2
+           Flambeau de l'Est Ruyigi       v Le Messager Ngozi               1-3
+           Rukinzo FC Bujumbura           v Bumamuru Standard FC Cibitoke   1-1
+           Athlético New Oil FC Bujumbura v Aigle Noir CS Makamba           1-0
+           Musongati FC Gitega            v Flambeau du Centre Gitega       0-3
+  Sun Jan 16
+           Vital'ô Bujumbura              v Bujumbura City Bujumbura        1-1
+
+▪ Matchday 18
+  Tue Jan 18
+           Kayanza United Kayanza         v Athlético New Oil FC Bujumbura  0-1
+           Royal FC Muramvya              v Musongati FC Gitega             0-1
+  Wed Jan 19
+           Bujumbura City Bujumbura       v Rukinzo FC Bujumbura            1-2
+           Bumamuru Standard FC Cibitoke  v Flambeau de l'Est Ruyigi        3-0
+           BS Dynamik Bujumbura           v Les Crocos FC Rumonge           1-1
+           Flambeau du Centre Gitega      v Vital'ô Bujumbura               0-1
+           Le Messager Ngozi              v Olympic Star Muyinga            0-0
+           Aigle Noir CS Makamba          v Top Junior FC Kayanza           1-1
+
+▪ Matchday 19
+  Sat Jan 22
+           Les Crocos FC Rumonge          v Le Messager Ngozi               0-0
+           Athlético New Oil FC Bujumbura v BS Dynamik Bujumbura            2-0
+           Musongati FC Gitega            v Aigle Noir CS Makamba           0-1
+  Sun Jan 23
+           Olympic Star Muyinga           v Bumamuru Standard FC Cibitoke   2-1
+           Top Junior FC Kayanza          v Kayanza United Kayanza          0-0
+           Vital'ô Bujumbura              v Royal FC Muramvya               3-2
+           Flambeau du Centre Gitega      v Bujumbura City Bujumbura        0-0
+  Mon Jan 24
+           Flambeau de l'Est Ruyigi       v Rukinzo FC Bujumbura            1-1
+
+▪ Matchday 20
+  Sat Jan 29
+           BS Dynamik Bujumbura           v Top Junior FC Kayanza           1-0
+           Rukinzo FC Bujumbura           v Olympic Star Muyinga            0-1
+  Sun Jan 30
+           Bujumbura City Bujumbura       v Flambeau de l'Est Ruyigi        4-0
+           Bumamuru Standard FC Cibitoke  v Les Crocos FC Rumonge           1-0
+           Aigle Noir CS Makamba          v Vital'ô Bujumbura               1-2
+           Kayanza United Kayanza         v Musongati FC Gitega             2-2
+           Royal FC Muramvya              v Flambeau du Centre Gitega       1-2
+           Le Messager Ngozi              v Athlético New Oil FC Bujumbura  0-1
+
+▪ Matchday 21
+  Sat Feb 5
+           Royal FC Muramvya              v Bujumbura City Bujumbura        2-3
+           Top Junior FC Kayanza          v Le Messager Ngozi               2-1
+           Les Crocos FC Rumonge          v Rukinzo FC Bujumbura            0-1
+           Olympic Star Muyinga           v Flambeau de l'Est Ruyigi        1-1
+  Sun Feb 6
+           Flambeau du Centre Gitega      v Aigle Noir CS Makamba           1-1
+           Musongati FC Gitega            v BS Dynamik Bujumbura            2-0
+           Vital'ô Bujumbura              v Kayanza United Kayanza          0-3
+           Athlético New Oil FC Bujumbura v Bumamuru Standard FC Cibitoke   0-0
+
+▪ Matchday 22
+  Fri Feb 11
+           Flambeau de l'Est Ruyigi       v Les Crocos FC Rumonge           1-0
+  Sat Feb 12
+           Bujumbura City Bujumbura       v Olympic Star Muyinga            1-4
+           Rukinzo FC Bujumbura           v Athlético New Oil FC Bujumbura  1-1
+  Sun Feb 13
+           BS Dynamik Bujumbura           v Vital'ô Bujumbura               1-0
+           Le Messager Ngozi              v Musongati FC Gitega             0-0
+           Aigle Noir CS Makamba          v Royal FC Muramvya               2-0
+           Bumamuru Standard FC Cibitoke  v Top Junior FC Kayanza           0-0
+           Kayanza United Kayanza         v Flambeau du Centre Gitega       2-0
+
+▪ Matchday 23
+  Fri Feb 25
+           Royal FC Muramvya              v Kayanza United Kayanza          0-2
+  Sat Feb 26
+           Musongati FC Gitega            v Bumamuru Standard FC Cibitoke   2-0
+           Les Crocos FC Rumonge          v Olympic Star Muyinga            2-1
+           Athlético New Oil FC Bujumbura v Flambeau de l'Est Ruyigi        2-0
+  Sun Feb 27
+           Vital'ô Bujumbura              v Le Messager Ngozi               0-0
+           Aigle Noir CS Makamba          v Bujumbura City Bujumbura        3-2
+           Flambeau du Centre Gitega      v BS Dynamik Bujumbura            2-1
+           Top Junior FC Kayanza          v Rukinzo FC Bujumbura            1-0
+
+▪ Matchday 24
+  Fri Mar 11
+           Flambeau de l'Est Ruyigi       v Top Junior FC Kayanza           0-3
+  Sat Mar 12
+           Rukinzo FC Bujumbura           v Musongati FC Gitega             2-0
+  Sun Mar 13
+           BS Dynamik Bujumbura           v Royal FC Muramvya               2-1
+           Bujumbura City Bujumbura       v Les Crocos FC Rumonge           1-2
+           Bumamuru Standard FC Cibitoke  v Vital'ô Bujumbura               0-2
+           Olympic Star Muyinga           v Athlético New Oil FC Bujumbura  0-0
+           Le Messager Ngozi              v Flambeau du Centre Gitega       0-2
+           Kayanza United Kayanza         v Aigle Noir CS Makamba           0-1
+
+▪ Matchday 25
+  Fri Apr 8
+           Royal FC Muramvya              v Le Messager Ngozi               1-0
+  Sat Apr 9
+           Kayanza United Kayanza         v Bujumbura City Bujumbura        1-1
+           Musongati FC Gitega            v Flambeau de l'Est Ruyigi        1-0
+  Sun Apr 10
+           Aigle Noir CS Makamba          v BS Dynamik Bujumbura            2-0
+           Athlético New Oil FC Bujumbura v Les Crocos FC Rumonge           1-0
+           Flambeau du Centre Gitega      v Bumamuru Standard FC Cibitoke   2-0
+           Top Junior FC Kayanza          v Olympic Star Muyinga            0-0
+           Vital'ô Bujumbura              v Rukinzo FC Bujumbura            1-2
+
+▪ Matchday 26
+  Fri Apr 15
+           Flambeau de l'Est Ruyigi       v Vital'ô Bujumbura               1-2
+  Sat Apr 16
+           BS Dynamik Bujumbura           v Kayanza United Kayanza          1-2
+           Rukinzo FC Bujumbura           v Flambeau du Centre Gitega       2-2
+  Sun Apr 17
+           Bujumbura City Bujumbura       v Athlético New Oil FC Bujumbura  2-1
+           Bumamuru Standard FC Cibitoke  v Royal FC Muramvya               3-1
+           Le Messager Ngozi              v Aigle Noir CS Makamba           1-0
+           Les Crocos FC Rumonge          v Top Junior FC Kayanza           0-1
+           Olympic Star Muyinga           v Musongati FC Gitega             1-0
+
+▪ Matchday 27
+  Tue Apr 26
+           Royal FC Muramvya              v Rukinzo FC Bujumbura            1-1
+           Kayanza United Kayanza         v Le Messager Ngozi               1-2
+           Vital'ô Bujumbura              v Olympic Star Muyinga            2-4
+  Wed Apr 27
+           Musongati FC Gitega            v Les Crocos FC Rumonge           2-1
+           BS Dynamik Bujumbura           v Bujumbura City Bujumbura        1-0
+  Thu Apr 28
+           Top Junior FC Kayanza          v Athlético New Oil FC Bujumbura  3-2
+           Aigle Noir CS Makamba          v Bumamuru Standard FC Cibitoke   1-0
+           Flambeau du Centre Gitega      v Flambeau de l'Est Ruyigi        2-0
+
+▪ Matchday 28
+  Tue May 3
+           Flambeau de l'Est Ruyigi       v Royal FC Muramvya               0-2
+           Les Crocos FC Rumonge          v Vital'ô Bujumbura               1-0
+           Olympic Star Muyinga           v Flambeau du Centre Gitega       2-1
+           Rukinzo FC Bujumbura           v Aigle Noir CS Makamba           2-0
+  Wed May 4
+           Bujumbura City Bujumbura       v Top Junior FC Kayanza           3-2
+           Bumamuru Standard FC Cibitoke  v Kayanza United Kayanza          2-0
+           Le Messager Ngozi              v BS Dynamik Bujumbura            0-0
+           Athlético New Oil FC Bujumbura v Musongati FC Gitega             1-0
+
+▪ Matchday 29
+  Sat May 7
+           Royal FC Muramvya              v Olympic Star Muyinga            1-1
+           Flambeau du Centre Gitega      v Les Crocos FC Rumonge           2-1
+           Kayanza United Kayanza         v Rukinzo FC Bujumbura            1-1
+  Sun May 8
+           BS Dynamik Bujumbura           v Bumamuru Standard FC Cibitoke   2-1
+           Aigle Noir CS Makamba          v Flambeau de l'Est Ruyigi        1-1
+           Vital'ô Bujumbura              v Athlético New Oil FC Bujumbura  0-2
+           Le Messager Ngozi              v Bujumbura City Bujumbura        1-0
+           Musongati FC Gitega            v Top Junior FC Kayanza           2-0
+
+▪ Matchday 30
+  Fri May 13
+           Flambeau de l'Est Ruyigi       v Kayanza United Kayanza          1-4
+           Olympic Star Muyinga           v Aigle Noir CS Makamba           1-0
+           Rukinzo FC Bujumbura           v BS Dynamik Bujumbura            1-3
+  Sat May 14
+           Athlético New Oil FC Bujumbura v Flambeau du Centre Gitega       1-2
+           Bujumbura City Bujumbura       v Musongati FC Gitega             1-0
+           Bumamuru Standard FC Cibitoke  v Le Messager Ngozi               1-2
+           Les Crocos FC Rumonge          v Royal FC Muramvya               1-0
+           Top Junior FC Kayanza          v Vital'ô Bujumbura               3-2
