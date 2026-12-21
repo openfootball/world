@@ -1,0 +1,388 @@
+= Botswana | Premier League 2023/2024
+
+# Date       Sat Oct 07 2023 - Sat May 25 2024 (231d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesb/bots2024.html
+# Left out   Holy Ghost FC v Matebele FC  2023-12-10 (abandoned)
+# Left out   Gaborone United v Nico United  2024-02-16 (abandoned)
+
+
+▪ Matchday 1
+  Sat Oct 7 2023
+           TAFIC                     v Orapa United               1-1
+           Nico United               v Gaborone United            0-0
+           Botswana Defence Force XI v VTM FC                     0-0
+           Masitaoka FC              v Township Rollers           0-2
+           Security Systems XI       v Matebele FC                1-1
+  Sun Oct 8
+           Morupule Wanderers        v Eleven Angels              1-1
+           Police XI                 v Sua Flamingoes             1-1
+           Holy Ghost FC             v Jwaneng Galaxy             0-2
+
+▪ Matchday 2
+  Wed Oct 18
+           Sua Flamingoes            v Botswana Defence Force XI  0-1
+           VTM FC                    v Security Systems XI        1-2
+           Matebele FC               v Police XI                  2-1
+           Township Rollers          v Eleven Angels              3-1
+           Jwaneng Galaxy            v Nico United                2-0
+           Holy Ghost FC             v TAFIC                      1-1
+           Orapa United              v Masitaoka FC               0-0
+           Gaborone United           v Morupule Wanderers         3-1
+
+▪ Matchday 3
+  Sat Oct 21
+           Orapa United              v Sua Flamingoes             1-0
+           Gaborone United           v VTM FC                     2-0
+           Matebele FC               v Jwaneng Galaxy             2-1
+           Township Rollers          v Holy Ghost FC              5-0
+           Police XI                 v TAFIC                      1-1
+  Sun Oct 22
+           Eleven Angels             v Botswana Defence Force XI  0-1
+           Morupule Wanderers        v Nico United                1-1
+           Masitaoka FC              v Security Systems XI        0-1
+
+▪ Matchday 4
+  Sat Oct 28
+           Holy Ghost FC             v Eleven Angels              1-2
+           Orapa United              v Gaborone United            2-1
+           Jwaneng Galaxy            v Township Rollers           1-0
+           Nico United               v Masitaoka FC               1-1
+           TAFIC                     v Morupule Wanderers         3-1
+           Sua Flamingoes            v Security Systems XI        3-1
+  Sun Oct 29
+           Botswana Defence Force XI v Police XI                  0-1
+           VTM FC                    v Matebele FC                0-2
+
+▪ Matchday 5
+  Tue Oct 31
+           Police XI                 v Holy Ghost FC              1-2
+           Masitaoka FC              v TAFIC                      1-0
+           Eleven Angels             v Jwaneng Galaxy             2-6
+  Wed Nov 1
+           Morupule Wanderers        v Botswana Defence Force XI  0-1
+           Township Rollers          v VTM FC                     0-0
+           Matebele FC               v Orapa United               1-2
+           Gaborone United           v Sua Flamingoes             1-0
+  Wed Dec 13
+           Security Systems XI       v Nico United                3-2
+
+▪ Matchday 6
+  Sat Nov 4
+           Sua Flamingoes            v Nico United                2-1
+           TAFIC                     v Security Systems XI        2-1
+           Orapa United              v Township Rollers           0-1
+           Jwaneng Galaxy            v Police XI                  2-2
+           VTM FC                    v Eleven Angels              0-2
+  Sun Nov 5
+           Gaborone United           v Matebele FC                5-0
+           Holy Ghost FC             v Morupule Wanderers         1-1
+           Botswana Defence Force XI v Masitaoka FC               1-1
+
+▪ Matchday 7
+  Sat Nov 11
+           Matebele FC               v Sua Flamingoes             2-1
+           Police XI                 v VTM FC                     0-1
+  Sun Nov 12
+           Masitaoka FC              v Holy Ghost FC              0-0
+           Security Systems XI       v Botswana Defence Force XI  0-1
+           Nico United               v TAFIC                      1-3
+  Wed Dec 6
+           Morupule Wanderers        v Jwaneng Galaxy             1-2
+  Wed Dec 13
+           Eleven Angels             v Orapa United               0-0
+           Township Rollers          v Gaborone United            2-1
+
+▪ Matchday 8
+  Fri Nov 24
+           Orapa United              v Police XI                  1-1
+  Sat Nov 25
+           Botswana Defence Force XI v Nico United                1-1
+           VTM FC                    v Morupule Wanderers         2-1
+           Sua Flamingoes            v TAFIC                      1-2
+           Holy Ghost FC             v Security Systems XI        0-1
+           Gaborone United           v Eleven Angels              3-0
+  Sun Nov 26
+           Matebele FC               v Township Rollers           2-3
+  Wed Dec 13
+           Jwaneng Galaxy            v Masitaoka FC               2-1
+
+▪ Matchday 9
+  Fri Dec 1
+           Eleven Angels             v Matebele FC                1-1
+           Township Rollers          v Sua Flamingoes             1-0
+  Sat Dec 2
+           Police XI                 v Gaborone United            0-4
+           Masitaoka FC              v VTM FC                     1-0
+           Morupule Wanderers        v Orapa United               3-1
+           Nico United               v Holy Ghost FC              1-2
+  Sun Dec 3
+           TAFIC                     v Botswana Defence Force XI  0-1
+  Wed Jan 31 2024
+           Security Systems XI       v Jwaneng Galaxy             0-1
+
+▪ Matchday 10
+  Fri Dec 8 2023
+           TAFIC                     v Eleven Angels              0-0
+  Sat Dec 9
+           Security Systems XI       v Morupule Wanderers         2-1
+           Nico United               v Police XI                  0-0
+           Sua Flamingoes            v Masitaoka FC               1-2
+           VTM FC                    v Orapa United               4-2
+  Sun Dec 10
+           Botswana Defence Force XI v Township Rollers           2-2
+  Wed Dec 13
+           Holy Ghost FC             v Matebele FC                0-0
+  Wed Feb 7 2024
+           Jwaneng Galaxy            v Gaborone United            0-0
+
+▪ Matchday 11
+  Sat Dec 16 2023
+           Eleven Angels             v Sua Flamingoes             1-2
+           Police XI                 v Township Rollers           0-3
+           Morupule Wanderers        v Matebele FC                3-2
+           Botswana Defence Force XI v Holy Ghost FC              1-2
+           Masitaoka FC              v Gaborone United            0-0
+           Nico United               v VTM FC                     1-1
+  Sun Dec 17
+           Security Systems XI       v Orapa United               2-1
+  Wed Feb 14 2024
+           TAFIC                     v Jwaneng Galaxy             0-1
+
+▪ Matchday 12
+  Fri Dec 22 2023
+           Eleven Angels             v Police XI                  1-2
+           Sua Flamingoes            v Holy Ghost FC              4-0
+           Orapa United              v Nico United                0-1
+           VTM FC                    v TAFIC                      2-2
+           Matebele FC               v Masitaoka FC               4-1
+           Gaborone United           v Security Systems XI        3-2
+           Township Rollers          v Morupule Wanderers         0-0
+  Wed Mar 13 2024
+           Jwaneng Galaxy            v Botswana Defence Force XI  1-0
+
+▪ Matchday 13
+  Fri Jan 12
+           Police XI                 v Security Systems XI        0-2 [awarded]
+           Gaborone United           v Holy Ghost FC              2-0 [awarded]
+  Sat Jan 13
+           Sua Flamingoes            v VTM FC                     0-2 [awarded]
+           Orapa United              v Jwaneng Galaxy             0-0 [awarded]
+           Township Rollers          v TAFIC                      0-0 [awarded]
+           Matebele FC               v Botswana Defence Force XI  0-0 [awarded]
+           Morupule Wanderers        v Masitaoka FC               0-0 [awarded]
+  Sun Jan 14
+           Eleven Angels             v Nico United                0-0 [awarded]
+
+▪ Matchday 14
+  Tue Jan 16
+           VTM FC                    v Holy Ghost FC              0-0 [awarded]
+           Sua Flamingoes            v Jwaneng Galaxy             0-0 [awarded]
+           Orapa United              v Botswana Defence Force XI  0-0 [awarded]
+           Gaborone United           v TAFIC                      2-0 [awarded]
+  Wed Jan 17
+           Police XI                 v Morupule Wanderers         0-0 [awarded]
+           Township Rollers          v Security Systems XI        0-0 [awarded]
+           Eleven Angels             v Masitaoka FC               0-0 [awarded]
+           Matebele FC               v Nico United                0-0 [awarded]
+
+▪ Matchday 15
+  Sat Jan 27
+           Morupule Wanderers        v Sua Flamingoes             1-0
+           Masitaoka FC              v Police XI                  2-3
+           Security Systems XI       v Eleven Angels              1-0
+           Nico United               v Township Rollers           0-0
+           TAFIC                     v Matebele FC                1-0
+           Jwaneng Galaxy            v VTM FC                     1-0
+  Sun Jan 28
+           Botswana Defence Force XI v Gaborone United            0-1
+           Holy Ghost FC             v Orapa United               0-0
+
+▪ Matchday 16
+  Fri Feb 2
+           Township Rollers          v Nico United                2-0
+  Sat Feb 3
+           Sua Flamingoes            v Morupule Wanderers         0-0
+           Eleven Angels             v Security Systems XI        2-0
+           Police XI                 v Masitaoka FC               1-2
+           Gaborone United           v Botswana Defence Force XI  0-0
+           Orapa United              v Holy Ghost FC              3-0
+  Sun Feb 4
+           VTM FC                    v Jwaneng Galaxy             0-1
+           Matebele FC               v TAFIC                      1-0
+
+▪ Matchday 17
+  Sat Feb 10
+           Botswana Defence Force XI v Orapa United               1-1
+           Holy Ghost FC             v VTM FC                     1-3
+           Jwaneng Galaxy            v Sua Flamingoes             1-0
+           Nico United               v Matebele FC                1-1
+  Sun Feb 11
+           Masitaoka FC              v Eleven Angels              2-2
+           Morupule Wanderers        v Police XI                  1-1
+           Security Systems XI       v Township Rollers           0-1
+  Wed Feb 21
+           TAFIC                     v Gaborone United            2-1
+
+▪ Matchday 18
+  Sat Feb 17
+           Sua Flamingoes            v Police XI                  1-0
+           Eleven Angels             v Morupule Wanderers         3-2
+           Orapa United              v TAFIC                      1-1
+           Township Rollers          v Masitaoka FC               1-0
+  Sun Feb 18
+           Jwaneng Galaxy            v Holy Ghost FC              3-0
+  Wed Feb 21
+           Matebele FC               v Security Systems XI        0-1
+           VTM FC                    v Botswana Defence Force XI  0-0
+  Wed Mar 13
+           Gaborone United           v Nico United                3-0
+
+▪ Matchday 19
+  Sat Feb 24
+           Police XI                 v Eleven Angels              1-1
+           Nico United               v Orapa United               1-1
+           Security Systems XI       v Gaborone United            3-2
+           Morupule Wanderers        v Township Rollers           1-3
+  Sun Feb 25
+           TAFIC                     v VTM FC                     2-1
+           Masitaoka FC              v Matebele FC                0-0
+           Holy Ghost FC             v Sua Flamingoes             0-2
+  Wed Apr 17
+           Botswana Defence Force XI v Jwaneng Galaxy             1-2
+
+▪ Matchday 20
+  Fri Mar 15
+           Township Rollers          v Police XI                  3-1
+  Sat Mar 16
+           Sua Flamingoes            v Eleven Angels              0-0
+           Matebele FC               v Morupule Wanderers         0-0
+           Gaborone United           v Masitaoka FC               2-0
+           Orapa United              v Security Systems XI        3-0
+           Jwaneng Galaxy            v TAFIC                      2-0
+           VTM FC                    v Nico United                1-2
+  Sun Mar 17
+           Holy Ghost FC             v Botswana Defence Force XI  2-0
+
+▪ Matchday 21
+  Fri Mar 29
+           TAFIC                     v Holy Ghost FC              1-0
+           Masitaoka FC              v Orapa United               0-0
+           Nico United               v Jwaneng Galaxy             1-2
+  Sat Mar 30
+           Botswana Defence Force XI v Sua Flamingoes             1-2
+           Eleven Angels             v Township Rollers           2-4
+           Security Systems XI       v VTM FC                     1-2
+           Morupule Wanderers        v Gaborone United            1-3
+  Sun Mar 31
+           Police XI                 v Matebele FC                1-0
+
+▪ Matchday 22
+  Tue Apr 2
+           VTM FC                    v Masitaoka FC               0-1
+  Wed Apr 3
+           Jwaneng Galaxy            v Security Systems XI        2-0
+           Sua Flamingoes            v Township Rollers           0-0
+           Botswana Defence Force XI v TAFIC                      1-1
+           Holy Ghost FC             v Nico United                1-1
+           Matebele FC               v Eleven Angels              1-2
+           Orapa United              v Morupule Wanderers         0-2
+           Gaborone United           v Police XI                  0-0
+
+▪ Matchday 23
+  Sat Apr 6
+           Eleven Angels             v Gaborone United            0-2
+           Nico United               v Botswana Defence Force XI  0-0
+           Police XI                 v Orapa United               0-2
+           Morupule Wanderers        v VTM FC                     1-3
+           Security Systems XI       v Holy Ghost FC              3-1
+  Sun Apr 7
+           TAFIC                     v Sua Flamingoes             1-1
+           Masitaoka FC              v Jwaneng Galaxy             2-1
+           Township Rollers          v Matebele FC                1-1
+
+▪ Matchday 24
+  Sat Apr 20
+           VTM FC                    v Police XI                  3-1
+           Jwaneng Galaxy            v Morupule Wanderers         3-0
+           Orapa United              v Eleven Angels              2-0
+           Sua Flamingoes            v Matebele FC                2-1
+           TAFIC                     v Nico United                1-3
+           Gaborone United           v Township Rollers           2-0
+  Sun Apr 21
+           Holy Ghost FC             v Masitaoka FC               1-2
+           Botswana Defence Force XI v Security Systems XI        0-0
+
+▪ Matchday 25
+  Fri Apr 26
+           Township Rollers          v Orapa United               1-1
+  Sat Apr 27
+           Security Systems XI       v TAFIC                      2-1
+           Masitaoka FC              v Botswana Defence Force XI  0-1
+           Nico United               v Sua Flamingoes             3-1
+           Morupule Wanderers        v Holy Ghost FC              1-0
+  Sun Apr 28
+           Eleven Angels             v VTM FC                     1-3
+           Matebele FC               v Gaborone United            1-2
+           Police XI                 v Jwaneng Galaxy             1-2
+
+▪ Matchday 26
+  Wed May 8
+           VTM FC                    v Township Rollers           0-4
+           TAFIC                     v Masitaoka FC               0-2
+           Orapa United              v Matebele FC                1-2
+           Jwaneng Galaxy            v Eleven Angels              1-1
+           Nico United               v Security Systems XI        2-1
+           Holy Ghost FC             v Police XI                  1-0
+  Thu May 9
+           Botswana Defence Force XI v Morupule Wanderers         3-1
+           Sua Flamingoes            v Gaborone United            5-0
+
+▪ Matchday 27
+  Tue May 14
+           Security Systems XI       v Masitaoka FC               2-1
+           Botswana Defence Force XI v Eleven Angels              0-0
+  Wed May 15
+           Jwaneng Galaxy            v Matebele FC                2-2
+           VTM FC                    v Gaborone United            0-1
+           TAFIC                     v Police XI                  1-0
+           Sua Flamingoes            v Orapa United               2-1
+           Nico United               v Morupule Wanderers         0-1
+           Holy Ghost FC             v Township Rollers           0-4
+
+▪ Matchday 28
+  Sat May 18
+           Gaborone United           v Orapa United               1-0
+           Masitaoka FC              v Nico United                0-1
+           Morupule Wanderers        v TAFIC                      5-2
+           Police XI                 v Botswana Defence Force XI  0-1
+           Eleven Angels             v Holy Ghost FC              1-1
+  Sun May 19
+           Matebele FC               v VTM FC                     0-0
+           Township Rollers          v Jwaneng Galaxy             1-0
+           Security Systems XI       v Sua Flamingoes             3-3
+
+▪ Matchday 29
+  Tue May 21
+           Police XI                 v Nico United                2-1
+  Wed May 22
+           Morupule Wanderers        v Security Systems XI        3-3
+           Masitaoka FC              v Sua Flamingoes             2-1
+           Gaborone United           v Jwaneng Galaxy             0-0
+           Township Rollers          v Botswana Defence Force XI  4-1
+           Matebele FC               v Holy Ghost FC              2-2
+           Orapa United              v VTM FC                     0-0
+           Eleven Angels             v TAFIC                      2-3
+
+▪ Matchday 30
+  Fri May 24
+           Botswana Defence Force XI v Matebele FC                1-1
+           Security Systems XI       v Police XI                  1-1
+  Sat May 25
+           TAFIC                     v Township Rollers           0-1
+           Holy Ghost FC             v Gaborone United            1-3
+           Masitaoka FC              v Morupule Wanderers         1-1
+           Jwaneng Galaxy            v Orapa United               1-0
+           Nico United               v Eleven Angels              1-0
+           VTM FC                    v Sua Flamingoes             2-1

@@ -1,0 +1,392 @@
+= Botswana | Premier League 2025/2026
+
+# Date       Fri Aug 15 2025 - Sat May 23 2026 (281d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesb/bots2026.html
+# Left out   Orapa United v Santa Green FC  2025-11-15 (abandoned)
+# Left out   Police XI v Black Lions  2026-05-05 (abandoned)
+
+
+▪ Matchday 1
+  Fri Aug 15 2025
+           Centre Chiefs             v Botswana Defence Force XI  0-0
+  Sat Aug 16
+           Black Lions               v Sua Flamingoes             0-2
+           Nico United               v Extension Gunners          2-1
+           Jwaneng Galaxy            v Morupule Wanderers         3-0
+           Township Rollers          v Matebele FC                2-0
+           Calendar Stars            v Gaborone United            0-1
+  Sun Aug 17
+           Police XI                 v Orapa United               0-0
+           Santa Green FC            v TAFIC                      1-1
+
+▪ Matchday 2
+  Fri Aug 22
+           Orapa United              v Sua Flamingoes             0-1
+           Gaborone United           v Nico United                1-1
+  Sat Aug 23
+           Extension Gunners         v Santa Green FC             0-1
+           Centre Chiefs             v Calendar Stars             6-1
+           Morupule Wanderers        v Township Rollers           1-2
+           Black Lions               v Jwaneng Galaxy             0-1
+           TAFIC                     v Police XI                  3-2
+  Sun Aug 24
+           Botswana Defence Force XI v Matebele FC                2-1
+
+▪ Matchday 3
+  Wed Aug 27
+           Nico United               v Centre Chiefs              0-0
+           Santa Green FC            v Gaborone United            1-6
+           Jwaneng Galaxy            v Orapa United               3-0
+           Township Rollers          v Black Lions                2-1
+           TAFIC                     v Sua Flamingoes             0-1
+  Fri Aug 29
+           Matebele FC               v Morupule Wanderers         6-2
+  Sat Aug 30
+           Police XI                 v Extension Gunners          0-0
+           Calendar Stars            v Botswana Defence Force XI  1-1
+
+▪ Matchday 4
+  Fri Sep 12
+           Centre Chiefs             v Santa Green FC             3-0
+           Calendar Stars            v Nico United                0-0
+  Sat Sep 13
+           TAFIC                     v Jwaneng Galaxy             1-1
+           Botswana Defence Force XI v Morupule Wanderers         0-2
+           Black Lions               v Matebele FC                1-0
+           Extension Gunners         v Sua Flamingoes             1-0
+           Orapa United              v Township Rollers           0-0
+           Gaborone United           v Police XI                  2-0
+
+▪ Matchday 5
+  Tue Sep 16
+           Santa Green FC            v Calendar Stars             1-0
+  Wed Sep 17
+           Matebele FC               v Orapa United               0-3
+           Morupule Wanderers        v Black Lions                3-1
+           Nico United               v Botswana Defence Force XI  2-1
+           Police XI                 v Centre Chiefs              0-4
+           Jwaneng Galaxy            v Extension Gunners          2-0
+           Township Rollers          v TAFIC                      2-0
+  Wed Oct 22
+           Sua Flamingoes            v Gaborone United            1-3
+
+▪ Matchday 6
+  Sat Sep 20
+           Botswana Defence Force XI v Black Lions                0-0
+           Calendar Stars            v Police XI                  0-1
+           Extension Gunners         v Township Rollers           0-0
+           Nico United               v Santa Green FC             2-1
+           Orapa United              v Morupule Wanderers         1-1
+  Sun Sep 21
+           Centre Chiefs             v Sua Flamingoes             1-1
+           TAFIC                     v Matebele FC                1-0
+  Wed Jan 21 2026
+           Gaborone United           v Jwaneng Galaxy             0-0
+
+▪ Matchday 7
+  Thu Sep 25 2025
+           Township Rollers          v Calendar Stars             0-3 [awarded]
+  Fri Sep 26
+           Orapa United              v TAFIC                      2-0
+           Police XI                 v Botswana Defence Force XI  0-2
+           Sua Flamingoes            v Santa Green FC             2-1
+           Matebele FC               v Centre Chiefs              2-2
+           Black Lions               v Extension Gunners          1-0
+  Wed Oct 29
+           Morupule Wanderers        v Gaborone United            1-2
+  Wed Nov 5
+           Jwaneng Galaxy            v Nico United                2-1
+
+▪ Matchday 8
+  Sat Oct 18
+           Matebele FC               v Extension Gunners          1-1
+           Sua Flamingoes            v Calendar Stars             1-0
+           Police XI                 v Nico United                0-1
+           Morupule Wanderers        v TAFIC                      0-0
+           Black Lions               v Orapa United               1-1
+  Sun Oct 19
+           Santa Green FC            v Botswana Defence Force XI  2-1
+  Wed Nov 19
+           Jwaneng Galaxy            v Centre Chiefs              2-0
+  Sat Jan 24 2026
+           Township Rollers          v Gaborone United            1-3
+
+▪ Matchday 9
+  Sat Oct 25 2025
+           Santa Green FC            v Police XI                  0-1
+           Nico United               v Sua Flamingoes             0-0
+           Botswana Defence Force XI v Orapa United               2-3
+           Gaborone United           v Matebele FC                3-1
+           Extension Gunners         v Morupule Wanderers         0-4
+           Centre Chiefs             v Township Rollers           2-1
+  Sun Oct 26
+           TAFIC                     v Black Lions                0-1
+  Sun Jan 25 2026
+           Calendar Stars            v Jwaneng Galaxy             1-1
+
+▪ Matchday 10
+  Fri Oct 31 2025
+           Santa Green FC            v Jwaneng Galaxy             1-2
+           Extension Gunners         v Orapa United               1-1
+  Sat Nov 1
+           Botswana Defence Force XI v TAFIC                      1-0
+           Police XI                 v Sua Flamingoes             0-1
+           Nico United               v Township Rollers           2-2
+           Centre Chiefs             v Morupule Wanderers         2-3
+  Sun Nov 2
+           Calendar Stars            v Matebele FC                0-2
+           Gaborone United           v Black Lions                4-0
+
+▪ Matchday 11
+  Fri Nov 7
+           Black Lions               v Centre Chiefs              0-1
+  Sat Nov 8
+           TAFIC                     v Extension Gunners          0-0
+           Morupule Wanderers        v Calendar Stars             3-0
+           Sua Flamingoes            v Botswana Defence Force XI  0-1
+           Matebele FC               v Nico United                1-2
+           Jwaneng Galaxy            v Police XI                  3-0
+           Orapa United              v Gaborone United            0-1
+           Township Rollers          v Santa Green FC             4-0
+
+▪ Matchday 12
+  Fri Nov 14
+           Gaborone United           v Centre Chiefs              0-0
+  Sat Nov 15
+           TAFIC                     v Nico United                1-2
+           Morupule Wanderers        v Sua Flamingoes             0-2
+           Black Lions               v Police XI                  0-0
+           Extension Gunners         v Calendar Stars             2-3
+  Sun Nov 16
+           Matebele FC               v Jwaneng Galaxy             2-3
+           Township Rollers          v Botswana Defence Force XI  2-2
+  Sat Jan 24 2026
+           Orapa United              v Santa Green FC             2-3
+
+▪ Matchday 13
+  Fri Nov 21 2025
+           Gaborone United           v TAFIC                      3-1
+  Sat Nov 22
+           Sua Flamingoes            v Jwaneng Galaxy             3-2
+           Santa Green FC            v Matebele FC                0-1
+           Botswana Defence Force XI v Extension Gunners          3-1
+           Nico United               v Morupule Wanderers         1-0
+           Centre Chiefs             v Orapa United               0-0
+  Sun Nov 23
+           Calendar Stars            v Black Lions                0-0
+           Police XI                 v Township Rollers           0-0
+
+▪ Matchday 14
+  Fri Nov 28
+           Jwaneng Galaxy            v Botswana Defence Force XI  0-0
+           Extension Gunners         v Gaborone United            0-1
+  Sat Nov 29
+           Orapa United              v Calendar Stars             2-0
+           Matebele FC               v Police XI                  0-2
+           Morupule Wanderers        v Santa Green FC             2-0
+           Black Lions               v Nico United                1-2
+           TAFIC                     v Centre Chiefs              0-1
+           Township Rollers          v Sua Flamingoes             5-1
+
+▪ Matchday 15
+  Sat Jan 17 2026
+           Sua Flamingoes            v Matebele FC                0-1
+           Nico United               v Orapa United               0-1
+           Santa Green FC            v Black Lions                1-2
+           Botswana Defence Force XI v Gaborone United            0-1
+           Centre Chiefs             v Extension Gunners          1-0
+           Jwaneng Galaxy            v Township Rollers           2-0
+           Calendar Stars            v TAFIC                      0-0
+  Sun Jan 18
+           Police XI                 v Morupule Wanderers         0-0
+
+▪ Matchday 16
+  Fri Jan 30
+           Calendar Stars            v Centre Chiefs              0-1
+  Sat Jan 31
+           Santa Green FC            v Extension Gunners          2-2
+           Sua Flamingoes            v Orapa United               3-1
+           Township Rollers          v Morupule Wanderers         0-1
+           Matebele FC               v Botswana Defence Force XI  2-1
+           Nico United               v Gaborone United            0-0
+           Jwaneng Galaxy            v Black Lions                2-0
+           Police XI                 v TAFIC                      0-0
+
+▪ Matchday 17
+  Tue Feb 3
+           Botswana Defence Force XI v Calendar Stars             0-0
+           Centre Chiefs             v Nico United                1-0
+  Wed Feb 4
+           Black Lions               v Township Rollers           0-1
+           Extension Gunners         v Police XI                  1-0
+           Morupule Wanderers        v Matebele FC                0-1
+           Orapa United              v Jwaneng Galaxy             1-1
+           Gaborone United           v Santa Green FC             2-0
+  Wed Feb 18
+           Sua Flamingoes            v TAFIC                      1-1
+
+▪ Matchday 18
+  Sat Feb 7
+           Matebele FC               v Black Lions                0-0
+           Morupule Wanderers        v Botswana Defence Force XI  1-1
+           Sua Flamingoes            v Extension Gunners          3-0
+           Jwaneng Galaxy            v TAFIC                      2-0
+           Township Rollers          v Orapa United               0-2
+  Sun Feb 8
+           Police XI                 v Gaborone United            0-0
+           Nico United               v Calendar Stars             0-1
+           Santa Green FC            v Centre Chiefs              0-2
+
+▪ Matchday 19
+  Sat Feb 14
+           Botswana Defence Force XI v Nico United                1-1
+           Orapa United              v Matebele FC                1-1
+           TAFIC                     v Township Rollers           0-0
+           Black Lions               v Morupule Wanderers         0-2
+           Gaborone United           v Sua Flamingoes             2-3
+           Extension Gunners         v Jwaneng Galaxy             0-4
+  Sun Feb 15
+           Centre Chiefs             v Police XI                  1-1
+           Calendar Stars            v Santa Green FC             0-1
+
+▪ Matchday 20
+  Fri Feb 20
+           Township Rollers          v Extension Gunners          2-1
+  Sat Feb 21
+           Morupule Wanderers        v Orapa United               2-3
+           Sua Flamingoes            v Centre Chiefs              0-1
+           Black Lions               v Botswana Defence Force XI  1-0
+           Matebele FC               v TAFIC                      0-1
+           Jwaneng Galaxy            v Gaborone United            0-1
+  Sun Feb 22
+           Santa Green FC            v Nico United                1-1
+           Police XI                 v Calendar Stars             2-0
+
+▪ Matchday 21
+  Fri Feb 27
+           Gaborone United           v Extension Gunners          2-0
+  Sat Feb 28
+           Santa Green FC            v Morupule Wanderers         1-2
+           Sua Flamingoes            v Township Rollers           1-0
+           Botswana Defence Force XI v Jwaneng Galaxy             2-6
+           Police XI                 v Matebele FC                1-1
+           Nico United               v Black Lions                3-0
+  Sun Mar 1
+           Calendar Stars            v Orapa United               0-1
+           Centre Chiefs             v TAFIC                      0-0
+
+▪ Matchday 22
+  Thu Mar 5
+           Nico United               v Police XI                  1-2
+  Sat Mar 7
+           Calendar Stars            v Sua Flamingoes             1-0
+           Botswana Defence Force XI v Santa Green FC             3-0
+           Orapa United              v Black Lions                1-1
+           Extension Gunners         v Matebele FC                1-1
+           Gaborone United           v Township Rollers           4-0
+  Tue Mar 10
+           TAFIC                     v Morupule Wanderers         0-1
+           Centre Chiefs             v Jwaneng Galaxy             1-0
+
+▪ Matchday 23
+  Wed Mar 11
+           Police XI                 v Santa Green FC             1-0
+  Fri Mar 13
+           Matebele FC               v Gaborone United            0-3
+  Sat Mar 14
+           Sua Flamingoes            v Nico United                2-2
+           Orapa United              v Botswana Defence Force XI  2-0
+           Morupule Wanderers        v Extension Gunners          1-2
+           Black Lions               v TAFIC                      1-2
+           Township Rollers          v Centre Chiefs              0-2
+  Wed Apr 15
+           Jwaneng Galaxy            v Calendar Stars             3-2
+
+▪ Matchday 24
+  Tue Mar 17
+           TAFIC                     v Orapa United               0-0
+           Centre Chiefs             v Matebele FC                1-0
+           Extension Gunners         v Black Lions                2-0
+  Wed Mar 18
+           Santa Green FC            v Sua Flamingoes             1-3
+           Botswana Defence Force XI v Police XI                  2-1
+           Nico United               v Jwaneng Galaxy             2-1
+           Calendar Stars            v Township Rollers           0-1
+           Gaborone United           v Morupule Wanderers         1-0
+
+▪ Matchday 25
+  Fri Apr 3
+           Matebele FC               v Calendar Stars             2-1
+  Sat Apr 4
+           Morupule Wanderers        v Centre Chiefs              2-1
+           Sua Flamingoes            v Police XI                  3-2
+           Jwaneng Galaxy            v Santa Green FC             4-1
+           Orapa United              v Extension Gunners          3-2
+           TAFIC                     v Botswana Defence Force XI  4-0
+           Township Rollers          v Nico United                1-0
+  Sun Apr 5
+           Black Lions               v Gaborone United            0-2
+
+▪ Matchday 26
+  Fri Apr 10
+           Gaborone United           v Orapa United               6-2
+  Sat Apr 11
+           Santa Green FC            v Township Rollers           0-1
+           Extension Gunners         v TAFIC                      3-1
+           Calendar Stars            v Morupule Wanderers         0-1
+           Botswana Defence Force XI v Sua Flamingoes             1-3
+           Nico United               v Matebele FC                0-0
+           Centre Chiefs             v Black Lions                1-0
+  Sun Apr 12
+           Police XI                 v Jwaneng Galaxy             0-0
+
+▪ Matchday 27
+  Fri Apr 24
+           Matebele FC               v Santa Green FC             1-1
+  Sat Apr 25
+           Black Lions               v Calendar Stars             2-1
+           Extension Gunners         v Botswana Defence Force XI  1-1
+           TAFIC                     v Gaborone United            2-0
+           Orapa United              v Centre Chiefs              1-0
+           Morupule Wanderers        v Nico United                0-0
+           Jwaneng Galaxy            v Sua Flamingoes             0-0
+           Township Rollers          v Police XI                  2-1
+
+▪ Matchday 28
+  Tue May 5
+           Nico United               v TAFIC                      0-0
+           Santa Green FC            v Orapa United               1-0
+           Calendar Stars            v Extension Gunners          3-0
+  Wed May 6
+           Sua Flamingoes            v Morupule Wanderers         2-1
+           Police XI                 v Black Lions                1-0
+           Botswana Defence Force XI v Township Rollers           0-1
+           Jwaneng Galaxy            v Matebele FC                0-0
+  Wed May 20
+           Centre Chiefs             v Gaborone United            0-1
+
+▪ Matchday 29
+  Tue May 12
+           Botswana Defence Force XI v Centre Chiefs              1-2
+           Matebele FC               v Township Rollers           1-0
+  Wed May 13
+           Extension Gunners         v Nico United                2-0
+           Morupule Wanderers        v Jwaneng Galaxy             3-1
+           Gaborone United           v Calendar Stars             5-0
+           Sua Flamingoes            v Black Lions                2-1
+           TAFIC                     v Santa Green FC             5-0
+           Orapa United              v Police XI                  0-0
+
+▪ Matchday 30
+  Fri May 22
+           Matebele FC               v Sua Flamingoes             1-2
+  Sat May 23
+           Township Rollers          v Jwaneng Galaxy             1-4
+           Orapa United              v Nico United                1-0
+           Black Lions               v Santa Green FC             2-1
+           Extension Gunners         v Centre Chiefs              2-0
+           TAFIC                     v Calendar Stars             3-1
+           Morupule Wanderers        v Police XI                  2-0
+           Gaborone United           v Botswana Defence Force XI  2-1
