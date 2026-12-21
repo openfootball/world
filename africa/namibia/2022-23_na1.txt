@@ -1,0 +1,373 @@
+= Namibia | Premiership 2022/2023
+
+# Date       Sun Nov 06 2022 - Sat May 13 2023 (188d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesn/nami2023.html
+# Left out   Civics FC v Okahandja United  2023-01-21 (abandoned)
+# Left out   Mighty Gunners v Young African FC  2023-03-11 (abandoned)
+
+
+▪ Matchday 1
+  Sun Nov 6 2022
+           African Stars    v Unam FC           1-0
+  Sat Nov 12
+           Julinho Sporting v Young African FC  1-0
+           Life Fighters    v Black Africa      3-0
+           Young Brazilians v Tura Magic        1-0
+  Sat Nov 19
+           Eleven Arrows    v Citizens FC       1-0
+           Blue Waters      v Civics FC         2-1
+           Orlando Pirates  v Okahandja United  0-0
+           Tigers FC        v Mighty Gunners    0-1
+
+▪ Matchday 2
+  Sun Nov 13
+           Julinho Sporting v Black Africa      2-1
+           Life Fighters    v Young African FC  1-0
+  Sat Nov 19
+           Young Brazilians v Unam FC           0-0
+           African Stars    v Tura Magic        1-1
+  Sun Nov 20
+           Blue Waters      v Citizens FC       1-1
+           Eleven Arrows    v Civics FC         1-1
+           Orlando Pirates  v Mighty Gunners    1-1
+           Tigers FC        v Okahandja United  1-2
+
+▪ Matchday 3
+  Sat Nov 26
+           Unam FC          v Orlando Pirates   0-0
+           Tura Magic       v Tigers FC         2-1
+           Mighty Gunners   v Young Brazilians  2-0
+           Okahandja United v African Stars     0-2
+           Citizens FC      v Julinho Sporting  1-4
+           Civics FC        v Life Fighters     2-0
+           Eleven Arrows    v Young African FC  1-1
+           Blue Waters      v Black Africa      1-0
+
+▪ Matchday 4
+  Sun Nov 27
+           Tura Magic       v Orlando Pirates   1-3
+           Unam FC          v Tigers FC         0-0
+           Okahandja United v Young Brazilians  4-2
+           Mighty Gunners   v African Stars     0-2
+           Civics FC        v Julinho Sporting  2-2
+           Citizens FC      v Life Fighters     0-2
+           Blue Waters      v Young African FC  2-1
+           Eleven Arrows    v Black Africa      1-1
+
+▪ Matchday 5
+  Wed Nov 30
+           Young African FC v Orlando Pirates   0-2
+  Thu Dec 1
+           Black Africa     v Tigers FC         1-2
+  Sat Dec 3
+           Young Brazilians v Blue Waters       0-1
+           Tura Magic       v Civics FC         0-1
+           Unam FC          v Citizens FC       2-0
+           Julinho Sporting v Okahandja United  0-3
+           Life Fighters    v Mighty Gunners    1-3
+  Sat Dec 17
+           African Stars    v Eleven Arrows     2-1
+
+▪ Matchday 6
+  Sun Dec 4
+           Young Brazilians v Eleven Arrows     4-2
+           Young African FC v Tigers FC         1-0
+           Unam FC          v Civics FC         1-0
+           Tura Magic       v Citizens FC       2-0
+           Life Fighters    v Okahandja United  2-1
+           Julinho Sporting v Mighty Gunners    1-1
+  Sat Dec 17
+           Black Africa     v Orlando Pirates   1-0
+  Sun Dec 18
+           African Stars    v Blue Waters       4-0
+
+▪ Matchday 7
+  Sat Nov 12
+           Okahandja United v Mighty Gunners    2-1
+           Blue Waters      v Eleven Arrows     0-0
+  Thu Dec 8
+           Black Africa     v Young African FC  0-0
+  Fri Dec 9
+           Orlando Pirates  v Tigers FC         1-1
+  Sat Dec 10
+           Young Brazilians v African Stars     1-3
+           Citizens FC      v Civics FC         0-4
+           Julinho Sporting v Life Fighters     0-1
+           Unam FC          v Tura Magic        2-2
+
+▪ Matchday 8
+  Sat Jan 21 2023
+           Blue Waters      v Orlando Pirates   1-1
+           Julinho Sporting v Young Brazilians  3-1
+           Life Fighters    v African Stars     1-3
+           Black Africa     v Tura Magic        2-2
+           Young African FC v Unam FC           1-0
+           Eleven Arrows    v Tigers FC         0-0
+           Citizens FC      v Mighty Gunners    0-1
+  Sat Feb 18
+           Civics FC        v Okahandja United  0-0
+
+▪ Matchday 9
+  Sun Jan 22
+           Eleven Arrows    v Orlando Pirates   0-2
+           Julinho Sporting v African Stars     0-1
+           Civics FC        v Mighty Gunners    1-1
+           Life Fighters    v Young Brazilians  6-1
+           Black Africa     v Unam FC           0-0
+           Young African FC v Tura Magic        2-1
+           Citizens FC      v Okahandja United  0-3
+           Blue Waters      v Tigers FC         2-1
+
+▪ Matchday 10
+  Sat Jan 28
+           Eleven Arrows    v Life Fighters     2-2
+           Tigers FC        v Young Brazilians  4-1
+           Citizens FC      v Black Africa      0-4
+           Okahandja United v Unam FC           0-0
+           Mighty Gunners   v Tura Magic        2-3
+           Blue Waters      v Julinho Sporting  2-0
+           Orlando Pirates  v African Stars     1-3
+           Civics FC        v Young African FC  2-3
+
+▪ Matchday 11
+  Sun Jan 29
+           Blue Waters      v Life Fighters     1-3
+           Orlando Pirates  v Young Brazilians  3-4
+           Civics FC        v Black Africa      1-2
+           Okahandja United v Tura Magic        0-0
+           Mighty Gunners   v Unam FC           2-0
+           Eleven Arrows    v Julinho Sporting  1-2
+           Tigers FC        v African Stars     0-0
+           Citizens FC      v Young African FC  0-1
+
+▪ Matchday 12
+  Sat Feb 4
+           Life Fighters    v Tigers FC         3-4
+           Julinho Sporting v Orlando Pirates   1-3
+           African Stars    v Civics FC         1-0
+           Black Africa     v Okahandja United  0-1
+           Tura Magic       v Blue Waters       3-2
+           Young African FC v Mighty Gunners    0-2
+           Young Brazilians v Citizens FC       1-1
+           Unam FC          v Eleven Arrows     3-0
+
+▪ Matchday 13
+  Sun Feb 5
+           Tura Magic       v Eleven Arrows     2-4
+           Julinho Sporting v Tigers FC         2-1
+           Life Fighters    v Orlando Pirates   3-1
+           Young Brazilians v Civics FC         1-0
+           Young African FC v Okahandja United  0-0
+           Black Africa     v Mighty Gunners    0-1
+           African Stars    v Citizens FC       5-1
+           Unam FC          v Blue Waters       1-0
+
+▪ Matchday 14
+  Sat Feb 11
+           Tigers FC        v Civics FC         1-2
+           Okahandja United v Eleven Arrows     3-1
+           Mighty Gunners   v Blue Waters       0-1
+           Young African FC v Young Brazilians  0-1
+           Black Africa     v African Stars     1-6
+           Orlando Pirates  v Citizens FC       4-2
+  Sat Feb 18
+           Tura Magic       v Julinho Sporting  4-2
+           Unam FC          v Life Fighters     2-0
+
+▪ Matchday 15
+  Sun Feb 12
+           Black Africa     v Young Brazilians  4-2
+           Orlando Pirates  v Civics FC         1-2
+           Mighty Gunners   v Eleven Arrows     2-2
+           Okahandja United v Blue Waters       1-1
+  Wed Feb 15
+           Tigers FC        v Citizens FC       5-3
+  Sat Feb 18
+           Young African FC v African Stars     0-1
+  Sun Feb 19
+           Unam FC          v Julinho Sporting  3-1
+           Tura Magic       v Life Fighters     0-0
+
+▪ Matchday 16
+  Fri Mar 3
+           Civics FC        v Tigers FC         1-2
+  Sat Mar 4
+           Young Brazilians v Young African FC  0-1
+           Eleven Arrows    v Mighty Gunners    0-2
+           African Stars    v Black Africa      0-0
+           Julinho Sporting v Tura Magic        2-4
+           Life Fighters    v Unam FC           0-2
+           Blue Waters      v Okahandja United  4-0
+           Citizens FC      v Orlando Pirates   3-3
+
+▪ Matchday 17
+  Sun Mar 5
+           Blue Waters      v Mighty Gunners    1-0
+           Julinho Sporting v Unam FC           0-1
+           Citizens FC      v Tigers FC         0-2
+           Young Brazilians v Black Africa      2-0
+           Life Fighters    v Tura Magic        0-1
+           Eleven Arrows    v Okahandja United  3-0
+           Civics FC        v Orlando Pirates   0-2
+           African Stars    v Young African FC  1-0
+
+▪ Matchday 18
+  Fri Mar 10
+           Civics FC        v African Stars     0-1
+  Sat Mar 11
+           Tigers FC        v Julinho Sporting  1-1
+           Citizens FC      v Young Brazilians  0-1
+           Okahandja United v Black Africa      2-0
+           Eleven Arrows    v Tura Magic        3-1
+           Blue Waters      v Unam FC           5-0
+  Sat Apr 8
+           Mighty Gunners   v Young African FC  2-2
+           Orlando Pirates  v Life Fighters     0-3 [awarded]
+
+▪ Matchday 19
+  Sun Mar 12
+           Blue Waters      v Tura Magic        4-3
+           Orlando Pirates  v Julinho Sporting  2-3
+           Civics FC        v Young Brazilians  2-0
+           Okahandja United v Young African FC  1-1
+           Mighty Gunners   v Black Africa      3-1
+           Eleven Arrows    v Unam FC           0-1
+           Citizens FC      v African Stars     0-0
+  Sun Apr 9
+           Tigers FC        v Life Fighters     3-4
+
+▪ Matchday 20
+  Sat Mar 18
+           Tura Magic       v Okahandja United  1-0
+           Young Brazilians v Tigers FC         2-2
+           African Stars    v Orlando Pirates   2-0
+           Unam FC          v Mighty Gunners    1-1
+  Fri Apr 21
+           Young African FC v Citizens FC       0-0
+           Black Africa     v Civics FC         1-2
+  Sat Apr 22
+           Life Fighters    v Blue Waters       4-0
+           Julinho Sporting v Eleven Arrows     1-1
+
+▪ Matchday 21
+  Sun Mar 19
+           Tura Magic       v Mighty Gunners    2-1
+           Young Brazilians v Orlando Pirates   1-2
+           Unam FC          v Okahandja United  0-1
+  Sat Apr 22
+           African Stars    v Tigers FC         0-0
+  Sun Apr 23
+           Julinho Sporting v Blue Waters       1-1
+           Life Fighters    v Eleven Arrows     1-0
+           Young African FC v Civics FC         2-1
+           Black Africa     v Citizens FC       2-1
+
+▪ Matchday 22
+  Sat Apr 1
+           Tigers FC        v Blue Waters       1-1
+           Tura Magic       v Young African FC  0-1
+           Orlando Pirates  v Eleven Arrows     2-0
+           Mighty Gunners   v Civics FC         4-2
+           Okahandja United v Citizens FC       2-0
+           Unam FC          v Black Africa      1-0
+           Young Brazilians v Julinho Sporting  1-1
+           African Stars    v Life Fighters     3-0
+
+▪ Matchday 23
+  Sun Apr 2
+           Tigers FC        v Eleven Arrows     1-0
+           Unam FC          v Young African FC  0-2
+           Orlando Pirates  v Blue Waters       0-2
+           Mighty Gunners   v Citizens FC       2-1
+           Okahandja United v Civics FC         0-0
+           Tura Magic       v Black Africa      2-1
+           Young Brazilians v Life Fighters     2-2
+           African Stars    v Julinho Sporting  3-0
+
+▪ Matchday 24
+  Fri Apr 14
+           Tigers FC        v Young African FC  0-0
+  Sat Apr 15
+           Okahandja United v Julinho Sporting  3-2
+           Mighty Gunners   v Life Fighters     1-0
+           Eleven Arrows    v Young Brazilians  2-2
+           Orlando Pirates  v Black Africa      0-2
+           Civics FC        v Unam FC           0-1
+           Blue Waters      v African Stars     2-0
+           Citizens FC      v Tura Magic        2-1
+
+▪ Matchday 25
+  Sun Apr 16
+           Blue Waters      v Young Brazilians  4-0
+           Orlando Pirates  v Young African FC  1-4
+           Citizens FC      v Unam FC           2-0
+           Mighty Gunners   v Julinho Sporting  3-0
+           Okahandja United v Life Fighters     1-1
+           Eleven Arrows    v African Stars     0-3
+           Tigers FC        v Black Africa      0-0
+           Civics FC        v Tura Magic        1-0
+
+▪ Matchday 26
+  Tue Apr 25
+           African Stars    v Okahandja United  3-1
+  Thu Apr 27
+           Tigers FC        v Unam FC           1-0
+  Sat Apr 29
+           Orlando Pirates  v Tura Magic        1-2
+           Julinho Sporting v Civics FC         2-2
+           Life Fighters    v Citizens FC       3-0
+           Young African FC v Blue Waters       0-2
+           Black Africa     v Eleven Arrows     1-0
+  Sun Apr 30
+           Young Brazilians v Mighty Gunners    1-1
+
+▪ Matchday 27
+  Fri Apr 28
+           African Stars    v Mighty Gunners    1-1
+  Sat Apr 29
+           Young Brazilians v Okahandja United  1-0
+  Sun Apr 30
+           Orlando Pirates  v Unam FC           1-3
+           Tigers FC        v Tura Magic        1-1
+           Julinho Sporting v Citizens FC       3-0 [awarded]
+           Life Fighters    v Civics FC         0-0
+           Young African FC v Eleven Arrows     2-2
+           Black Africa     v Blue Waters       1-2
+
+▪ Matchday 28
+  Wed May 3
+           Young African FC v Life Fighters     0-1
+  Thu May 4
+           Okahandja United v Tigers FC         0-0
+  Sat May 6
+           Tura Magic       v African Stars     1-2
+           Black Africa     v Julinho Sporting  1-1
+           Citizens FC      v Eleven Arrows     0-3
+           Mighty Gunners   v Orlando Pirates   0-1
+           Unam FC          v Young Brazilians  2-1
+           Civics FC        v Blue Waters       1-2
+
+▪ Matchday 29
+  Thu May 4
+           Black Africa     v Life Fighters     1-1
+  Sun May 7
+           Citizens FC      v Blue Waters       0-1
+           Tura Magic       v Young Brazilians  0-1
+           Young African FC v Julinho Sporting  1-1
+           Okahandja United v Orlando Pirates   0-1
+           Mighty Gunners   v Tigers FC         1-3
+           Civics FC        v Eleven Arrows     1-0
+           Unam FC          v African Stars     2-2
+
+▪ Matchday 30
+  Sat May 13
+           Mighty Gunners   v Okahandja United  3-0
+           Eleven Arrows    v Blue Waters       1-1
+           Young African FC v Black Africa      1-1
+           Tigers FC        v Orlando Pirates   2-1
+           African Stars    v Young Brazilians  6-1
+           Civics FC        v Citizens FC       2-0
+           Life Fighters    v Julinho Sporting  4-3
+           Tura Magic       v Unam FC           1-0
