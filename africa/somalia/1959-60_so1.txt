@@ -1,0 +1,67 @@
+= Somalia | National League 1959/1960
+
+# Date       Fri Sep 11 1959 - Sun Jan 03 1960 (114d)
+# Teams      6
+# Matches    30
+# Source     https://www.rsssf.org/tabless/soma60.html
+
+
+  Fri Sep 11 1959
+           Sinclair      v AS Mogadiscio  0-4
+  Sun Sep 13
+           Polizia       v Autoparco      1-3
+  Fri Sep 18
+           El Gab        v Jeenyo FC      0-7
+  Sun Sep 20
+           Sinclair      v Polizia        2-3
+  Fri Sep 25
+           AS Mogadiscio v El Gab         7-1
+  Sun Sep 27
+           Jeenyo FC     v Autoparco      0-0
+  Fri Oct 2
+           Polizia       v El Gab         5-0
+  Sun Oct 4
+           Autoparco     v Sinclair       1-1
+           AS Mogadiscio v Jeenyo FC      0-1
+  Sun Oct 11
+           El Gab        v Sinclair       0-4
+  Fri Oct 16
+           Jeenyo FC     v Polizia        3-3
+  Sun Oct 18
+           Autoparco     v AS Mogadiscio  1-3
+  Fri Oct 23
+           Sinclair      v Jeenyo FC      1-2
+  Sun Oct 25
+           Polizia       v AS Mogadiscio  1-2
+  Fri Oct 30
+           Autoparco     v El Gab         4-1
+  Fri Nov 6
+           AS Mogadiscio v Sinclair       1-0
+  Sun Nov 8
+           Autoparco     v Polizia        2-0
+  Fri Nov 13
+           Jeenyo FC     v El Gab         2-0
+  Sun Nov 15
+           Polizia       v Sinclair       3-2
+  Fri Nov 20
+           El Gab        v AS Mogadiscio  1-3
+  Mon Nov 23
+           Autoparco     v Jeenyo FC      3-2
+  Fri Nov 27
+           El Gab        v Polizia        0-3
+  Sun Nov 29
+           Sinclair      v Autoparco      1-2
+  Fri Dec 4
+           Jeenyo FC     v AS Mogadiscio  4-1
+  Sun Dec 6
+           Sinclair      v El Gab         3-0
+  Fri Dec 11
+           Polizia       v Jeenyo FC      2-3
+  Sun Dec 13
+           AS Mogadiscio v Autoparco      1-3
+  Fri Dec 18
+           Jeenyo FC     v Sinclair       1-0
+  Fri Dec 25
+           El Gab        v Autoparco      0-2
+  Sun Jan 3 1960
+           AS Mogadiscio v Polizia        1-4

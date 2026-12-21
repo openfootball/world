@@ -1,0 +1,301 @@
+= Somalia | National League 2023/2024
+
+# Date       Sun Dec 31 2023 - Wed Aug 07 2024 (220d)
+# Teams      12
+# Matches    132
+# Source     https://www.rsssf.org/tabless/soma2024.html
+
+
+▪ Matchday 1
+  Sun Dec 31 2023
+           KIGS SC            v Muqdisho FC         0-2
+  Wed Jan 31 2024
+           Gaadiidka FC       v Dekedda SC          1-1
+  Thu Feb 1
+           Midnimo FC         v Raadsan SC          1-3
+  Fri Feb 2
+           Muqdisho City Club v Heegan FC           0-0
+  Sat Feb 3
+           Jeenyo FC          v Sahafi FC           1-2
+  Sun Feb 4
+           Horseed SC         v Elman FC            0-0
+
+▪ Matchday 2
+  Mon Feb 5
+           Dekedda SC         v KIGS SC             0-0
+  Tue Feb 6
+           Muqdisho FC        v Raadsan SC          2-2
+  Wed Feb 7
+           Gaadiidka FC       v Heegan FC           1-0
+  Thu Feb 8
+           Sahafi FC          v Midnimo FC          1-2
+  Fri Feb 9
+           Muqdisho City Club v Elman FC            2-0
+  Sat Feb 10
+           Horseed SC         v Jeenyo FC           2-0
+
+▪ Matchday 3
+  Sun Feb 11
+           KIGS SC            v Raadsan SC          0-2
+  Mon Feb 12
+           Heegan FC          v Dekedda SC          0-1
+  Tue Feb 13
+           Sahafi FC          v Muqdisho FC         1-0
+  Wed Feb 14
+           Elman FC           v Gaadiidka FC        0-0
+  Thu Feb 15
+           Midnimo FC         v Horseed SC          0-2
+  Fri Feb 16
+           Muqdisho City Club v Jeenyo FC           1-1
+
+▪ Matchday 4
+  Sat Feb 17
+           KIGS SC            v Heegan FC           1-3
+  Tue Feb 20
+           Raadsan SC         v Sahafi FC           4-2
+  Wed Feb 21
+           Dekedda SC         v Elman FC            2-0
+  Thu Feb 22
+           Muqdisho FC        v Horseed SC          1-4
+  Fri Feb 23
+           Gaadiidka FC       v Jeenyo FC           0-1
+  Sat Feb 24
+           Midnimo FC         v Muqdisho City Club  1-1
+
+▪ Matchday 5
+  Tue Feb 27
+           Sahafi FC          v KIGS SC             0-0
+  Wed Feb 28
+           Heegan FC          v Elman FC            0-0
+  Thu Feb 29
+           Horseed SC         v Raadsan SC          2-0
+  Fri Mar 1
+           Jeenyo FC          v Dekedda SC          1-2
+  Sat Mar 2
+           Muqdisho City Club v Muqdisho FC         4-1
+  Sun Mar 3
+           Gaadiidka FC       v Midnimo FC          4-1
+
+▪ Matchday 6
+  Wed Apr 17
+           KIGS SC            v Elman FC            1-3
+  Thu Apr 18
+           Sahafi FC          v Horseed SC          1-0
+  Fri Apr 19
+           Heegan FC          v Jeenyo FC           2-2
+  Sat Apr 20
+           Raadsan SC         v Muqdisho City Club  1-3
+  Sun Apr 21
+           Dekedda SC         v Midnimo FC          4-0
+  Mon Apr 22
+           Muqdisho FC        v Gaadiidka FC        1-3
+
+▪ Matchday 7
+  Tue Apr 23
+           Horseed SC         v KIGS SC             3-1
+  Wed Apr 24
+           Elman FC           v Jeenyo FC           5-2
+  Thu Apr 25
+           Muqdisho City Club v Sahafi FC           3-0
+  Fri Apr 26
+           Midnimo FC         v Heegan FC           2-3
+  Sat Apr 27
+           Gaadiidka FC       v Raadsan SC          0-2
+  Sun Apr 28
+           Dekedda SC         v Muqdisho FC         5-0
+
+▪ Matchday 8
+  Mon Apr 29
+           Jeenyo FC          v KIGS SC             2-1
+  Tue Apr 30
+           Horseed SC         v Muqdisho City Club  0-0
+  Wed May 1
+           Elman FC           v Midnimo FC          2-1
+  Thu May 2
+           Sahafi FC          v Gaadiidka FC        2-2
+  Fri May 3
+           Muqdisho FC        v Heegan FC           2-2
+  Sat May 4
+           Raadsan SC         v Dekedda SC          1-5
+
+▪ Matchday 9
+  Sun May 5
+           KIGS SC            v Muqdisho City Club  1-2
+  Mon May 6
+           Midnimo FC         v Jeenyo FC           1-1
+  Tue May 7
+           Gaadiidka FC       v Horseed SC          0-2
+  Wed May 8
+           Muqdisho FC        v Elman FC            1-2
+  Thu May 9
+           Sahafi FC          v Dekedda SC          1-2
+  Fri May 10
+           Heegan FC          v Raadsan SC          4-1
+
+▪ Matchday 10
+  Sat May 11
+           KIGS SC            v Midnimo FC          4-1
+  Sun May 12
+           Muqdisho City Club v Gaadiidka FC        1-3
+  Mon May 13
+           Jeenyo FC          v Muqdisho FC         2-1
+  Tue May 14
+           Dekedda SC         v Horseed SC          1-1
+  Wed May 15
+           Raadsan SC         v Elman FC            0-0
+  Thu May 16
+           Heegan FC          v Sahafi FC           4-1
+
+▪ Matchday 11
+  Fri May 17
+           Gaadiidka FC       v KIGS SC             4-1
+  Sat May 18
+           Midnimo FC         v Muqdisho FC         1-2
+  Sun May 19
+           Dekedda SC         v Muqdisho City Club  1-0
+  Mon May 20
+           Raadsan SC         v Jeenyo FC           0-0
+  Tue May 21
+           Horseed SC         v Heegan FC           1-1
+  Wed May 22
+           Elman FC           v Sahafi FC           4-0
+
+▪ Matchday 12
+  Fri May 31
+           Muqdisho FC        v KIGS SC             3-3
+  Sat Jun 1
+           Dekedda SC         v Gaadiidka FC        2-2
+  Sun Jun 2
+           Raadsan SC         v Midnimo FC          0-3
+  Mon Jun 3
+           Heegan FC          v Muqdisho City Club  1-2
+  Tue Jun 4
+           Sahafi FC          v Jeenyo FC           1-2
+  Wed Jun 5
+           Elman FC           v Horseed SC          0-2
+
+▪ Matchday 13
+  Thu Jun 6
+           KIGS SC            v Dekedda SC          0-2
+  Fri Jun 7
+           Raadsan SC         v Muqdisho FC         1-1
+  Sat Jun 8
+           Heegan FC          v Gaadiidka FC        2-0
+  Sun Jun 9
+           Midnimo FC         v Sahafi FC           5-1
+  Mon Jun 10
+           Elman FC           v Muqdisho City Club  1-1
+  Tue Jun 11
+           Jeenyo FC          v Horseed SC          1-0
+
+▪ Matchday 14
+  Wed Jun 12
+           Raadsan SC         v KIGS SC             2-1
+  Thu Jun 13
+           Dekedda SC         v Heegan FC           2-0
+  Fri Jun 14
+           Muqdisho FC        v Sahafi FC           3-2
+  Mon Jun 17
+           Gaadiidka FC       v Elman FC            0-1
+  Tue Jun 18
+           Horseed SC         v Midnimo FC          4-1
+  Wed Jun 19
+           Jeenyo FC          v Muqdisho City Club  0-4
+
+▪ Matchday 15
+  Thu Jun 20
+           Heegan FC          v KIGS SC             1-3
+  Fri Jun 21
+           Sahafi FC          v Raadsan SC          0-2
+  Sat Jun 22
+           Elman FC           v Dekedda SC          1-1
+  Sun Jun 23
+           Horseed SC         v Muqdisho FC         1-0
+  Mon Jun 24
+           Jeenyo FC          v Gaadiidka FC        0-3
+  Tue Jun 25
+           Muqdisho City Club v Midnimo FC          1-0
+
+▪ Matchday 16
+  Fri Jun 28
+           KIGS SC            v Sahafi FC           5-1
+  Sat Jun 29
+           Elman FC           v Heegan FC           1-0
+  Sun Jun 30
+           Raadsan SC         v Horseed SC          1-4
+  Tue Jul 2
+           Dekedda SC         v Jeenyo FC           3-1
+           Muqdisho FC        v Muqdisho City Club  2-0
+  Wed Jul 3
+           Midnimo FC         v Gaadiidka FC        2-5
+
+▪ Matchday 17
+  Wed Jul 3
+           Elman FC           v KIGS SC             0-0
+  Thu Jul 4
+           Horseed SC         v Sahafi FC           2-1
+           Jeenyo FC          v Heegan FC           0-0
+  Fri Jul 5
+           Muqdisho City Club v Raadsan SC          2-0
+           Midnimo FC         v Dekedda SC          0-0
+  Sat Jul 6
+           Gaadiidka FC       v Muqdisho FC         2-1
+
+▪ Matchday 18
+  Sun Jul 7
+           KIGS SC            v Horseed SC          1-2
+  Mon Jul 8
+           Jeenyo FC          v Elman FC            4-2
+  Tue Jul 9
+           Sahafi FC          v Muqdisho City Club  0-5
+  Wed Jul 10
+           Heegan FC          v Midnimo FC          3-2
+  Sat Jul 20
+           Raadsan SC         v Gaadiidka FC        1-1
+           Muqdisho FC        v Dekedda SC          0-1
+
+▪ Matchday 19
+  Sun Jul 21
+           KIGS SC            v Jeenyo FC           1-1
+           Muqdisho City Club v Horseed SC          0-0
+  Mon Jul 22
+           Midnimo FC         v Elman FC            1-1
+           Gaadiidka FC       v Sahafi FC           6-2
+  Tue Jul 23
+           Heegan FC          v Muqdisho FC         4-1
+           Dekedda SC         v Raadsan SC          3-1
+
+▪ Matchday 20
+  Thu Jul 25
+           Muqdisho City Club v KIGS SC             2-1
+           Jeenyo FC          v Midnimo FC          2-0
+  Fri Jul 26
+           Horseed SC         v Gaadiidka FC        1-2
+           Elman FC           v Muqdisho FC         2-1
+  Sat Jul 27
+           Dekedda SC         v Sahafi FC           4-0
+           Raadsan SC         v Heegan FC           1-2
+
+▪ Matchday 21
+  Mon Jul 29
+           Midnimo FC         v KIGS SC             1-2
+           Gaadiidka FC       v Muqdisho City Club  0-3
+  Tue Jul 30
+           Muqdisho FC        v Jeenyo FC           0-0
+           Horseed SC         v Dekedda SC          1-4
+  Wed Jul 31
+           Elman FC           v Raadsan SC          4-3
+           Sahafi FC          v Heegan FC           1-6
+
+▪ Matchday 22
+  Fri Aug 2
+           KIGS SC            v Gaadiidka FC        3-3
+           Muqdisho FC        v Midnimo FC          1-5
+  Sun Aug 4
+           Muqdisho City Club v Dekedda SC          2-2
+  Mon Aug 5
+           Jeenyo FC          v Raadsan SC          2-1
+  Tue Aug 6
+           Heegan FC          v Horseed SC          0-1
+  Wed Aug 7
+           Sahafi FC          v Elman FC            0-7
