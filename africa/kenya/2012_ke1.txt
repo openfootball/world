@@ -1,0 +1,409 @@
+= Kenya | Kenyan Premier League 2012
+
+# Date       Sat Feb 11 2012 - Sat Nov 10 2012 (273d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesk/kenya2012.html
+
+
+▪ Matchday 1
+  Sat Feb 11 2012
+           AFC Leopards SC               v Chemelil Sugar Nyando          0-0
+           Muhoroni Youth Muhoroni       v Western Stima Kakamega         0-0
+           Tusker FC                     v Nairobi City Stars Nairobi     2-1
+  Sun Feb 12
+           Karuturi Sports Naivasha      v Sofapaka Nairobi               0-0
+           Kenya Commercial Bank Nairobi v Ulinzi Stars Thika             2-1
+           Posta Rangers Nairobi         v Oserian Fastac Naivasha        2-2
+           Sony Sugar                    v Mathare United Nairobi         3-1
+           Thika United                  v Gor Mahia Nairobi              0-2
+
+▪ Matchday 2
+  Sat Feb 18
+           Ulinzi Stars Thika            v Karuturi Sports Naivasha       2-1
+  Sun Feb 19
+           Chemelil Sugar Nyando         v Thika United                   0-0
+           Mathare United Nairobi        v AFC Leopards SC                0-2
+           Nairobi City Stars Nairobi    v Posta Rangers Nairobi          0-0
+           Oserian Fastac Naivasha       v Sony Sugar                     1-2
+           Sofapaka Nairobi              v Kenya Commercial Bank Nairobi  2-1
+  Wed Feb 22
+           Gor Mahia Nairobi             v Muhoroni Youth Muhoroni        0-1
+           Western Stima Kakamega        v Tusker FC                      1-0
+
+▪ Matchday 3
+  Sat Feb 25
+           AFC Leopards SC               v Oserian Fastac Naivasha        2-0
+           Nairobi City Stars Nairobi    v Karuturi Sports Naivasha       0-0
+           Sony Sugar                    v Sofapaka Nairobi               0-1
+           Thika United                  v Ulinzi Stars Thika             2-2
+  Sun Feb 26
+           Muhoroni Youth Muhoroni       v Chemelil Sugar Nyando          0-1
+  Wed Mar 7
+           Mathare United Nairobi        v Kenya Commercial Bank Nairobi  0-1
+  Wed Mar 14
+           Posta Rangers Nairobi         v Western Stima Kakamega         2-1
+           Tusker FC                     v Gor Mahia Nairobi              2-0
+
+▪ Matchday 4
+  Fri Mar 2
+           Kenya Commercial Bank Nairobi v Nairobi City Stars Nairobi     4-0
+  Sat Mar 3
+           Chemelil Sugar Nyando         v Sony Sugar                     2-0
+           Oserian Fastac Naivasha       v Mathare United Nairobi         2-1
+           Western Stima Kakamega        v Thika United                   1-1
+  Sun Mar 4
+           Karuturi Sports Naivasha      v Gor Mahia Nairobi              1-0
+           Ulinzi Stars Thika            v AFC Leopards SC                0-2
+  Mon Mar 5
+           Sofapaka Nairobi              v Posta Rangers Nairobi          2-1
+  Thu Mar 8
+           Muhoroni Youth Muhoroni       v Tusker FC                      0-1
+
+▪ Matchday 5
+  Sat Mar 10
+           Oserian Fastac Naivasha       v Sofapaka Nairobi               0-0
+           Sony Sugar                    v Nairobi City Stars Nairobi     1-1
+  Sun Mar 11
+           AFC Leopards SC               v Muhoroni Youth Muhoroni        2-1
+           Karuturi Sports Naivasha      v Chemelil Sugar Nyando          2-0
+           Kenya Commercial Bank Nairobi v Western Stima Kakamega         0-2
+           Thika United                  v Tusker FC                      0-0
+  Mon Mar 12
+           Mathare United Nairobi        v Ulinzi Stars Thika             2-2
+  Wed Mar 21
+           Gor Mahia Nairobi             v Posta Rangers Nairobi          1-1
+
+▪ Matchday 6
+  Sat Mar 17
+           Chemelil Sugar Nyando         v Mathare United Nairobi         1-0
+           Nairobi City Stars Nairobi    v Muhoroni Youth Muhoroni        1-2
+           Tusker FC                     v Karuturi Sports Naivasha       2-2
+           Ulinzi Stars Thika            v Oserian Fastac Naivasha        2-0
+           Gor Mahia Nairobi             v AFC Leopards SC                0-0
+           Thika United                  v Sony Sugar                     1-0
+           Western Stima Kakamega        v Sofapaka Nairobi               1-2
+  Wed Apr 25
+           Posta Rangers Nairobi         v Kenya Commercial Bank Nairobi  0-0
+
+▪ Matchday 7
+  Sat Mar 24
+           AFC Leopards SC               v Western Stima Kakamega         2-1
+           Mathare United Nairobi        v Nairobi City Stars Nairobi     1-0
+           Muhoroni Youth Muhoroni       v Karuturi Sports Naivasha       2-1
+           Tusker FC                     v Kenya Commercial Bank Nairobi  0-0
+  Sun Mar 25
+           Oserian Fastac Naivasha       v Chemelil Sugar Nyando          0-1
+           Posta Rangers Nairobi         v Thika United                   0-6
+           Sony Sugar                    v Gor Mahia Nairobi              0-0
+  Mon Mar 26
+           Sofapaka Nairobi              v Ulinzi Stars Thika             3-2
+
+▪ Matchday 8
+  Wed Mar 28
+           Kenya Commercial Bank Nairobi v AFC Leopards SC                1-2
+  Sat Mar 31
+           Chemelil Sugar Nyando         v Sofapaka Nairobi               1-0
+           Karuturi Sports Naivasha      v Thika United                   0-1
+           Western Stima Kakamega        v Sony Sugar                     2-1
+  Sun Apr 1
+           Muhoroni Youth Muhoroni       v Posta Rangers Nairobi          0-0
+           Nairobi City Stars Nairobi    v Oserian Fastac Naivasha        1-0
+           Ulinzi Stars Thika            v Tusker FC                      0-2
+  Wed Apr 4
+           Gor Mahia Nairobi             v Mathare United Nairobi         1-1
+
+▪ Matchday 9
+  Sat Apr 7
+           Karuturi Sports Naivasha      v Western Stima Kakamega         1-0
+           Mathare United Nairobi        v Muhoroni Youth Muhoroni        2-1
+           Sofapaka Nairobi              v Nairobi City Stars Nairobi     2-0
+           Ulinzi Stars Thika            v Chemelil Sugar Nyando          2-1
+  Sun Apr 8
+           AFC Leopards SC               v Posta Rangers Nairobi          6-2
+           Oserian Fastac Naivasha       v Gor Mahia Nairobi              1-0
+           Sony Sugar                    v Tusker FC                      0-1
+           Thika United                  v Kenya Commercial Bank Nairobi  1-1
+
+▪ Matchday 10
+  Sat Apr 14
+           Muhoroni Youth Muhoroni       v Sony Sugar                     1-0
+           Posta Rangers Nairobi         v Karuturi Sports Naivasha       0-0
+           Thika United                  v AFC Leopards SC                1-2
+           Western Stima Kakamega        v Oserian Fastac Naivasha        3-0
+  Sun Apr 15
+           Chemelil Sugar Nyando         v Kenya Commercial Bank Nairobi  1-0
+           Gor Mahia Nairobi             v Sofapaka Nairobi               1-0
+           Nairobi City Stars Nairobi    v Ulinzi Stars Thika             0-0
+           Tusker FC                     v Mathare United Nairobi         2-2
+
+▪ Matchday 11
+  Sat Apr 21
+           AFC Leopards SC               v Tusker FC                      0-2
+           Kenya Commercial Bank Nairobi v Karuturi Sports Naivasha       1-2
+           Mathare United Nairobi        v Western Stima Kakamega         0-0
+           Oserian Fastac Naivasha       v Muhoroni Youth Muhoroni        0-0
+           Sony Sugar                    v Posta Rangers Nairobi          3-1
+           Ulinzi Stars Thika            v Gor Mahia Nairobi              1-0
+  Sun Apr 22
+           Nairobi City Stars Nairobi    v Chemelil Sugar Nyando          0-0
+           Sofapaka Nairobi              v Thika United                   0-1
+
+▪ Matchday 12
+  Sat Apr 28
+           Gor Mahia Nairobi             v Nairobi City Stars Nairobi     2-1
+           Thika United                  v Muhoroni Youth Muhoroni        1-0
+           Ulinzi Stars Thika            v Sony Sugar                     2-1
+  Sun Apr 29
+           Chemelil Sugar Nyando         v Western Stima Kakamega         0-1
+           Karuturi Sports Naivasha      v AFC Leopards SC                1-1
+           Kenya Commercial Bank Nairobi v Oserian Fastac Naivasha        3-0
+           Mathare United Nairobi        v Posta Rangers Nairobi          1-1
+  Mon Apr 30
+           Tusker FC                     v Sofapaka Nairobi               0-1
+
+▪ Matchday 13
+  Sat May 5
+           Muhoroni Youth Muhoroni       v Kenya Commercial Bank Nairobi  1-2
+           Nairobi City Stars Nairobi    v AFC Leopards SC                3-0
+           Posta Rangers Nairobi         v Tusker FC                      2-4
+  Sun May 6
+           Gor Mahia Nairobi             v Chemelil Sugar Nyando          1-0
+           Oserian Fastac Naivasha       v Thika United                   0-1
+           Sony Sugar                    v Karuturi Sports Naivasha       0-0
+           Western Stima Kakamega        v Ulinzi Stars Thika             1-0
+  Mon May 7
+           Sofapaka Nairobi              v Mathare United Nairobi         2-0
+
+▪ Matchday 14
+  Fri May 11
+           Tusker FC                     v Chemelil Sugar Nyando          2-0
+  Sat May 12
+           Kenya Commercial Bank Nairobi v Gor Mahia Nairobi              2-3
+           Muhoroni Youth Muhoroni       v Sofapaka Nairobi               0-2
+           Western Stima Kakamega        v Nairobi City Stars Nairobi     0-1
+  Sun May 13
+           Karuturi Sports Naivasha      v Oserian Fastac Naivasha        1-0
+           Thika United                  v Mathare United Nairobi         2-1
+  Mon May 14
+           Posta Rangers Nairobi         v Ulinzi Stars Thika             0-3
+  Wed Jun 20
+           AFC Leopards SC               v Sony Sugar                     1-1
+
+▪ Matchday 15
+  Wed May 16
+           Gor Mahia Nairobi             v Western Stima Kakamega         0-0
+           Sofapaka Nairobi              v AFC Leopards SC                2-1
+  Sat May 19
+           Sony Sugar                    v Kenya Commercial Bank Nairobi  1-0
+           Ulinzi Stars Thika            v Muhoroni Youth Muhoroni        2-0
+  Sun May 20
+           Chemelil Sugar Nyando         v Posta Rangers Nairobi          1-1
+           Mathare United Nairobi        v Karuturi Sports Naivasha       1-1
+           Nairobi City Stars Nairobi    v Thika United                   3-2
+           Oserian Fastac Naivasha       v Tusker FC                      0-0
+
+▪ Matchday 16
+  Sat Jun 23
+           Karuturi Sports Naivasha      v Mathare United Nairobi         1-3
+           Thika United                  v Nairobi City Stars Nairobi     0-1
+           Western Stima Kakamega        v Gor Mahia Nairobi              1-2
+  Sun Jun 24
+           Kenya Commercial Bank Nairobi v Sony Sugar                     0-1
+           Muhoroni Youth Muhoroni       v Ulinzi Stars Thika             1-2
+           Tusker FC                     v Oserian Fastac Naivasha        3-1
+  Mon Jun 25
+           Posta Rangers Nairobi         v Chemelil Sugar Nyando          0-0
+  Wed Jun 27
+           AFC Leopards SC               v Sofapaka Nairobi               1-0
+
+▪ Matchday 17
+  Fri Jul 6
+           Mathare United Nairobi        v Thika United                   1-2
+           Sofapaka Nairobi              v Muhoroni Youth Muhoroni        2-2
+  Sat Jul 7
+           Chemelil Sugar Nyando         v Tusker FC                      1-1
+           Oserian Fastac Naivasha       v Karuturi Sports Naivasha       1-0
+           Sony Sugar                    v AFC Leopards SC                0-1
+  Sun Jul 8
+           Gor Mahia Nairobi             v Kenya Commercial Bank Nairobi  3-1
+           Nairobi City Stars Nairobi    v Western Stima Kakamega         0-0
+           Ulinzi Stars Thika            v Posta Rangers Nairobi          3-1
+
+▪ Matchday 18
+  Sat Jun 30
+           Tusker FC                     v Posta Rangers Nairobi          2-0
+  Wed Jul 11
+           Mathare United Nairobi        v Sofapaka Nairobi               2-0
+  Fri Jul 13
+           AFC Leopards SC               v Nairobi City Stars Nairobi     1-0
+  Sat Jul 14
+           Ulinzi Stars Thika            v Western Stima Kakamega         1-0
+  Sun Jul 15
+           Chemelil Sugar Nyando         v Gor Mahia Nairobi              0-1
+           Karuturi Sports Naivasha      v Sony Sugar                     1-0
+           Kenya Commercial Bank Nairobi v Muhoroni Youth Muhoroni        3-0
+           Thika United                  v Oserian Fastac Naivasha        1-1
+
+▪ Matchday 19
+  Fri Jul 20
+           AFC Leopards SC               v Karuturi Sports Naivasha       1-0
+           Muhoroni Youth Muhoroni       v Thika United                   0-1
+           Nairobi City Stars Nairobi    v Gor Mahia Nairobi              0-4
+           Sony Sugar                    v Ulinzi Stars Thika             1-0
+           Western Stima Kakamega        v Chemelil Sugar Nyando          2-1
+  Sat Jul 21
+           Posta Rangers Nairobi         v Mathare United Nairobi         1-1
+  Sun Jul 22
+           Oserian Fastac Naivasha       v Kenya Commercial Bank Nairobi  0-0
+  Wed Sep 12
+           Sofapaka Nairobi              v Tusker FC                      0-0
+
+▪ Matchday 20
+  Fri Jul 27
+           Posta Rangers Nairobi         v Sony Sugar                     1-0
+  Sat Jul 28
+           Thika United                  v Sofapaka Nairobi               1-4
+           Western Stima Kakamega        v Mathare United Nairobi         0-1
+  Sun Jul 29
+           Chemelil Sugar Nyando         v Nairobi City Stars Nairobi     0-0
+           Karuturi Sports Naivasha      v Kenya Commercial Bank Nairobi  1-1
+           Muhoroni Youth Muhoroni       v Oserian Fastac Naivasha        1-0
+  Wed Sep 5
+           Gor Mahia Nairobi             v Ulinzi Stars Thika             1-0
+  Fri Sep 7
+           Tusker FC                     v AFC Leopards SC                0-0
+
+▪ Matchday 21
+  Fri Aug 10
+           Kenya Commercial Bank Nairobi v Chemelil Sugar Nyando          0-0
+  Sat Aug 11
+           Oserian Fastac Naivasha       v Western Stima Kakamega         0-0
+  Sun Aug 12
+           AFC Leopards SC               v Thika United                   5-0
+           Karuturi Sports Naivasha      v Posta Rangers Nairobi          0-1
+           Sony Sugar                    v Muhoroni Youth Muhoroni        1-0
+           Ulinzi Stars Thika            v Nairobi City Stars Nairobi     2-1
+  Mon Aug 13
+           Sofapaka Nairobi              v Gor Mahia Nairobi              0-0
+  Tue Aug 14
+           Mathare United Nairobi        v Tusker FC                      1-0
+
+▪ Matchday 22
+  Thu Aug 9
+           Posta Rangers Nairobi         v AFC Leopards SC                0-0
+  Sat Aug 18
+           Muhoroni Youth Muhoroni       v Mathare United Nairobi         1-1
+           Nairobi City Stars Nairobi    v Sofapaka Nairobi               0-0
+           Tusker FC                     v Sony Sugar                     1-0
+  Sun Aug 19
+           Western Stima Kakamega        v Karuturi Sports Naivasha       3-0
+  Mon Aug 20
+           Kenya Commercial Bank Nairobi v Thika United                   2-3
+  Wed Aug 29
+           Gor Mahia Nairobi             v Oserian Fastac Naivasha        1-0
+  Sat Sep 1
+           Chemelil Sugar Nyando         v Ulinzi Stars Thika             1-0
+
+▪ Matchday 23
+  Fri Aug 24
+           Mathare United Nairobi        v Gor Mahia Nairobi              2-2
+  Sat Aug 25
+           Oserian Fastac Naivasha       v Nairobi City Stars Nairobi     1-0
+           Posta Rangers Nairobi         v Muhoroni Youth Muhoroni        0-1
+           Sofapaka Nairobi              v Chemelil Sugar Nyando          1-1
+           Sony Sugar                    v Western Stima Kakamega         2-0
+  Sun Aug 26
+           AFC Leopards SC               v Kenya Commercial Bank Nairobi  0-2
+           Thika United                  v Karuturi Sports Naivasha       1-0
+  Mon Aug 27
+           Tusker FC                     v Ulinzi Stars Thika             0-0
+
+▪ Matchday 24
+  Sat Sep 8
+           Karuturi Sports Naivasha      v Muhoroni Youth Muhoroni        1-0
+  Sun Sep 9
+           Gor Mahia Nairobi             v Sony Sugar                     1-0
+  Sat Sep 15
+           Nairobi City Stars Nairobi    v Mathare United Nairobi         1-1
+           Thika United                  v Posta Rangers Nairobi          4-0
+           Western Stima Kakamega        v AFC Leopards SC                2-1
+  Sun Sep 16
+           Chemelil Sugar Nyando         v Oserian Fastac Naivasha        1-1
+           Ulinzi Stars Thika            v Sofapaka Nairobi               1-0
+  Mon Sep 17
+           Kenya Commercial Bank Nairobi v Tusker FC                      0-2
+
+▪ Matchday 25
+  Fri Sep 21
+           Mathare United Nairobi        v Chemelil Sugar Nyando          2-2
+           Sofapaka Nairobi              v Western Stima Kakamega         1-2
+  Sat Sep 22
+           AFC Leopards SC               v Gor Mahia Nairobi              1-2
+  Sun Sep 23
+           Karuturi Sports Naivasha      v Tusker FC                      0-2
+           Muhoroni Youth Muhoroni       v Nairobi City Stars Nairobi     3-0
+           Oserian Fastac Naivasha       v Ulinzi Stars Thika             0-2
+           Sony Sugar                    v Thika United                   3-0
+  Mon Sep 24
+           Kenya Commercial Bank Nairobi v Posta Rangers Nairobi          3-1
+
+▪ Matchday 26
+  Sat Sep 29
+           Chemelil Sugar Nyando         v Karuturi Sports Naivasha       0-0
+           Ulinzi Stars Thika            v Mathare United Nairobi         0-1
+  Sun Sep 30
+           Muhoroni Youth Muhoroni       v AFC Leopards SC                1-2
+           Nairobi City Stars Nairobi    v Sony Sugar                     0-1
+           Sofapaka Nairobi              v Oserian Fastac Naivasha        0-0
+           Tusker FC                     v Thika United                   2-1
+           Western Stima Kakamega        v Kenya Commercial Bank Nairobi  0-1
+  Wed Oct 3
+           Posta Rangers Nairobi         v Gor Mahia Nairobi              1-2
+
+▪ Matchday 27
+  Sat Oct 20
+           AFC Leopards SC               v Ulinzi Stars Thika             2-1
+           Gor Mahia Nairobi             v Karuturi Sports Naivasha       1-0
+           Mathare United Nairobi        v Oserian Fastac Naivasha        1-0
+           Sony Sugar                    v Chemelil Sugar Nyando          0-1
+           Tusker FC                     v Muhoroni Youth Muhoroni        1-0
+  Sun Oct 21
+           Nairobi City Stars Nairobi    v Kenya Commercial Bank Nairobi  1-0
+           Posta Rangers Nairobi         v Sofapaka Nairobi               0-2
+           Thika United                  v Western Stima Kakamega         0-0
+
+▪ Matchday 28
+  Sat Oct 27
+           Karuturi Sports Naivasha      v Nairobi City Stars Nairobi     0-0
+           Kenya Commercial Bank Nairobi v Mathare United Nairobi         0-1
+           Oserian Fastac Naivasha       v AFC Leopards SC                1-3
+           Sofapaka Nairobi              v Sony Sugar                     2-2
+  Sun Oct 28
+           Gor Mahia Nairobi             v Tusker FC                      1-0
+           Ulinzi Stars Thika            v Thika United                   1-1
+           Western Stima Kakamega        v Posta Rangers Nairobi          2-3
+           Chemelil Sugar Nyando         v Muhoroni Youth Muhoroni        0-0
+
+▪ Matchday 29
+  Sat Nov 3
+           AFC Leopards SC               v Mathare United Nairobi         4-2
+           Karuturi Sports Naivasha      v Ulinzi Stars Thika             0-0
+           Posta Rangers Nairobi         v Nairobi City Stars Nairobi     0-0
+  Sun Nov 4
+           Kenya Commercial Bank Nairobi v Sofapaka Nairobi               2-1
+           Muhoroni Youth Muhoroni       v Gor Mahia Nairobi              0-4
+           Sony Sugar                    v Oserian Fastac Naivasha        1-0
+           Thika United                  v Chemelil Sugar Nyando          0-0
+           Tusker FC                     v Western Stima Kakamega         2-0
+
+▪ Matchday 30
+  Sat Nov 10
+           Chemelil Sugar Nyando         v AFC Leopards SC                1-0
+           Gor Mahia Nairobi             v Thika United                   1-1
+           Mathare United Nairobi        v Sony Sugar                     3-1
+           Nairobi City Stars Nairobi    v Tusker FC                      0-3
+           Oserian Fastac Naivasha       v Posta Rangers Nairobi          3-0
+           Sofapaka Nairobi              v Karuturi Sports Naivasha       2-1
+           Ulinzi Stars Thika            v Kenya Commercial Bank Nairobi  1-2
+           Western Stima Kakamega        v Muhoroni Youth Muhoroni        1-0
