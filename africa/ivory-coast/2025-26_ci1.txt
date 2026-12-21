@@ -1,0 +1,415 @@
+= Ivory Coast | Ligue 1 2025/2026
+
+# Date       Sat Aug 16 2025 - Sun May 24 2026 (281d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesi/ivo2026.html
+
+
+▪ Matchday 1
+  Sat Aug 16 2025
+           CO Korhogo                         v Stade d'Abidjan                     1-1
+           SO Armée                           v Racing Club d'Abidjan               0-0
+           FC San-Pédro                       v SOL FC                              2-0
+           Mouna FC                           v Olympique Sport Abobo               1-1
+           US Tchologo                        v ASEC Mimosas                        1-3
+  Sun Aug 17
+           Académie de Football Amadou Diallo v Zoman FC                            3-0
+           Inova Sporting Club Association    v Stella Club d'Adjamé                0-1
+           Bouaké FC                          v ES Agboville                        0-1
+
+▪ Matchday 2
+  Sat Aug 23
+           Stella Club d'Adjamé               v Mouna FC                            3-1
+           SOL FC                             v Inova Sporting Club Association     0-1
+  Sun Aug 24
+           FC San-Pédro                       v Stade d'Abidjan                     0-2
+           Olympique Sport Abobo              v US Tchologo                         1-2
+           ASEC Mimosas                       v Académie de Football Amadou Diallo  1-0
+  Mon Aug 25
+           SO Armée                           v ES Agboville                        1-0
+  Tue Aug 26
+           Racing Club d'Abidjan              v Bouaké FC                           0-1
+           Zoman FC                           v CO Korhogo                          1-2
+
+▪ Matchday 3
+  Sat Aug 30
+           ES Agboville                       v SOL FC                              0-1
+           Académie de Football Amadou Diallo v Inova Sporting Club Association     1-0
+           FC San-Pédro                       v Racing Club d'Abidjan               2-1
+  Sun Aug 31
+           Bouaké FC                          v Zoman FC                            0-0
+           SO Armée                           v Olympique Sport Abobo               0-0
+           US Tchologo                        v Mouna FC                            1-0
+           CO Korhogo                         v Stella Club d'Adjamé                0-1
+           Stade d'Abidjan                    v ASEC Mimosas                        0-2
+
+▪ Matchday 4
+  Sat Sep 13
+           SOL FC                             v Stella Club d'Adjamé                0-3
+           FC San-Pédro                       v US Tchologo                         4-0
+           Mouna FC                           v Bouaké FC                           2-2
+           ASEC Mimosas                       v SO Armée                            0-1
+  Sun Sep 14
+           Olympique Sport Abobo              v Racing Club d'Abidjan               2-2
+           Zoman FC                           v ES Agboville                        2-0
+           Académie de Football Amadou Diallo v CO Korhogo                          0-0
+  Wed Nov 12
+           Inova Sporting Club Association    v Stade d'Abidjan                     0-1
+
+▪ Matchday 5
+  Fri Sep 19
+           Inova Sporting Club Association    v Bouaké FC                           0-0
+  Sat Sep 20
+           CO Korhogo                         v Olympique Sport Abobo               5-1
+           US Tchologo                        v Zoman FC                            2-0
+           Stella Club d'Adjamé               v ES Agboville                        2-1
+  Mon Sep 29
+           Stade d'Abidjan                    v Mouna FC                            1-2
+  Wed Oct 1
+           Racing Club d'Abidjan              v Académie de Football Amadou Diallo  2-0
+           SO Armée                           v FC San-Pédro                        1-2
+  Thu Oct 2
+           SOL FC                             v ASEC Mimosas                        1-2
+
+▪ Matchday 6
+  Sat Sep 27
+           SO Armée                           v SOL FC                              1-0
+  Sun Sep 28
+           Bouaké FC                          v CO Korhogo                          0-0
+  Fri Oct 3
+           Stade d'Abidjan                    v Olympique Sport Abobo               0-3
+  Sat Oct 4
+           Zoman FC                           v Racing Club d'Abidjan               1-4
+  Sun Oct 5
+           ES Agboville                       v ASEC Mimosas                        0-4
+           US Tchologo                        v Académie de Football Amadou Diallo  1-1
+           FC San-Pédro                       v Stella Club d'Adjamé                2-1
+  Mon Oct 6
+           Mouna FC                           v Inova Sporting Club Association     1-0
+
+▪ Matchday 7
+  Sat Oct 11
+           FC San-Pédro                       v Zoman FC                            1-2
+           Stella Club d'Adjamé               v US Tchologo                         0-1
+           Académie de Football Amadou Diallo v ES Agboville                        0-0
+  Sun Oct 12
+           SOL FC                             v Stade d'Abidjan                     0-3
+           ASEC Mimosas                       v CO Korhogo                          2-3
+  Wed Oct 15
+           Mouna FC                           v Racing Club d'Abidjan               1-0
+  Fri Oct 17
+           Inova Sporting Club Association    v SO Armée                            1-0
+  Thu Nov 20
+           Olympique Sport Abobo              v Bouaké FC                           0-1
+
+▪ Matchday 8
+  Sat Oct 18
+           Olympique Sport Abobo              v Zoman FC                            2-0
+  Sun Oct 19
+           CO Korhogo                         v ES Agboville                        4-0
+           ASEC Mimosas                       v Mouna FC                            0-2
+           US Tchologo                        v SOL FC                              2-2
+  Wed Nov 5
+           SO Armée                           v Stade d'Abidjan                     1-0
+           Académie de Football Amadou Diallo v Stella Club d'Adjamé                2-0
+           Bouaké FC                          v FC San-Pédro                        0-1
+  Wed Nov 26
+           Racing Club d'Abidjan              v Inova Sporting Club Association     0-1
+
+▪ Matchday 9
+  Fri Oct 31
+           Mouna FC                           v SOL FC                              0-1
+  Sat Nov 1
+           Stade d'Abidjan                    v Bouaké FC                           2-2
+           Inova Sporting Club Association    v CO Korhogo                          1-0
+           US Tchologo                        v Racing Club d'Abidjan               0-0
+           FC San-Pédro                       v Académie de Football Amadou Diallo  1-1
+  Sun Nov 2
+           Zoman FC                           v SO Armée                            1-0
+           Stella Club d'Adjamé               v ASEC Mimosas                        1-1
+  Mon Nov 3
+           ES Agboville                       v Olympique Sport Abobo               0-0
+
+▪ Matchday 10
+  Sat Nov 8
+           Inova Sporting Club Association    v US Tchologo                         0-1
+           SOL FC                             v Zoman FC                            1-0
+           CO Korhogo                         v FC San-Pédro                        0-1
+  Sun Nov 9
+           Racing Club d'Abidjan              v ASEC Mimosas                        1-2
+           Bouaké FC                          v Académie de Football Amadou Diallo  1-0
+           SO Armée                           v Mouna FC                            0-1
+  Mon Nov 10
+           Olympique Sport Abobo              v Stella Club d'Adjamé                2-0
+  Wed Nov 19
+           ES Agboville                       v Stade d'Abidjan                     1-0
+
+▪ Matchday 11
+  Sat Nov 15
+           ASEC Mimosas                       v Bouaké FC                           2-0
+           SOL FC                             v Racing Club d'Abidjan               2-0
+           FC San-Pédro                       v ES Agboville                        0-1
+           SO Armée                           v CO Korhogo                          0-1
+           Académie de Football Amadou Diallo v Mouna FC                            1-0
+  Sun Nov 16
+           Zoman FC                           v Stella Club d'Adjamé                1-0
+           Olympique Sport Abobo              v Inova Sporting Club Association     2-0
+           Stade d'Abidjan                    v US Tchologo                         1-0
+
+▪ Matchday 12
+  Sat Nov 22
+           Racing Club d'Abidjan              v ES Agboville                        0-0
+           Académie de Football Amadou Diallo v Stade d'Abidjan                     2-3
+           Inova Sporting Club Association    v ASEC Mimosas                        0-3
+  Sun Nov 23
+           Mouna FC                           v Zoman FC                            2-2
+           US Tchologo                        v CO Korhogo                          0-2
+           Stella Club d'Adjamé               v SO Armée                            0-0
+  Wed Nov 26
+           Bouaké FC                          v SOL FC                              2-3
+  Thu Dec 11
+           FC San-Pédro                       v Olympique Sport Abobo               0-0
+
+▪ Matchday 13
+  Tue Dec 2
+           SOL FC                             v Olympique Sport Abobo               0-3
+           CO Korhogo                         v Racing Club d'Abidjan               1-1
+           Bouaké FC                          v US Tchologo                         2-0
+           SO Armée                           v Académie de Football Amadou Diallo  1-0
+  Wed Dec 3
+           Zoman FC                           v Inova Sporting Club Association     0-1
+           Stade d'Abidjan                    v Stella Club d'Adjamé                3-0
+  Thu Dec 4
+           ES Agboville                       v Mouna FC                            2-3
+           ASEC Mimosas                       v FC San-Pédro                        4-2
+
+▪ Matchday 14
+  Sat Dec 6
+           Stade d'Abidjan                    v Racing Club d'Abidjan               1-2
+           Olympique Sport Abobo              v Académie de Football Amadou Diallo  2-0
+  Sun Dec 7
+           SO Armée                           v US Tchologo                         0-1
+           ASEC Mimosas                       v Zoman FC                            1-1
+           Stella Club d'Adjamé               v Bouaké FC                           1-1
+  Mon Dec 8
+           Mouna FC                           v FC San-Pédro                        2-3
+           Inova Sporting Club Association    v ES Agboville                        1-0
+  Tue Dec 9
+           SOL FC                             v CO Korhogo                          1-0
+
+▪ Matchday 15
+  Sat Dec 13
+           US Tchologo                        v ES Agboville                        0-0
+           Académie de Football Amadou Diallo v SOL FC                              2-1
+           Bouaké FC                          v SO Armée                            0-2
+           Zoman FC                           v Stade d'Abidjan                     0-0
+  Sun Dec 14
+           Mouna FC                           v CO Korhogo                          0-0
+           Racing Club d'Abidjan              v Stella Club d'Adjamé                1-3
+           FC San-Pédro                       v Inova Sporting Club Association     2-1
+           Olympique Sport Abobo              v ASEC Mimosas                        1-1
+
+▪ Matchday 16
+  Fri Jan 30 2026
+           Olympique Sport Abobo              v Mouna FC                            0-2
+  Sat Jan 31
+           Stade d'Abidjan                    v CO Korhogo                          0-1
+           Zoman FC                           v Académie de Football Amadou Diallo  1-1
+           Racing Club d'Abidjan              v SO Armée                            2-1
+           Stella Club d'Adjamé               v Inova Sporting Club Association     1-1
+  Sun Feb 1
+           ES Agboville                       v Bouaké FC                           2-2
+           ASEC Mimosas                       v US Tchologo                         2-0
+  Wed Feb 11
+           SOL FC                             v FC San-Pédro                        2-3
+
+▪ Matchday 17
+  Sat Feb 7
+           Mouna FC                           v Stella Club d'Adjamé                1-0
+           ES Agboville                       v SO Armée                            1-2
+  Sun Feb 8
+           Inova Sporting Club Association    v SOL FC                              0-1
+           Bouaké FC                          v Racing Club d'Abidjan               0-0
+           US Tchologo                        v Olympique Sport Abobo               2-0
+           CO Korhogo                         v Zoman FC                            0-0
+           Académie de Football Amadou Diallo v ASEC Mimosas                        0-0
+  Wed Feb 25
+           Stade d'Abidjan                    v FC San-Pédro                        1-1
+
+▪ Matchday 18
+  Sat Feb 14
+           SOL FC                             v ES Agboville                        1-3
+           Olympique Sport Abobo              v SO Armée                            1-0
+           Inova Sporting Club Association    v Académie de Football Amadou Diallo  0-3
+           ASEC Mimosas                       v Stade d'Abidjan                     2-0
+  Sun Feb 15
+           Zoman FC                           v Bouaké FC                           1-0
+           Stella Club d'Adjamé               v CO Korhogo                          0-0
+           Mouna FC                           v US Tchologo                         0-1
+  Wed Mar 4
+           Racing Club d'Abidjan              v FC San-Pédro                        1-1
+
+▪ Matchday 19
+  Sat Feb 21
+           Stade d'Abidjan                    v Inova Sporting Club Association     1-0
+           SO Armée                           v ASEC Mimosas                        2-1
+           Bouaké FC                          v Mouna FC                            1-2
+           Racing Club d'Abidjan              v Olympique Sport Abobo               3-2
+  Sun Feb 22
+           ES Agboville                       v Zoman FC                            0-0
+           US Tchologo                        v FC San-Pédro                        2-2
+           CO Korhogo                         v Académie de Football Amadou Diallo  0-1
+           Stella Club d'Adjamé               v SOL FC                              2-1
+
+▪ Matchday 20
+  Fri Feb 27
+           ES Agboville                       v Stella Club d'Adjamé                2-0
+  Sat Feb 28
+           Olympique Sport Abobo              v CO Korhogo                          0-1
+           Zoman FC                           v US Tchologo                         1-0
+  Sun Mar 1
+           Bouaké FC                          v Inova Sporting Club Association     0-0
+           Académie de Football Amadou Diallo v Racing Club d'Abidjan               1-1
+           FC San-Pédro                       v SO Armée                            0-0
+           ASEC Mimosas                       v SOL FC                              3-2
+  Mon Mar 2
+           Mouna FC                           v Stade d'Abidjan                     1-2
+
+▪ Matchday 21
+  Fri Mar 6
+           ASEC Mimosas                       v ES Agboville                        1-0
+           Inova Sporting Club Association    v Mouna FC                            0-3
+  Sat Mar 7
+           Olympique Sport Abobo              v Stade d'Abidjan                     0-1
+           Racing Club d'Abidjan              v Zoman FC                            1-0
+  Sun Mar 8
+           Académie de Football Amadou Diallo v US Tchologo                         2-1
+           CO Korhogo                         v Bouaké FC                           0-1
+           Stella Club d'Adjamé               v FC San-Pédro                        0-0
+  Mon Mar 9
+           SOL FC                             v SO Armée                            2-1
+
+▪ Matchday 22
+  Fri Mar 20
+           Racing Club d'Abidjan              v Mouna FC                            0-0
+  Sat Mar 21
+           SO Armée                           v Inova Sporting Club Association     1-1
+           Stade d'Abidjan                    v SOL FC                              1-1
+  Sun Mar 22
+           Bouaké FC                          v Olympique Sport Abobo               2-0
+           US Tchologo                        v Stella Club d'Adjamé                1-1
+           ES Agboville                       v Académie de Football Amadou Diallo  0-0
+           CO Korhogo                         v ASEC Mimosas                        0-5
+  Mon Mar 23
+           Zoman FC                           v FC San-Pédro                        1-2
+
+▪ Matchday 23
+  Fri Apr 3
+           Zoman FC                           v Olympique Sport Abobo               1-0
+  Sat Apr 4
+           SOL FC                             v US Tchologo                         1-1
+           Stella Club d'Adjamé               v Académie de Football Amadou Diallo  1-2
+  Sun Apr 5
+           ES Agboville                       v CO Korhogo                          1-3
+           FC San-Pédro                       v Bouaké FC                           0-0
+           Mouna FC                           v ASEC Mimosas                        0-2
+  Mon Apr 6
+           Inova Sporting Club Association    v Racing Club d'Abidjan               1-0
+  Tue Apr 7
+           Stade d'Abidjan                    v SO Armée                            1-1
+
+▪ Matchday 24
+  Fri Apr 10
+           SOL FC                             v Mouna FC                            0-6
+  Sat Apr 11
+           Racing Club d'Abidjan              v US Tchologo                         0-1
+  Sun Apr 12
+           ASEC Mimosas                       v Stella Club d'Adjamé                1-0
+           Olympique Sport Abobo              v ES Agboville                        0-1
+           CO Korhogo                         v Inova Sporting Club Association     1-2
+           SO Armée                           v Zoman FC                            1-1
+  Mon Apr 13
+           Bouaké FC                          v Stade d'Abidjan                     0-1
+           Académie de Football Amadou Diallo v FC San-Pédro                        0-2
+
+▪ Matchday 25
+  Fri Apr 17
+           Zoman FC                           v SOL FC                              0-2
+  Sat Apr 18
+           Stade d'Abidjan                    v ES Agboville                        0-0
+  Sun Apr 19
+           Académie de Football Amadou Diallo v Bouaké FC                           1-2
+           FC San-Pédro                       v CO Korhogo                          2-2
+           US Tchologo                        v Inova Sporting Club Association     1-2
+           ASEC Mimosas                       v Racing Club d'Abidjan               1-0
+  Mon Apr 20
+           Stella Club d'Adjamé               v Olympique Sport Abobo               1-1
+  Tue Apr 21
+           Mouna FC                           v SO Armée                            2-0
+
+▪ Matchday 26
+  Sat Apr 25
+           ES Agboville                       v FC San-Pédro                        2-1
+           Racing Club d'Abidjan              v SOL FC                              1-2
+  Sun Apr 26
+           US Tchologo                        v Stade d'Abidjan                     2-1
+           Inova Sporting Club Association    v Olympique Sport Abobo               0-0
+           Bouaké FC                          v ASEC Mimosas                        1-0
+           Mouna FC                           v Académie de Football Amadou Diallo  0-1
+           CO Korhogo                         v SO Armée                            1-4
+  Mon Apr 27
+           Stella Club d'Adjamé               v Zoman FC                            1-0
+
+▪ Matchday 27
+  Sat May 2
+           SOL FC                             v Bouaké FC                           0-1
+  Sun May 3
+           ES Agboville                       v Racing Club d'Abidjan               1-0
+           CO Korhogo                         v US Tchologo                         0-3
+           SO Armée                           v Stella Club d'Adjamé                0-0
+  Mon May 4
+           Stade d'Abidjan                    v Académie de Football Amadou Diallo  1-2
+           Olympique Sport Abobo              v FC San-Pédro                        1-2
+           ASEC Mimosas                       v Inova Sporting Club Association     1-0
+  Tue May 5
+           Zoman FC                           v Mouna FC                            1-3
+
+▪ Matchday 28
+  Sat May 9
+           Stella Club d'Adjamé               v Stade d'Abidjan                     1-0
+           Racing Club d'Abidjan              v CO Korhogo                          0-2
+  Sun May 10
+           Inova Sporting Club Association    v Zoman FC                            0-1
+           US Tchologo                        v Bouaké FC                           2-1
+           FC San-Pédro                       v ASEC Mimosas                        0-2
+           Académie de Football Amadou Diallo v SO Armée                            3-2
+  Mon May 11
+           Mouna FC                           v ES Agboville                        1-1
+  Tue May 12
+           Olympique Sport Abobo              v SOL FC                              1-4
+
+▪ Matchday 29
+  Sat May 16
+           Bouaké FC                          v Stella Club d'Adjamé                1-2
+  Sun May 17
+           ES Agboville                       v Inova Sporting Club Association     0-1
+           Zoman FC                           v ASEC Mimosas                        1-1
+           Académie de Football Amadou Diallo v Olympique Sport Abobo               8-0
+           FC San-Pédro                       v Mouna FC                            3-1
+           CO Korhogo                         v SOL FC                              0-1
+           Racing Club d'Abidjan              v Stade d'Abidjan                     0-1
+  Mon May 18
+           US Tchologo                        v SO Armée                            0-0
+
+▪ Matchday 30
+  Sat May 23
+           Stella Club d'Adjamé               v Racing Club d'Abidjan               2-1
+           Inova Sporting Club Association    v FC San-Pédro                        1-1
+  Sun May 24
+           ES Agboville                       v US Tchologo                         0-0
+           SOL FC                             v Académie de Football Amadou Diallo  0-2
+           SO Armée                           v Bouaké FC                           0-0
+           CO Korhogo                         v Mouna FC                            1-2
+           ASEC Mimosas                       v Olympique Sport Abobo               0-1
+           Stade d'Abidjan                    v Zoman FC                            1-0
