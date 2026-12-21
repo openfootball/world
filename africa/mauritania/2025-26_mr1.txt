@@ -1,0 +1,359 @@
+= Mauritania | Ligue 1 2025/2026
+
+# Date       Fri Oct 03 2025 - Mon May 25 2026 (234d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesm/maur2026.html
+
+
+▪ Matchday 1
+  Fri Oct 3 2025
+           FC Ksar                      v AS Douanes Nouakchott         0-2
+           Chemal FC                    v ASC SNIM Nouadhibou           0-0
+           FC Nouadhibou ASJN           v AS Pompiers Nouakchott        0-0
+  Sat Oct 4
+           FC Nzidane                   v ASC Corpus Police Nouakchott  1-0
+           Kaédi FC                     v FC Inter Nouakchott           1-0
+           ASC Gendrim Nouakchott       v Nouakchott King's             1-1
+  Tue Oct 7
+           ASC Tevragh-Zeïna Nouakchott v Nouakchott Académie           2-1
+
+▪ Matchday 2
+  Fri Oct 17
+           Nouakchott Académie          v Chemal FC                     1-2
+  Sat Oct 18
+           AS Pompiers Nouakchott       v Kaédi FC                      2-1
+  Sun Oct 19
+           Nouakchott King's            v FC Nzidane                    1-1
+  Mon Oct 20
+           AS Douanes Nouakchott        v ASC Tevragh-Zeïna Nouakchott  2-1
+  Tue Oct 21
+           ASC Corpus Police Nouakchott v FC Ksar                       3-0
+  Wed Oct 22
+           FC Inter Nouakchott          v ASC Gendrim Nouakchott        0-1
+  Thu Dec 11
+           ASC SNIM Nouadhibou          v FC Nouadhibou ASJN            0-1
+
+▪ Matchday 3
+  Sat Oct 25
+           ASC Tevragh-Zeïna Nouakchott v Chemal FC                     1-1
+           FC Ksar                      v Nouakchott King's             0-1
+           Kaédi FC                     v ASC SNIM Nouadhibou           1-3
+           AS Douanes Nouakchott        v ASC Corpus Police Nouakchott  3-3
+  Sun Oct 26
+           FC Nzidane                   v FC Inter Nouakchott           4-1
+           ASC Gendrim Nouakchott       v AS Pompiers Nouakchott        0-0
+  Wed Dec 31
+           FC Nouadhibou ASJN           v Nouakchott Académie           0-0
+
+▪ Matchday 4
+  Fri Oct 31
+           FC Inter Nouakchott          v FC Ksar                       3-0
+  Sat Nov 1
+           Nouakchott King's            v AS Douanes Nouakchott         1-2
+           ASC SNIM Nouadhibou          v ASC Gendrim Nouakchott        1-2
+  Sun Nov 2
+           AS Pompiers Nouakchott       v FC Nzidane                    3-1
+  Mon Nov 3
+           Chemal FC                    v FC Nouadhibou ASJN            0-3
+  Tue Nov 4
+           ASC Corpus Police Nouakchott v ASC Tevragh-Zeïna Nouakchott  1-1
+  Wed Nov 5
+           Nouakchott Académie          v Kaédi FC                      3-0
+
+▪ Matchday 5
+  Sat Nov 8
+           FC Nzidane                   v ASC SNIM Nouadhibou           1-1
+           FC Ksar                      v AS Pompiers Nouakchott        2-3
+           AS Douanes Nouakchott        v FC Inter Nouakchott           6-1
+           ASC Tevragh-Zeïna Nouakchott v FC Nouadhibou ASJN            0-2
+  Sun Nov 9
+           Kaédi FC                     v Chemal FC                     2-0
+           ASC Gendrim Nouakchott       v Nouakchott Académie           2-2
+  Mon Nov 10
+           ASC Corpus Police Nouakchott v Nouakchott King's             2-0
+
+▪ Matchday 6
+  Wed Nov 19
+           ASC SNIM Nouadhibou          v FC Ksar                       1-0
+           Chemal FC                    v ASC Gendrim Nouakchott        3-4
+  Thu Nov 20
+           AS Pompiers Nouakchott       v AS Douanes Nouakchott         0-0
+  Fri Nov 21
+           Nouakchott King's            v ASC Tevragh-Zeïna Nouakchott  1-1
+  Sat Nov 22
+           Nouakchott Académie          v FC Nzidane                    1-2
+  Sun Nov 23
+           FC Inter Nouakchott          v ASC Corpus Police Nouakchott  1-1
+  Tue Jan 20 2026
+           FC Nouadhibou ASJN           v Kaédi FC                      1-0
+
+▪ Matchday 7
+  Sat Nov 29 2025
+           FC Nzidane                   v Chemal FC                     1-0
+           FC Ksar                      v Nouakchott Académie           0-2
+           ASC Corpus Police Nouakchott v AS Pompiers Nouakchott        1-1
+  Sun Nov 30
+           Nouakchott King's            v FC Inter Nouakchott           1-1
+           ASC Tevragh-Zeïna Nouakchott v Kaédi FC                      2-1
+  Tue Dec 2
+           AS Douanes Nouakchott        v ASC SNIM Nouadhibou           2-1
+  Wed Dec 3
+           ASC Gendrim Nouakchott       v FC Nouadhibou ASJN            0-2
+
+▪ Matchday 8
+  Fri Dec 5
+           AS Pompiers Nouakchott       v Nouakchott King's             2-0
+  Sat Dec 6
+           Chemal FC                    v FC Ksar                       1-0
+           ASC SNIM Nouadhibou          v ASC Corpus Police Nouakchott  1-1
+  Sun Dec 7
+           Kaédi FC                     v ASC Gendrim Nouakchott        3-0 [awarded]
+           FC Nouadhibou ASJN           v FC Nzidane                    2-1
+  Mon Dec 8
+           FC Inter Nouakchott          v ASC Tevragh-Zeïna Nouakchott  0-0
+  Tue Dec 9
+           Nouakchott Académie          v AS Douanes Nouakchott         2-4
+
+▪ Matchday 9
+  Fri Dec 12
+           FC Inter Nouakchott          v AS Pompiers Nouakchott        1-2
+  Sat Dec 13
+           FC Nzidane                   v Kaédi FC                      4-3
+           ASC Tevragh-Zeïna Nouakchott v ASC Gendrim Nouakchott        3-0 [awarded]
+           AS Douanes Nouakchott        v Chemal FC                     0-3
+  Sun Dec 14
+           ASC Corpus Police Nouakchott v Nouakchott Académie           0-1
+  Tue Dec 16
+           FC Ksar                      v FC Nouadhibou ASJN            0-2
+           Nouakchott King's            v ASC SNIM Nouadhibou           2-3
+
+▪ Matchday 10
+  Thu Dec 18
+           AS Pompiers Nouakchott       v ASC Tevragh-Zeïna Nouakchott  1-0
+  Fri Dec 19
+           ASC Gendrim Nouakchott       v FC Nzidane                    1-2
+  Sat Dec 20
+           Kaédi FC                     v FC Ksar                       1-1
+           Nouakchott Académie          v Nouakchott King's             2-0
+  Sun Dec 21
+           Chemal FC                    v ASC Corpus Police Nouakchott  1-1
+           ASC SNIM Nouadhibou          v FC Inter Nouakchott           3-2
+  Mon Dec 22
+           FC Nouadhibou ASJN           v AS Douanes Nouakchott         3-2
+
+▪ Matchday 11
+  Fri Dec 26
+           FC Inter Nouakchott          v Nouakchott Académie           0-2
+           ASC Tevragh-Zeïna Nouakchott v FC Nzidane                    2-2
+  Sat Dec 27
+           ASC Corpus Police Nouakchott v FC Nouadhibou ASJN            1-1
+  Sun Dec 28
+           AS Douanes Nouakchott        v Kaédi FC                      1-0
+  Mon Dec 29
+           AS Pompiers Nouakchott       v ASC SNIM Nouadhibou           1-1
+  Tue Dec 30
+           Nouakchott King's            v Chemal FC                     1-1
+           FC Ksar                      v ASC Gendrim Nouakchott        0-1
+
+▪ Matchday 12
+  Sat Jan 3 2026
+           Chemal FC                    v FC Inter Nouakchott           3-1
+           ASC SNIM Nouadhibou          v ASC Tevragh-Zeïna Nouakchott  1-1
+           Kaédi FC                     v ASC Corpus Police Nouakchott  0-4
+           FC Nzidane                   v FC Ksar                       1-0
+  Sun Jan 4
+           ASC Gendrim Nouakchott       v AS Douanes Nouakchott         0-1
+  Mon Jan 5
+           Nouakchott Académie          v AS Pompiers Nouakchott        1-2
+  Tue Jan 6
+           FC Nouadhibou ASJN           v Nouakchott King's             1-1
+
+▪ Matchday 13
+  Sat Jan 10
+           Kaédi FC                     v Nouakchott King's             1-0
+           FC Inter Nouakchott          v FC Nouadhibou ASJN            0-2
+  Sun Jan 11
+           AS Douanes Nouakchott        v FC Nzidane                    0-1
+           ASC SNIM Nouadhibou          v Nouakchott Académie           0-0
+           ASC Tevragh-Zeïna Nouakchott v FC Ksar                       0-2
+  Mon Jan 12
+           AS Pompiers Nouakchott       v Chemal FC                     1-2
+  Tue Jan 13
+           ASC Corpus Police Nouakchott v ASC Gendrim Nouakchott        2-1
+
+▪ Matchday 14
+  Fri Jan 23
+           AS Douanes Nouakchott        v FC Ksar                       3-0
+  Sat Jan 24
+           FC Inter Nouakchott          v Kaédi FC                      1-1
+           ASC SNIM Nouadhibou          v Chemal FC                     2-1
+  Sun Jan 25
+           Nouakchott King's            v ASC Gendrim Nouakchott        2-0
+  Mon Jan 26
+           ASC Corpus Police Nouakchott v FC Nzidane                    1-2
+  Tue Jan 27
+           AS Pompiers Nouakchott       v FC Nouadhibou ASJN            0-4
+  Wed Jan 28
+           Nouakchott Académie          v ASC Tevragh-Zeïna Nouakchott  3-1
+
+▪ Matchday 15
+  Sat Jan 31
+           FC Nouadhibou ASJN           v ASC SNIM Nouadhibou           0-0
+  Sun Feb 1
+           ASC Gendrim Nouakchott       v FC Inter Nouakchott           0-0
+           ASC Tevragh-Zeïna Nouakchott v AS Douanes Nouakchott         0-0
+           FC Nzidane                   v Nouakchott King's             2-6
+           Kaédi FC                     v AS Pompiers Nouakchott        1-1
+           FC Ksar                      v ASC Corpus Police Nouakchott  1-1
+  Mon Feb 2
+           Chemal FC                    v Nouakchott Académie           0-0
+
+▪ Matchday 16
+  Fri Feb 6
+           Nouakchott King's            v FC Ksar                       2-2
+  Sat Feb 7
+           ASC Corpus Police Nouakchott v AS Douanes Nouakchott         1-1
+           ASC SNIM Nouadhibou          v Kaédi FC                      1-1
+  Sun Feb 8
+           Chemal FC                    v ASC Tevragh-Zeïna Nouakchott  0-2
+  Mon Feb 9
+           FC Inter Nouakchott          v FC Nzidane                    2-0
+  Tue Feb 10
+           Nouakchott Académie          v FC Nouadhibou ASJN            1-2
+  Wed Feb 11
+           AS Pompiers Nouakchott       v ASC Gendrim Nouakchott        0-0
+
+▪ Matchday 17
+  Sat Feb 14
+           AS Douanes Nouakchott        v Nouakchott King's             1-0
+           FC Ksar                      v FC Inter Nouakchott           3-2
+           Kaédi FC                     v Nouakchott Académie           1-0
+  Sun Feb 15
+           FC Nzidane                   v AS Pompiers Nouakchott        0-1
+           FC Nouadhibou ASJN           v Chemal FC                     4-0
+  Mon Feb 16
+           ASC Gendrim Nouakchott       v ASC SNIM Nouadhibou           0-0
+  Tue Feb 17
+           ASC Tevragh-Zeïna Nouakchott v ASC Corpus Police Nouakchott  4-0
+
+▪ Matchday 18
+  Sat Feb 28
+           AS Pompiers Nouakchott       v FC Ksar                       2-2
+           FC Inter Nouakchott          v AS Douanes Nouakchott         2-3
+  Sun Mar 1
+           Nouakchott Académie          v ASC Gendrim Nouakchott        1-1
+           Nouakchott King's            v ASC Corpus Police Nouakchott  0-2
+  Mon Mar 2
+           FC Nouadhibou ASJN           v ASC Tevragh-Zeïna Nouakchott  0-0
+           Chemal FC                    v Kaédi FC                      2-0
+  Fri Apr 24
+           ASC SNIM Nouadhibou          v FC Nzidane                    1-1
+
+▪ Matchday 19
+  Sat Mar 7
+           AS Douanes Nouakchott        v AS Pompiers Nouakchott        2-1
+           FC Ksar                      v ASC SNIM Nouadhibou           2-2
+  Sun Mar 8
+           ASC Tevragh-Zeïna Nouakchott v Nouakchott King's             2-2
+           ASC Corpus Police Nouakchott v FC Inter Nouakchott           0-0
+  Mon Mar 9
+           ASC Gendrim Nouakchott       v Chemal FC                     2-1
+  Sat Apr 25
+           Kaédi FC                     v FC Nouadhibou ASJN            0-1
+  Wed Apr 29
+           FC Nzidane                   v Nouakchott Académie           0-0
+
+▪ Matchday 20
+  Fri Mar 13
+           AS Pompiers Nouakchott       v ASC Corpus Police Nouakchott  1-0
+           Chemal FC                    v FC Nzidane                    2-0
+  Sat Mar 14
+           FC Inter Nouakchott          v Nouakchott King's             0-2
+           Nouakchott Académie          v FC Ksar                       2-0
+  Sun Mar 15
+           FC Nouadhibou ASJN           v ASC Gendrim Nouakchott        3-1
+  Wed Apr 29
+           ASC SNIM Nouadhibou          v AS Douanes Nouakchott         0-0
+           Kaédi FC                     v ASC Tevragh-Zeïna Nouakchott  2-4
+
+▪ Matchday 21
+  Fri Apr 3
+           Nouakchott King's            v AS Pompiers Nouakchott        0-0
+  Sat Apr 4
+           FC Nzidane                   v FC Nouadhibou ASJN            2-1
+           ASC Corpus Police Nouakchott v ASC SNIM Nouadhibou           1-2
+           FC Ksar                      v Chemal FC                     1-0
+  Sun Apr 5
+           ASC Tevragh-Zeïna Nouakchott v FC Inter Nouakchott           3-0
+  Mon Apr 6
+           ASC Gendrim Nouakchott       v Kaédi FC                      1-0
+  Tue Apr 7
+           AS Douanes Nouakchott        v Nouakchott Académie           1-1
+
+▪ Matchday 22
+  Thu Apr 9
+           AS Pompiers Nouakchott       v FC Inter Nouakchott           3-1
+  Fri Apr 10
+           FC Nouadhibou ASJN           v FC Ksar                       5-0
+  Sat Apr 11
+           Kaédi FC                     v FC Nzidane                    2-2
+           ASC SNIM Nouadhibou          v Nouakchott King's             1-3
+           Chemal FC                    v AS Douanes Nouakchott         1-1
+  Sun Apr 12
+           Nouakchott Académie          v ASC Corpus Police Nouakchott  0-0
+  Mon Apr 13
+           ASC Gendrim Nouakchott       v ASC Tevragh-Zeïna Nouakchott  1-1
+
+▪ Matchday 23
+  Sun May 3
+           FC Nzidane                   v ASC Gendrim Nouakchott        1-1
+           ASC Corpus Police Nouakchott v Chemal FC                     0-1
+  Mon May 4
+           AS Douanes Nouakchott        v FC Nouadhibou ASJN            2-2
+           FC Ksar                      v Kaédi FC                      0-1
+  Tue May 5
+           ASC Tevragh-Zeïna Nouakchott v AS Pompiers Nouakchott        1-1
+  Wed May 6
+           FC Inter Nouakchott          v ASC SNIM Nouadhibou           2-1
+  Thu May 7
+           Nouakchott King's            v Nouakchott Académie           1-2
+
+▪ Matchday 24
+  Sat May 9
+           Kaédi FC                     v AS Douanes Nouakchott         1-1
+           ASC Gendrim Nouakchott       v FC Ksar                       1-4
+  Sun May 10
+           FC Nzidane                   v ASC Tevragh-Zeïna Nouakchott  4-1
+           FC Nouadhibou ASJN           v ASC Corpus Police Nouakchott  4-1
+  Mon May 11
+           ASC SNIM Nouadhibou          v AS Pompiers Nouakchott        0-1
+           Nouakchott Académie          v FC Inter Nouakchott           2-0
+  Tue May 12
+           Chemal FC                    v Nouakchott King's             3-4
+
+▪ Matchday 25
+  Sat May 16
+           FC Inter Nouakchott          v Chemal FC                     3-5
+  Sun May 17
+           Nouakchott King's            v FC Nouadhibou ASJN            3-2
+  Mon May 18
+           AS Pompiers Nouakchott       v Nouakchott Académie           0-0
+  Tue May 19
+           FC Ksar                      v FC Nzidane                    2-3
+           AS Douanes Nouakchott        v ASC Gendrim Nouakchott        0-1
+  Wed May 20
+           ASC Corpus Police Nouakchott v Kaédi FC                      0-1
+           ASC Tevragh-Zeïna Nouakchott v ASC SNIM Nouadhibou           0-2
+
+▪ Matchday 26
+  Sat May 23
+           FC Nouadhibou ASJN           v FC Inter Nouakchott           1-0
+           Nouakchott King's            v Kaédi FC                      2-0
+  Sun May 24
+           Nouakchott Académie          v ASC SNIM Nouadhibou           2-1
+           FC Ksar                      v ASC Tevragh-Zeïna Nouakchott  1-3
+  Mon May 25
+           FC Nzidane                   v AS Douanes Nouakchott         3-0
+           Chemal FC                    v AS Pompiers Nouakchott        1-0
+           ASC Gendrim Nouakchott       v ASC Corpus Police Nouakchott  2-1
