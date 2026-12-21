@@ -1,0 +1,381 @@
+= Uganda | Premier League 2017/2018
+
+# Date       Tue Sep 12 2017 - Fri May 25 2018 (255d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tableso/oeg2018.html
+
+
+▪ Matchday 1
+  Tue Sep 12 2017
+           Bright Stars FC  v Vipers SC         0-0
+           BUL FC           v Mbarara City      0-0
+           KCCA FC          v Maroons FC        0-0
+           Masavu FC        v Police FC         0-3 [awarded]
+           Onduparaka FC    v Proline SC        0-0
+           SC Villa Kampala v Soana FC          1-0
+  Wed Sep 13
+           Express FC       v Kirinya-Jinja SS  0-0
+           URA SC Kampala   v UPDF FC Bombo     2-1
+
+▪ Matchday 2
+  Fri Sep 15
+           Soana FC         v Bright Stars FC   1-1
+           Vipers SC        v BUL FC            1-0
+  Sat Sep 16
+           Kirinya-Jinja SS v URA SC Kampala    1-0
+           UPDF FC Bombo    v KCCA FC           1-1
+           Maroons FC       v Onduparaka FC     0-2
+           Mbarara City     v Express FC        1-0
+           Police FC        v SC Villa Kampala  1-1
+           Proline SC       v Masavu FC         0-1
+
+▪ Matchday 3
+  Tue Sep 19
+           KCCA FC          v Onduparaka FC     4-1
+           Maroons FC       v URA SC Kampala    0-0
+           Mbarara City     v Bright Stars FC   1-1
+           Soana FC         v Masavu FC         1-0
+  Fri Sep 22
+           Police FC        v Proline SC        2-0
+           Kirinya-Jinja SS v BUL FC            1-1
+  Sat Sep 23
+           UPDF FC Bombo    v Express FC        1-0
+           Vipers SC        v SC Villa Kampala  1-0
+
+▪ Matchday 4
+  Tue Sep 26
+           Bright Stars FC  v Kirinya-Jinja SS  2-1
+           Masavu FC        v Vipers SC         0-2
+           Proline SC       v Soana FC          2-0
+  Wed Sep 27
+           BUL FC           v UPDF FC Bombo     2-0
+           Express FC       v Maroons FC        2-0
+           Onduparaka FC    v Police FC         1-0
+           URA SC Kampala   v KCCA FC           0-0
+           SC Villa Kampala v Mbarara City      1-0
+
+▪ Matchday 5
+  Tue Oct 10
+           Bright Stars FC  v Maroons FC        0-1
+           Express FC       v URA SC Kampala    1-0
+           Masavu FC        v Kirinya-Jinja SS  0-1
+  Fri Oct 13
+           Proline SC       v Mbarara City      3-0
+  Sat Oct 14
+           BUL FC           v KCCA FC           1-3
+           Onduparaka FC    v Soana FC          2-0
+           Police FC        v Vipers SC         2-1
+           SC Villa Kampala v UPDF FC Bombo     2-0
+
+▪ Matchday 6
+  Tue Oct 17
+           KCCA FC          v Bright Stars FC   0-0
+           Kirinya-Jinja SS v Proline SC        2-1
+           URA SC Kampala   v BUL FC            4-0
+  Wed Oct 18
+           Maroons FC       v SC Villa Kampala  1-1
+           Vipers SC        v Soana FC          1-1
+  Fri Oct 20
+           Express FC       v Onduparaka FC     1-2
+           UPDF FC Bombo    v Masavu FC         2-2
+  Sat Oct 21
+           Mbarara City     v Police FC         2-1
+
+▪ Matchday 7
+  Tue Oct 24
+           Bright Stars FC  v URA SC Kampala    1-0
+           Masavu FC        v Maroons FC        0-1
+           Soana FC         v Mbarara City      0-0
+  Wed Oct 25
+           Police FC        v Kirinya-Jinja SS  1-0
+  Fri Oct 27
+           BUL FC           v Express FC        1-0
+  Sat Oct 28
+           Onduparaka FC    v Vipers SC         0-0
+           Proline SC       v UPDF FC Bombo     4-2
+           SC Villa Kampala v KCCA FC           2-1
+
+▪ Matchday 8
+  Tue Oct 31
+           Express FC       v Bright Stars FC   0-0
+           Maroons FC       v Proline SC        1-0
+           UPDF FC Bombo    v Police FC         0-1
+  Fri Nov 3
+           BUL FC           v Onduparaka FC     0-0
+           Mbarara City     v Vipers SC         0-1
+  Sat Nov 4
+           KCCA FC          v Masavu FC         6-0
+           Kirinya-Jinja SS v Soana FC          0-1
+           URA SC Kampala   v SC Villa Kampala  0-0
+
+▪ Matchday 9
+  Tue Nov 7
+           Bright Stars FC  v BUL FC            1-0
+           Masavu FC        v URA SC Kampala    0-2
+           Onduparaka FC    v Mbarara City      0-0
+           Police FC        v Maroons FC        2-2
+           Soana FC         v UPDF FC Bombo     1-0
+  Fri Nov 24
+           SC Villa Kampala v Express FC        1-0
+           Proline SC       v KCCA FC           2-1
+           Vipers SC        v Kirinya-Jinja SS  2-0
+
+▪ Matchday 10
+  Wed Nov 15
+           Bright Stars FC  v Onduparaka FC     2-1
+           BUL FC           v SC Villa Kampala  0-1
+           Express FC       v Masavu FC         1-2
+           KCCA FC          v Police FC         2-0
+           Kirinya-Jinja SS v Mbarara City      1-0
+           Maroons FC       v Soana FC          0-0
+           UPDF FC Bombo    v Vipers SC         1-1
+           URA SC Kampala   v Proline SC        1-1
+
+▪ Matchday 11
+  Sat Nov 18
+           Masavu FC        v BUL FC            1-0
+           Mbarara City     v UPDF FC Bombo     2-1
+           Onduparaka FC    v Kirinya-Jinja SS  1-0
+           Police FC        v URA SC Kampala    2-1
+           Proline SC       v Express FC        1-2
+           Soana FC         v KCCA FC           0-4
+           SC Villa Kampala v Bright Stars FC   1-0
+           Vipers SC        v Maroons FC        1-1
+
+▪ Matchday 12
+  Tue Nov 21
+           Bright Stars FC  v Masavu FC         1-1
+           BUL FC           v Proline SC        1-0
+           Express FC       v Police FC         0-1
+           KCCA FC          v Vipers SC         3-1
+           Maroons FC       v Mbarara City      0-0
+           UPDF FC Bombo    v Kirinya-Jinja SS  0-1
+           URA SC Kampala   v Soana FC          1-0
+           SC Villa Kampala v Onduparaka FC     1-0
+
+▪ Matchday 13
+  Tue Nov 28
+           Kirinya-Jinja SS v Maroons FC        2-2
+           Masavu FC        v SC Villa Kampala  0-3
+           Mbarara City     v KCCA FC           0-0
+           Onduparaka FC    v UPDF FC Bombo     2-1
+           Police FC        v BUL FC            0-1
+           Proline SC       v Bright Stars FC   2-0
+           Soana FC         v Express FC        1-0
+           Vipers SC        v URA SC Kampala    1-2
+
+▪ Matchday 14
+  Tue Dec 19
+           Bright Stars FC  v Police FC         0-0
+           BUL FC           v Soana FC          2-0
+           Maroons FC       v UPDF FC Bombo     1-1
+           Masavu FC        v Onduparaka FC     2-1
+           URA SC Kampala   v Mbarara City      1-1
+  Wed Dec 20
+           Express FC       v Vipers SC         1-2
+           KCCA FC          v Kirinya-Jinja SS  2-1
+           SC Villa Kampala v Proline SC        2-1
+
+▪ Matchday 15
+  Fri Dec 22
+           Maroons FC       v BUL FC            1-0
+           Mbarara City     v Masavu FC         1-0
+           Soana FC         v Police FC         2-1
+           UPDF FC Bombo    v Bright Stars FC   2-1
+           URA SC Kampala   v Onduparaka FC     0-1
+  Sat Dec 23
+           KCCA FC          v Express FC        1-0
+           Kirinya-Jinja SS v SC Villa Kampala  1-1
+           Vipers SC        v Proline SC        3-0
+
+▪ Matchday 16
+  Sat Feb 10 2018
+           BUL FC           v URA SC Kampala    1-0
+           Masavu FC        v UPDF FC Bombo     1-1
+           Onduparaka FC    v Express FC        0-0
+           Police FC        v Mbarara City      0-0
+           Proline SC       v Kirinya-Jinja SS  0-1
+           SC Villa Kampala v Maroons FC        0-0
+           Soana FC         v Vipers SC         0-1
+  Sat May 19
+           Bright Stars FC  v KCCA FC           1-2
+
+▪ Matchday 17
+  Tue Feb 13
+           Vipers SC        v Onduparaka FC     2-0
+           Maroons FC       v Masavu FC         0-0
+           UPDF FC Bombo    v Proline SC        1-0
+           Express FC       v BUL FC            2-0
+           URA SC Kampala   v Bright Stars FC   1-0
+           Kirinya-Jinja SS v Police FC         2-0
+           Mbarara City     v Soana FC          0-0
+  Thu Feb 15
+           KCCA FC          v SC Villa Kampala  1-0
+
+▪ Matchday 18
+  Fri Feb 16
+           Proline SC       v Maroons FC        0-1
+  Tue Feb 20
+           Soana FC         v Kirinya-Jinja SS  2-2
+           Onduparaka FC    v BUL FC            1-0
+           Police FC        v UPDF FC Bombo     1-2
+           Vipers SC        v Mbarara City      2-0
+           Bright Stars FC  v Express FC        2-1
+  Wed Feb 28
+           SC Villa Kampala v URA SC Kampala    3-0
+           Masavu FC        v KCCA FC           0-0
+
+▪ Matchday 19
+  Fri Mar 2
+           Maroons FC       v Vipers SC         1-1
+           Express FC       v Proline SC        0-0
+  Sat Mar 3
+           UPDF FC Bombo    v Mbarara City      1-0
+           BUL FC           v Masavu FC         1-1
+           KCCA FC          v Soana FC          1-0
+           URA SC Kampala   v Police FC         2-0
+           Kirinya-Jinja SS v Onduparaka FC     1-0
+           Bright Stars FC  v SC Villa Kampala  1-1
+
+▪ Matchday 20
+  Thu Mar 8
+           Mbarara City     v Maroons FC        1-2
+  Fri Mar 9
+           Kirinya-Jinja SS v UPDF FC Bombo     3-0
+           Masavu FC        v Bright Stars FC   1-1
+           Proline SC       v BUL FC            0-1
+  Sat Mar 10
+           Police FC        v Express FC        4-3
+           Onduparaka FC    v SC Villa Kampala  0-1
+           Soana FC         v URA SC Kampala    1-0
+  Fri Apr 27
+           Vipers SC        v KCCA FC           3-2
+
+▪ Matchday 21
+  Tue Mar 13
+           BUL FC           v Police FC         3-2
+           Bright Stars FC  v Proline SC        0-0
+           Express FC       v Soana FC          4-0
+  Wed Mar 14
+           UPDF FC Bombo    v Onduparaka FC     0-0
+           URA SC Kampala   v Vipers SC         0-1
+           SC Villa Kampala v Masavu FC         1-0
+           Maroons FC       v Kirinya-Jinja SS  1-2
+  Tue Apr 3
+           KCCA FC          v Mbarara City      1-1
+
+▪ Matchday 22
+  Fri Mar 30
+           Kirinya-Jinja SS v KCCA FC           0-1
+           Mbarara City     v URA SC Kampala    1-1
+           Onduparaka FC    v Masavu FC         3-0
+           Police FC        v Bright Stars FC   0-0
+           Soana FC         v BUL FC            3-1
+           UPDF FC Bombo    v Maroons FC        0-0
+  Mon May 21
+           Proline SC       v SC Villa Kampala  0-0
+  Tue May 22
+           Vipers SC        v Express FC        5-0
+
+▪ Matchday 23
+  Tue Apr 3
+           Kirinya-Jinja SS v Express FC        2-0
+           Vipers SC        v Bright Stars FC   3-2
+  Wed Apr 4
+           Soana FC         v SC Villa Kampala  0-2
+           Proline SC       v Onduparaka FC     0-1
+           UPDF FC Bombo    v URA SC Kampala    1-0
+           Police FC        v Masavu FC         2-1
+  Thu Apr 12
+           Maroons FC       v KCCA FC           0-0
+  Wed Apr 18
+           Mbarara City     v BUL FC            2-1
+
+▪ Matchday 24
+  Mon Apr 9
+           KCCA FC          v UPDF FC Bombo     2-0
+           Onduparaka FC    v Maroons FC        0-0
+  Wed Apr 11
+           Masavu FC        v Proline SC        1-1
+           Bright Stars FC  v Soana FC          2-2
+           Express FC       v Mbarara City      1-0
+           BUL FC           v Vipers SC         0-0
+           URA SC Kampala   v Kirinya-Jinja SS  2-0
+           SC Villa Kampala v Police FC         1-0
+
+▪ Matchday 25
+  Tue Apr 17
+           SC Villa Kampala v Vipers SC         0-1
+           Express FC       v UPDF FC Bombo     2-0
+           Onduparaka FC    v KCCA FC           1-1
+           Proline SC       v Police FC         3-1
+  Wed Apr 18
+           Masavu FC        v Soana FC          1-0
+  Fri Apr 20
+           URA SC Kampala   v Maroons FC        1-1
+  Sat Apr 21
+           Bright Stars FC  v Mbarara City      1-0
+           BUL FC           v Kirinya-Jinja SS  1-1
+
+▪ Matchday 26
+  Tue Apr 24
+           KCCA FC          v URA SC Kampala    7-2
+           Soana FC         v Proline SC        1-3
+           UPDF FC Bombo    v BUL FC            0-3 [awarded]
+           Vipers SC        v Masavu FC         3-1
+  Fri Apr 27
+           Police FC        v Onduparaka FC     0-5
+  Sat Apr 28
+           Kirinya-Jinja SS v Bright Stars FC   1-2
+           Maroons FC       v Express FC        1-1
+           Mbarara City     v SC Villa Kampala  1-1
+
+▪ Matchday 27
+  Tue May 1
+           Bright Stars FC  v UPDF FC Bombo     0-0
+           BUL FC           v Maroons FC        2-0
+           Express FC       v KCCA FC           1-2
+           Police FC        v Soana FC          1-0
+           Proline SC       v Vipers SC         1-3
+  Wed May 2
+           Masavu FC        v Mbarara City      1-1
+           Onduparaka FC    v URA SC Kampala    0-0
+           SC Villa Kampala v Kirinya-Jinja SS  2-0
+
+▪ Matchday 28
+  Fri May 4
+           Vipers SC        v Police FC         2-0
+           Maroons FC       v Bright Stars FC   0-0
+  Sat May 5
+           Kirinya-Jinja SS v Masavu FC         1-1
+           Mbarara City     v Proline SC        1-1
+           Soana FC         v Onduparaka FC     0-1
+           UPDF FC Bombo    v SC Villa Kampala  1-0
+           URA SC Kampala   v Express FC        1-1
+  Tue May 22
+           KCCA FC          v BUL FC            2-1
+
+▪ Matchday 29
+  Tue May 8
+           URA SC Kampala   v Masavu FC         0-0
+           KCCA FC          v Proline SC        2-0
+           Kirinya-Jinja SS v Vipers SC         1-1
+  Wed May 9
+           Mbarara City     v Onduparaka FC     1-0
+  Fri May 11
+           Express FC       v SC Villa Kampala  0-0
+           BUL FC           v Bright Stars FC   1-2
+           Maroons FC       v Police FC         0-1
+           UPDF FC Bombo    v Soana FC          1-2
+
+▪ Matchday 30
+  Fri May 25
+           Masavu FC        v Express FC        0-1
+           Mbarara City     v Kirinya-Jinja SS  0-2
+           Onduparaka FC    v Bright Stars FC   2-0
+           Police FC        v KCCA FC           2-2
+           Proline SC       v URA SC Kampala    1-2
+           Soana FC         v Maroons FC        0-0
+           SC Villa Kampala v BUL FC            0-1
+           Vipers SC        v UPDF FC Bombo     4-1

@@ -1,0 +1,272 @@
+= Uganda | Premier League 2010/2011
+
+# Date       Fri Sep 17 2010 - Fri Jun 03 2011 (259d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tableso/oeg2011.html
+
+
+▪ Matchday 1
+  Fri Sep 17 2010
+           Express FC              v URA SC Kampala           1-1
+           Vipers SC               v Masaka Local Council FC  1-0
+           Maroons FC              v Gulu United FC Gulu      0-0
+           Victors FC Kampala      v KCCA FC                  0-1
+           Police FC               v Proline SC               0-2
+           Fire Masters Kampala    v UTODA FC Kampala         3-1
+  Tue Oct 12
+           SC Villa Kampala        v Simba SC                 0-1
+
+▪ Matchday 2
+  Tue Sep 21
+           URA SC Kampala          v Simba SC                 1-0
+           Proline SC              v SC Villa Kampala         0-0
+           Gulu United FC Gulu     v Police FC                0-2
+           UTODA FC Kampala        v Victors FC Kampala       1-1
+           Fire Masters Kampala    v Express FC               0-1
+           Masaka Local Council FC v Maroons FC               0-1
+
+▪ Matchday 3
+  Fri Sep 24
+           SC Villa Kampala        v URA SC Kampala           1-1
+           Vipers SC               v KCCA FC                  1-3
+           Express FC              v Victors FC Kampala       0-0
+           Simba SC                v Fire Masters Kampala     1-0
+           Gulu United FC Gulu     v Proline SC               1-4
+           Masaka Local Council FC v Police FC                1-0
+
+▪ Matchday 4
+  Tue Oct 12
+           KCCA FC                 v Maroons FC               2-0
+  Fri Oct 15
+           Fire Masters Kampala    v SC Villa Kampala         0-2
+           Proline SC              v Masaka Local Council FC  2-1
+           Victors FC Kampala      v Simba SC                 2-0
+           Police FC               v Express FC               0-0
+  Tue Oct 26
+           UTODA FC Kampala        v Vipers SC                0-0
+           Gulu United FC Gulu     v URA SC Kampala           0-0
+
+▪ Matchday 5
+  Tue Oct 19
+           SC Villa Kampala        v Victors FC Kampala       1-1
+           Vipers SC               v Express FC               2-1
+  Fri Oct 22
+           Fire Masters Kampala    v URA SC Kampala           1-4
+           UTODA FC Kampala        v Maroons FC               0-0
+           KCCA FC                 v Police FC                1-0
+           Gulu United FC Gulu     v Masaka Local Council FC  1-2
+           Simba SC                v Proline SC               1-1
+
+▪ Matchday 6
+  Fri Oct 29
+           Police FC               v Vipers SC                0-1
+           Proline SC              v KCCA FC                  1-2
+           Gulu United FC Gulu     v UTODA FC Kampala         1-2
+           Express FC              v Maroons FC               2-0
+           Masaka Local Council FC v Fire Masters Kampala     1-2
+           Victors FC Kampala      v URA SC Kampala           0-1
+  Tue Nov 2
+           Maroons FC              v Simba SC                 2-1
+           Vipers SC               v SC Villa Kampala         1-0
+           Fire Masters Kampala    v Victors FC Kampala       2-2
+           UTODA FC Kampala        v Proline SC               0-2
+  Tue Nov 16
+           KCCA FC                 v Gulu United FC Gulu      1-0
+           SC Villa Kampala        v Maroons FC               2-2
+           Simba SC                v Police FC                1-1
+  Fri Nov 19
+           KCCA FC                 v Masaka Local Council FC  2-1
+           Victors FC Kampala      v Gulu United FC Gulu      2-0
+           Fire Masters Kampala    v Police FC                2-2
+           Simba SC                v UTODA FC Kampala         0-1
+  Tue Nov 23
+           Proline SC              v Maroons FC               2-0
+           Police FC               v SC Villa Kampala         1-0
+           Masaka Local Council FC v Victors FC Kampala       0-0
+  Fri Nov 26
+           UTODA FC Kampala        v Masaka Local Council FC  2-2
+           Simba SC                v Gulu United FC Gulu      1-0
+  Tue Nov 30
+           Gulu United FC Gulu     v Fire Masters Kampala     0-1
+           Police FC               v UTODA FC Kampala         2-1
+           Masaka Local Council FC v SC Villa Kampala         0-2
+  Fri Dec 3
+           Simba SC                v Masaka Local Council FC  1-0
+           Fire Masters Kampala    v Maroons FC               1-1
+  Tue Dec 7
+           Express FC              v Proline SC               1-1
+  Fri Dec 10
+           Express FC              v KCCA FC                  1-0
+  Tue Dec 14
+           UTODA FC Kampala        v Express FC               0-1
+  Fri Dec 17
+           Vipers SC               v Fire Masters Kampala     0-3 [awarded]
+           URA SC Kampala          v KCCA FC                  1-0
+  Tue Dec 21
+           Maroons FC              v URA SC Kampala           0-0
+           Proline SC              v Vipers SC                0-1
+  Tue Jan 4 2011
+           Gulu United FC Gulu     v Express FC               0-0
+  Fri Jan 7
+           UTODA FC Kampala        v SC Villa Kampala         0-3
+  Tue Jan 11
+           Simba SC                v Express FC               1-0
+           Police FC               v Victors FC Kampala       0-1
+  Fri Jan 14
+           Express FC              v SC Villa Kampala         0-1
+           Maroons FC              v Victors FC Kampala       1-1
+  Tue Jan 18
+           Maroons FC              v Police FC                0-1
+           Masaka Local Council FC v Express FC               0-1
+           SC Villa Kampala        v Gulu United FC Gulu      4-0
+  Thu Jan 20
+           Victors FC Kampala      v Vipers SC                2-1
+           Fire Masters Kampala    v KCCA FC                  0-3
+           URA SC Kampala          v UTODA FC Kampala         3-1
+  Sat Jan 22
+           SC Villa Kampala        v KCCA FC                  0-0
+           Vipers SC               v Simba SC                 0-1
+           Masaka Local Council FC v URA SC Kampala           1-0
+  Mon Jan 24
+           Proline SC              v Fire Masters Kampala     1-0
+           URA SC Kampala          v Police FC                3-0
+           Gulu United FC Gulu     v Vipers SC                0-1
+  Wed Jan 26
+           KCCA FC                 v UTODA FC Kampala         2-0
+  Thu Jan 27
+           Maroons FC              v Vipers SC                1-2
+  Tue Feb 22
+           URA SC Kampala          v Vipers SC                0-0
+           Proline SC              v Victors FC Kampala       0-1
+           KCCA FC                 v Simba SC                 1-0
+  Fri Feb 25
+           Proline SC              v URA SC Kampala           0-2
+
+▪ Matchday 14
+  Tue Mar 1
+           KCCA FC                 v SC Villa Kampala         0-0
+           Fire Masters Kampala    v Simba SC                 0-1
+           Victors FC Kampala      v UTODA FC Kampala         2-1
+           Express FC              v Masaka Local Council FC  1-1
+           Police FC               v Gulu United FC Gulu      2-0 [awarded]
+  Fri Mar 4
+           Vipers SC               v Maroons FC               1-0
+           URA SC Kampala          v Proline SC               2-0
+
+▪ Matchday 15
+  Fri Mar 4
+           Gulu United FC Gulu     v KCCA FC                  0-1
+           UTODA FC Kampala        v Police FC                2-1
+           Victors FC Kampala      v Fire Masters Kampala     5-2
+  Tue Mar 8
+           SC Villa Kampala        v Vipers SC                1-1
+  Fri Mar 11
+           URA SC Kampala          v Masaka Local Council FC  2-0
+           Maroons FC              v Express FC               0-0
+           Proline SC              v Simba SC                 1-1
+
+▪ Matchday 16
+  Tue Mar 15
+           Express FC              v Gulu United FC Gulu      1-0
+           Maroons FC              v Proline SC               1-1
+           Simba SC                v URA SC Kampala           1-2
+           Vipers SC               v Police FC                0-1
+           Masaka Local Council FC v UTODA FC Kampala         1-1
+  Wed Mar 16
+           SC Villa Kampala        v Fire Masters Kampala     1-0
+  Wed Apr 27
+           KCCA FC                 v Victors FC Kampala       0-0
+
+▪ Matchday 17
+  Fri Apr 1
+           Masaka Local Council FC v KCCA FC                  1-0
+           Proline SC              v Express FC               0-0
+           Gulu United FC Gulu     v SC Villa Kampala         0-1
+           Police FC               v Maroons FC               0-0
+           Fire Masters Kampala    v Vipers SC                0-0
+           UTODA FC Kampala        v URA SC Kampala           2-1
+  Tue Apr 5
+           Police FC               v Fire Masters Kampala     0-0
+           Gulu United FC Gulu     v Simba SC                 0-2
+           KCCA FC                 v Vipers SC                1-3
+           URA SC Kampala          v SC Villa Kampala         1-0
+  Fri Apr 8
+           URA SC Kampala          v Gulu United FC Gulu      3-0
+           Simba SC                v KCCA FC                  1-1
+           Express FC              v Fire Masters Kampala     1-0
+           Maroons FC              v UTODA FC Kampala         0-0
+  Tue Apr 12
+           URA SC Kampala          v Express FC               3-1
+  Fri Apr 15
+           Simba SC                v Maroons FC               1-0
+  Tue Apr 19
+           Simba SC                v Victors FC Kampala       1-1
+           KCCA FC                 v Proline SC               1-0
+           Gulu United FC Gulu     v Maroons FC               2-1
+           Express FC              v UTODA FC Kampala         3-0
+           Masaka Local Council FC v Vipers SC                0-1
+           URA SC Kampala          v Fire Masters Kampala     3-2
+  Mon Apr 25
+           Fire Masters Kampala    v Proline SC               2-3
+           Maroons FC              v Masaka Local Council FC  1-0
+           Vipers SC               v URA SC Kampala           2-1
+  Tue Apr 26
+           Express FC              v Simba SC                 0-1
+           SC Villa Kampala        v UTODA FC Kampala         2-1
+  Tue May 3
+           Police FC               v URA SC Kampala           0-1
+           SC Villa Kampala        v Proline SC               0-0
+           KCCA FC                 v Fire Masters Kampala     0-0
+           Victors FC Kampala      v Masaka Local Council FC  3-1
+  Fri May 6
+           Simba SC                v SC Villa Kampala         0-0
+           Express FC              v Vipers SC                0-1
+           Masaka Local Council FC v Gulu United FC Gulu      1-0
+           Proline SC              v UTODA FC Kampala         2-0
+           URA SC Kampala          v Maroons FC               1-0
+           Victors FC Kampala      v Police FC                2-1
+  Tue May 10
+           Vipers SC               v Gulu United FC Gulu      4-0
+           Express FC              v Police FC                0-0
+           Victors FC Kampala      v Maroons FC               0-1
+           UTODA FC Kampala        v Fire Masters Kampala     0-0
+           Masaka Local Council FC v Simba SC                 0-1
+  Tue May 17
+           URA SC Kampala          v Victors FC Kampala       2-1
+           KCCA FC                 v Express FC               2-1
+           Simba SC                v Vipers SC                1-0
+           SC Villa Kampala        v Police FC                1-0
+  Fri May 20
+           Maroons FC              v KCCA FC                  0-1
+           Vipers SC               v Proline SC               1-1
+           Fire Masters Kampala    v Masaka Local Council FC  1-2
+           SC Villa Kampala        v Victors FC Kampala       0-0
+  Mon May 23
+           SC Villa Kampala        v Masaka Local Council FC  0-1
+           Proline SC              v Police FC                0-2
+  Tue May 24
+           KCCA FC                 v URA SC Kampala           1-2
+           UTODA FC Kampala        v Simba SC                 1-0
+           Gulu United FC Gulu     v Victors FC Kampala       0-5
+  Fri May 27
+           Maroons FC              v SC Villa Kampala         0-0
+           Vipers SC               v UTODA FC Kampala         0-1
+           Fire Masters Kampala    v Gulu United FC Gulu      1-2
+           Masaka Local Council FC v Proline SC               1-0
+           Police FC               v Simba SC                 1-0
+           Victors FC Kampala      v Express FC               0-1
+  Mon May 30
+           Vipers SC               v Victors FC Kampala       2-0
+           UTODA FC Kampala        v KCCA FC                  1-0
+  Tue May 31
+           Proline SC              v Gulu United FC Gulu      2-2
+           Police FC               v Masaka Local Council FC  1-2
+  Wed Jun 1
+           SC Villa Kampala        v Express FC               0-0
+  Thu Jun 2
+           Police FC               v KCCA FC                  0-0
+  Fri Jun 3
+           UTODA FC Kampala        v Gulu United FC Gulu      0-2
+           Proline SC              v Victors FC Kampala       2-1
+           Maroons FC              v Fire Masters Kampala     1-0

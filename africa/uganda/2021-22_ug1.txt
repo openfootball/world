@@ -1,0 +1,405 @@
+= Uganda | Premier League 2021/2022
+
+# Date       Fri Oct 15 2021 - Sat May 21 2022 (218d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tableso/oeg2022.html
+# Left out   Onduparaka FC v KCCA FC  2021-12-27 (abandoned)
+
+
+▪ Matchday 1
+  Fri Oct 15 2021
+           Express FC        v Arua Hill SC       0-2
+           Mbarara City      v Bright Stars FC    3-1
+           Onduparaka FC     v UPDF FC Bombo      1-1
+  Sun Oct 17
+           Police FC         v Vipers SC          0-2
+           Wakiso Giants FC  v KCCA FC            0-3
+  Mon Oct 18
+           Gaddafi Modern FC v Busoga United FC   0-2
+  Tue Nov 23
+           URA SC Kampala    v Tooro United FC    6-1
+           SC Villa Kampala  v BUL FC             1-2
+
+▪ Matchday 2
+  Fri Oct 22
+           Bright Stars FC   v Onduparaka FC      0-1
+           BUL FC            v Police FC          2-1
+           Vipers SC         v Wakiso Giants FC   5-0
+  Sat Oct 23
+           KCCA FC           v Gaddafi Modern FC  2-1
+           Tooro United FC   v Mbarara City       1-0
+           UPDF FC Bombo     v Express FC         1-0
+  Tue Dec 14
+           Arua Hill SC      v SC Villa Kampala   2-2
+  Fri Feb 4 2022
+           Busoga United FC  v URA SC Kampala     1-3
+
+▪ Matchday 3
+  Tue Oct 26 2021
+           BUL FC            v Express FC         0-1
+           Police FC         v Wakiso Giants FC   0-1
+           Tooro United FC   v Gaddafi Modern FC  1-1
+           Arua Hill SC      v Onduparaka FC      0-0
+  Wed Oct 27
+           Busoga United FC  v KCCA FC            0-1
+  Sat Nov 6
+           UPDF FC Bombo     v Mbarara City       1-0
+  Tue Feb 1 2022
+           Bright Stars FC   v URA SC Kampala     0-3
+  Wed Feb 2
+           Vipers SC         v SC Villa Kampala   3-0
+
+▪ Matchday 4
+  Fri Oct 29 2021
+           Mbarara City      v Arua Hill SC       2-1
+           URA SC Kampala    v UPDF FC Bombo      3-1
+           SC Villa Kampala  v Police FC          1-0
+           Gaddafi Modern FC v Bright Stars FC    1-0
+  Sat Oct 30
+           Express FC        v Vipers SC          2-2
+           KCCA FC           v Tooro United FC    2-0
+           Onduparaka FC     v BUL FC             0-2
+           Wakiso Giants FC  v Busoga United FC   1-0
+
+▪ Matchday 5
+  Tue Nov 2
+           Arua Hill SC      v URA SC Kampala     3-2
+           Bright Stars FC   v KCCA FC            1-1
+           Police FC         v Express FC         1-2
+           Vipers SC         v Onduparaka FC      1-0
+           BUL FC            v Mbarara City       1-0
+           UPDF FC Bombo     v Gaddafi Modern FC  2-2
+  Wed Nov 3
+           SC Villa Kampala  v Wakiso Giants FC   1-3
+  Fri Nov 5
+           Tooro United FC   v Busoga United FC   1-3
+
+▪ Matchday 6
+  Fri Nov 19
+           Busoga United FC  v Bright Stars FC    0-0
+           Gaddafi Modern FC v Arua Hill SC       1-0
+           KCCA FC           v UPDF FC Bombo      2-1
+           Mbarara City      v Vipers SC          1-2
+           Wakiso Giants FC  v Tooro United FC    3-0
+  Sat Nov 20
+           Express FC        v SC Villa Kampala   0-0
+           Onduparaka FC     v Police FC          1-0
+           URA SC Kampala    v BUL FC             2-2
+
+▪ Matchday 7
+  Fri Nov 26
+           Arua Hill SC      v KCCA FC            0-1
+           Bright Stars FC   v Tooro United FC    1-0
+           Express FC        v Wakiso Giants FC   1-0
+           Police FC         v Mbarara City       0-0
+           UPDF FC Bombo     v Busoga United FC   2-1
+           SC Villa Kampala  v Onduparaka FC      2-1
+  Sat Nov 27
+           Vipers SC         v URA SC Kampala     0-2
+  Sun Nov 28
+           BUL FC            v Gaddafi Modern FC  1-1
+
+▪ Matchday 8
+  Tue Nov 30
+           Busoga United FC  v Arua Hill SC       0-1
+           Mbarara City      v SC Villa Kampala   1-0
+           Onduparaka FC     v Express FC         1-1
+           Tooro United FC   v UPDF FC Bombo      2-4
+           URA SC Kampala    v Police FC          0-0
+           Wakiso Giants FC  v Bright Stars FC    4-2
+  Wed Dec 1
+           Gaddafi Modern FC v Vipers SC          1-3
+           KCCA FC           v BUL FC             3-1
+
+▪ Matchday 9
+  Sun Dec 5
+           Arua Hill SC      v Tooro United FC    3-1
+           UPDF FC Bombo     v Bright Stars FC    2-1
+           Vipers SC         v KCCA FC            2-2
+  Tue Dec 7
+           BUL FC            v Busoga United FC   5-0
+           Express FC        v Mbarara City       2-0
+           Onduparaka FC     v Wakiso Giants FC   1-1
+           Police FC         v Gaddafi Modern FC  2-2
+           SC Villa Kampala  v URA SC Kampala     2-2
+
+▪ Matchday 10
+  Fri Dec 10
+           Gaddafi Modern FC v SC Villa Kampala   2-1
+           KCCA FC           v Police FC          3-1
+           Tooro United FC   v BUL FC             1-3
+           Bright Stars FC   v Arua Hill SC       0-0
+  Sat Dec 11
+           Busoga United FC  v Vipers SC          1-4
+           Mbarara City      v Onduparaka FC      3-2
+           URA SC Kampala    v Express FC         0-0
+           Wakiso Giants FC  v UPDF FC Bombo      1-0
+
+▪ Matchday 11
+  Fri Dec 17
+           BUL FC            v Bright Stars FC    0-0
+           Express FC        v Gaddafi Modern FC  1-0
+           Mbarara City      v Wakiso Giants FC   0-0
+           Onduparaka FC     v URA SC Kampala     1-1
+  Sat Dec 18
+           Arua Hill SC      v UPDF FC Bombo      2-1
+           Police FC         v Busoga United FC   3-1
+           SC Villa Kampala  v KCCA FC            1-1
+           Vipers SC         v Tooro United FC    1-0
+
+▪ Matchday 12
+  Tue Dec 21
+           Bright Stars FC   v Vipers SC          0-1
+           Gaddafi Modern FC v Onduparaka FC      2-2
+           Tooro United FC   v Police FC          1-3
+  Wed Dec 22
+           Busoga United FC  v SC Villa Kampala   0-1
+           KCCA FC           v Express FC         0-0
+           UPDF FC Bombo     v BUL FC             1-1
+           URA SC Kampala    v Mbarara City       2-0
+           Wakiso Giants FC  v Arua Hill SC       1-2
+
+▪ Matchday 13
+  Mon Dec 27
+           SC Villa Kampala  v Tooro United FC    4-0
+           Vipers SC         v UPDF FC Bombo      7-2
+  Tue Dec 28
+           BUL FC            v Arua Hill SC       4-0
+           URA SC Kampala    v Wakiso Giants FC   1-1
+           Express FC        v Busoga United FC   4-0
+  Wed Dec 29
+           Mbarara City      v Gaddafi Modern FC  0-1
+           Police FC         v Bright Stars FC    5-0
+  Thu Feb 3 2022
+           Onduparaka FC     v KCCA FC            1-1
+
+▪ Matchday 14
+  Tue Jan 4
+           Arua Hill SC      v Vipers SC          1-0
+           Bright Stars FC   v SC Villa Kampala   1-0
+           Gaddafi Modern FC v URA SC Kampala     1-1
+           Tooro United FC   v Express FC         0-2
+           UPDF FC Bombo     v Police FC          0-1
+           Wakiso Giants FC  v BUL FC             4-3
+  Wed Jan 5
+           Busoga United FC  v Onduparaka FC      2-0
+           KCCA FC           v Mbarara City       1-0
+
+▪ Matchday 15
+  Fri Jan 7
+           Express FC        v Bright Stars FC    1-1
+           Gaddafi Modern FC v Wakiso Giants FC   1-0
+  Sat Jan 8
+           Onduparaka FC     v Tooro United FC    4-2
+           URA SC Kampala    v KCCA FC            1-0
+           SC Villa Kampala  v UPDF FC Bombo      0-0
+           Vipers SC         v BUL FC             1-1
+  Sun Jan 9
+           Mbarara City      v Busoga United FC   1-1
+           Police FC         v Arua Hill SC       0-0
+
+▪ Matchday 16
+  Sat Feb 5
+           Wakiso Giants FC  v Gaddafi Modern FC  4-1
+           Arua Hill SC      v Police FC          2-0
+  Sun Feb 6
+           UPDF FC Bombo     v SC Villa Kampala   0-0
+  Mon Feb 7
+           Bright Stars FC   v Express FC         0-0
+  Tue Feb 8
+           Tooro United FC   v Onduparaka FC      1-0
+           Busoga United FC  v Mbarara City       1-0
+  Wed Feb 9
+           BUL FC            v Vipers SC          1-3
+           KCCA FC           v URA SC Kampala     1-0
+
+▪ Matchday 17
+  Thu Feb 10
+           Police FC         v UPDF FC Bombo      2-2
+  Fri Feb 11
+           Express FC        v Tooro United FC    2-2
+           SC Villa Kampala  v Bright Stars FC    1-2
+  Sat Feb 12
+           URA SC Kampala    v Gaddafi Modern FC  2-1
+           BUL FC            v Wakiso Giants FC   2-0
+           Onduparaka FC     v Busoga United FC   3-1
+           Vipers SC         v Arua Hill SC       3-1
+  Sun Feb 13
+           Mbarara City      v KCCA FC            1-1
+
+▪ Matchday 18
+  Tue Feb 15
+           Wakiso Giants FC  v URA SC Kampala     0-5
+           Bright Stars FC   v Police FC          1-1
+  Wed Feb 16
+           Arua Hill SC      v BUL FC             2-2
+           Tooro United FC   v SC Villa Kampala   1-1
+  Fri Feb 18
+           Busoga United FC  v Express FC         1-0
+           UPDF FC Bombo     v Vipers SC          1-1
+  Sat Feb 19
+           KCCA FC           v Onduparaka FC      3-1
+  Sun Feb 20
+           Gaddafi Modern FC v Mbarara City       1-0
+
+▪ Matchday 19
+  Tue Mar 1
+           Onduparaka FC     v Gaddafi Modern FC  0-0
+           BUL FC            v UPDF FC Bombo      5-1
+           Police FC         v Tooro United FC    4-2
+  Wed Mar 2
+           Arua Hill SC      v Wakiso Giants FC   4-2
+           Vipers SC         v Bright Stars FC    2-1
+  Thu Mar 3
+           SC Villa Kampala  v Busoga United FC   0-1
+           Express FC        v KCCA FC            2-2
+           Mbarara City      v URA SC Kampala     0-0
+
+▪ Matchday 20
+  Tue Mar 8
+           Gaddafi Modern FC v Express FC         1-1
+           URA SC Kampala    v Onduparaka FC      2-1
+  Wed Mar 9
+           UPDF FC Bombo     v Arua Hill SC       1-1
+           Wakiso Giants FC  v Mbarara City       3-1
+  Fri Mar 11
+           Bright Stars FC   v BUL FC             3-0
+           Busoga United FC  v Police FC          0-0
+           Tooro United FC   v Vipers SC          0-3 [awarded]
+  Sat Mar 12
+           KCCA FC           v SC Villa Kampala   0-0
+
+▪ Matchday 21
+  Tue Mar 15
+           UPDF FC Bombo     v Wakiso Giants FC   0-1
+           Police FC         v KCCA FC            1-1
+           Arua Hill SC      v Bright Stars FC    1-0
+  Wed Mar 16
+           Vipers SC         v Busoga United FC   2-0
+           Onduparaka FC     v Mbarara City       1-0
+           SC Villa Kampala  v Gaddafi Modern FC  1-0
+  Fri Mar 18
+           BUL FC            v Tooro United FC    2-0
+           Express FC        v URA SC Kampala     1-1
+
+▪ Matchday 22
+  Fri Mar 25
+           Mbarara City      v Express FC         0-0
+           Tooro United FC   v Arua Hill SC       0-0
+           Busoga United FC  v BUL FC             1-1
+           Wakiso Giants FC  v Onduparaka FC      1-2
+  Sat Mar 26
+           Bright Stars FC   v UPDF FC Bombo      0-0
+           Gaddafi Modern FC v Police FC          0-0
+  Sun Mar 27
+           URA SC Kampala    v SC Villa Kampala   3-1
+  Sat Apr 16
+           KCCA FC           v Vipers SC          1-2
+
+▪ Matchday 23
+  Mon Mar 28
+           Mbarara City      v BUL FC             1-1
+  Tue Mar 29
+           Gaddafi Modern FC v UPDF FC Bombo      1-3
+           Express FC        v Police FC          2-1
+  Wed Mar 30
+           URA SC Kampala    v Arua Hill SC       0-0
+           Busoga United FC  v Tooro United FC    1-0
+           Wakiso Giants FC  v SC Villa Kampala   1-2
+  Tue May 3
+           KCCA FC           v Bright Stars FC    1-0
+           Onduparaka FC     v Vipers SC          0-2
+
+▪ Matchday 24
+  Mon Apr 4
+           BUL FC            v URA SC Kampala     2-0
+  Tue Apr 5
+           UPDF FC Bombo     v KCCA FC            0-3
+           Vipers SC         v Mbarara City       2-0
+  Wed Apr 6
+           Bright Stars FC   v Busoga United FC   1-1
+           Arua Hill SC      v Gaddafi Modern FC  1-1
+  Fri Apr 8
+           Police FC         v Onduparaka FC      1-4
+  Sat Apr 9
+           SC Villa Kampala  v Express FC         1-2
+  Sun Apr 10
+           Tooro United FC   v Wakiso Giants FC   0-1
+
+▪ Matchday 25
+  Mon Apr 11
+           KCCA FC           v Arua Hill SC       0-0
+  Tue Apr 12
+           URA SC Kampala    v Vipers SC          0-3
+           Mbarara City      v Police FC          3-0
+           Busoga United FC  v UPDF FC Bombo      0-2
+  Wed Apr 13
+           Wakiso Giants FC  v Express FC         1-2
+           Tooro United FC   v Bright Stars FC    1-2
+  Fri Apr 15
+           Gaddafi Modern FC v BUL FC             0-2
+           Onduparaka FC     v SC Villa Kampala   1-0
+
+▪ Matchday 26
+  Tue Apr 19
+           SC Villa Kampala  v Mbarara City       2-1
+           Arua Hill SC      v Busoga United FC   2-0
+           UPDF FC Bombo     v Tooro United FC    1-0
+  Wed Apr 20
+           Bright Stars FC   v Wakiso Giants FC   1-0
+           BUL FC            v KCCA FC            1-1
+           Vipers SC         v Gaddafi Modern FC  2-0
+  Fri Apr 22
+           Express FC        v Onduparaka FC      0-2
+           Police FC         v URA SC Kampala     0-2
+
+▪ Matchday 27
+  Fri Apr 29
+           Tooro United FC   v KCCA FC            0-2
+           UPDF FC Bombo     v URA SC Kampala     0-1
+           Vipers SC         v Express FC         3-0
+  Sat Apr 30
+           Bright Stars FC   v Gaddafi Modern FC  1-0
+           BUL FC            v Onduparaka FC      0-0
+  Sun May 1
+           Arua Hill SC      v Mbarara City       2-1
+  Mon May 2
+           Busoga United FC  v Wakiso Giants FC   2-1
+           Police FC         v SC Villa Kampala   0-0
+
+▪ Matchday 28
+  Fri May 6
+           Gaddafi Modern FC v Tooro United FC    7-0
+           Onduparaka FC     v Arua Hill SC       0-3
+  Sat May 7
+           SC Villa Kampala  v Vipers SC          0-0
+           Wakiso Giants FC  v Police FC          1-3
+           Express FC        v BUL FC             2-1
+           KCCA FC           v Busoga United FC   2-1
+           URA SC Kampala    v Bright Stars FC    3-1
+  Sun May 8
+           Mbarara City      v UPDF FC Bombo      1-2
+
+▪ Matchday 29
+  Fri May 13
+           SC Villa Kampala  v Arua Hill SC       2-1
+  Sat May 14
+           Express FC        v UPDF FC Bombo      0-0
+           Gaddafi Modern FC v KCCA FC            1-0
+           Mbarara City      v Tooro United FC    8-2
+           Onduparaka FC     v Bright Stars FC    1-3
+           Police FC         v BUL FC             2-5
+           URA SC Kampala    v Busoga United FC   2-3
+           Wakiso Giants FC  v Vipers SC          1-2
+
+▪ Matchday 30
+  Sat May 21
+           Arua Hill SC      v Express FC         1-0
+           Bright Stars FC   v Mbarara City       2-0
+           BUL FC            v SC Villa Kampala   1-0
+           Busoga United FC  v Gaddafi Modern FC  1-2
+           KCCA FC           v Wakiso Giants FC   0-1
+           Tooro United FC   v URA SC Kampala     0-7
+           UPDF FC Bombo     v Onduparaka FC      1-2
+           Vipers SC         v Police FC          5-0
