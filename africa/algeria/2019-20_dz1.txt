@@ -1,0 +1,280 @@
+= Algeria | Algerian Ligue Professionnelle 1 2019/2020
+
+# Date       Thu Aug 15 2019 - Sun Mar 15 2020 (213d)
+# Teams      16
+# Matches    173
+# Source     https://www.rsssf.org/tablesa/alg2020.html
+
+
+▪ Matchday 1
+  Thu Aug 15 2019
+           NA Hussein Dey        v JS Kabylie             0-0
+           JS Saoura             v CS Constantine         1-0
+           NC Magra              v ASO Chlef              1-0
+           USM Alger             v ES Sétif               2-1
+           CA Bordj Bou Arréridj v CR Belouizdad          1-1
+           US Biskra             v Paradou AC             1-0
+  Fri Aug 16
+           MC Alger              v AS Aïn M'lila          1-1
+  Sat Aug 17
+           MC Oran               v USM Bel Abbès          3-1
+
+▪ Matchday 2
+  Mon Aug 19
+           Paradou AC            v MC Alger               1-2
+           CR Belouizdad         v NC Magra               2-1
+           CS Constantine        v USM Alger              0-0
+           JS Kabylie            v US Biskra              3-2
+  Sat Aug 24
+           ASO Chlef             v NA Hussein Dey         0-0
+           ES Sétif              v MC Oran                1-1
+           USM Bel Abbès         v CA Bordj Bou Arréridj  1-3
+  Mon Sep 16
+           AS Aïn M'lila         v JS Saoura              0-0
+
+▪ Matchday 3
+  Fri Aug 30
+           NC Magra              v USM Bel Abbès          2-1
+           US Biskra             v ASO Chlef              1-0
+  Sat Aug 31
+           CA Bordj Bou Arréridj v ES Sétif               1-0
+           MC Oran               v CS Constantine         1-0
+           Paradou AC            v JS Kabylie             0-3
+           JS Saoura             v MC Alger               0-1
+           NA Hussein Dey        v CR Belouizdad          1-2
+  Sun Sep 1
+           USM Alger             v AS Aïn M'lila          3-2
+
+▪ Matchday 4
+  Wed Sep 11
+           AS Aïn M'lila         v MC Oran                2-1
+  Thu Sep 12
+           CS Constantine        v CA Bordj Bou Arréridj  2-2
+           USM Bel Abbès         v NA Hussein Dey         1-1
+           ES Sétif              v NC Magra               3-0
+  Sat Oct 12
+           ASO Chlef             v JS Kabylie             1-0
+           MC Alger              v USM Alger              3-0 [awarded]
+           JS Saoura             v Paradou AC             1-0
+           CR Belouizdad         v US Biskra              3-2
+
+▪ Matchday 5
+  Sun Sep 15
+           MC Oran               v MC Alger               2-3
+  Mon Sep 23
+           NA Hussein Dey        v ES Sétif               4-3
+  Tue Sep 24
+           NC Magra              v CS Constantine         1-2
+           Paradou AC            v ASO Chlef              1-0
+           JS Kabylie            v CR Belouizdad          0-3 [awarded]
+           CA Bordj Bou Arréridj v AS Aïn M'lila          2-2
+           US Biskra             v USM Bel Abbès          1-2
+  Mon Nov 4
+           USM Alger             v JS Saoura              4-1
+
+▪ Matchday 6
+  Sat Sep 28
+           AS Aïn M'lila         v NC Magra               1-1
+           CS Constantine        v NA Hussein Dey         1-0
+           ES Sétif              v US Biskra              2-0
+  Mon Nov 4
+           USM Bel Abbès         v JS Kabylie             2-1
+  Sat Nov 16
+           CR Belouizdad         v ASO Chlef              1-0
+           JS Saoura             v MC Oran                1-1
+  Sun Nov 17
+           MC Alger              v CA Bordj Bou Arréridj  1-0
+  Thu Jan 2 2020
+           USM Alger             v Paradou AC             1-0
+
+▪ Matchday 7
+  Sat Oct 5 2019
+           NC Magra              v MC Alger               0-0
+           MC Oran               v USM Alger              4-0
+           ASO Chlef             v USM Bel Abbès          0-1
+           US Biskra             v CS Constantine         2-1
+  Sun Oct 6
+           NA Hussein Dey        v AS Aïn M'lila          1-1
+           CA Bordj Bou Arréridj v JS Saoura              1-2
+           JS Kabylie            v ES Sétif               1-0
+           Paradou AC            v CR Belouizdad          0-0
+
+▪ Matchday 8
+  Wed Oct 23
+           AS Aïn M'lila         v US Biskra              3-0
+           MC Alger              v NA Hussein Dey         3-0
+           USM Alger             v CA Bordj Bou Arréridj  3-0
+           ES Sétif              v ASO Chlef              0-1
+           MC Oran               v Paradou AC             0-1
+           USM Bel Abbès         v CR Belouizdad          0-1
+           CS Constantine        v JS Kabylie             3-1
+           JS Saoura             v NC Magra               3-0
+
+▪ Matchday 9
+  Wed Oct 30
+           JS Kabylie            v AS Aïn M'lila          1-0
+           NA Hussein Dey        v JS Saoura              1-0
+           NC Magra              v USM Alger              1-2
+           CR Belouizdad         v ES Sétif               1-0
+           ASO Chlef             v CS Constantine         1-1
+           US Biskra             v MC Alger               0-3 [awarded]
+           CA Bordj Bou Arréridj v MC Oran                1-2
+  Wed Jan 8 2020
+           Paradou AC            v USM Bel Abbès          3-0
+
+▪ Matchday 10
+  Sat Nov 9 2019
+           AS Aïn M'lila         v ASO Chlef              1-0
+           CS Constantine        v CR Belouizdad          1-0
+           MC Oran               v NC Magra               1-0
+           USM Alger             v NA Hussein Dey         0-0
+           ES Sétif              v USM Bel Abbès          2-1
+           JS Saoura             v US Biskra              2-1
+           CA Bordj Bou Arréridj v Paradou AC             2-0
+  Wed Nov 13
+           MC Alger              v JS Kabylie             0-3
+
+▪ Matchday 11
+  Sat Nov 23
+           NC Magra              v CA Bordj Bou Arréridj  1-1
+           CR Belouizdad         v AS Aïn M'lila          1-1
+           USM Bel Abbès         v CS Constantine         2-1
+           Paradou AC            v ES Sétif               1-1
+           JS Kabylie            v JS Saoura              0-0
+           US Biskra             v USM Alger              1-0
+           ASO Chlef             v MC Alger               2-1
+  Sun Nov 24
+           NA Hussein Dey        v MC Oran                0-0
+
+▪ Matchday 12
+  Sat Nov 30
+           MC Alger              v CR Belouizdad          2-2
+           AS Aïn M'lila         v USM Bel Abbès          3-0
+           MC Oran               v US Biskra              0-0
+           CA Bordj Bou Arréridj v NA Hussein Dey         1-0
+           JS Saoura             v ASO Chlef              0-0
+           CS Constantine        v ES Sétif               3-1
+  Thu Jan 16 2020
+           USM Alger             v JS Kabylie             1-0
+  Sun Jan 19
+           NC Magra              v Paradou AC             1-1
+
+▪ Matchday 13
+  Sat Dec 7 2019
+           NA Hussein Dey        v NC Magra               0-1
+           USM Bel Abbès         v MC Alger               3-1
+           CR Belouizdad         v JS Saoura              1-0
+           ES Sétif              v AS Aïn M'lila          4-0
+           US Biskra             v CA Bordj Bou Arréridj  0-0
+  Mon Jan 20 2020
+           ASO Chlef             v USM Alger              0-0
+           JS Kabylie            v MC Oran                1-0
+  Thu Jan 23
+           Paradou AC            v CS Constantine         1-2
+
+▪ Matchday 14
+  Mon Dec 16 2019
+           NC Magra              v US Biskra              1-0
+           AS Aïn M'lila         v CS Constantine         0-0
+           NA Hussein Dey        v Paradou AC             1-3
+           CA Bordj Bou Arréridj v JS Kabylie             1-1
+           MC Oran               v ASO Chlef              1-2
+           JS Saoura             v USM Bel Abbès          0-1
+           USM Alger             v CR Belouizdad          1-0
+  Thu Jan 9 2020
+           MC Alger              v ES Sétif               1-2
+
+▪ Matchday 15
+  Sat Dec 21 2019
+           CR Belouizdad         v MC Oran                1-1
+           ES Sétif              v JS Saoura              2-0
+           JS Kabylie            v NC Magra               3-0
+           Paradou AC            v AS Aïn M'lila          4-1
+           US Biskra             v NA Hussein Dey         2-3
+           ASO Chlef             v CA Bordj Bou Arréridj  0-0
+           CS Constantine        v MC Alger               2-3
+           USM Bel Abbès         v USM Alger              1-0
+
+▪ Matchday 16
+  Sat Feb 1 2020
+           AS Aïn M'lila         v MC Alger               1-0
+           CS Constantine        v JS Saoura              2-2
+           ASO Chlef             v NC Magra               0-0
+           USM Bel Abbès         v MC Oran                1-2
+  Mon Feb 3
+           CR Belouizdad         v CA Bordj Bou Arréridj  4-0
+  Tue Feb 4
+           ES Sétif              v USM Alger              3-1
+  Wed Feb 5
+           JS Kabylie            v NA Hussein Dey         1-0
+  Thu Feb 6
+           Paradou AC            v US Biskra              2-0
+
+▪ Matchday 17
+  Sat Feb 8
+           CA Bordj Bou Arréridj v USM Bel Abbès          2-0
+           NA Hussein Dey        v ASO Chlef              0-3
+           NC Magra              v CR Belouizdad          1-1
+           USM Alger             v CS Constantine         1-3
+           JS Saoura             v AS Aïn M'lila          2-1
+           MC Oran               v ES Sétif               1-1
+  Sun Feb 9
+           US Biskra             v JS Kabylie             1-1
+
+▪ Matchday 18
+  Sat Feb 15
+           MC Alger              v JS Saoura              1-0
+  Mon Feb 17
+           AS Aïn M'lila         v USM Alger              1-1
+           ES Sétif              v CA Bordj Bou Arréridj  3-0
+           ASO Chlef             v US Biskra              2-1
+           CS Constantine        v MC Oran                1-1
+           JS Kabylie            v Paradou AC             0-0
+           USM Bel Abbès         v NC Magra               3-1
+           CR Belouizdad         v NA Hussein Dey         1-0
+
+▪ Matchday 19
+  Sat Feb 22
+           NC Magra              v ES Sétif               0-1
+           US Biskra             v CR Belouizdad          1-0
+           JS Kabylie            v ASO Chlef              4-1
+           NA Hussein Dey        v USM Bel Abbès          1-1
+           Paradou AC            v JS Saoura              0-1
+           MC Oran               v AS Aïn M'lila          3-1
+           CA Bordj Bou Arréridj v CS Constantine         1-3
+  Mon Feb 24
+           USM Alger             v MC Alger               0-1
+
+▪ Matchday 20
+  Thu Feb 27
+           ASO Chlef             v Paradou AC             0-1
+  Sat Feb 29
+           AS Aïn M'lila         v CA Bordj Bou Arréridj  2-0
+           CR Belouizdad         v JS Kabylie             3-1
+           CS Constantine        v NC Magra               1-1
+           ES Sétif              v NA Hussein Dey         2-0
+           USM Bel Abbès         v US Biskra              0-1
+           MC Alger              v MC Oran                1-1
+           JS Saoura             v USM Alger              1-0
+
+▪ Matchday 21
+  Thu Mar 5
+           US Biskra             v ES Sétif               0-2
+           CA Bordj Bou Arréridj v MC Alger               3-0
+           JS Kabylie            v USM Bel Abbès          2-0
+  Sat Mar 7
+           NA Hussein Dey        v CS Constantine         1-0
+           NC Magra              v AS Aïn M'lila          0-1
+           ASO Chlef             v CR Belouizdad          2-2
+           MC Oran               v JS Saoura              1-1
+           Paradou AC            v USM Alger              1-1
+
+▪ Matchday 22
+  Sat Mar 14
+           AS Aïn M'lila         v NA Hussein Dey         1-0
+           USM Alger             v MC Oran                4-1
+           MC Alger              v NC Magra               3-2
+  Sun Mar 15
+           CS Constantine        v US Biskra              3-0
+           ES Sétif              v JS Kabylie             0-0
+           JS Saoura             v CA Bordj Bou Arréridj  1-0
