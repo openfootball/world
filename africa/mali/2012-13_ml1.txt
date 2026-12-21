@@ -1,0 +1,425 @@
+= Mali | Première Division 2012/2013
+
+# Date       Fri Nov 23 2012 - Sat Aug 10 2013 (260d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesm/mali2013.html
+
+
+▪ Matchday 1
+  Fri Nov 23 2012
+           AS de Korofina             v Jeanne d'Arc FC             0-0
+           Onze Créateurs de Niaréla  v JS Centre Salif Kéïta       1-0
+  Sat Nov 24
+           Cercle Olympique de Bamako v CS Duguwolofila de Banamba  1-0
+           AS Bakaridjan de Barouéli  v Stade Malien de Bamako      0-1
+           AS Olympique de Messira    v Office du Niger Sports      2-2
+           AS Nianan de Koulikoro     v AS Bamako                   1-0
+  Thu Nov 29
+           Atar Club                  v AS Réal de Bamako           1-6
+  Wed Dec 26
+           Djoliba AC                 v USFAS Bamako                1-1
+
+▪ Matchday 2
+  Sun Dec 2
+           CS Duguwolofila de Banamba v Jeanne d'Arc FC             1-2
+  Mon Dec 3
+           AS Bamako                  v AS Bakaridjan de Barouéli   2-0
+           Stade Malien de Bamako     v AS Nianan de Koulikoro      3-0
+  Tue Dec 4
+           Cercle Olympique de Bamako v AS de Korofina              2-0
+           AS Réal de Bamako          v JS Centre Salif Kéïta       1-0
+  Wed Dec 5
+           Djoliba AC                 v AS Olympique de Messira     2-0
+           Atar Club                  v Onze Créateurs de Niaréla   0-3
+  Tue Jan 29 2013
+           Office du Niger Sports     v USFAS Bamako                1-2
+
+▪ Matchday 3
+  Sat Dec 8 2012
+           AS Réal de Bamako          v Cercle Olympique de Bamako  0-0
+           Office du Niger Sports     v AS Nianan de Koulikoro      0-5
+  Sun Dec 9
+           Onze Créateurs de Niaréla  v Jeanne d'Arc FC             3-0
+           AS de Korofina             v JS Centre Salif Kéïta       1-1
+           CS Duguwolofila de Banamba v Atar Club                   1-0
+  Mon Dec 10
+           Djoliba AC                 v AS Bakaridjan de Barouéli   1-0
+           AS Bamako                  v AS Olympique de Messira     0-2
+  Tue Jan 22 2013
+           USFAS Bamako               v Stade Malien de Bamako      0-1
+
+▪ Matchday 4
+  Fri Dec 14 2012
+           Atar Club                  v Stade Malien de Bamako      0-5
+  Sat Dec 15
+           AS Olympique de Messira    v AS de Korofina              0-3
+           AS Bakaridjan de Barouéli  v AS Réal de Bamako           3-1
+           Jeanne d'Arc FC            v Office du Niger Sports      2-1
+  Sun Dec 16
+           Djoliba AC                 v Cercle Olympique de Bamako  2-1
+           AS Nianan de Koulikoro     v Onze Créateurs de Niaréla   0-1
+           JS Centre Salif Kéïta      v AS Bamako                   1-0
+  Fri Jan 25 2013
+           CS Duguwolofila de Banamba v USFAS Bamako                0-2
+
+▪ Matchday 5
+  Fri Dec 21 2012
+           AS de Korofina             v AS Nianan de Koulikoro      4-0
+           Onze Créateurs de Niaréla  v AS Olympique de Messira     0-1
+  Sat Dec 22
+           Atar Club                  v Djoliba AC                  0-2
+           CS Duguwolofila de Banamba v AS Bakaridjan de Barouéli   1-0
+           Jeanne d'Arc FC            v AS Bamako                   0-0
+           Office du Niger Sports     v JS Centre Salif Kéïta       0-0
+  Sun Dec 23
+           Cercle Olympique de Bamako v Stade Malien de Bamako      0-1
+  Wed Feb 13 2013
+           AS Réal de Bamako          v USFAS Bamako                3-1
+
+▪ Matchday 6
+  Fri Dec 28 2012
+           AS Bamako                  v Cercle Olympique de Bamako  0-1
+           AS Olympique de Messira    v AS Réal de Bamako           1-1
+  Sat Dec 29
+           AS Bakaridjan de Barouéli  v AS de Korofina              0-2
+           AS Nianan de Koulikoro     v CS Duguwolofila de Banamba  2-0
+           Atar Club                  v Office du Niger Sports      1-2
+           Stade Malien de Bamako     v Jeanne d'Arc FC             2-0
+  Sun Dec 30
+           Djoliba AC                 v JS Centre Salif Kéïta       0-0
+           USFAS Bamako               v Onze Créateurs de Niaréla   0-0
+
+▪ Matchday 7
+  Wed Jan 2 2013
+           CS Duguwolofila de Banamba v Stade Malien de Bamako      0-3
+           AS Bamako                  v AS de Korofina              0-0
+           Onze Créateurs de Niaréla  v Office du Niger Sports      0-1
+  Thu Jan 3
+           Djoliba AC                 v AS Réal de Bamako           0-0
+           AS Bakaridjan de Barouéli  v Cercle Olympique de Bamako  1-2
+  Fri Jan 4
+           AS Olympique de Messira    v JS Centre Salif Kéïta       2-0
+           USFAS Bamako               v Atar Club                   1-2
+  Tue Jan 22
+           Jeanne d'Arc FC            v AS Nianan de Koulikoro      2-1
+
+▪ Matchday 8
+  Sun Jan 6
+           CS Duguwolofila de Banamba v AS de Korofina              1-0
+           Office du Niger Sports     v Djoliba AC                  1-1
+           Onze Créateurs de Niaréla  v AS Réal de Bamako           2-2
+           Stade Malien de Bamako     v AS Bamako                   3-0
+  Mon Jan 7
+           AS Nianan de Koulikoro     v AS Bakaridjan de Barouéli   0-1
+           Jeanne d'Arc FC            v Cercle Olympique de Bamako  0-0
+           AS Olympique de Messira    v USFAS Bamako                1-0
+  Wed Jan 9
+           JS Centre Salif Kéïta      v Atar Club                   2-0
+
+▪ Matchday 9
+  Fri Jan 11
+           AS de Korofina             v Office du Niger Sports      0-1
+  Sat Jan 12
+           AS Bamako                  v Onze Créateurs de Niaréla   1-2
+           AS Nianan de Koulikoro     v JS Centre Salif Kéïta       1-0
+           Stade Malien de Bamako     v AS Réal de Bamako           1-1
+  Sun Jan 13
+           Djoliba AC                 v CS Duguwolofila de Banamba  0-0
+           Jeanne d'Arc FC            v AS Olympique de Messira     1-1
+           AS Bakaridjan de Barouéli  v Atar Club                   0-0
+  Thu Feb 21
+           USFAS Bamako               v Cercle Olympique de Bamako  2-3
+
+▪ Matchday 10
+  Wed Jan 16
+           USFAS Bamako               v AS Nianan de Koulikoro      0-1
+           Cercle Olympique de Bamako v JS Centre Salif Kéïta       2-0
+  Thu Jan 17
+           Djoliba AC                 v AS Bamako                   0-0
+           AS Bakaridjan de Barouéli  v AS Olympique de Messira     2-1
+           AS Réal de Bamako          v Jeanne d'Arc FC             3-2
+           CS Duguwolofila de Banamba v Onze Créateurs de Niaréla   1-0
+  Fri Jan 18
+           Stade Malien de Bamako     v Office du Niger Sports      2-0
+           Atar Club                  v AS de Korofina              1-3
+
+▪ Matchday 11
+  Fri Feb 1
+           AS Nianan de Koulikoro     v Djoliba AC                  2-1
+           JS Centre Salif Kéïta      v CS Duguwolofila de Banamba  1-1
+           Cercle Olympique de Bamako v Onze Créateurs de Niaréla   2-1
+           Jeanne d'Arc FC            v Atar Club                   0-1
+           Office du Niger Sports     v AS Bakaridjan de Barouéli   0-2
+           Stade Malien de Bamako     v AS Olympique de Messira     1-0
+  Mon Feb 4
+           AS Bamako                  v USFAS Bamako                3-0
+           AS de Korofina             v AS Réal de Bamako           0-3
+
+▪ Matchday 12
+  Tue Feb 5
+           Atar Club                  v AS Olympique de Messira     0-2
+           Onze Créateurs de Niaréla  v Djoliba AC                  1-1
+  Thu Feb 7
+           AS Bakaridjan de Barouéli  v Jeanne d'Arc FC             0-0
+           AS Bamako                  v CS Duguwolofila de Banamba  1-4
+           AS de Korofina             v Stade Malien de Bamako      0-4
+           AS Nianan de Koulikoro     v Cercle Olympique de Bamako  1-1
+  Fri Feb 8
+           AS Réal de Bamako          v Office du Niger Sports      4-1
+           JS Centre Salif Kéïta      v USFAS Bamako                1-1
+
+▪ Matchday 13
+  Fri Feb 15
+           Jeanne d'Arc FC            v JS Centre Salif Kéïta       0-1
+           AS Olympique de Messira    v AS Nianan de Koulikoro      1-1
+  Sat Feb 16
+           Cercle Olympique de Bamako v Atar Club                   3-1
+           Office du Niger Sports     v AS Bamako                   3-1
+  Sun Feb 17
+           CS Duguwolofila de Banamba v AS Réal de Bamako           1-1
+           Stade Malien de Bamako     v Djoliba AC                  1-0
+           USFAS Bamako               v AS Bakaridjan de Barouéli   0-0
+  Thu Feb 21
+           AS de Korofina             v Onze Créateurs de Niaréla   1-2
+
+▪ Matchday 14
+  Sat Feb 23
+           AS Réal de Bamako          v AS Bamako                   0-0
+           JS Centre Salif Kéïta      v AS Bakaridjan de Barouéli   0-2
+           Office du Niger Sports     v CS Duguwolofila de Banamba  1-1
+           AS Nianan de Koulikoro     v Atar Club                   2-0
+  Sun Feb 24
+           Onze Créateurs de Niaréla  v Stade Malien de Bamako      0-1
+           AS Olympique de Messira    v Cercle Olympique de Bamako  0-1
+  Mon Feb 25
+           Djoliba AC                 v AS de Korofina              1-0
+           USFAS Bamako               v Jeanne d'Arc FC             1-0
+
+▪ Matchday 15
+  Thu Feb 28
+           JS Centre Salif Kéïta      v Stade Malien de Bamako      1-2
+           AS Réal de Bamako          v AS Nianan de Koulikoro      1-0
+  Fri Mar 1
+           Jeanne d'Arc FC            v Djoliba AC                  1-1
+           Cercle Olympique de Bamako v Office du Niger Sports      3-0
+  Sat Mar 2
+           CS Duguwolofila de Banamba v AS Olympique de Messira     0-1
+  Mon Mar 4
+           AS de Korofina             v USFAS Bamako                0-1
+           AS Bamako                  v Atar Club                   2-1
+  Wed Apr 17
+           AS Bakaridjan de Barouéli  v Onze Créateurs de Niaréla   0-0
+
+▪ Matchday 16
+  Sun Mar 10
+           Office du Niger Sports     v AS Olympique de Messira     1-2
+  Mon Mar 11
+           AS Bamako                  v AS Nianan de Koulikoro      4-1
+           AS Réal de Bamako          v Atar Club                   2-1
+  Tue Mar 12
+           CS Duguwolofila de Banamba v Cercle Olympique de Bamako  0-0
+           Jeanne d'Arc FC            v AS de Korofina              1-1
+  Thu Mar 28
+           Stade Malien de Bamako     v AS Bakaridjan de Barouéli   1-0
+           USFAS Bamako               v Djoliba AC                  0-1
+  Sat Apr 27
+           JS Centre Salif Kéïta      v Onze Créateurs de Niaréla   0-2
+
+▪ Matchday 17
+  Sat Mar 16
+           Jeanne d'Arc FC            v CS Duguwolofila de Banamba  0-1
+           AS de Korofina             v Cercle Olympique de Bamako  0-0
+  Sun Mar 17
+           AS Bakaridjan de Barouéli  v AS Bamako                   1-0
+           JS Centre Salif Kéïta      v AS Réal de Bamako           0-1
+           USFAS Bamako               v Office du Niger Sports      0-1
+  Wed Mar 20
+           AS Nianan de Koulikoro     v Stade Malien de Bamako      0-0
+           AS Olympique de Messira    v Djoliba AC                  0-1
+           Onze Créateurs de Niaréla  v Atar Club                   1-1
+
+▪ Matchday 18
+  Fri Mar 22
+           JS Centre Salif Kéïta      v AS de Korofina              1-0
+  Sat Mar 23
+           AS Nianan de Koulikoro     v Office du Niger Sports      0-0
+           Atar Club                  v CS Duguwolofila de Banamba  0-0
+           AS Olympique de Messira    v AS Bamako                   1-1
+  Sun Mar 24
+           AS Bakaridjan de Barouéli  v Djoliba AC                  0-0
+           Jeanne d'Arc FC            v Onze Créateurs de Niaréla   1-1
+           Stade Malien de Bamako     v USFAS Bamako                2-2
+  Thu Mar 28
+           Cercle Olympique de Bamako v AS Réal de Bamako           1-1
+
+▪ Matchday 19
+  Sat Mar 30
+           Office du Niger Sports     v Jeanne d'Arc FC             1-1
+           Onze Créateurs de Niaréla  v AS Nianan de Koulikoro      2-0
+           Stade Malien de Bamako     v Atar Club                   2-0
+           CS Duguwolofila de Banamba v USFAS Bamako                0-3
+  Sun Mar 31
+           Cercle Olympique de Bamako v Djoliba AC                  1-1
+           AS Bamako                  v JS Centre Salif Kéïta       0-1
+  Mon Apr 1
+           AS Réal de Bamako          v AS Bakaridjan de Barouéli   1-0
+           AS de Korofina             v AS Olympique de Messira     2-2
+
+▪ Matchday 20
+  Sat Apr 6
+           AS Nianan de Koulikoro     v AS de Korofina              2-0
+           AS Bakaridjan de Barouéli  v CS Duguwolofila de Banamba  0-0
+  Mon Apr 8
+           USFAS Bamako               v AS Réal de Bamako           0-1
+           JS Centre Salif Kéïta      v Office du Niger Sports      0-0
+  Tue Apr 9
+           Stade Malien de Bamako     v Cercle Olympique de Bamako  3-0
+           AS Bamako                  v Jeanne d'Arc FC             0-1
+  Wed Apr 10
+           AS Olympique de Messira    v Onze Créateurs de Niaréla   1-5
+           Djoliba AC                 v Atar Club                   5-0
+
+▪ Matchday 21
+  Sat Apr 13
+           Jeanne d'Arc FC            v Stade Malien de Bamako      2-3
+           AS de Korofina             v AS Bakaridjan de Barouéli   2-1
+           CS Duguwolofila de Banamba v AS Nianan de Koulikoro      1-0
+  Sun Apr 14
+           JS Centre Salif Kéïta      v Djoliba AC                  0-5
+           Onze Créateurs de Niaréla  v USFAS Bamako                3-1
+           Office du Niger Sports     v Atar Club                   1-0
+  Mon Apr 15
+           AS Réal de Bamako          v AS Olympique de Messira     1-0
+           Cercle Olympique de Bamako v AS Bamako                   2-1
+
+▪ Matchday 22
+  Sat Apr 27
+           Stade Malien de Bamako     v CS Duguwolofila de Banamba  1-0
+  Thu May 2
+           AS de Korofina             v AS Bamako                   1-1
+           Atar Club                  v USFAS Bamako                1-1
+  Sat May 4
+           AS Nianan de Koulikoro     v Jeanne d'Arc FC             3-1
+           Office du Niger Sports     v Onze Créateurs de Niaréla   1-2
+  Sun May 5
+           AS Réal de Bamako          v Djoliba AC                  0-4
+           Cercle Olympique de Bamako v AS Bakaridjan de Barouéli   0-1
+  Mon May 6
+           JS Centre Salif Kéïta      v AS Olympique de Messira     2-0
+
+▪ Matchday 23
+  Sat May 18
+           AS Bakaridjan de Barouéli  v AS Nianan de Koulikoro      2-1
+  Sun May 19
+           Djoliba AC                 v Office du Niger Sports      1-2
+  Mon May 20
+           AS Réal de Bamako          v Onze Créateurs de Niaréla   1-0
+           Cercle Olympique de Bamako v Jeanne d'Arc FC             1-0
+  Tue May 21
+           AS de Korofina             v CS Duguwolofila de Banamba  0-1
+           USFAS Bamako               v AS Olympique de Messira     1-1
+  Wed May 22
+           AS Bamako                  v Stade Malien de Bamako      1-2
+           Atar Club                  v JS Centre Salif Kéïta       0-4
+
+▪ Matchday 24
+  Fri May 31
+           JS Centre Salif Kéïta      v AS Nianan de Koulikoro      0-1
+  Sat Jun 1
+           Office du Niger Sports     v AS de Korofina              1-0
+           Cercle Olympique de Bamako v USFAS Bamako                1-1
+           AS Olympique de Messira    v Jeanne d'Arc FC             0-1
+  Sun Jun 2
+           Onze Créateurs de Niaréla  v AS Bamako                   2-3
+           Atar Club                  v AS Bakaridjan de Barouéli   0-1
+  Wed Jun 5
+           CS Duguwolofila de Banamba v Djoliba AC                  0-2
+  Wed Jun 26
+           AS Réal de Bamako          v Stade Malien de Bamako      0-1
+
+▪ Matchday 25
+  Fri Jun 7
+           AS de Korofina             v Atar Club                   4-2
+  Sat Jun 8
+           AS Nianan de Koulikoro     v USFAS Bamako                2-1
+           Jeanne d'Arc FC            v AS Réal de Bamako           0-6
+           AS Olympique de Messira    v AS Bakaridjan de Barouéli   1-1
+  Mon Jun 10
+           JS Centre Salif Kéïta      v Cercle Olympique de Bamako  3-1
+           Onze Créateurs de Niaréla  v CS Duguwolofila de Banamba  0-1
+  Tue Jun 11
+           AS Bamako                  v Djoliba AC                  1-3
+  Wed Jun 12
+           Office du Niger Sports     v Stade Malien de Bamako      0-1
+
+▪ Matchday 26
+  Fri Jun 14
+           Atar Club                  v Jeanne d'Arc FC             0-1
+  Sat Jun 15
+           AS Bakaridjan de Barouéli  v Office du Niger Sports      1-0
+           AS Réal de Bamako          v AS de Korofina              3-2
+           CS Duguwolofila de Banamba v JS Centre Salif Kéïta       1-1
+           USFAS Bamako               v AS Bamako                   2-1
+  Mon Jun 17
+           Onze Créateurs de Niaréla  v Cercle Olympique de Bamako  1-1
+           AS Olympique de Messira    v Stade Malien de Bamako      0-2
+  Tue Jun 18
+           Djoliba AC                 v AS Nianan de Koulikoro      2-1
+
+▪ Matchday 27
+  Sat Jun 22
+           USFAS Bamako               v JS Centre Salif Kéïta       1-0
+  Sat Jul 13
+           Cercle Olympique de Bamako v AS Nianan de Koulikoro      2-1
+           Office du Niger Sports     v AS Réal de Bamako           0-1
+           CS Duguwolofila de Banamba v AS Bamako                   0-1
+           AS Olympique de Messira    v Atar Club                   3-1
+  Sun Jul 14
+           Stade Malien de Bamako     v AS de Korofina              2-2
+           Jeanne d'Arc FC            v AS Bakaridjan de Barouéli   0-3
+  Mon Jul 15
+           Djoliba AC                 v Onze Créateurs de Niaréla   2-3
+
+▪ Matchday 28
+  Tue Jul 16
+           AS Bamako                  v Office du Niger Sports      2-0
+           AS Nianan de Koulikoro     v AS Olympique de Messira     1-2
+           Atar Club                  v Cercle Olympique de Bamako  0-2
+  Wed Jul 17
+           JS Centre Salif Kéïta      v Jeanne d'Arc FC             1-2
+           AS Réal de Bamako          v CS Duguwolofila de Banamba  5-1
+  Thu Jul 18
+           Onze Créateurs de Niaréla  v AS de Korofina              1-2
+  Fri Jul 19
+           AS Bakaridjan de Barouéli  v USFAS Bamako                1-1
+  Wed Aug 7
+           Djoliba AC                 v Stade Malien de Bamako      4-1
+
+▪ Matchday 29
+  Sat Jul 20
+           AS Bamako                  v AS Réal de Bamako           3-1
+           CS Duguwolofila de Banamba v Office du Niger Sports      0-1
+           Cercle Olympique de Bamako v AS Olympique de Messira     1-1
+  Sun Jul 21
+           AS de Korofina             v Djoliba AC                  2-0
+           Atar Club                  v AS Nianan de Koulikoro      0-1
+  Mon Jul 22
+           Jeanne d'Arc FC            v USFAS Bamako                0-1
+           AS Bakaridjan de Barouéli  v JS Centre Salif Kéïta       0-3
+  Fri Jul 26
+           Stade Malien de Bamako     v Onze Créateurs de Niaréla   2-0
+
+▪ Matchday 30
+  Fri Aug 2
+           Djoliba AC                 v Jeanne d'Arc FC             3-0
+           USFAS Bamako               v AS de Korofina              1-0
+           Atar Club                  v AS Bamako                   0-7
+  Sat Aug 3
+           Office du Niger Sports     v Cercle Olympique de Bamako  0-2
+           AS Nianan de Koulikoro     v AS Réal de Bamako           2-0
+           AS Olympique de Messira    v CS Duguwolofila de Banamba  1-2
+  Wed Aug 7
+           Onze Créateurs de Niaréla  v AS Bakaridjan de Barouéli   1-0
+  Sat Aug 10
+           Stade Malien de Bamako     v JS Centre Salif Kéïta       2-1
