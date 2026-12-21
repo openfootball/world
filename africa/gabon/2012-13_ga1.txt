@@ -1,0 +1,320 @@
+= Gabon | Championnat National D1 2012/2013
+
+# Date       Fri Oct 19 2012 - Sat Jun 29 2013 (253d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesg/gab2013.html
+# Left out   AS Pélican Lambaréné v AS Mangasport Moanda  2012-11-03 (abandoned)
+# Left out   OM v Missile FC Libreville  2013-02-16 (abandoned)
+
+
+▪ Matchday 1
+  Fri Oct 19 2012
+           CF Mounana                         v US Bitam Bitam                      0-1
+  Sat Oct 20
+           Sogéa FC Libreville                v AS Mangasport Moanda                1-1
+           US Oyem Oyem                       v Sapins FC Libreville                1-2
+           AS Pélican Lambaréné               v Missile FC Libreville               0-0
+           Nguen'Asuku FC Franceville         v AO Cercle Mbéri Sportif Libreville  0-1
+  Sun Oct 21
+           OM                                 v Stade Migovéen Lambaréné            1-0
+           AS Solidarité Port-Gentil          v AC Bongoville Bongoville            2-2
+
+▪ Matchday 2
+  Fri Oct 26
+           AC Bongoville Bongoville           v AO Cercle Mbéri Sportif Libreville  0-0
+  Sat Oct 27
+           US Bitam Bitam                     v AS Pélican Lambaréné                1-0
+           AS Mangasport Moanda               v CF Mounana                          0-1
+           Stade Migovéen Lambaréné           v US Oyem Oyem                        1-2
+           Sapins FC Libreville               v Nguen'Asuku FC Franceville          2-1
+  Sun Oct 28
+           AS Solidarité Port-Gentil          v Missile FC Libreville               2-3
+           OM                                 v Sogéa FC Libreville                 2-0
+
+▪ Matchday 3
+  Fri Nov 2
+           Sogéa FC Libreville                v US Bitam Bitam                      0-2
+  Sat Nov 3
+           US Oyem Oyem                       v AC Bongoville Bongoville            1-0
+           Missile FC Libreville              v Sapins FC Libreville                0-0
+           AO Cercle Mbéri Sportif Libreville v AS Solidarité Port-Gentil           1-0
+  Sun Nov 4
+           CF Mounana                         v Stade Migovéen Lambaréné            3-0
+           Nguen'Asuku FC Franceville         v OM                                  0-2
+  Wed Dec 5
+           AS Pélican Lambaréné               v AS Mangasport Moanda                1-0
+
+▪ Matchday 4
+  Fri Nov 9
+           Sogéa FC Libreville                v Sapins FC Libreville                0-0
+  Sat Nov 10
+           Stade Migovéen Lambaréné           v AS Pélican Lambaréné                0-1
+           OM                                 v AS Solidarité Port-Gentil           1-2
+           AC Bongoville Bongoville           v CF Mounana                          3-3
+           AS Mangasport Moanda               v US Oyem Oyem                        1-0
+  Sun Nov 11
+           US Bitam Bitam                     v Nguen'Asuku FC Franceville          2-1
+           Missile FC Libreville              v AO Cercle Mbéri Sportif Libreville  1-2
+
+▪ Matchday 5
+  Fri Nov 16
+           CF Mounana                         v OM                                  2-2
+  Sat Nov 17
+           AO Cercle Mbéri Sportif Libreville v Sogéa FC Libreville                 0-0
+           US Oyem Oyem                       v Missile FC Libreville               0-2
+           AS Pélican Lambaréné               v AC Bongoville Bongoville            0-0
+  Sun Nov 18
+           Nguen'Asuku FC Franceville         v AS Mangasport Moanda                1-2
+           AS Solidarité Port-Gentil          v Stade Migovéen Lambaréné            2-1
+           Sapins FC Libreville               v US Bitam Bitam                      0-2
+
+▪ Matchday 6
+  Fri Nov 23
+           Sapins FC Libreville               v AC Bongoville Bongoville            1-2
+  Sat Nov 24
+           AS Mangasport Moanda               v AO Cercle Mbéri Sportif Libreville  2-2
+           Missile FC Libreville              v CF Mounana                          1-0
+           Sogéa FC Libreville                v AS Pélican Lambaréné                0-0
+           US Bitam Bitam                     v AS Solidarité Port-Gentil           2-2
+  Sun Nov 25
+           Nguen'Asuku FC Franceville         v Stade Migovéen Lambaréné            2-1
+           OM                                 v US Oyem Oyem                        1-2
+
+▪ Matchday 7
+  Fri Nov 30
+           AO Cercle Mbéri Sportif Libreville v US Bitam Bitam                      2-0
+  Sat Dec 1
+           US Oyem Oyem                       v AS Solidarité Port-Gentil           2-1
+           OM                                 v AS Pélican Lambaréné                1-0
+           Stade Migovéen Lambaréné           v Missile FC Libreville               0-0
+           AS Mangasport Moanda               v Sapins FC Libreville                0-0
+  Sun Dec 2
+           AC Bongoville Bongoville           v Nguen'Asuku FC Franceville          4-0
+           CF Mounana                         v Sogéa FC Libreville                 2-1
+
+▪ Matchday 8
+  Fri Dec 7
+           Nguen'Asuku FC Franceville         v US Oyem Oyem                        0-1
+  Sat Dec 8
+           Missile FC Libreville              v Sogéa FC Libreville                 1-0
+           AC Bongoville Bongoville           v Stade Migovéen Lambaréné            1-0
+           AS Solidarité Port-Gentil          v CF Mounana                          1-2
+           Sapins FC Libreville               v OM                                  3-0
+  Sun Dec 9
+           AS Pélican Lambaréné               v AO Cercle Mbéri Sportif Libreville  1-1
+           US Bitam Bitam                     v AS Mangasport Moanda                3-0
+
+▪ Matchday 9
+  Fri Dec 14
+           Sogéa FC Libreville                v AS Solidarité Port-Gentil           1-0
+  Sat Dec 15
+           US Bitam Bitam                     v Missile FC Libreville               1-0
+           AS Pélican Lambaréné               v Nguen'Asuku FC Franceville          0-0
+           OM                                 v AC Bongoville Bongoville            1-0
+           AO Cercle Mbéri Sportif Libreville v US Oyem Oyem                        1-0
+  Sun Dec 16
+           AS Mangasport Moanda               v Stade Migovéen Lambaréné            0-0
+           CF Mounana                         v Sapins FC Libreville                2-1
+
+▪ Matchday 10
+  Tue Dec 18
+           AC Bongoville Bongoville           v US Bitam Bitam                      0-1
+           US Oyem Oyem                       v Sogéa FC Libreville                 2-1
+           Missile FC Libreville              v Nguen'Asuku FC Franceville          2-0
+           AO Cercle Mbéri Sportif Libreville v OM                                  0-0
+  Wed Dec 19
+           AS Solidarité Port-Gentil          v AS Mangasport Moanda                3-2
+           CF Mounana                         v AS Pélican Lambaréné                1-0
+           Stade Migovéen Lambaréné           v Sapins FC Libreville                0-0
+
+▪ Matchday 11
+  Fri Dec 21
+           Sogéa FC Libreville                v AC Bongoville Bongoville            3-0
+  Sat Dec 22
+           Stade Migovéen Lambaréné           v AO Cercle Mbéri Sportif Libreville  1-4
+           OM                                 v US Bitam Bitam                      1-2
+           Nguen'Asuku FC Franceville         v AS Solidarité Port-Gentil           1-0
+           US Oyem Oyem                       v CF Mounana                          0-2
+  Sun Dec 23
+           AS Mangasport Moanda               v Missile FC Libreville               1-0
+           Sapins FC Libreville               v AS Pélican Lambaréné                1-2
+
+▪ Matchday 12
+  Fri Jan 4 2013
+           Sogéa FC Libreville                v Nguen'Asuku FC Franceville          1-0
+  Sat Jan 5
+           CF Mounana                         v AO Cercle Mbéri Sportif Libreville  2-1
+           Sapins FC Libreville               v AS Solidarité Port-Gentil           3-2
+           US Bitam Bitam                     v Stade Migovéen Lambaréné            4-0
+           AS Pélican Lambaréné               v US Oyem Oyem                        4-0
+  Sun Jan 6
+           Missile FC Libreville              v OM                                  0-1
+  Tue Jan 22
+           AC Bongoville Bongoville           v AS Mangasport Moanda                2-3
+
+▪ Matchday 13
+  Wed Jan 9
+           US Oyem Oyem                       v US Bitam Bitam                      1-0
+           Stade Migovéen Lambaréné           v Sogéa FC Libreville                 1-0
+           AO Cercle Mbéri Sportif Libreville v Sapins FC Libreville                0-1
+           AS Solidarité Port-Gentil          v AS Pélican Lambaréné                1-1
+  Thu Jan 10
+           Missile FC Libreville              v AC Bongoville Bongoville            0-2
+           Nguen'Asuku FC Franceville         v CF Mounana                          1-2
+  Sat Jan 26
+           AS Mangasport Moanda               v OM                                  1-1
+
+▪ Matchday 14
+  Fri Feb 8
+           Sogéa FC Libreville                v Stade Migovéen Lambaréné            3-2
+  Sat Feb 9
+           US Bitam Bitam                     v US Oyem Oyem                        2-2
+           Sapins FC Libreville               v AO Cercle Mbéri Sportif Libreville  0-0
+           AS Pélican Lambaréné               v AS Solidarité Port-Gentil           1-0
+  Sun Feb 10
+           AC Bongoville Bongoville           v Missile FC Libreville               1-0
+           OM                                 v AS Mangasport Moanda                0-1
+  Mon Feb 11
+           CF Mounana                         v Nguen'Asuku FC Franceville          5-0
+
+▪ Matchday 15
+  Sat Feb 16
+           Nguen'Asuku FC Franceville         v Sogéa FC Libreville                 0-1
+           US Oyem Oyem                       v AS Pélican Lambaréné                1-0
+  Sun Feb 17
+           AS Solidarité Port-Gentil          v Sapins FC Libreville                1-2
+           AS Mangasport Moanda               v AC Bongoville Bongoville            4-1
+  Wed Feb 20
+           Stade Migovéen Lambaréné           v US Bitam Bitam                      1-2
+  Wed Feb 27
+           OM                                 v Missile FC Libreville               1-2
+  Wed Mar 6
+           AO Cercle Mbéri Sportif Libreville v CF Mounana                          1-1
+
+▪ Matchday 16
+  Sun Feb 24
+           CF Mounana                         v US Oyem Oyem                        0-1
+           US Bitam Bitam                     v OM                                  1-1
+  Fri Mar 1
+           AO Cercle Mbéri Sportif Libreville v Stade Migovéen Lambaréné            2-0
+  Sat Mar 2
+           Missile FC Libreville              v AS Mangasport Moanda                1-1
+           AS Pélican Lambaréné               v Sapins FC Libreville                0-0
+  Sun Mar 3
+           AS Solidarité Port-Gentil          v Nguen'Asuku FC Franceville          0-0
+           AC Bongoville Bongoville           v Sogéa FC Libreville                 0-0
+
+▪ Matchday 17
+  Fri Mar 8
+           Sogéa FC Libreville                v US Oyem Oyem                        0-0
+  Sat Mar 9
+           US Bitam Bitam                     v AC Bongoville Bongoville            1-0
+           Nguen'Asuku FC Franceville         v Missile FC Libreville               1-2
+           Sapins FC Libreville               v Stade Migovéen Lambaréné            1-1
+  Sun Mar 10
+           OM                                 v AO Cercle Mbéri Sportif Libreville  3-2
+           AS Pélican Lambaréné               v CF Mounana                          1-1
+           AS Mangasport Moanda               v AS Solidarité Port-Gentil           2-1
+
+▪ Matchday 18
+  Fri Mar 15
+           Sapins FC Libreville               v CF Mounana                          1-0
+  Sat Mar 16
+           US Oyem Oyem                       v AO Cercle Mbéri Sportif Libreville  3-1
+           Nguen'Asuku FC Franceville         v AS Pélican Lambaréné                2-1
+           Stade Migovéen Lambaréné           v AS Mangasport Moanda                0-1
+  Sun Mar 17
+           AS Solidarité Port-Gentil          v Sogéa FC Libreville                 0-2
+           AC Bongoville Bongoville           v OM                                  2-1
+  Wed Mar 27
+           Missile FC Libreville              v US Bitam Bitam                      1-1
+
+▪ Matchday 19
+  Fri Mar 29
+           AO Cercle Mbéri Sportif Libreville v AS Pélican Lambaréné                1-1
+  Sat Mar 30
+           Stade Migovéen Lambaréné           v AC Bongoville Bongoville            0-1
+           OM                                 v Sapins FC Libreville                2-3
+           US Oyem Oyem                       v Nguen'Asuku FC Franceville          1-1
+           Sogéa FC Libreville                v Missile FC Libreville               0-1
+  Sun Mar 31
+           AS Mangasport Moanda               v US Bitam Bitam                      0-1
+           CF Mounana                         v AS Solidarité Port-Gentil           2-0
+
+▪ Matchday 20
+  Fri Apr 5
+           Missile FC Libreville              v Stade Migovéen Lambaréné            3-0
+  Sat Apr 6
+           Nguen'Asuku FC Franceville         v AC Bongoville Bongoville            1-0
+           AS Pélican Lambaréné               v OM                                  1-0
+           Sogéa FC Libreville                v CF Mounana                          0-0
+  Sun Apr 7
+           Sapins FC Libreville               v AS Mangasport Moanda                0-0
+           AS Solidarité Port-Gentil          v US Oyem Oyem                        1-0
+  Wed Apr 10
+           US Bitam Bitam                     v AO Cercle Mbéri Sportif Libreville  3-0
+
+▪ Matchday 21
+  Fri Apr 12
+           CF Mounana                         v Missile FC Libreville               0-0
+  Sat Apr 13
+           AC Bongoville Bongoville           v Sapins FC Libreville                2-1
+           AS Pélican Lambaréné               v Sogéa FC Libreville                 1-0
+           US Oyem Oyem                       v OM                                  1-1
+  Sun Apr 14
+           AS Solidarité Port-Gentil          v US Bitam Bitam                      1-1
+           Stade Migovéen Lambaréné           v Nguen'Asuku FC Franceville          0-0
+           AO Cercle Mbéri Sportif Libreville v AS Mangasport Moanda                0-0
+
+▪ Matchday 22
+  Fri Apr 26
+           Missile FC Libreville              v US Oyem Oyem                        0-3
+  Sat Apr 27
+           Stade Migovéen Lambaréné           v AS Solidarité Port-Gentil           0-0
+           AC Bongoville Bongoville           v AS Pélican Lambaréné                0-2
+           OM                                 v CF Mounana                          0-1
+           Sogéa FC Libreville                v AO Cercle Mbéri Sportif Libreville  1-3
+  Sun Apr 28
+           AS Mangasport Moanda               v Nguen'Asuku FC Franceville          3-0
+           US Bitam Bitam                     v Sapins FC Libreville                1-0
+
+▪ Matchday 23
+  Sun Jun 9
+           CF Mounana                         v AC Bongoville Bongoville            0-1
+           US Oyem Oyem                       v AS Mangasport Moanda                0-2
+           AO Cercle Mbéri Sportif Libreville v Missile FC Libreville               1-0
+           AS Solidarité Port-Gentil          v OM                                  0-0
+           Nguen'Asuku FC Franceville         v US Bitam Bitam                      0-2
+           Sapins FC Libreville               v Sogéa FC Libreville                 0-0
+           AS Pélican Lambaréné               v Stade Migovéen Lambaréné            2-1
+
+▪ Matchday 24
+  Wed Jun 12
+           US Bitam Bitam                     v Sogéa FC Libreville                 0-1
+           AS Solidarité Port-Gentil          v AO Cercle Mbéri Sportif Libreville  0-0
+           Sapins FC Libreville               v Missile FC Libreville               0-0
+           AC Bongoville Bongoville           v US Oyem Oyem                        0-1
+           AS Mangasport Moanda               v AS Pélican Lambaréné                2-0
+           Stade Migovéen Lambaréné           v CF Mounana                          1-1
+           OM                                 v Nguen'Asuku FC Franceville          2-3
+
+▪ Matchday 25
+  Wed Jun 19
+           AO Cercle Mbéri Sportif Libreville v AC Bongoville Bongoville            1-1
+           CF Mounana                         v AS Mangasport Moanda                2-0
+           Nguen'Asuku FC Franceville         v Sapins FC Libreville                3-0
+           US Oyem Oyem                       v Stade Migovéen Lambaréné            2-1
+           AS Pélican Lambaréné               v US Bitam Bitam                      2-3
+           Missile FC Libreville              v AS Solidarité Port-Gentil           0-0
+           Sogéa FC Libreville                v OM                                  0-0
+
+▪ Matchday 26
+  Sat Jun 29
+           US Bitam Bitam                     v CF Mounana                          2-2
+           Missile FC Libreville              v AS Pélican Lambaréné                1-2
+           AO Cercle Mbéri Sportif Libreville v Nguen'Asuku FC Franceville          2-2
+           AS Mangasport Moanda               v Sogéa FC Libreville                 1-0
+           Sapins FC Libreville               v US Oyem Oyem                        3-1
+           AC Bongoville Bongoville           v AS Solidarité Port-Gentil           0-2
+           Stade Migovéen Lambaréné           v OM                                  5-2

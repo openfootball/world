@@ -1,0 +1,235 @@
+= Gabon | Championnat National D1 2008/2009
+
+# Date       Sat Nov 15 2008 - Sun May 24 2009 (190d)
+# Teams      12
+# Matches    132
+# Source     https://www.rsssf.org/tablesg/gab09.html
+# Left out   Delta Téléstar Gabon Télécom FC v US Bitam Bitam  2008-12-28 (cancelled)
+# Left out   AO Cercle Mbéri Sportif Libreville v FC 105 Libreville  2009-03-01 (abandoned)
+
+
+▪ Matchday 1
+  Sat Nov 15 2008
+           USM Libreville                     v US Bitam Bitam                      3-0
+  Sun Nov 16
+           AS Stade Mandji Port-Gentil        v US Oyem Oyem                        1-0
+           FC 105 Libreville                  v Sogéa FC Libreville                 0-2
+           Delta Téléstar Gabon Télécom FC    v AS Pélican Lambaréné                1-2
+           AS Mangasport Moanda               v Missile FC Libreville               0-0
+  Wed Nov 19
+           ASCM                               v AO Cercle Mbéri Sportif Libreville  0-0
+
+▪ Matchday 2
+  Sat Nov 22
+           US Oyem Oyem                       v AS Pélican Lambaréné                2-1
+           Delta Téléstar Gabon Télécom FC    v FC 105 Libreville                   0-4
+  Sun Nov 23
+           Sogéa FC Libreville                v ASCM                                0-1
+           AS Stade Mandji Port-Gentil        v USM Libreville                      1-1
+           US Bitam Bitam                     v Missile FC Libreville               1-3
+           AS Mangasport Moanda               v AO Cercle Mbéri Sportif Libreville  0-1
+
+▪ Matchday 3
+  Sat Nov 29
+           AS Pélican Lambaréné               v USM Libreville                      3-2
+  Sun Nov 30
+           ASCM                               v US Bitam Bitam                      1-0
+           AO Cercle Mbéri Sportif Libreville v Delta Téléstar Gabon Télécom FC     2-2
+           Missile FC Libreville              v AS Stade Mandji Port-Gentil         0-3
+           FC 105 Libreville                  v AS Mangasport Moanda                0-2
+           US Oyem Oyem                       v Sogéa FC Libreville                 0-0
+
+▪ Matchday 4
+  Sat Dec 6
+           Missile FC Libreville              v AS Pélican Lambaréné                0-1
+           US Bitam Bitam                     v AS Mangasport Moanda                0-0
+           US Oyem Oyem                       v FC 105 Libreville                   0-1
+  Sun Dec 7
+           Delta Téléstar Gabon Télécom FC    v Sogéa FC Libreville                 2-1
+           USM Libreville                     v AO Cercle Mbéri Sportif Libreville  2-1
+           AS Stade Mandji Port-Gentil        v ASCM                                1-0
+
+▪ Matchday 5
+  Sat Dec 13
+           USM Libreville                     v US Oyem Oyem                        1-1
+           AS Pélican Lambaréné               v ASCM                                0-0
+  Sun Dec 14
+           AO Cercle Mbéri Sportif Libreville v US Bitam Bitam                      0-0
+           FC 105 Libreville                  v Missile FC Libreville               2-0
+           AS Stade Mandji Port-Gentil        v Delta Téléstar Gabon Télécom FC     1-0
+           AS Mangasport Moanda               v Sogéa FC Libreville                 2-2
+
+▪ Matchday 6
+  Sat Dec 20
+           USM Libreville                     v Sogéa FC Libreville                 0-1
+           Delta Téléstar Gabon Télécom FC    v US Oyem Oyem                        0-3 [awarded]
+  Sun Dec 21
+           US Bitam Bitam                     v AS Pélican Lambaréné                3-1
+           AS Mangasport Moanda               v ASCM                                2-1
+           FC 105 Libreville                  v AS Stade Mandji Port-Gentil         0-0
+           Missile FC Libreville              v AO Cercle Mbéri Sportif Libreville  2-0
+
+▪ Matchday 7
+  Wed Dec 24
+           AS Mangasport Moanda               v USM Libreville                      1-1
+  Sat Dec 27
+           Sogéa FC Libreville                v AS Pélican Lambaréné                3-2
+           ASCM                               v FC 105 Libreville                   0-0
+  Sun Dec 28
+           US Oyem Oyem                       v Missile FC Libreville               0-2
+           AS Stade Mandji Port-Gentil        v AO Cercle Mbéri Sportif Libreville  0-0
+  Wed Jan 21 2009
+           Delta Téléstar Gabon Télécom FC    v US Bitam Bitam                      0-0
+
+▪ Matchday 8
+  Sat Jan 10
+           US Oyem Oyem                       v AS Mangasport Moanda                1-0
+           AS Pélican Lambaréné               v AS Stade Mandji Port-Gentil         1-2
+           AO Cercle Mbéri Sportif Libreville v Sogéa FC Libreville                 0-2
+           US Bitam Bitam                     v FC 105 Libreville                   3-0 [awarded]
+  Sun Jan 11
+           Missile FC Libreville              v ASCM                                2-2
+           USM Libreville                     v Delta Téléstar Gabon Télécom FC     0-2
+
+▪ Matchday 9
+  Sat Jan 17
+           USM Libreville                     v Missile FC Libreville               2-0
+           AS Stade Mandji Port-Gentil        v AS Mangasport Moanda                1-0
+  Sun Jan 18
+           FC 105 Libreville                  v AS Pélican Lambaréné                1-2
+           AO Cercle Mbéri Sportif Libreville v US Oyem Oyem                        2-1
+           Delta Téléstar Gabon Télécom FC    v ASCM                                0-1
+           Sogéa FC Libreville                v US Bitam Bitam                      1-0
+
+▪ Matchday 10
+  Sat Jan 24
+           AS Pélican Lambaréné               v AO Cercle Mbéri Sportif Libreville  0-0
+           Missile FC Libreville              v Sogéa FC Libreville                 1-1
+  Sun Jan 25
+           FC 105 Libreville                  v USM Libreville                      1-0
+           ASCM                               v US Oyem Oyem                        0-1
+           AS Stade Mandji Port-Gentil        v US Bitam Bitam                      0-0
+  Wed Feb 4
+           Delta Téléstar Gabon Télécom FC    v AS Mangasport Moanda                0-3
+
+▪ Matchday 11
+  Sat Feb 28
+           USM Libreville                     v ASCM                                1-1
+           Delta Téléstar Gabon Télécom FC    v Missile FC Libreville               0-2
+           US Oyem Oyem                       v US Bitam Bitam                      0-0
+  Sun Mar 1
+           Sogéa FC Libreville                v AS Stade Mandji Port-Gentil         2-1
+           AS Mangasport Moanda               v AS Pélican Lambaréné                7-0
+  Wed Mar 4
+           AO Cercle Mbéri Sportif Libreville v FC 105 Libreville                   0-0
+
+▪ Matchday 12
+  Sat Mar 7
+           AS Pélican Lambaréné               v Delta Téléstar Gabon Télécom FC     3-0 [awarded]
+           US Bitam Bitam                     v USM Libreville                      2-0
+           US Oyem Oyem                       v AS Stade Mandji Port-Gentil         2-2
+           AO Cercle Mbéri Sportif Libreville v ASCM                                3-0
+  Sun Mar 8
+           Sogéa FC Libreville                v FC 105 Libreville                   0-0
+           Missile FC Libreville              v AS Mangasport Moanda                1-0
+
+▪ Matchday 13
+  Sat Mar 14
+           AS Pélican Lambaréné               v US Oyem Oyem                        1-1
+  Wed Mar 25
+           USM Libreville                     v AS Stade Mandji Port-Gentil         1-3
+           FC 105 Libreville                  v Delta Téléstar Gabon Télécom FC     1-1
+           Missile FC Libreville              v US Bitam Bitam                      1-1
+  Wed Apr 1
+           ASCM                               v Sogéa FC Libreville                 3-0 [awarded]
+  Wed Apr 15
+           AO Cercle Mbéri Sportif Libreville v AS Mangasport Moanda                0-2
+
+▪ Matchday 14
+  Sat Mar 28
+           Delta Téléstar Gabon Télécom FC    v AO Cercle Mbéri Sportif Libreville  0-2
+           US Bitam Bitam                     v ASCM                                1-0
+           USM Libreville                     v AS Pélican Lambaréné                1-2
+  Sun Mar 29
+           AS Stade Mandji Port-Gentil        v Missile FC Libreville               0-0
+           AS Mangasport Moanda               v FC 105 Libreville                   1-0
+           Sogéa FC Libreville                v US Oyem Oyem                        0-3 [awarded]
+  Sat Apr 4
+           AS Pélican Lambaréné               v Missile FC Libreville               3-2
+  Sun Apr 5
+           ASCM                               v AS Stade Mandji Port-Gentil         0-0
+           Sogéa FC Libreville                v Delta Téléstar Gabon Télécom FC     1-0
+           FC 105 Libreville                  v US Oyem Oyem                        2-2
+  Wed Apr 8
+           AO Cercle Mbéri Sportif Libreville v USM Libreville                      1-0
+           AS Mangasport Moanda               v US Bitam Bitam                      2-1
+
+▪ Matchday 16
+  Sat Apr 11
+           US Bitam Bitam                     v AO Cercle Mbéri Sportif Libreville  1-2
+           Delta Téléstar Gabon Télécom FC    v AS Stade Mandji Port-Gentil         2-3
+  Sun Apr 12
+           US Oyem Oyem                       v USM Libreville                      2-0
+           ASCM                               v AS Pélican Lambaréné                1-0
+           Missile FC Libreville              v FC 105 Libreville                   4-4
+           Sogéa FC Libreville                v AS Mangasport Moanda                0-1
+
+▪ Matchday 17
+  Sat Apr 18
+           US Oyem Oyem                       v Delta Téléstar Gabon Télécom FC     1-0
+           AS Pélican Lambaréné               v US Bitam Bitam                      1-1
+           AO Cercle Mbéri Sportif Libreville v Missile FC Libreville               1-3
+  Sun Apr 19
+           Sogéa FC Libreville                v USM Libreville                      0-1
+           ASCM                               v AS Mangasport Moanda                2-1
+           AS Stade Mandji Port-Gentil        v FC 105 Libreville                   0-2
+
+▪ Matchday 18
+  Sat Apr 25
+           Missile FC Libreville              v US Oyem Oyem                        1-0
+           AO Cercle Mbéri Sportif Libreville v AS Stade Mandji Port-Gentil         0-0
+           US Bitam Bitam                     v Delta Téléstar Gabon Télécom FC     1-0
+  Sun Apr 26
+           USM Libreville                     v AS Mangasport Moanda                0-1
+           AS Pélican Lambaréné               v Sogéa FC Libreville                 2-4
+           FC 105 Libreville                  v ASCM                                2-1
+
+▪ Matchday 19
+  Sat May 2
+           Delta Téléstar Gabon Télécom FC    v USM Libreville                      1-1
+           Sogéa FC Libreville                v AO Cercle Mbéri Sportif Libreville  2-1
+           ASCM                               v Missile FC Libreville               1-1
+  Sun May 3
+           FC 105 Libreville                  v US Bitam Bitam                      1-2
+           AS Stade Mandji Port-Gentil        v AS Pélican Lambaréné                1-0
+           AS Mangasport Moanda               v US Oyem Oyem                        3-0
+
+▪ Matchday 20
+  Sat May 9
+           US Bitam Bitam                     v Sogéa FC Libreville                 2-1
+           AS Pélican Lambaréné               v FC 105 Libreville                   1-1
+           ASCM                               v Delta Téléstar Gabon Télécom FC     3-1
+  Sun May 10
+           Missile FC Libreville              v USM Libreville                      1-2
+           AS Mangasport Moanda               v AS Stade Mandji Port-Gentil         1-0
+           US Oyem Oyem                       v AO Cercle Mbéri Sportif Libreville  1-0
+
+▪ Matchday 21
+  Sat May 16
+           AO Cercle Mbéri Sportif Libreville v AS Pélican Lambaréné                6-0
+           US Bitam Bitam                     v AS Stade Mandji Port-Gentil         2-1
+  Sun May 17
+           USM Libreville                     v FC 105 Libreville                   1-2
+           Sogéa FC Libreville                v Missile FC Libreville               6-2
+           AS Mangasport Moanda               v Delta Téléstar Gabon Télécom FC     3-0
+           US Oyem Oyem                       v ASCM                                2-0
+
+▪ Matchday 22
+  Sat May 23
+           AS Stade Mandji Port-Gentil        v Sogéa FC Libreville                 1-0
+           AS Pélican Lambaréné               v AS Mangasport Moanda                1-1
+  Sun May 24
+           ASCM                               v USM Libreville                      0-0
+           Missile FC Libreville              v Delta Téléstar Gabon Télécom FC     3-1
+           US Bitam Bitam                     v US Oyem Oyem                        1-0
+           FC 105 Libreville                  v AO Cercle Mbéri Sportif Libreville  1-2

@@ -1,0 +1,265 @@
+= Gabon | Championnat National D1 2024/2025
+
+# Date       Sat Nov 23 2024 - Sat May 31 2025 (189d)
+# Teams      13
+# Matches    156
+# Source     https://www.rsssf.org/tablesg/gab2025.html
+
+
+▪ Matchday 1
+  Sat Nov 23 2024
+           US Bitam Bitam                     v US Oyem Oyem                        3-0 [awarded]
+           Bouenguidi Sport Koulamoutou       v Lambaréné AC                        1-0
+           Centre Sportif de Bendjé           v Vautour Club Mangoungou Libreville  0-3 [awarded]
+           AO Cercle Mbéri Sportif Libreville v AS Mangasport Moanda                0-0
+           FC 105 Libreville                  v Lozo Sport FC Lastourville          3-0 [awarded]
+  Tue Nov 26
+           AS Dikaki Fougamou                 v CF Mounana                          3-0 [awarded]
+
+▪ Matchday 2
+  Sat Nov 30
+           AS Stade Mandji Port-Gentil        v US Bitam Bitam                      3-1
+           AS Mangasport Moanda               v AS Dikaki Fougamou                  3-0
+           Lambaréné AC                       v Centre Sportif de Bendjé            3-0
+           US Oyem Oyem                       v AO Cercle Mbéri Sportif Libreville  1-1
+           Lozo Sport FC Lastourville         v Bouenguidi Sport Koulamoutou        0-1
+  Sun Dec 1
+           CF Mounana                         v FC 105 Libreville                   1-1
+
+▪ Matchday 3
+  Sat Dec 7
+           Bouenguidi Sport Koulamoutou       v CF Mounana                          1-0
+           Lambaréné AC                       v Lozo Sport FC Lastourville          2-4
+           AO Cercle Mbéri Sportif Libreville v AS Stade Mandji Port-Gentil         1-0
+           AS Dikaki Fougamou                 v US Oyem Oyem                        1-2
+           FC 105 Libreville                  v AS Mangasport Moanda                1-1
+           US Bitam Bitam                     v Vautour Club Mangoungou Libreville  3-2
+
+▪ Matchday 4
+  Sat Dec 14
+           AS Stade Mandji Port-Gentil        v AS Dikaki Fougamou                  1-1
+           AS Mangasport Moanda               v Bouenguidi Sport Koulamoutou        3-0
+           US Oyem Oyem                       v FC 105 Libreville                   0-0
+           Lozo Sport FC Lastourville         v Centre Sportif de Bendjé            1-1
+           Vautour Club Mangoungou Libreville v AO Cercle Mbéri Sportif Libreville  1-1
+  Sun Dec 15
+           CF Mounana                         v Lambaréné AC                        1-1
+
+▪ Matchday 5
+  Sat Dec 21
+           Bouenguidi Sport Koulamoutou       v US Oyem Oyem                        0-2
+           Lambaréné AC                       v AS Mangasport Moanda                1-3
+           AS Dikaki Fougamou                 v Vautour Club Mangoungou Libreville  3-1
+           FC 105 Libreville                  v AS Stade Mandji Port-Gentil         0-1
+           Centre Sportif de Bendjé           v US Bitam Bitam                      2-4
+           Lozo Sport FC Lastourville         v CF Mounana                          0-0
+
+▪ Matchday 6
+  Sat Dec 28
+           AS Stade Mandji Port-Gentil        v Bouenguidi Sport Koulamoutou        0-0
+           AS Mangasport Moanda               v Lozo Sport FC Lastourville          6-1
+           US Bitam Bitam                     v AO Cercle Mbéri Sportif Libreville  0-0
+           CF Mounana                         v Centre Sportif de Bendjé            2-2
+  Sun Dec 29
+           US Oyem Oyem                       v Lambaréné AC                        1-1
+           Vautour Club Mangoungou Libreville v FC 105 Libreville                   0-1
+
+▪ Matchday 7
+  Sat Jan 4 2025
+           Bouenguidi Sport Koulamoutou       v Vautour Club Mangoungou Libreville  0-1
+           Lambaréné AC                       v AS Stade Mandji Port-Gentil         1-0
+           AS Dikaki Fougamou                 v US Bitam Bitam                      1-0
+           CF Mounana                         v AS Mangasport Moanda                0-1
+           Lozo Sport FC Lastourville         v US Oyem Oyem                        1-0
+           Centre Sportif de Bendjé           v AO Cercle Mbéri Sportif Libreville  0-2
+
+▪ Matchday 8
+  Sat Feb 15
+           AO Cercle Mbéri Sportif Libreville v AS Dikaki Fougamou                  0-0
+           US Bitam Bitam                     v FC 105 Libreville                   1-1
+           AS Stade Mandji Port-Gentil        v Lozo Sport FC Lastourville          3-0
+           AS Mangasport Moanda               v Centre Sportif de Bendjé            5-0
+  Sun Feb 16
+           US Oyem Oyem                       v CF Mounana                          1-0
+           Vautour Club Mangoungou Libreville v Lambaréné AC                        1-0
+
+▪ Matchday 9
+  Sat Jan 11
+           AS Mangasport Moanda               v US Oyem Oyem                        0-0
+           CF Mounana                         v AS Stade Mandji Port-Gentil         0-0
+           Lozo Sport FC Lastourville         v Vautour Club Mangoungou Libreville  0-3 [awarded]
+  Sun Jan 12
+           Bouenguidi Sport Koulamoutou       v US Bitam Bitam                      2-1
+           FC 105 Libreville                  v AO Cercle Mbéri Sportif Libreville  1-1
+           Centre Sportif de Bendjé           v AS Dikaki Fougamou                  1-0
+
+▪ Matchday 10
+  Sat Jan 18
+           AS Stade Mandji Port-Gentil        v AS Mangasport Moanda                0-1
+           AO Cercle Mbéri Sportif Libreville v Bouenguidi Sport Koulamoutou        0-0
+           US Oyem Oyem                       v Centre Sportif de Bendjé            1-0
+           AS Dikaki Fougamou                 v FC 105 Libreville                   2-1
+  Sun Jan 19
+           Vautour Club Mangoungou Libreville v CF Mounana                          1-3
+           US Bitam Bitam                     v Lambaréné AC                        1-0
+
+▪ Matchday 11
+  Sat Jan 25
+           Bouenguidi Sport Koulamoutou       v AS Dikaki Fougamou                  0-0
+           AS Mangasport Moanda               v Vautour Club Mangoungou Libreville  3-2
+           Lambaréné AC                       v AO Cercle Mbéri Sportif Libreville  3-1
+           US Oyem Oyem                       v AS Stade Mandji Port-Gentil         3-0
+           Lozo Sport FC Lastourville         v US Bitam Bitam                      2-0
+           Centre Sportif de Bendjé           v FC 105 Libreville                   1-2
+
+▪ Matchday 12
+  Sat Feb 1
+           AS Stade Mandji Port-Gentil        v Centre Sportif de Bendjé            1-0
+           AS Dikaki Fougamou                 v Lambaréné AC                        2-1
+           US Bitam Bitam                     v CF Mounana                          1-1
+           FC 105 Libreville                  v Bouenguidi Sport Koulamoutou        0-1
+           AO Cercle Mbéri Sportif Libreville v Lozo Sport FC Lastourville          0-1
+  Sun Feb 2
+           Vautour Club Mangoungou Libreville v US Oyem Oyem                        2-0
+
+▪ Matchday 13
+  Sat Feb 8
+           Centre Sportif de Bendjé           v Bouenguidi Sport Koulamoutou        1-0
+           AS Stade Mandji Port-Gentil        v Vautour Club Mangoungou Libreville  0-0
+           Lambaréné AC                       v FC 105 Libreville                   1-0
+           CF Mounana                         v AO Cercle Mbéri Sportif Libreville  0-2
+           Lozo Sport FC Lastourville         v AS Dikaki Fougamou                  2-0
+  Sun Feb 9
+           AS Mangasport Moanda               v US Bitam Bitam                      3-2
+
+▪ Matchday 14
+  Sat Mar 8
+           US Oyem Oyem                       v US Bitam Bitam                      0-1
+  Sun Mar 9
+           Lozo Sport FC Lastourville         v FC 105 Libreville                   0-1
+           Vautour Club Mangoungou Libreville v Centre Sportif de Bendjé            0-0
+           Lambaréné AC                       v Bouenguidi Sport Koulamoutou        1-1
+           CF Mounana                         v AS Dikaki Fougamou                  3-1
+  Wed Apr 2
+           AS Mangasport Moanda               v AO Cercle Mbéri Sportif Libreville  0-0
+
+▪ Matchday 15
+  Sat Mar 15
+           US Bitam Bitam                     v AS Stade Mandji Port-Gentil         0-2
+           AS Dikaki Fougamou                 v AS Mangasport Moanda                0-2
+           Centre Sportif de Bendjé           v Lambaréné AC                        1-3
+           AO Cercle Mbéri Sportif Libreville v US Oyem Oyem                        1-2
+           Bouenguidi Sport Koulamoutou       v Lozo Sport FC Lastourville          0-2
+  Sun Mar 16
+           FC 105 Libreville                  v CF Mounana                          1-1
+
+▪ Matchday 16
+  Sat Mar 22
+           CF Mounana                         v Bouenguidi Sport Koulamoutou        0-2
+           Lozo Sport FC Lastourville         v Lambaréné AC                        0-0
+           AS Stade Mandji Port-Gentil        v AO Cercle Mbéri Sportif Libreville  0-1
+           US Oyem Oyem                       v AS Dikaki Fougamou                  2-0
+           AS Mangasport Moanda               v FC 105 Libreville                   2-1
+           Vautour Club Mangoungou Libreville v US Bitam Bitam                      2-1
+
+▪ Matchday 17
+  Sat Mar 29
+           AS Dikaki Fougamou                 v AS Stade Mandji Port-Gentil         0-1
+           Bouenguidi Sport Koulamoutou       v AS Mangasport Moanda                2-3
+           Lambaréné AC                       v CF Mounana                          2-1
+           Centre Sportif de Bendjé           v Lozo Sport FC Lastourville          1-0
+  Sun Mar 30
+           FC 105 Libreville                  v US Oyem Oyem                        4-0
+  Tue Apr 15
+           AO Cercle Mbéri Sportif Libreville v Vautour Club Mangoungou Libreville  2-0
+
+▪ Matchday 18
+  Sat Apr 5
+           AS Mangasport Moanda               v Lambaréné AC                        1-0
+           CF Mounana                         v Lozo Sport FC Lastourville          0-0
+           AS Stade Mandji Port-Gentil        v FC 105 Libreville                   0-1
+  Sun Apr 6
+           US Oyem Oyem                       v Bouenguidi Sport Koulamoutou        0-1
+           Vautour Club Mangoungou Libreville v AS Dikaki Fougamou                  0-1
+  Tue Apr 15
+           US Bitam Bitam                     v Centre Sportif de Bendjé            0-1
+
+▪ Matchday 19
+  Wed Apr 30
+           Bouenguidi Sport Koulamoutou       v AS Stade Mandji Port-Gentil         1-2
+           Lozo Sport FC Lastourville         v AS Mangasport Moanda                0-2
+           FC 105 Libreville                  v Vautour Club Mangoungou Libreville  2-3
+           Lambaréné AC                       v US Oyem Oyem                        2-1
+           AO Cercle Mbéri Sportif Libreville v US Bitam Bitam                      1-1
+           Centre Sportif de Bendjé           v CF Mounana                          1-2
+
+▪ Matchday 20
+  Sat Apr 19
+           AS Stade Mandji Port-Gentil        v Lambaréné AC                        3-0
+           AS Mangasport Moanda               v CF Mounana                          1-0
+           Vautour Club Mangoungou Libreville v Bouenguidi Sport Koulamoutou        2-0
+           AO Cercle Mbéri Sportif Libreville v Centre Sportif de Bendjé            1-1
+  Sun Apr 20
+           US Oyem Oyem                       v Lozo Sport FC Lastourville          1-2
+           US Bitam Bitam                     v AS Dikaki Fougamou                  2-2
+
+▪ Matchday 21
+  Sat Apr 26
+           Centre Sportif de Bendjé           v AS Mangasport Moanda                0-1
+           Lozo Sport FC Lastourville         v AS Stade Mandji Port-Gentil         0-1
+           AS Dikaki Fougamou                 v AO Cercle Mbéri Sportif Libreville  1-1
+           Lambaréné AC                       v Vautour Club Mangoungou Libreville  2-2
+           CF Mounana                         v US Oyem Oyem                        1-2
+  Sun Apr 27
+           FC 105 Libreville                  v US Bitam Bitam                      2-0
+
+▪ Matchday 22
+  Mon May 5
+           AS Stade Mandji Port-Gentil        v CF Mounana                          2-2
+  Tue May 6
+           US Oyem Oyem                       v AS Mangasport Moanda                1-1
+           US Bitam Bitam                     v Bouenguidi Sport Koulamoutou        1-0
+           AS Dikaki Fougamou                 v Centre Sportif de Bendjé            0-0
+           AO Cercle Mbéri Sportif Libreville v FC 105 Libreville                   0-3
+  Thu May 8
+           Vautour Club Mangoungou Libreville v Lozo Sport FC Lastourville          3-0
+
+▪ Matchday 23
+  Sat May 10
+           AS Mangasport Moanda               v AS Stade Mandji Port-Gentil         4-0
+           Bouenguidi Sport Koulamoutou       v AO Cercle Mbéri Sportif Libreville  0-1
+           FC 105 Libreville                  v AS Dikaki Fougamou                  3-2
+           Lambaréné AC                       v US Bitam Bitam                      2-1
+  Sun May 11
+           Centre Sportif de Bendjé           v US Oyem Oyem                        0-1
+           CF Mounana                         v Vautour Club Mangoungou Libreville  1-3
+
+▪ Matchday 24
+  Thu May 15
+           AS Stade Mandji Port-Gentil        v US Oyem Oyem                        2-1
+  Sat May 17
+           AS Dikaki Fougamou                 v Bouenguidi Sport Koulamoutou        1-4
+           Vautour Club Mangoungou Libreville v AS Mangasport Moanda                0-1
+  Sun May 18
+           US Bitam Bitam                     v Lozo Sport FC Lastourville          7-0
+           FC 105 Libreville                  v Centre Sportif de Bendjé            3-0
+           AO Cercle Mbéri Sportif Libreville v Lambaréné AC                        3-2
+
+▪ Matchday 25
+  Wed May 14
+           Lozo Sport FC Lastourville         v AO Cercle Mbéri Sportif Libreville  0-4
+  Sat May 24
+           Centre Sportif de Bendjé           v AS Stade Mandji Port-Gentil         0-2
+           US Oyem Oyem                       v Vautour Club Mangoungou Libreville  0-2
+           Lambaréné AC                       v AS Dikaki Fougamou                  4-2
+           Bouenguidi Sport Koulamoutou       v FC 105 Libreville                   0-3
+           CF Mounana                         v US Bitam Bitam                      0-2
+
+▪ Matchday 26
+  Sat May 31
+           AO Cercle Mbéri Sportif Libreville v CF Mounana                          1-0
+           Bouenguidi Sport Koulamoutou       v Centre Sportif de Bendjé            4-1
+           Vautour Club Mangoungou Libreville v AS Stade Mandji Port-Gentil         2-2
+           FC 105 Libreville                  v Lambaréné AC                        2-2
+           AS Dikaki Fougamou                 v Lozo Sport FC Lastourville          2-0
+           US Bitam Bitam                     v AS Mangasport Moanda                0-2
