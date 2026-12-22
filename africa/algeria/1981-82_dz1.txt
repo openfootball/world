@@ -1,0 +1,343 @@
+= Algeria | Algerian Ligue Professionnelle 1 1981/1982
+
+# Date       Fri Sep 04 1981 - Fri May 14 1982 (252d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesa/alg82.html
+
+
+▪ Matchday 1
+  Fri Sep 4 1981
+           USM Alger      v GC Mascara      2-2
+           CR Belouizdad  v USM El Harrach  0-0
+           USM Aïn Beïda  v Entente Collo   3-2
+           MC Oran        v ASO Chlef       6-0
+           JS Kabylie     v RC Kouba        1-0
+           JH Djazaïr     v NA Hussein Dey  0-1
+           USM Bel Abbès  v ASM Oran        1-1
+  Fri Oct 9
+           ES Sétif       v MC Alger        1-0
+
+▪ Matchday 2
+  Mon Sep 7
+           USM Alger      v MC Alger        0-0
+           USM El Harrach v USM Aïn Beïda   1-0
+           Entente Collo  v USM Bel Abbès   1-0
+           GC Mascara     v MC Oran         1-2
+           RC Kouba       v JH Djazaïr      2-0
+           NA Hussein Dey v CR Belouizdad   1-0
+  Sun Oct 18
+           ASO Chlef      v JS Kabylie      1-1
+  Fri Oct 30
+           ASM Oran       v ES Sétif        1-2
+
+▪ Matchday 3
+  Fri Sep 11
+           ES Sétif       v Entente Collo   1-0
+           MC Alger       v ASM Oran        3-3
+           USM Bel Abbès  v USM El Harrach  2-2
+           MC Oran        v USM Alger       1-0
+           CR Belouizdad  v RC Kouba        1-3
+           JH Djazaïr     v ASO Chlef       7-0
+           USM Aïn Beïda  v NA Hussein Dey  0-1
+  Fri Oct 9
+           JS Kabylie     v GC Mascara      1-2
+
+▪ Matchday 4
+  Mon Sep 14
+           Entente Collo  v MC Alger        2-0
+           USM Alger      v ASM Oran        1-0
+           MC Oran        v JS Kabylie      0-1
+           ASO Chlef      v CR Belouizdad   0-1
+           RC Kouba       v USM Aïn Beïda   0-1
+           NA Hussein Dey v USM Bel Abbès   2-0
+           GC Mascara     v JH Djazaïr      2-0
+  Wed Sep 23
+           USM El Harrach v ES Sétif        0-1
+
+▪ Matchday 5
+  Fri Sep 25
+           ES Sétif       v NA Hussein Dey  1-0
+           MC Alger       v USM El Harrach  0-1
+           ASM Oran       v Entente Collo   1-0
+           JH Djazaïr     v MC Oran         3-0
+           USM Aïn Beïda  v ASO Chlef       2-0
+           JS Kabylie     v USM Alger       1-0
+           USM Bel Abbès  v RC Kouba        1-2
+           CR Belouizdad  v GC Mascara      4-0
+
+▪ Matchday 6
+  Tue Sep 29
+           RC Kouba       v ES Sétif        1-1
+           NA Hussein Dey v MC Alger        0-0
+           USM El Harrach v ASM Oran        2-1
+           MC Oran        v CR Belouizdad   0-0
+           ASO Chlef      v USM Bel Abbès   1-1
+           JS Kabylie     v JH Djazaïr      1-0
+           USM Alger      v Entente Collo   0-1
+           GC Mascara     v USM Aïn Beïda   1-2
+
+▪ Matchday 7
+  Mon Oct 5
+           ES Sétif       v ASO Chlef       6-2
+           MC Alger       v RC Kouba        2-0
+           ASM Oran       v NA Hussein Dey  0-0
+           USM Aïn Beïda  v MC Oran         2-1
+           USM Bel Abbès  v GC Mascara      1-0
+           CR Belouizdad  v JS Kabylie      1-1
+           Entente Collo  v USM El Harrach  2-0
+           JH Djazaïr     v USM Alger       2-2
+
+▪ Matchday 8
+  Fri Oct 16
+           GC Mascara     v ES Sétif        1-1
+           ASO Chlef      v MC Alger        0-1
+           RC Kouba       v ASM Oran        0-0
+           MC Oran        v USM Bel Abbès   2-1
+           USM Alger      v USM El Harrach  1-0
+           NA Hussein Dey v Entente Collo   1-2
+           JS Kabylie     v USM Aïn Beïda   4-1
+  Fri Oct 30
+           JH Djazaïr     v CR Belouizdad   1-1
+
+▪ Matchday 9
+  Fri Oct 23
+           ES Sétif       v MC Oran         1-2
+           MC Alger       v GC Mascara      4-1
+           ASM Oran       v ASO Chlef       3-1
+           USM Aïn Beïda  v JH Djazaïr      0-1
+           USM El Harrach v NA Hussein Dey  1-0
+           USM Bel Abbès  v JS Kabylie      1-1
+           Entente Collo  v RC Kouba        3-1
+           CR Belouizdad  v USM Alger       1-0
+
+▪ Matchday 10
+  Fri Nov 6
+           JS Kabylie     v ES Sétif        2-0
+           MC Oran        v MC Alger        3-2
+           GC Mascara     v ASM Oran        3-1
+           JH Djazaïr     v USM Bel Abbès   0-0
+           RC Kouba       v USM El Harrach  0-0
+           CR Belouizdad  v USM Aïn Beïda   3-1
+           ASO Chlef      v Entente Collo   0-0
+           USM Alger      v NA Hussein Dey  1-1
+
+▪ Matchday 11
+  Fri Nov 13
+           ES Sétif       v JH Djazaïr      0-0
+           MC Alger       v JS Kabylie      1-2
+           ASM Oran       v MC Oran         0-0
+           USM Bel Abbès  v CR Belouizdad   1-1
+           USM El Harrach v ASO Chlef       0-0
+           USM Aïn Beïda  v USM Alger       1-0
+           Entente Collo  v GC Mascara      4-0
+           NA Hussein Dey v RC Kouba        1-1
+
+▪ Matchday 12
+  Fri Nov 20
+           CR Belouizdad  v ES Sétif        1-0
+           JH Djazaïr     v MC Alger        1-1
+           JS Kabylie     v ASM Oran        4-0
+           USM Alger      v RC Kouba        1-1
+           GC Mascara     v USM El Harrach  2-1
+           USM Aïn Beïda  v USM Bel Abbès   3-0
+           MC Oran        v Entente Collo   0-1
+           ASO Chlef      v NA Hussein Dey  1-0
+
+▪ Matchday 13
+  Fri Nov 27
+           ES Sétif       v USM Aïn Beïda   4-0
+           MC Alger       v CR Belouizdad   0-1
+           ASM Oran       v JH Djazaïr      2-1
+           USM El Harrach v MC Oran         0-0
+           Entente Collo  v JS Kabylie      0-0
+           USM Bel Abbès  v USM Alger       0-1
+           RC Kouba       v JH Djazaïr      0-0
+           NA Hussein Dey v GC Mascara      3-0
+
+▪ Matchday 14
+  Fri Dec 4
+           USM Bel Abbès  v ES Sétif        2-2
+           USM Aïn Beïda  v MC Alger        2-1
+           CR Belouizdad  v ASM Oran        2-1
+           MC Oran        v NA Hussein Dey  2-2
+           JS Kabylie     v USM El Harrach  2-1
+           JH Djazaïr     v Entente Collo   0-0
+           USM Alger      v ASO Chlef       2-1
+           GC Mascara     v RC Kouba        1-0
+
+▪ Matchday 15
+  Fri Dec 11
+           ES Sétif       v USM Alger       4-1
+           MC Alger       v USM Bel Abbès   3-1
+           ASM Oran       v USM Aïn Beïda   2-2
+           RC Kouba       v MC Oran         0-0
+           NA Hussein Dey v JS Kabylie      1-0
+           USM El Harrach v JH Djazaïr      1-0
+           Entente Collo  v CR Belouizdad   1-1
+           ASO Chlef      v GC Mascara      0-1
+
+▪ Matchday 16
+  Fri Dec 25
+           MC Alger       v ES Sétif        2-2
+           GC Mascara     v USM Alger       1-2
+           USM El Harrach v CR Belouizdad   2-0
+           Entente Collo  v USM Aïn Beïda   0-0
+           ASO Chlef      v MC Oran         1-0
+           RC Kouba       v JS Kabylie      1-1
+           NA Hussein Dey v JH Djazaïr      1-1
+           ASM Oran       v USM Bel Abbès   1-1
+
+▪ Matchday 17
+  Fri Jan 1 1982
+           ES Sétif       v ASM Oran        1-0
+           MC Alger       v USM Alger       2-1
+           USM Aïn Beïda  v USM El Harrach  1-0
+           USM Bel Abbès  v Entente Collo   1-4
+           MC Oran        v GC Mascara      1-1
+           JS Kabylie     v ASO Chlef       4-1
+           JH Djazaïr     v RC Kouba        1-1
+           CR Belouizdad  v NA Hussein Dey  1-2
+
+▪ Matchday 18
+  Fri Jan 8
+           Entente Collo  v ES Sétif        2-1
+           ASM Oran       v MC Alger        3-2
+           USM El Harrach v USM Bel Abbès   2-0
+           USM Alger      v MC Oran         0-0
+           RC Kouba       v CR Belouizdad   1-3
+           GC Mascara     v JS Kabylie      3-1
+           ASO Chlef      v JH Djazaïr      1-1
+           NA Hussein Dey v USM Aïn Beïda   5-1
+
+▪ Matchday 19
+  Fri Jan 22
+           ES Sétif       v USM El Harrach  0-1
+           MC Alger       v Entente Collo   2-0
+           ASM Oran       v USM Alger       0-0
+           JS Kabylie     v MC Oran         2-0
+           CR Belouizdad  v ASO Chlef       3-3
+           USM Aïn Beïda  v RC Kouba        2-1
+           USM Bel Abbès  v NA Hussein Dey  1-2
+           JH Djazaïr     v GC Mascara      3-0
+
+▪ Matchday 20
+  Fri Feb 5
+           NA Hussein Dey v ES Sétif        2-0
+           USM El Harrach v MC Alger        1-1
+           Entente Collo  v ASM Oran        0-0
+           MC Oran        v JH Djazaïr      2-2
+           ASO Chlef      v USM Aïn Beïda   1-0
+           USM Alger      v JS Kabylie      1-2
+           RC Kouba       v USM Bel Abbès   0-0
+           GC Mascara     v CR Belouizdad   3-0
+
+▪ Matchday 21
+  Fri Feb 12
+           ES Sétif       v RC Kouba        1-0
+           MC Alger       v NA Hussein Dey  1-1
+           ASM Oran       v USM El Harrach  2-1
+           CR Belouizdad  v MC Oran         0-3 [awarded]
+           USM Bel Abbès  v ASO Chlef       0-0
+           JH Djazaïr     v JS Kabylie      1-1
+           Entente Collo  v USM Alger       1-1
+           USM Aïn Beïda  v GC Mascara      2-0
+
+▪ Matchday 22
+  Fri Feb 19
+           ASO Chlef      v ES Sétif        4-1
+           RC Kouba       v MC Alger        3-1
+           NA Hussein Dey v ASM Oran        3-0
+           MC Oran        v USM Aïn Beïda   3-1
+           GC Mascara     v USM Bel Abbès   3-0
+           JS Kabylie     v CR Belouizdad   1-1
+           USM El Harrach v Entente Collo   1-0
+           USM Alger      v JH Djazaïr      3-1
+
+▪ Matchday 23
+  Fri Mar 5
+           ES Sétif       v GC Mascara      3-2
+           MC Alger       v ASO Chlef       0-0
+           ASM Oran       v RC Kouba        1-1
+           USM Bel Abbès  v MC Oran         2-2
+           USM El Harrach v USM Alger       3-0
+           Entente Collo  v NA Hussein Dey  0-1
+           USM Aïn Beïda  v JS Kabylie      1-1
+           CR Belouizdad  v JH Djazaïr      0-0
+
+▪ Matchday 24
+  Fri Mar 12
+           MC Oran        v ES Sétif        3-0
+           GC Mascara     v MC Alger        1-1
+           ASO Chlef      v ASM Oran        1-1
+           JH Djazaïr     v USM Aïn Beïda   0-0
+           NA Hussein Dey v USM El Harrach  0-1
+           JS Kabylie     v USM Bel Abbès   0-1
+           RC Kouba       v Entente Collo   2-0
+           USM Alger      v CR Belouizdad   1-0
+
+▪ Matchday 25
+  Fri Mar 19
+           ES Sétif       v JS Kabylie      0-0
+           MC Alger       v MC Oran         2-1
+           ASM Oran       v GC Mascara      1-1
+           USM Bel Abbès  v JH Djazaïr      1-0
+           USM El Harrach v RC Kouba        0-0
+           USM Aïn Beïda  v CR Belouizdad   1-1
+           Entente Collo  v ASO Chlef       2-0
+           NA Hussein Dey v USM Alger       0-1
+
+▪ Matchday 26
+  Fri Apr 2
+           JH Djazaïr     v ES Sétif        0-0
+           JS Kabylie     v MC Alger        1-1
+           MC Oran        v ASM Oran        1-1
+           CR Belouizdad  v USM Bel Abbès   1-1
+           ASO Chlef      v USM El Harrach  1-1
+           USM Alger      v USM Aïn Beïda   0-0
+           GC Mascara     v Entente Collo   0-0
+           RC Kouba       v NA Hussein Dey  1-2
+
+▪ Matchday 27
+  Fri Apr 9
+           ES Sétif       v CR Belouizdad   2-0
+           MC Alger       v JH Djazaïr      1-0
+           ASM Oran       v JS Kabylie      0-0
+           RC Kouba       v USM Alger       1-1
+           USM El Harrach v GC Mascara      3-0
+           USM Bel Abbès  v USM Aïn Beïda   3-0
+           Entente Collo  v MC Oran         1-0
+           NA Hussein Dey v ASO Chlef       3-0
+
+▪ Matchday 28
+  Sun Apr 18
+           USM Aïn Beïda  v ES Sétif        1-1
+           CR Belouizdad  v MC Alger        3-1
+           JH Djazaïr     v ASM Oran        3-0
+           MC Oran        v USM El Harrach  2-1
+           JS Kabylie     v Entente Collo   1-0
+           USM Alger      v USM Bel Abbès   0-3
+           ASO Chlef      v RC Kouba        1-2
+           GC Mascara     v NA Hussein Dey  2-2
+
+▪ Matchday 29
+  Fri Apr 23
+           ES Sétif       v USM Bel Abbès   1-1
+           MC Alger       v USM Aïn Beïda   1-0
+           ASM Oran       v CR Belouizdad   0-0
+           NA Hussein Dey v MC Oran         2-1
+           USM El Harrach v JS Kabylie      1-2
+           Entente Collo  v JH Djazaïr      0-0
+           ASO Chlef      v USM Alger       1-1
+           RC Kouba       v GC Mascara      2-1
+
+▪ Matchday 30
+  Fri May 14
+           USM Alger      v ES Sétif        1-1
+           USM Bel Abbès  v MC Alger        1-0
+           USM Aïn Beïda  v ASM Oran        0-1
+           MC Oran        v RC Kouba        1-0
+           JS Kabylie     v NA Hussein Dey  1-1
+           JH Djazaïr     v USM El Harrach  2-1
+           CR Belouizdad  v Entente Collo   4-1
+           GC Mascara     v ASO Chlef       4-1
