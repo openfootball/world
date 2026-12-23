@@ -1,0 +1,337 @@
+= Algeria | Algerian Ligue Professionnelle 1 1974/1975
+
+# Date       Wed Sep 04 1974 - Sun Apr 27 1975 (235d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesa/alg75.html
+
+
+▪ Matchday 1
+  Wed Sep 4 1974
+           JS Kabylie     v RC Kouba        1-2
+           MC Oran        v USM Bel Abbès   6-0
+           CR Belouizdad  v WA Boufarik     1-1
+           NA Hussein Dey v USM Alger       2-1
+           ES Sétif       v USM Sétif       1-2
+           MC Saïda       v HAMR Annaba     0-1
+           USM Khenchela  v MO Constantine  0-1
+           MC Alger       v USM Blida       2-1
+
+▪ Matchday 2
+  Sun Sep 15
+           USM Bel Abbès  v JS Kabylie      2-1
+           WA Boufarik    v MC Oran         1-1
+           USM Alger      v CR Belouizdad   1-0
+           USM Sétif      v NA Hussein Dey  0-2
+           HAMR Annaba    v ES Sétif        0-0
+           MO Constantine v MC Saïda        0-0
+           USM Blida      v USM Khenchela   0-2
+           RC Kouba       v MC Alger        0-0
+
+▪ Matchday 3
+  Sun Sep 22
+           USM Alger      v JS Kabylie      0-3
+           USM Sétif      v MC Oran         1-2
+           HAMR Annaba    v CR Belouizdad   2-0
+           MO Constantine v NA Hussein Dey  2-0
+           USM Blida      v ES Sétif        1-0
+           RC Kouba       v MC Saïda        3-0
+           USM Bel Abbès  v USM Khenchela   1-1
+           WA Boufarik    v MC Alger        0-0
+
+▪ Matchday 4
+  Sun Sep 29
+           USM Alger      v JS Kabylie      0-3
+           USM Sétif      v MC Oran         1-2
+           HAMR Annaba    v CR Belouizdad   2-0
+           MO Constantine v NA Hussein Dey  2-0
+           USM Blida      v ES Sétif        1-0
+           RC Kouba       v MC Saïda        3-0
+           USM Bel Abbès  v USM Khenchela   1-1
+           WA Boufarik    v MC Alger        0-0
+
+▪ Matchday 5
+  Sun Oct 6
+           JS Kabylie     v MO Constantine  1-0
+           MC Oran        v USM Blida       4-0
+           CR Belouizdad  v RC Kouba        1-1
+           NA Hussein Dey v USM Bel Abbès   3-0
+           ES Sétif       v WA Boufarik     0-0
+           MC Saïda       v USM Alger       0-1
+           USM Khenchela  v USM Sétif       1-0
+           MC Alger       v HAMR Annaba     3-1
+
+▪ Matchday 6
+  Sun Oct 13
+           CR Belouizdad  v JS Kabylie      1-0
+           USM Khenchela  v MC Oran         2-2
+           USM Bel Abbès  v USM Alger       1-2
+           MC Saïda       v NA Hussein Dey  2-0
+           MC Alger       v ES Sétif        2-1
+           USM Sétif      v WA Boufarik     0-0
+           RC Kouba       v HAMR Annaba     4-0
+           MO Constantine v USM Blida       2-0
+
+▪ Matchday 7
+  Thu Oct 17
+           HAMR Annaba    v JS Kabylie      1-4
+           MC Oran        v MO Constantine  0-0
+           USM Blida      v CR Belouizdad   1-4
+           NA Hussein Dey v RC Kouba        1-3
+           ES Sétif       v USM Bel Abbès   2-0
+           WA Boufarik    v MC Saïda        1-1
+           USM Alger      v USM Khenchela   4-0
+           USM Sétif      v MC Alger        1-1
+
+▪ Matchday 8
+  Sun Oct 20
+           JS Kabylie     v MC Saïda        1-0
+           CR Belouizdad  v MC Oran         1-1
+           MO Constantine v USM Sétif       5-1
+           ES Sétif       v NA Hussein Dey  0-0
+           RC Kouba       v USM Blida       5-1
+           USM Bel Abbès  v HAMR Annaba     2-2
+           USM Khenchela  v MC Alger        0-1
+           WA Boufarik    v USM Alger       2-0
+
+▪ Matchday 9
+  Sun Oct 27
+           USM Khenchela  v JS Kabylie      0-0
+           NA Hussein Dey v MC Oran         2-0
+           MC Alger       v CR Belouizdad   0-1
+           USM Blida      v WA Boufarik     1-2
+           HAMR Annaba    v MO Constantine  2-1
+           MC Saïda       v ES Sétif        1-1
+           USM Alger      v RC Kouba        0-1
+           USM Sétif      v USM Bel Abbès   5-2
+
+▪ Matchday 10
+  Sun Nov 10
+           JS Kabylie     v NA Hussein Dey  0-0
+           MC Oran        v MC Alger        2-1
+           CR Belouizdad  v MC Saïda        2-0
+           WA Boufarik    v USM Bel Abbès   1-1
+           ES Sétif       v USM Khenchela   2-0
+           MO Constantine v RC Kouba        1-0
+           HAMR Annaba    v USM Blida       1-0
+           USM Alger      v USM Sétif       3-1
+
+▪ Matchday 11
+  Sun Nov 17
+           MC Alger       v JS Kabylie      1-0
+           MC Oran        v ES Sétif        1-1
+           NA Hussein Dey v CR Belouizdad   1-1
+           USM Bel Abbès  v MO Constantine  1-0
+           USM Blida      v USM Alger       1-0
+           USM Sétif      v HAMR Annaba     2-2
+           USM Khenchela  v MC Saïda        1-1
+           RC Kouba       v WA Boufarik     6-0
+
+▪ Matchday 12
+  Thu Dec 12
+           JS Kabylie     v MC Oran         1-1
+           RC Kouba       v USM Sétif       2-1
+           ES Sétif       v CR Belouizdad   0-0
+           USM Blida      v USM Bel Abbès   1-0
+           MO Constantine v USM Alger       1-2
+           HAMR Annaba    v WA Boufarik     1-0
+           NA Hussein Dey v USM Khenchela   2-0
+           MC Saïda       v MC Alger        0-2
+
+▪ Matchday 13
+  Sun Oct 20
+           JS Kabylie     v ES Sétif        0-0
+           MC Saïda       v MC Oran         1-1
+           CR Belouizdad  v USM Khenchela   6-1
+           MC Alger       v NA Hussein Dey  1-1
+           USM Bel Abbès  v RC Kouba        1-1
+           USM Sétif      v USM Blida       3-1
+           USM Alger      v HAMR Annaba     0-0
+           WA Boufarik    v MO Constantine  2-1
+
+▪ Matchday 14
+  Sun Dec 15
+           USM Blida      v JS Kabylie      0-0
+           RC Kouba       v MC Oran         2-0
+           USM Bel Abbès  v CR Belouizdad   1-1
+           WA Boufarik    v NA Hussein Dey  0-2
+           USM Alger      v ES Sétif        2-0
+           USM Sétif      v MC Saïda        0-1
+           HAMR Annaba    v USM Khenchela   1-0
+           MO Constantine v MC Alger        1-0
+
+▪ Matchday 15
+  Sun Dec 22
+           JS Kabylie     v USM Sétif       2-1
+           MC Oran        v HAMR Annaba     1-0
+           CR Belouizdad  v MO Constantine  1-0
+           NA Hussein Dey v USM Blida       0-2
+           ES Sétif       v RC Kouba        3-0
+           MC Saïda       v USM Bel Abbès   0-0
+           USM Khenchela  v WA Boufarik     1-0
+           MC Alger       v USM Alger       3-0
+
+▪ Matchday 16
+  Wed Dec 25
+           RC Kouba       v JS Kabylie      1-1
+           USM Bel Abbès  v MC Oran         3-1
+           WA Boufarik    v CR Belouizdad   0-0
+           USM Alger      v NA Hussein Dey  0-3
+           USM Sétif      v ES Sétif        0-0
+           HAMR Annaba    v MC Saïda        3-1
+           MO Constantine v USM Khenchela   2-1
+           USM Blida      v MC Alger        0-1
+
+▪ Matchday 17
+  Sun Jan 5 1975
+           JS Kabylie     v USM Bel Abbès   4-0
+           MC Oran        v WA Boufarik     3-0
+           CR Belouizdad  v USM Alger       0-0
+           NA Hussein Dey v USM Sétif       1-0
+           ES Sétif       v HAMR Annaba     1-1
+           MC Saïda       v MO Constantine  2-0
+           USM Khenchela  v USM Blida       1-0
+           MC Alger       v RC Kouba        0-0
+
+▪ Matchday 18
+  Sun Jan 12
+           WA Boufarik    v JS Kabylie      1-2
+           USM Alger      v MC Oran         0-0
+           USM Sétif      v CR Belouizdad   2-1
+           HAMR Annaba    v NA Hussein Dey  1-1
+           MO Constantine v ES Sétif        0-0
+           USM Blida      v MC Saïda        2-1
+           RC Kouba       v USM Khenchela   1-0
+           USM Bel Abbès  v MC Alger        0-0
+
+▪ Matchday 19
+  Sun Jan 19
+           JS Kabylie     v USM Alger       3-2
+           MC Oran        v USM Sétif       4-2
+           CR Belouizdad  v HAMR Annaba     1-1
+           NA Hussein Dey v MO Constantine  5-0
+           ES Sétif       v USM Blida       5-0
+           MC Saïda       v RC Kouba        1-1
+           USM Khenchela  v USM Bel Abbès   1-0
+           MC Alger       v WA Boufarik     0-0
+
+▪ Matchday 20
+  Thu Jan 23
+           MO Constantine v JS Kabylie      0-0
+           USM Blida      v MC Oran         1-0
+           RC Kouba       v CR Belouizdad   1-0
+           USM Bel Abbès  v NA Hussein Dey  2-1
+           WA Boufarik    v ES Sétif        0-1
+           USM Alger      v MC Saïda        4-0
+           USM Sétif      v USM Khenchela   1-2
+           HAMR Annaba    v MC Alger        1-1
+
+▪ Matchday 21
+  Sun Feb 2
+           JS Kabylie     v CR Belouizdad   1-1
+           MC Oran        v USM Khenchela   4-0
+           USM Alger      v USM Bel Abbès   5-0
+           NA Hussein Dey v MC Saïda        4-0
+           ES Sétif       v MC Alger        1-0
+           WA Boufarik    v USM Sétif       1-0
+           HAMR Annaba    v RC Kouba        2-2
+           USM Blida      v MO Constantine  2-2
+
+▪ Matchday 22
+  Sun Feb 9
+           JS Kabylie     v HAMR Annaba     1-0
+           MO Constantine v MC Oran         0-1
+           CR Belouizdad  v USM Blida       2-0
+           RC Kouba       v NA Hussein Dey  1-1
+           USM Bel Abbès  v ES Sétif        1-0
+           MC Saïda       v WA Boufarik     2-0
+           USM Khenchela  v USM Alger       1-0
+           MC Alger       v USM Sétif       4-1
+
+▪ Matchday 23
+  Sun Feb 16
+           MC Saïda       v JS Kabylie      1-0
+           MC Oran        v CR Belouizdad   2-1
+           USM Sétif      v MO Constantine  2-0
+           NA Hussein Dey v ES Sétif        2-1
+           USM Blida      v RC Kouba        1-0
+           HAMR Annaba    v USM Bel Abbès   0-0
+           MC Alger       v USM Khenchela   3-0
+           USM Alger      v WA Boufarik     2-1
+
+▪ Matchday 24
+  Sun Mar 2
+           JS Kabylie     v USM Khenchela   1-1
+           MC Oran        v NA Hussein Dey  3-0
+           CR Belouizdad  v MC Alger        1-1
+           WA Boufarik    v USM Blida       0-0
+           MO Constantine v HAMR Annaba     2-1
+           ES Sétif       v MC Saïda        2-1
+           RC Kouba       v USM Alger       1-0
+           USM Bel Abbès  v USM Sétif       1-1
+
+▪ Matchday 25
+  Sun Mar 16
+           NA Hussein Dey v JS Kabylie      1-1
+           MC Alger       v MC Oran         3-2
+           MC Saïda       v CR Belouizdad   0-0
+           USM Bel Abbès  v WA Boufarik     3-2
+           USM Khenchela  v ES Sétif        1-0
+           RC Kouba       v MO Constantine  1-1
+           USM Blida      v HAMR Annaba     0-1
+           USM Sétif      v USM Alger       2-2
+
+▪ Matchday 26
+  Sun Mar 23
+           JS Kabylie     v MC Alger        1-2
+           ES Sétif       v MC Oran         1-1
+           CR Belouizdad  v NA Hussein Dey  1-1
+           MO Constantine v USM Bel Abbès   7-0
+           USM Alger      v USM Blida       3-1
+           HAMR Annaba    v USM Sétif       1-1
+           MC Saïda       v USM Khenchela   1-0
+           WA Boufarik    v RC Kouba        2-4
+
+▪ Matchday 27
+  Sun Mar 30
+           MC Oran        v JS Kabylie      3-1
+           USM Sétif      v RC Kouba        0-3
+           CR Belouizdad  v ES Sétif        2-2
+           USM Bel Abbès  v USM Blida       3-0
+           USM Alger      v MO Constantine  4-1
+           WA Boufarik    v HAMR Annaba     3-1
+           USM Khenchela  v NA Hussein Dey  3-1
+           MC Alger       v MC Saïda        6-2
+
+▪ Matchday 28
+  Sun Apr 13
+           ES Sétif       v JS Kabylie      2-1
+           MC Oran        v MC Saïda        3-2
+           USM Khenchela  v CR Belouizdad   2-1
+           NA Hussein Dey v MC Alger        0-1
+           RC Kouba       v USM Bel Abbès   1-1
+           USM Blida      v USM Sétif       2-3
+           HAMR Annaba    v USM Alger       3-3
+           MO Constantine v WA Boufarik     1-1
+
+▪ Matchday 29
+  Sun Apr 20
+           JS Kabylie     v USM Blida       3-1
+           MC Oran        v RC Kouba        2-1
+           CR Belouizdad  v USM Bel Abbès   1-1
+           NA Hussein Dey v WA Boufarik     1-2
+           ES Sétif       v USM Alger       0-0
+           MC Saïda       v USM Sétif       4-1
+           USM Khenchela  v HAMR Annaba     0-0
+           MC Alger       v MO Constantine  4-2
+
+▪ Matchday 30
+  Sun Apr 27
+           USM Sétif      v JS Kabylie      0-4
+           HAMR Annaba    v MC Oran         9-0
+           MO Constantine v CR Belouizdad   1-2
+           USM Blida      v NA Hussein Dey  1-1
+           RC Kouba       v ES Sétif        3-0
+           USM Bel Abbès  v MC Saïda        1-0
+           WA Boufarik    v USM Khenchela   3-1
+           USM Alger      v MC Alger        1-1

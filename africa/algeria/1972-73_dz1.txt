@@ -1,0 +1,337 @@
+= Algeria | Algerian Ligue Professionnelle 1 1972/1973
+
+# Date       Sun Sep 03 1972 - Sun Jul 01 1973 (301d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesa/alg73.html
+
+
+▪ Matchday 1
+  Sun Sep 3 1972
+           CS Constantine v USM Blida       1-1
+           ES Sétif       v CR Belouizdad   2-0
+           JS Kabylie     v NA Hussein Dey  1-1
+           USM Bel Abbès  v MC Oran         0-0
+           JS Jijel       v GC Mascara      1-1
+           ASM Oran       v JSM Tiaret      2-1
+           RC Kouba       v HAMR Annaba     3-0
+           MC Alger       v MO Constantine  1-2
+
+▪ Matchday 2
+  Sun Sep 10
+           CR Belouizdad  v CS Constantine  0-1
+           NA Hussein Dey v ES Sétif        3-1
+           MC Oran        v JS Kabylie      2-2
+           GC Mascara     v USM Bel Abbès   3-2
+           JSM Tiaret     v JS Jijel        1-0
+           HAMR Annaba    v ASM Oran        2-0
+           MO Constantine v RC Kouba        3-2
+           USM Blida      v MC Alger        2-4
+
+▪ Matchday 3
+  Sun Sep 17
+           CS Constantine v NA Hussein Dey  0-1
+           ES Sétif       v MC Oran         2-0
+           JS Kabylie     v GC Mascara      3-0
+           USM Bel Abbès  v JSM Tiaret      3-1
+           JS Jijel       v HAMR Annaba     0-1
+           ASM Oran       v MO Constantine  1-2
+           RC Kouba       v MC Alger        0-1
+           CR Belouizdad  v USM Blida       0-1
+
+▪ Matchday 4
+  Sun Oct 1
+           MC Oran        v CS Constantine  2-1
+           GC Mascara     v ES Sétif        2-0
+           JSM Tiaret     v JS Kabylie      1-1
+           HAMR Annaba    v USM Bel Abbès   2-2
+           MO Constantine v JS Jijel        2-1
+           MC Alger       v ASM Oran        5-1
+           USM Blida      v RC Kouba        4-2
+           NA Hussein Dey v CR Belouizdad   4-1
+
+▪ Matchday 5
+  Sun Oct 8
+           CS Constantine v GC Mascara      2-2
+           ES Sétif       v JSM Tiaret      1-0
+           JS Kabylie     v HAMR Annaba     2-1
+           USM Bel Abbès  v MO Constantine  2-0
+           JS Jijel       v MC Alger        0-3
+           ASM Oran       v RC Kouba        1-0
+           CR Belouizdad  v MC Oran         2-1
+           NA Hussein Dey v USM Blida       0-0
+
+▪ Matchday 6
+  Sun Oct 15
+           JSM Tiaret     v CS Constantine  1-2
+           HAMR Annaba    v ES Sétif        1-0
+           MO Constantine v JS Kabylie      1-1
+           MC Alger       v USM Bel Abbès   1-2
+           RC Kouba       v JS Jijel        3-0
+           USM Blida      v ASM Oran        3-2
+           GC Mascara     v CR Belouizdad   1-1
+           MC Oran        v NA Hussein Dey  0-0
+
+▪ Matchday 7
+  Sun Oct 29
+           CS Constantine v HAMR Annaba     2-0
+           ES Sétif       v MO Constantine  1-0
+           JS Kabylie     v MC Alger        1-0
+           USM Bel Abbès  v RC Kouba        1-0
+           JS Jijel       v ASM Oran        1-2
+           CR Belouizdad  v JSM Tiaret      0-1
+           NA Hussein Dey v GC Mascara      0-0
+           MC Oran        v USM Blida       3-0
+
+▪ Matchday 8
+  Sun Nov 5
+           MO Constantine v CS Constantine  2-0
+           MC Alger       v ES Sétif        1-0
+           RC Kouba       v JS Kabylie      4-1
+           ASM Oran       v USM Bel Abbès   1-0
+           USM Blida      v JS Jijel        2-2
+           HAMR Annaba    v CR Belouizdad   2-0
+           JSM Tiaret     v NA Hussein Dey  0-0
+           GC Mascara     v MC Oran         0-2
+
+▪ Matchday 9
+  Sun Nov 12
+           CS Constantine v MC Alger        1-1
+           ES Sétif       v RC Kouba        1-2
+           JS Kabylie     v ASM Oran        2-0
+           USM Bel Abbès  v JS Jijel        3-0
+           CR Belouizdad  v MO Constantine  1-0
+           NA Hussein Dey v HAMR Annaba     1-0
+           MC Oran        v JSM Tiaret      1-1
+           GC Mascara     v USM Blida       0-0
+
+▪ Matchday 10
+  Sun Nov 26
+           RC Kouba       v CS Constantine  1-0
+           ASM Oran       v ES Sétif        1-1
+           JS Jijel       v JS Kabylie      2-0
+           MC Alger       v CR Belouizdad   4-1
+           MO Constantine v NA Hussein Dey  0-1
+           USM Blida      v USM Bel Abbès   1-2
+           HAMR Annaba    v MC Oran         2-2
+           JSM Tiaret     v GC Mascara      2-0
+
+▪ Matchday 11
+  Sun Dec 3
+           CS Constantine v ASM Oran        2-2
+           ES Sétif       v JS Jijel        2-1
+           USM Bel Abbès  v JS Kabylie      0-0
+           CR Belouizdad  v RC Kouba        0-0
+           NA Hussein Dey v MC Alger        3-3
+           MC Oran        v MO Constantine  3-0
+           GC Mascara     v HAMR Annaba     1-0
+           USM Blida      v JSM Tiaret      1-1
+
+▪ Matchday 12
+  Sun Dec 10
+           JS Jijel       v CS Constantine  0-0
+           USM Bel Abbès  v ES Sétif        1-0
+           JS Kabylie     v USM Blida       2-2
+           ASM Oran       v CR Belouizdad   1-0
+           RC Kouba       v NA Hussein Dey  0-0
+           MC Alger       v MC Oran         1-0
+           MO Constantine v GC Mascara      2-0
+           HAMR Annaba    v JSM Tiaret      2-0
+
+▪ Matchday 13
+  Sun Dec 17
+           CS Constantine v USM Bel Abbès   1-0
+           ES Sétif       v JS Kabylie      0-0
+           CR Belouizdad  v JS Jijel        2-1
+           NA Hussein Dey v ASM Oran        0-0
+           MC Oran        v RC Kouba        0-0
+           GC Mascara     v MC Alger        1-1
+           JSM Tiaret     v MO Constantine  1-0
+           USM Blida      v HAMR Annaba     2-0
+
+▪ Matchday 14
+  Sun Dec 24
+           JS Kabylie     v CS Constantine  2-0
+           ES Sétif       v USM Blida       2-1
+           USM Bel Abbès  v CR Belouizdad   2-2
+           JS Jijel       v NA Hussein Dey  0-1
+           ASM Oran       v MC Oran         1-1
+           RC Kouba       v GC Mascara      4-0
+           MC Alger       v JSM Tiaret      2-1
+           MO Constantine v HAMR Annaba     1-1
+
+▪ Matchday 15
+  Wed Jan 31 1973
+           CS Constantine v ES Sétif        1-1
+           CR Belouizdad  v JS Kabylie      0-0
+           NA Hussein Dey v USM Bel Abbès   1-1
+           MC Oran        v JS Jijel        3-1
+           GC Mascara     v ASM Oran        1-1
+           JSM Tiaret     v RC Kouba        0-0
+           HAMR Annaba    v MC Alger        1-0
+           USM Blida      v MO Constantine  1-0
+
+▪ Matchday 16
+  Sun Feb 11
+           USM Blida      v CS Constantine  3-1
+           CR Belouizdad  v ES Sétif        2-0
+           NA Hussein Dey v JS Kabylie      3-2
+           MC Oran        v USM Bel Abbès   0-2
+           GC Mascara     v JS Jijel        1-2
+           JSM Tiaret     v ASM Oran        4-1
+           HAMR Annaba    v RC Kouba        1-0
+           MO Constantine v MC Alger        2-2
+
+▪ Matchday 17
+  Sun Feb 18
+           CS Constantine v CR Belouizdad   0-0
+           ES Sétif       v NA Hussein Dey  1-1
+           JS Kabylie     v MC Oran         4-2
+           USM Bel Abbès  v GC Mascara      2-0
+           JS Jijel       v JSM Tiaret      2-1
+           ASM Oran       v HAMR Annaba     3-2
+           RC Kouba       v MO Constantine  0-3
+           MC Alger       v USM Blida       3-1
+
+▪ Matchday 18
+  Sun Mar 4
+           NA Hussein Dey v CS Constantine  3-1
+           MC Oran        v ES Sétif        3-0
+           GC Mascara     v JS Kabylie      0-0
+           JSM Tiaret     v USM Bel Abbès   1-0
+           HAMR Annaba    v JS Jijel        6-1
+           MO Constantine v ASM Oran        5-1
+           MC Alger       v RC Kouba        2-2
+           USM Blida      v CR Belouizdad   1-2
+
+▪ Matchday 19
+  Sun Mar 11
+           CS Constantine v MC Oran         1-2
+           ES Sétif       v GC Mascara      6-1
+           JS Kabylie     v JSM Tiaret      1-0
+           USM Bel Abbès  v HAMR Annaba     1-2
+           JS Jijel       v MO Constantine  1-0
+           ASM Oran       v MC Alger        0-0
+           RC Kouba       v USM Blida       2-2
+           CR Belouizdad  v NA Hussein Dey  0-0
+
+▪ Matchday 20
+  Sat Mar 24
+           GC Mascara     v CS Constantine  2-1
+           JSM Tiaret     v ES Sétif        1-0
+           HAMR Annaba    v JS Kabylie      3-1
+           MO Constantine v USM Bel Abbès   1-0
+           MC Alger       v JS Jijel        2-0
+           RC Kouba       v ASM Oran        3-2
+           MC Oran        v CR Belouizdad   1-0
+           USM Blida      v NA Hussein Dey  1-1
+
+▪ Matchday 21
+  Sun Apr 1
+           CS Constantine v JSM Tiaret      0-0
+           ES Sétif       v HAMR Annaba     0-1
+           JS Kabylie     v MO Constantine  3-1
+           USM Bel Abbès  v MC Alger        1-2
+           JS Jijel       v RC Kouba        0-0
+           ASM Oran       v USM Blida       0-0
+           CR Belouizdad  v GC Mascara      5-1
+           NA Hussein Dey v MC Oran         3-2
+
+▪ Matchday 22
+  Sun Apr 15
+           HAMR Annaba    v CS Constantine  1-1
+           MO Constantine v ES Sétif        2-1
+           MC Alger       v JS Kabylie      0-0
+           RC Kouba       v USM Bel Abbès   2-1
+           ASM Oran       v JS Jijel        1-0
+           JSM Tiaret     v CR Belouizdad   2-0
+           GC Mascara     v NA Hussein Dey  2-1
+           USM Blida      v MC Oran         2-1
+
+▪ Matchday 23
+  Sun Apr 22
+           CS Constantine v MO Constantine  2-4
+           ES Sétif       v MC Alger        3-1
+           JS Kabylie     v RC Kouba        2-1
+           JS Jijel       v USM Blida       1-1
+           NA Hussein Dey v JSM Tiaret      1-1
+           MC Oran        v GC Mascara      4-1
+           CR Belouizdad  v HAMR Annaba     0-0
+           USM Bel Abbès  v ASM Oran        2-1
+
+▪ Matchday 24
+  Sun Apr 29
+           MC Alger       v CS Constantine  4-0
+           RC Kouba       v ES Sétif        2-0
+           ASM Oran       v JS Kabylie      1-2
+           JS Jijel       v USM Bel Abbès   1-0
+           MO Constantine v CR Belouizdad   2-0
+           HAMR Annaba    v NA Hussein Dey  1-0
+           JSM Tiaret     v MC Oran         2-1
+           USM Blida      v GC Mascara      2-0
+
+▪ Matchday 25
+  Sun May 6
+           CS Constantine v RC Kouba        2-1
+           ES Sétif       v ASM Oran        1-0
+           JS Kabylie     v JS Jijel        2-1
+           USM Bel Abbès  v USM Blida       2-0
+           CR Belouizdad  v MC Alger        2-0
+           NA Hussein Dey v MO Constantine  3-0
+           MC Oran        v HAMR Annaba     2-1
+           GC Mascara     v JSM Tiaret      1-0
+
+▪ Matchday 26
+  Sun May 13
+           ASM Oran       v CS Constantine  3-2
+           JS Jijel       v ES Sétif        0-1
+           JS Kabylie     v USM Bel Abbès   1-1
+           RC Kouba       v CR Belouizdad   0-0
+           MC Alger       v NA Hussein Dey  3-1
+           MO Constantine v MC Oran         1-1
+           HAMR Annaba    v GC Mascara      2-0
+           JSM Tiaret     v USM Blida       2-0
+
+▪ Matchday 27
+  Sun Jun 10
+           CS Constantine v JS Jijel        2-2
+           ES Sétif       v USM Bel Abbès   3-3
+           USM Blida      v JS Kabylie      1-1
+           CR Belouizdad  v ASM Oran        3-1
+           NA Hussein Dey v RC Kouba        1-1
+           MC Oran        v MC Alger        5-2
+           GC Mascara     v MO Constantine  3-1
+           JSM Tiaret     v HAMR Annaba     1-0
+
+▪ Matchday 28
+  Sun Jun 17
+           USM Bel Abbès  v CS Constantine  3-1
+           JS Kabylie     v ES Sétif        2-0
+           JS Jijel       v CR Belouizdad   3-4
+           ASM Oran       v NA Hussein Dey  0-1
+           RC Kouba       v MC Oran         1-0
+           MC Alger       v GC Mascara      5-0
+           MO Constantine v JSM Tiaret      2-0
+           HAMR Annaba    v USM Blida       0-3
+
+▪ Matchday 29
+  Sun Jun 24
+           CS Constantine v JS Kabylie      0-0
+           USM Blida      v ES Sétif        2-3
+           CR Belouizdad  v USM Bel Abbès   1-0
+           NA Hussein Dey v JS Jijel        1-0
+           MC Oran        v ASM Oran        3-4
+           GC Mascara     v RC Kouba        2-2
+           JSM Tiaret     v MC Alger        1-0
+           HAMR Annaba    v MO Constantine  4-2
+
+▪ Matchday 30
+  Sun Jul 1
+           ES Sétif       v CS Constantine  3-0
+           JS Kabylie     v CR Belouizdad   3-1
+           USM Bel Abbès  v NA Hussein Dey  3-0
+           JS Jijel       v MC Oran         3-0 [awarded]
+           ASM Oran       v GC Mascara      3-1
+           RC Kouba       v JSM Tiaret      5-2
+           MC Alger       v HAMR Annaba     2-1
+           MO Constantine v USM Blida       5-0

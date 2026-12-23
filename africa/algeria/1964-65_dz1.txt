@@ -1,0 +1,339 @@
+= Algeria | Algerian Ligue Professionnelle 1 1964/1965
+
+# Date       Sun Sep 13 1964 - Sun Jul 04 1965 (294d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesa/alg65.html
+
+
+▪ Matchday 1
+  Sun Sep 13 1964
+           USM Blida      v ASM Oran        0-0
+           MC Oran        v CR Belouizdad   3-2
+           MC Saïda       v USM Alger       2-2
+           MC Alger       v ES Guelma       0-1
+           MSP Batna      v USM Annaba      2-1
+           USM Sétif      v ES Mostaganem   1-0
+           NA Hussein Dey v ES Sétif        2-1
+           MO Constantine v JSM Tiaret      1-0
+
+▪ Matchday 2
+  Sun Sep 27
+           USM Alger      v MC Alger        0-0
+           CR Belouizdad  v MSP Batna       0-1
+           JSM Tiaret     v USM Sétif       0-0
+           ES Sétif       v USM Blida       0-1
+           USM Annaba     v MC Oran         3-1
+           ES Guelma      v MC Saïda        2-2
+           ASM Oran       v NA Hussein Dey  3-2
+           ES Mostaganem  v MO Constantine  3-1
+
+▪ Matchday 3
+  Sun Oct 4
+           MC Oran        v USM Alger       1-1
+           MC Alger       v ES Sétif        1-1
+           MSP Batna      v JSM Tiaret      2-0
+           USM Sétif      v ASM Oran        2-0
+           USM Blida      v CR Belouizdad   2-2
+           MC Saïda       v USM Annaba      2-1
+           NA Hussein Dey v ES Mostaganem   1-0
+           MO Constantine v ES Guelma       2-5
+
+▪ Matchday 4
+  Sun Oct 18
+           USM Annaba     v MC Alger        2-3
+           CR Belouizdad  v USM Sétif       3-0
+           USM Alger      v USM Blida       0-1
+           ES Sétif       v MSP Batna       2-0
+           JSM Tiaret     v NA Hussein Dey  0-0
+           ES Mostaganem  v MC Saïda        3-3
+           ES Guelma      v MC Oran         3-2
+           ASM Oran       v MO Constantine  1-1
+
+▪ Matchday 5
+  Sun Oct 25
+           MO Constantine v CR Belouizdad   1-0
+           MC Alger       v JSM Tiaret      3-0
+           MSP Batna      v ES Mostaganem   1-2
+           MC Saïda       v ASM Oran        2-1
+           USM Sétif      v USM Alger       3-0
+           USM Blida      v USM Annaba      0-2
+           NA Hussein Dey v ES Guelma       2-0
+           MC Oran        v ES Sétif        0-0
+
+▪ Matchday 6
+  Sun Nov 8
+           CR Belouizdad  v NA Hussein Dey  2-0
+           ES Mostaganem  v MC Alger        0-0
+           ES Guelma      v MSP Batna       0-0
+           ASM Oran       v MC Oran         0-1
+           USM Alger      v MO Constantine  4-0
+           USM Annaba     v USM Sétif       2-0
+           JSM Tiaret     v USM Blida       0-0
+           ES Sétif       v MC Saïda        1-1
+
+▪ Matchday 7
+  Sun Nov 15
+           MC Alger       v ASM Oran        2-0
+           MSP Batna      v USM Alger       1-0
+           MC Oran        v JSM Tiaret      2-1
+           MC Saïda       v CR Belouizdad   2-1
+           NA Hussein Dey v USM Annaba      2-0
+           MO Constantine v ES Sétif        0-0
+           USM Sétif      v ES Guelma       2-1
+           USM Blida      v ES Mostaganem   4-1
+
+▪ Matchday 8
+  Fri Nov 20
+           CR Belouizdad  v MC Alger        1-2
+           ASM Oran       v MSP Batna       2-0
+           USM Alger      v NA Hussein Dey  2-2
+           USM Annaba     v MO Constantine  2-2
+           ES Sétif       v USM Sétif       0-0
+           ES Guelma      v USM Blida       1-0
+           ES Mostaganem  v MC Oran         1-4
+           JSM Tiaret     v MC Saïda        1-1
+
+▪ Matchday 9
+  Mon Dec 7
+           MC Saïda       v MC Alger        1-1
+           USM Annaba     v ES Sétif        1-0
+           NA Hussein Dey v MSP Batna       0-0
+           USM Sétif      v MO Constantine  0-1
+           USM Blida      v MC Oran         3-3
+           ES Guelma      v ES Mostaganem   1-0
+           USM Alger      v ASM Oran        1-1
+           JSM Tiaret     v CR Belouizdad   1-1
+
+▪ Matchday 10
+  Sun Dec 20
+           MC Alger       v USM Sétif       1-1
+           MSP Batna      v MC Saïda        3-2
+           CR Belouizdad  v USM Annaba      2-0
+           MO Constantine v USM Blida       1-2
+           MC Oran        v NA Hussein Dey  2-0
+           ES Sétif       v ES Guelma       1-1
+           ES Mostaganem  v USM Alger       2-0
+           ASM Oran       v JSM Tiaret      2-2
+
+▪ Matchday 11
+  Sun Jan 10 1965
+           NA Hussein Dey v MC Alger        1-1
+           USM Blida      v MSP Batna       1-0
+           ES Guelma      v CR Belouizdad   0-3
+           USM Sétif      v MC Oran         3-1
+           USM Alger      v ES Sétif        0-1
+           JSM Tiaret     v ES Mostaganem   2-0
+           USM Annaba     v ASM Oran        3-0
+  Thu Feb 11
+           MC Saïda       v MO Constantine  2-2
+
+▪ Matchday 12
+  Sun Jan 17
+           MSP Batna      v USM Sétif       1-1
+           MC Alger       v USM Blida       2-1
+           MC Oran        v MC Saïda        3-0
+           CR Belouizdad  v USM Alger       1-1
+           MO Constantine v NA Hussein Dey  0-3 [awarded]
+           ES Sétif       v JSM Tiaret      1-0
+           ES Mostaganem  v USM Annaba      2-1
+           ASM Oran       v ES Guelma       1-1
+
+▪ Matchday 13
+  Sun Jan 24
+           MSP Batna      v MC Alger        1-0
+           MC Oran        v MO Constantine  2-1
+           USM Sétif      v USM Blida       1-1
+           NA Hussein Dey v MC Saïda        1-2
+           ES Mostaganem  v ASM Oran        1-0
+           CR Belouizdad  v ES Sétif        2-0
+           USM Annaba     v JSM Tiaret      1-0
+           ES Guelma      v USM Alger       1-0
+
+▪ Matchday 14
+  Sun Jan 31
+           MO Constantine v MSP Batna       1-3
+           MC Saïda       v USM Sétif       1-1
+           ASM Oran       v CR Belouizdad   0-1
+           USM Alger      v USM Annaba      4-1
+           USM Blida      v NA Hussein Dey  0-1
+           ES Sétif       v ES Mostaganem   3-3
+           JSM Tiaret     v ES Guelma       1-1
+           MC Alger       v MC Oran         2-1
+
+▪ Matchday 15
+  Sun Feb 7
+           MC Alger       v MO Constantine  0-3 [awarded]
+           MC Oran        v MSP Batna       0-3 [awarded]
+           USM Sétif      v NA Hussein Dey  0-3
+           ASM Oran       v ES Sétif        1-1
+           CR Belouizdad  v ES Mostaganem   3-0
+           JSM Tiaret     v USM Alger       3-0
+           USM Blida      v MC Saïda        1-1
+           ES Guelma      v USM Annaba      1-0
+
+▪ Matchday 16
+  Sun Feb 21
+           ES Guelma      v MC Alger        3-0 [awarded]
+           CR Belouizdad  v MC Oran         3-0 [awarded]
+           USM Annaba     v MSP Batna       1-2
+           ASM Oran       v USM Blida       0-0
+           USM Alger      v MC Saïda        4-0
+           ES Mostaganem  v USM Sétif       2-0
+           ES Sétif       v NA Hussein Dey  2-1
+           JSM Tiaret     v MO Constantine  3-0
+
+▪ Matchday 17
+  Sun Feb 28
+           MC Alger       v USM Alger       0-3 [awarded]
+           MC Oran        v USM Annaba      0-3 [awarded]
+           MSP Batna      v CR Belouizdad   2-1
+           USM Sétif      v JSM Tiaret      2-1
+           USM Blida      v ES Sétif        2-0
+           MC Saïda       v ES Guelma       2-3
+           NA Hussein Dey v ASM Oran        2-2
+           MO Constantine v ES Mostaganem   1-1
+
+▪ Matchday 18
+  Sun Mar 7
+           ES Sétif       v MC Alger        2-0
+           USM Alger      v MC Oran         0-1
+           ASM Oran       v USM Sétif       3-1
+           CR Belouizdad  v USM Blida       1-0
+           JSM Tiaret     v MSP Batna       1-0
+           USM Annaba     v MC Saïda        0-0
+           ES Mostaganem  v NA Hussein Dey  1-1
+           ES Guelma      v MO Constantine  3-2
+
+▪ Matchday 19
+  Sun Mar 21
+           MC Alger       v USM Annaba      4-3
+           MSP Batna      v ES Sétif        0-1
+           NA Hussein Dey v JSM Tiaret      2-0
+           MC Oran        v ES Guelma       0-0
+           USM Sétif      v CR Belouizdad   1-2
+           USM Blida      v USM Alger       4-0
+           MC Saïda       v ES Mostaganem   1-1
+           MO Constantine v ASM Oran        1-2
+
+▪ Matchday 20
+  Sun Apr 4
+           JSM Tiaret     v MC Alger        3-2
+           ES Mostaganem  v MSP Batna       0-0
+           CR Belouizdad  v MO Constantine  8-1
+           USM Alger      v USM Sétif       2-1
+           USM Annaba     v USM Blida       4-1
+           ES Guelma      v NA Hussein Dey  2-2
+           ASM Oran       v MC Saïda        1-0
+           ES Sétif       v MC Oran         2-0
+
+▪ Matchday 21
+  Sun Apr 11
+           MC Alger       v ES Mostaganem   2-1
+           MSP Batna      v ES Guelma       0-1
+           MC Oran        v ASM Oran        2-0
+           NA Hussein Dey v CR Belouizdad   1-2
+           MO Constantine v USM Alger       3-1
+           USM Sétif      v USM Annaba      0-0
+           USM Blida      v JSM Tiaret      2-2
+           MC Saïda       v ES Sétif        1-0
+
+▪ Matchday 22
+  Sun Apr 18
+           ASM Oran       v MC Alger        2-1
+           USM Alger      v MSP Batna       0-2
+           JSM Tiaret     v MC Oran         0-0
+           CR Belouizdad  v MC Saïda        3-0
+           USM Annaba     v NA Hussein Dey  0-1
+           ES Sétif       v MO Constantine  2-0
+           ES Guelma      v USM Sétif       1-1
+           ES Mostaganem  v USM Blida       2-1
+
+▪ Matchday 23
+  Sun Apr 25
+           MC Alger       v CR Belouizdad   0-1
+           MSP Batna      v ASM Oran        3-0
+           MC Oran        v ES Mostaganem   1-0
+           NA Hussein Dey v USM Alger       2-1
+           USM Sétif      v ES Sétif        0-1
+           USM Blida      v ES Guelma       2-2
+           MC Saïda       v JSM Tiaret      2-0
+  Sat May 1
+           MO Constantine v USM Annaba      1-0
+
+▪ Matchday 24
+  Sun May 2
+           MC Alger       v MC Saïda        1-2
+           ES Sétif       v USM Annaba      1-2
+           MSP Batna      v NA Hussein Dey  5-0
+           MC Oran        v USM Blida       3-1
+           MO Constantine v USM Sétif       1-1
+           ES Mostaganem  v ES Guelma       3-1
+           ASM Oran       v USM Alger       2-2
+           CR Belouizdad  v JSM Tiaret      4-1
+
+▪ Matchday 25
+  Sun May 23
+           USM Sétif      v MC Alger        1-0
+           MC Saïda       v MSP Batna       1-1
+           USM Annaba     v CR Belouizdad   0-8
+           USM Blida      v MO Constantine  1-1
+           NA Hussein Dey v MC Oran         4-0
+           ES Guelma      v ES Sétif        3-1
+           USM Alger      v ES Mostaganem   3-1
+           JSM Tiaret     v ASM Oran        2-1
+
+▪ Matchday 26
+  Sun May 30
+           MC Alger       v NA Hussein Dey  2-1
+           MSP Batna      v USM Blida       3-0 [awarded]
+           CR Belouizdad  v ES Guelma       3-1
+           ES Mostaganem  v JSM Tiaret      1-0
+           MO Constantine v MC Saïda        1-0
+           MC Oran        v USM Sétif       2-0
+           ES Sétif       v USM Alger       2-0
+           ASM Oran       v USM Annaba      2-1
+
+▪ Matchday 27
+  Sun Jun 6
+           USM Sétif      v MSP Batna       0-1
+           USM Blida      v MC Alger        3-2
+           USM Alger      v CR Belouizdad   2-2
+           NA Hussein Dey v MO Constantine  1-0
+           MC Saïda       v MC Oran         2-2
+           JSM Tiaret     v ES Sétif        1-2
+           USM Annaba     v ES Mostaganem   0-1
+           ES Guelma      v ASM Oran        1-0
+
+▪ Matchday 28
+  Sun Jun 13
+           MC Alger       v MSP Batna       1-1
+           USM Blida      v USM Sétif       1-1
+           MC Saïda       v NA Hussein Dey  0-1
+           MO Constantine v MC Oran         2-0
+           ASM Oran       v ES Mostaganem   1-0
+           ES Sétif       v CR Belouizdad   1-0
+           JSM Tiaret     v USM Annaba      1-1
+           USM Alger      v ES Guelma       2-0
+
+▪ Matchday 29
+  Sun Jun 27
+           MC Oran        v MC Alger        0-0
+           MSP Batna      v MO Constantine  3-1
+           CR Belouizdad  v ASM Oran        3-0
+           NA Hussein Dey v USM Blida       0-0
+           USM Sétif      v MC Saïda        3-1
+           ES Mostaganem  v ES Sétif        2-1
+           ES Guelma      v JSM Tiaret      2-3
+           USM Annaba     v USM Alger       4-0
+
+▪ Matchday 30
+  Sun Jul 4
+           MO Constantine v MC Alger        2-0
+           MSP Batna      v MC Oran         2-0
+           NA Hussein Dey v USM Sétif       1-2
+           ES Sétif       v ASM Oran        0-1
+           USM Annaba     v ES Guelma       5-1
+           ES Mostaganem  v CR Belouizdad   1-4
+           MC Saïda       v JSM Tiaret      4-1
+           USM Alger      v USM Blida       3-1
