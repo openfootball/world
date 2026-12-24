@@ -1,0 +1,323 @@
+= Congo | Ligue 1 2023/2024
+
+# Date       Sat Nov 11 2023 - Sun Jun 23 2024 (225d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesk/kong2024.html
+# Left out   Inter Club de Brazzaville v V.Club Mokanda  2024-03-15 (abandoned)
+# Left out   AS Vegas Brazzaville v AC Léopards de Dolisie  2024-04-07 (abandoned)
+# Left out   Inter Club de Brazzaville v AS Otohô d'Oyo  2024-06-02 (abandoned)
+
+
+▪ Matchday 1
+  Sat Nov 11 2023
+           FC Kondzo                    v JS Talangaï                   0-1
+           FC Nathaly's                 v CARA de Brazzaville           1-1
+           AS Otohô d'Oyo               v Inter Club de Brazzaville     0-0
+  Sun Nov 12
+           V.Club Mokanda               v AS Jeunesse Unie de Kintélé   1-0
+           AS Vegas Brazzaville         v Étoile du Congo               0-1
+           AC Léopards de Dolisie       v AS Cheminots                  1-0
+           Bana Nouvelle Génération     v Diables Noirs de Brazzaville  0-1
+
+▪ Matchday 2
+  Fri Nov 17
+           AS Jeunesse Unie de Kintélé  v AS Cheminots                  0-2
+  Sat Nov 18
+           AS Vegas Brazzaville         v FC Nathaly's                  0-0
+           Diables Noirs de Brazzaville v Inter Club de Brazzaville     0-0
+           Étoile du Congo              v FC Kondzo                     0-0
+  Sun Nov 19
+           V.Club Mokanda               v AC Léopards de Dolisie        0-2
+           CARA de Brazzaville          v Bana Nouvelle Génération      0-1
+           JS Talangaï                  v AS Otohô d'Oyo                0-1
+
+▪ Matchday 3
+  Thu Nov 23
+           Bana Nouvelle Génération     v JS Talangaï                   0-2
+           Étoile du Congo              v CARA de Brazzaville           0-0
+           AS Otohô d'Oyo               v AS Jeunesse Unie de Kintélé   0-0
+  Sat Nov 25
+           V.Club Mokanda               v FC Nathaly's                  2-1
+  Sun Nov 26
+           AS Cheminots                 v Inter Club de Brazzaville     2-1
+           AC Léopards de Dolisie       v FC Kondzo                     1-0
+  Wed Jan 3 2024
+           AS Vegas Brazzaville         v Diables Noirs de Brazzaville  1-4
+
+▪ Matchday 4
+  Sat Dec 2 2023
+           Étoile du Congo              v AS Jeunesse Unie de Kintélé   2-1
+           FC Nathaly's                 v AS Cheminots                  0-0
+           FC Kondzo                    v AS Otohô d'Oyo                1-1
+  Sun Dec 3
+           AC Léopards de Dolisie       v JS Talangaï                   1-0
+           Inter Club de Brazzaville    v AS Vegas Brazzaville          3-0
+           V.Club Mokanda               v Bana Nouvelle Génération      3-0
+  Wed Jan 10 2024
+           CARA de Brazzaville          v Diables Noirs de Brazzaville  2-0
+
+▪ Matchday 5
+  Fri Dec 8 2023
+           AS Jeunesse Unie de Kintélé  v Bana Nouvelle Génération      3-3
+           Inter Club de Brazzaville    v JS Talangaï                   3-1
+  Sat Dec 9
+           FC Kondzo                    v FC Nathaly's                  1-2
+           V.Club Mokanda               v AS Vegas Brazzaville          0-1
+           CARA de Brazzaville          v AC Léopards de Dolisie        0-3
+  Sun Dec 10
+           AS Otohô d'Oyo               v Étoile du Congo               2-1
+  Sun Feb 11 2024
+           AS Cheminots                 v Diables Noirs de Brazzaville  1-3
+
+▪ Matchday 6
+  Fri Dec 15 2023
+           CARA de Brazzaville          v AS Jeunesse Unie de Kintélé   2-2
+           Bana Nouvelle Génération     v Étoile du Congo               1-1
+  Sat Dec 16
+           Inter Club de Brazzaville    v FC Nathaly's                  1-0
+           FC Kondzo                    v AS Vegas Brazzaville          0-0
+  Sun Dec 17
+           V.Club Mokanda               v AS Cheminots                  0-2
+           AC Léopards de Dolisie       v AS Otohô d'Oyo                0-1
+  Wed Jan 24 2024
+           Diables Noirs de Brazzaville v JS Talangaï                   3-1
+
+▪ Matchday 7
+  Fri Dec 22 2023
+           AS Jeunesse Unie de Kintélé  v AS Vegas Brazzaville          2-1
+           FC Nathaly's                 v Étoile du Congo               0-2
+  Sat Dec 23
+           AS Cheminots                 v FC Kondzo                     0-1
+           JS Talangaï                  v V.Club Mokanda                1-0
+           AS Otohô d'Oyo               v Bana Nouvelle Génération      4-1
+  Sun Dec 24
+           CARA de Brazzaville          v Inter Club de Brazzaville     0-0
+           Diables Noirs de Brazzaville v AC Léopards de Dolisie        1-1
+
+▪ Matchday 8
+  Fri Dec 29
+           AS Cheminots                 v Bana Nouvelle Génération      1-2
+           CARA de Brazzaville          v AS Vegas Brazzaville          2-0
+           AS Jeunesse Unie de Kintélé  v Diables Noirs de Brazzaville  3-1
+  Sat Dec 30
+           V.Club Mokanda               v AS Otohô d'Oyo                2-0
+           FC Kondzo                    v Inter Club de Brazzaville     0-1
+           AC Léopards de Dolisie       v FC Nathaly's                  2-0
+           JS Talangaï                  v Étoile du Congo               2-1
+
+▪ Matchday 9
+  Fri Jan 5 2024
+           AS Jeunesse Unie de Kintélé  v FC Kondzo                     1-3
+           Inter Club de Brazzaville    v Bana Nouvelle Génération      1-0
+  Sat Jan 6
+           JS Talangaï                  v CARA de Brazzaville           0-2
+  Sun Jan 7
+           Étoile du Congo              v V.Club Mokanda                2-1
+           FC Nathaly's                 v Diables Noirs de Brazzaville  1-0
+           AC Léopards de Dolisie       v AS Vegas Brazzaville          2-0
+           AS Otohô d'Oyo               v AS Cheminots                  1-2
+
+▪ Matchday 10
+  Fri Jan 12
+           Inter Club de Brazzaville    v Étoile du Congo               2-1
+           AS Vegas Brazzaville         v JS Talangaï                   0-2
+  Sat Jan 13
+           FC Kondzo                    v V.Club Mokanda                0-0
+           Bana Nouvelle Génération     v AC Léopards de Dolisie        0-1
+  Sun Jan 14
+           FC Nathaly's                 v AS Jeunesse Unie de Kintélé   0-0
+           Diables Noirs de Brazzaville v AS Otohô d'Oyo                1-1
+           AS Cheminots                 v CARA de Brazzaville           0-0
+
+▪ Matchday 11
+  Fri Jan 19
+           JS Talangaï                  v AS Cheminots                  1-0
+           AS Vegas Brazzaville         v Bana Nouvelle Génération      1-0
+  Sat Jan 20
+           Inter Club de Brazzaville    v AS Jeunesse Unie de Kintélé   3-0
+           FC Kondzo                    v CARA de Brazzaville           1-2
+  Sun Jan 21
+           AS Otohô d'Oyo               v FC Nathaly's                  2-0
+           AC Léopards de Dolisie       v Étoile du Congo               0-1
+           Diables Noirs de Brazzaville v V.Club Mokanda                2-0
+
+▪ Matchday 12
+  Fri Jan 26
+           AS Vegas Brazzaville         v AS Cheminots                  3-1
+           AS Jeunesse Unie de Kintélé  v AC Léopards de Dolisie        2-2
+  Sat Jan 27
+           FC Nathaly's                 v JS Talangaï                   0-1
+           Bana Nouvelle Génération     v FC Kondzo                     1-2
+           V.Club Mokanda               v Inter Club de Brazzaville     2-0
+           CARA de Brazzaville          v AS Otohô d'Oyo                0-1
+  Sun Jan 28
+           Étoile du Congo              v Diables Noirs de Brazzaville  1-1
+
+▪ Matchday 13
+  Fri Feb 2
+           Bana Nouvelle Génération     v FC Nathaly's                  1-0
+           CARA de Brazzaville          v V.Club Mokanda                1-0
+  Sat Feb 3
+           Étoile du Congo              v AS Cheminots                  0-1
+           FC Kondzo                    v Diables Noirs de Brazzaville  2-2
+  Sun Feb 4
+           AS Vegas Brazzaville         v AS Otohô d'Oyo                0-2
+           Inter Club de Brazzaville    v AC Léopards de Dolisie        1-1
+  Mon Feb 5
+           JS Talangaï                  v AS Jeunesse Unie de Kintélé   0-0
+
+▪ Matchday 14
+  Wed Mar 6
+           V.Club Mokanda               v CARA de Brazzaville           0-1
+           AS Otohô d'Oyo               v AS Vegas Brazzaville          2-2
+           AC Léopards de Dolisie       v Inter Club de Brazzaville     0-0
+           AS Cheminots                 v Étoile du Congo               1-1
+           AS Jeunesse Unie de Kintélé  v JS Talangaï                   0-1
+  Thu Mar 7
+           FC Nathaly's                 v Bana Nouvelle Génération      0-1
+           Diables Noirs de Brazzaville v FC Kondzo                     1-1
+
+▪ Matchday 15
+  Fri Mar 15
+           JS Talangaï                  v FC Nathaly's                  0-0
+  Sat Mar 16
+           Inter Club de Brazzaville    v V.Club Mokanda                1-3
+           AC Léopards de Dolisie       v AS Jeunesse Unie de Kintélé   3-1
+           AS Cheminots                 v AS Vegas Brazzaville          2-2
+           AS Otohô d'Oyo               v CARA de Brazzaville           0-0
+           Diables Noirs de Brazzaville v Étoile du Congo               0-1
+  Sun Mar 17
+           FC Kondzo                    v Bana Nouvelle Génération      0-2
+
+▪ Matchday 16
+  Sat Mar 23
+           AS Cheminots                 v JS Talangaï                   0-0
+           AS Jeunesse Unie de Kintélé  v Inter Club de Brazzaville     1-1
+           FC Nathaly's                 v AS Otohô d'Oyo                0-2
+           Bana Nouvelle Génération     v AS Vegas Brazzaville          0-0
+  Sun Mar 24
+           CARA de Brazzaville          v FC Kondzo                     2-0
+           V.Club Mokanda               v Diables Noirs de Brazzaville  1-2
+           Étoile du Congo              v AC Léopards de Dolisie        0-0
+
+▪ Matchday 17
+  Fri Mar 29
+           CARA de Brazzaville          v AS Cheminots                  0-0
+           AC Léopards de Dolisie       v Bana Nouvelle Génération      2-2
+           V.Club Mokanda               v FC Kondzo                     2-1
+           AS Jeunesse Unie de Kintélé  v FC Nathaly's                  2-1
+  Sat Mar 30
+           JS Talangaï                  v AS Vegas Brazzaville          0-2
+           AS Otohô d'Oyo               v Diables Noirs de Brazzaville  0-0
+  Sun Mar 31
+           Étoile du Congo              v Inter Club de Brazzaville     0-1
+
+▪ Matchday 18
+  Fri Apr 5
+           FC Kondzo                    v AS Jeunesse Unie de Kintélé   1-0
+  Sat Apr 6
+           Bana Nouvelle Génération     v Inter Club de Brazzaville     0-1
+           CARA de Brazzaville          v JS Talangaï                   1-3
+  Sun Apr 7
+           AS Cheminots                 v AS Otohô d'Oyo                1-0
+           Diables Noirs de Brazzaville v FC Nathaly's                  1-1
+           V.Club Mokanda               v Étoile du Congo               1-0
+  Mon Apr 8
+           AS Vegas Brazzaville         v AC Léopards de Dolisie        0-2
+
+▪ Matchday 19
+  Fri Apr 12
+           Diables Noirs de Brazzaville v AS Jeunesse Unie de Kintélé   2-0
+           AS Vegas Brazzaville         v CARA de Brazzaville           0-0
+  Sat Apr 13
+           Bana Nouvelle Génération     v AS Cheminots                  3-0
+           AS Otohô d'Oyo               v V.Club Mokanda                2-0
+  Sun Apr 14
+           Inter Club de Brazzaville    v FC Kondzo                     0-1
+           FC Nathaly's                 v AC Léopards de Dolisie        0-2
+           Étoile du Congo              v JS Talangaï                   1-1
+
+▪ Matchday 20
+  Fri Apr 19
+           AS Vegas Brazzaville         v AS Jeunesse Unie de Kintélé   0-1
+           Inter Club de Brazzaville    v CARA de Brazzaville           1-0
+  Sat Apr 20
+           Étoile du Congo              v FC Nathaly's                  0-0
+           FC Kondzo                    v AS Cheminots                  0-0
+  Sun Apr 21
+           AC Léopards de Dolisie       v Diables Noirs de Brazzaville  0-0
+           Bana Nouvelle Génération     v AS Otohô d'Oyo                1-3
+           V.Club Mokanda               v JS Talangaï                   1-2
+
+▪ Matchday 21
+  Fri Apr 26
+           AS Jeunesse Unie de Kintélé  v CARA de Brazzaville           2-1
+           Étoile du Congo              v Bana Nouvelle Génération      1-0
+  Sat Apr 27
+           AS Vegas Brazzaville         v FC Kondzo                     0-2
+           JS Talangaï                  v Diables Noirs de Brazzaville  0-3
+  Sun Apr 28
+           FC Nathaly's                 v Inter Club de Brazzaville     0-4
+           AS Otohô d'Oyo               v AC Léopards de Dolisie        0-1
+           AS Cheminots                 v V.Club Mokanda                0-1
+
+▪ Matchday 22
+  Sat May 4
+           FC Nathaly's                 v FC Kondzo                     0-4
+           AC Léopards de Dolisie       v CARA de Brazzaville           1-0
+  Sun May 5
+           Diables Noirs de Brazzaville v AS Cheminots                  0-3
+           AS Vegas Brazzaville         v V.Club Mokanda                0-0
+           Étoile du Congo              v AS Otohô d'Oyo                1-0
+  Mon May 6
+           Bana Nouvelle Génération     v AS Jeunesse Unie de Kintélé   2-2
+           JS Talangaï                  v Inter Club de Brazzaville     0-1
+
+▪ Matchday 23
+  Fri May 10
+           AS Vegas Brazzaville         v Inter Club de Brazzaville     1-2
+           AS Jeunesse Unie de Kintélé  v Étoile du Congo               1-1
+  Sat May 11
+           AS Cheminots                 v FC Nathaly's                  0-0
+           AS Otohô d'Oyo               v FC Kondzo                     2-0
+           Diables Noirs de Brazzaville v CARA de Brazzaville           0-0
+  Sun May 12
+           Bana Nouvelle Génération     v V.Club Mokanda                3-1
+           JS Talangaï                  v AC Léopards de Dolisie        2-0
+
+▪ Matchday 24
+  Fri May 17
+           Diables Noirs de Brazzaville v AS Vegas Brazzaville          1-2
+           JS Talangaï                  v Bana Nouvelle Génération      1-1
+  Sat May 18
+           AS Jeunesse Unie de Kintélé  v AS Otohô d'Oyo                2-4
+           CARA de Brazzaville          v Étoile du Congo               0-1
+           FC Nathaly's                 v V.Club Mokanda                0-2
+  Sun May 19
+           Inter Club de Brazzaville    v AS Cheminots                  2-2
+           FC Kondzo                    v AC Léopards de Dolisie        1-3
+
+▪ Matchday 25
+  Sat May 25
+           Inter Club de Brazzaville    v Diables Noirs de Brazzaville  1-0
+           AS Cheminots                 v AS Jeunesse Unie de Kintélé   0-1
+           FC Kondzo                    v Étoile du Congo               1-0
+           FC Nathaly's                 v AS Vegas Brazzaville          3-2
+  Sun May 26
+           Bana Nouvelle Génération     v CARA de Brazzaville           1-2
+           AC Léopards de Dolisie       v V.Club Mokanda                2-1
+           AS Otohô d'Oyo               v JS Talangaï                   3-0
+
+▪ Matchday 26
+  Fri May 31
+           JS Talangaï                  v FC Kondzo                     2-1
+           Diables Noirs de Brazzaville v Bana Nouvelle Génération      4-0
+  Sat Jun 1
+           CARA de Brazzaville          v FC Nathaly's                  2-0
+           AS Jeunesse Unie de Kintélé  v V.Club Mokanda                0-0
+  Sun Jun 2
+           Étoile du Congo              v AS Vegas Brazzaville          3-0
+           AS Cheminots                 v AC Léopards de Dolisie        1-0
+  Sun Jun 23
+           Inter Club de Brazzaville    v AS Otohô d'Oyo                0-2

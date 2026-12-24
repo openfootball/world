@@ -1,0 +1,263 @@
+= Congo | Ligue 1 2019/2020
+
+# Date       Sat Oct 05 2019 - Mon Mar 16 2020 (163d)
+# Teams      15
+# Matches    154
+# Source     https://www.rsssf.org/tablesk/kong2020.html
+# No date    JS Poto-Poto v AS Cheminots  0-3
+# No date    AS Cheminots v JS Poto-Poto  3-0 [awarded]
+
+
+▪ Matchday 1
+  Sat Oct 5 2019
+           FC Kondzo                    v JS Talangaï                   0-3 [awarded]
+           Racing Club de Brazzaville   v Diables Noirs de Brazzaville  0-0
+  Sun Oct 6
+           Étoile du Congo              v Patronage Sainte-Anne         0-3 [awarded]
+           Tongo FC Jambon              v CARA de Brazzaville           0-1
+           V.Club Mokanda               v Nico-Nicoyé de Pointe-Noire   1-0
+           AC Léopards de Dolisie       v AS Cheminots                  3-0 [awarded]
+           AS Otohô d'Oyo               v Inter Club de Brazzaville     1-0
+
+▪ Matchday 2
+  Sat Oct 12
+           CARA de Brazzaville          v Racing Club de Brazzaville    2-0
+           Étoile du Congo              v FC Kondzo                     0-2
+  Sun Oct 13
+           Diables Noirs de Brazzaville v Inter Club de Brazzaville     2-0
+           Tongo FC Jambon              v Patronage Sainte-Anne         0-0
+           Nico-Nicoyé de Pointe-Noire  v AS Cheminots                  1-0
+           V.Club Mokanda               v AC Léopards de Dolisie        3-1
+           AS Otohô d'Oyo               v JS Talangaï                   0-0
+
+▪ Matchday 3
+  Wed Oct 16
+           Tongo FC Jambon              v V.Club Mokanda                0-1
+           JS Talangaï                  v Racing Club de Brazzaville    3-1
+  Thu Oct 17
+           FC Kondzo                    v AC Léopards de Dolisie        0-0
+           Inter Club de Brazzaville    v AS Cheminots                  1-0
+  Fri Oct 18
+           Diables Noirs de Brazzaville v Patronage Sainte-Anne         0-2
+           Nico-Nicoyé de Pointe-Noire  v AS Otohô d'Oyo                0-0
+  Wed Oct 23
+           Étoile du Congo              v CARA de Brazzaville           1-1
+
+▪ Matchday 4
+  Sat Oct 26
+           Patronage Sainte-Anne        v Inter Club de Brazzaville     1-0
+  Sun Oct 27
+           Racing Club de Brazzaville   v V.Club Mokanda                1-0
+           CARA de Brazzaville          v Diables Noirs de Brazzaville  2-0
+           AS Cheminots                 v Tongo FC Jambon               0-0
+           Nico-Nicoyé de Pointe-Noire  v Étoile du Congo               0-1
+           AC Léopards de Dolisie       v JS Talangaï                   2-1
+           AS Otohô d'Oyo               v FC Kondzo                     5-1
+
+▪ Matchday 5
+  Sat Nov 2
+           V.Club Mokanda               v Patronage Sainte-Anne         3-0
+  Sun Nov 3
+           Inter Club de Brazzaville    v JS Talangaï                   0-1
+           FC Kondzo                    v Tongo FC Jambon               3-0
+           Nico-Nicoyé de Pointe-Noire  v Racing Club de Brazzaville    0-1
+           AS Cheminots                 v Diables Noirs de Brazzaville  0-1
+           AC Léopards de Dolisie       v CARA de Brazzaville           1-1
+           AS Otohô d'Oyo               v Étoile du Congo               2-0
+
+▪ Matchday 6
+  Thu Nov 7
+           Patronage Sainte-Anne        v AS Otohô d'Oyo                0-0
+  Sat Nov 9
+           Diables Noirs de Brazzaville v FC Kondzo                     2-1
+           Inter Club de Brazzaville    v AC Léopards de Dolisie        2-2
+  Sun Nov 10
+           Tongo FC Jambon              v Racing Club de Brazzaville    1-3
+           JS Talangaï                  v Nico-Nicoyé de Pointe-Noire   5-0
+           V.Club Mokanda               v CARA de Brazzaville           2-1
+           AS Cheminots                 v Étoile du Congo               1-1
+
+▪ Matchday 7
+  Wed Nov 13
+           Étoile du Congo              v Tongo FC Jambon               2-1
+           Inter Club de Brazzaville    v CARA de Brazzaville           1-0
+  Thu Nov 14
+           FC Kondzo                    v AS Cheminots                  1-1
+           Patronage Sainte-Anne        v Nico-Nicoyé de Pointe-Noire   3-2
+           V.Club Mokanda               v JS Talangaï                   1-1
+           AC Léopards de Dolisie       v Diables Noirs de Brazzaville  0-0
+           AS Otohô d'Oyo               v Racing Club de Brazzaville    4-1
+
+▪ Matchday 8
+  Sat Nov 23
+           Racing Club de Brazzaville   v Inter Club de Brazzaville     1-2
+           CARA de Brazzaville          v JS Talangaï                   0-2
+  Sun Nov 24
+           Tongo FC Jambon              v Diables Noirs de Brazzaville  1-2
+           Étoile du Congo              v V.Club Mokanda                2-0
+           Nico-Nicoyé de Pointe-Noire  v FC Kondzo                     1-2
+           AS Cheminots                 v AS Otohô d'Oyo                0-2
+           AC Léopards de Dolisie       v Patronage Sainte-Anne         1-0
+
+▪ Matchday 9
+  Thu Nov 28
+           Étoile du Congo              v Racing Club de Brazzaville    1-0
+  Sat Nov 30
+           Patronage Sainte-Anne        v FC Kondzo                     0-1
+           CARA de Brazzaville          v Nico-Nicoyé de Pointe-Noire   1-0
+  Sun Dec 1
+           Diables Noirs de Brazzaville v JS Talangaï                   2-1
+           Inter Club de Brazzaville    v Tongo FC Jambon               0-0
+           V.Club Mokanda               v AS Cheminots                  0-0
+           AS Otohô d'Oyo               v AC Léopards de Dolisie        3-0
+
+▪ Matchday 10
+  Sat Dec 7
+           Tongo FC Jambon              v JS Talangaï                   0-3
+           Racing Club de Brazzaville   v FC Kondzo                     0-1
+           Nico-Nicoyé de Pointe-Noire  v AC Léopards de Dolisie        3-0
+  Sun Dec 8
+           CARA de Brazzaville          v AS Otohô d'Oyo                1-2
+           Étoile du Congo              v Diables Noirs de Brazzaville  0-1
+           AS Cheminots                 v Patronage Sainte-Anne         1-1
+           V.Club Mokanda               v Inter Club de Brazzaville     0-0
+
+▪ Matchday 11
+  Sat Dec 14
+           Diables Noirs de Brazzaville v Nico-Nicoyé de Pointe-Noire   2-2
+           CARA de Brazzaville          v Patronage Sainte-Anne         2-1
+  Sun Dec 15
+           JS Talangaï                  v Étoile du Congo               1-0
+           Inter Club de Brazzaville    v FC Kondzo                     1-1
+           AS Cheminots                 v Racing Club de Brazzaville    2-0
+           AC Léopards de Dolisie       v Tongo FC Jambon               1-1
+           AS Otohô d'Oyo               v V.Club Mokanda                4-1
+
+▪ Matchday 12
+  Thu Dec 19
+           Tongo FC Jambon              v Nico-Nicoyé de Pointe-Noire   0-4
+  Sat Dec 21
+           Étoile du Congo              v Inter Club de Brazzaville     2-1
+           Racing Club de Brazzaville   v AC Léopards de Dolisie        4-1
+  Sun Dec 22
+           JS Talangaï                  v Patronage Sainte-Anne         0-1
+           Diables Noirs de Brazzaville v AS Otohô d'Oyo                0-1
+           V.Club Mokanda               v FC Kondzo                     0-1
+           AS Cheminots                 v CARA de Brazzaville           0-1
+
+▪ Matchday 13
+  Fri Dec 27
+           JS Talangaï                  v AS Cheminots                  2-0
+           Tongo FC Jambon              v AS Otohô d'Oyo                0-1
+  Sun Dec 29
+           FC Kondzo                    v CARA de Brazzaville           1-2
+           Patronage Sainte-Anne        v Racing Club de Brazzaville    0-0
+           Nico-Nicoyé de Pointe-Noire  v Inter Club de Brazzaville     2-2
+           V.Club Mokanda               v Diables Noirs de Brazzaville  1-1
+           AC Léopards de Dolisie       v Étoile du Congo               1-1
+
+▪ Matchday 14
+  Thu Jan 23 2020
+           CARA de Brazzaville          v FC Kondzo                     0-3
+  Sat Jan 25
+           Racing Club de Brazzaville   v Patronage Sainte-Anne         1-1
+           Inter Club de Brazzaville    v Nico-Nicoyé de Pointe-Noire   1-1
+  Sun Jan 26
+           Diables Noirs de Brazzaville v V.Club Mokanda                1-0
+           Étoile du Congo              v AC Léopards de Dolisie        1-0
+           AS Otohô d'Oyo               v Tongo FC Jambon               1-0
+           AS Cheminots                 v JS Talangaï                   0-0
+
+▪ Matchday 15
+  Sat Feb 1
+           CARA de Brazzaville          v AS Cheminots                  3-1
+           FC Kondzo                    v V.Club Mokanda                3-0
+  Sun Feb 2
+           Inter Club de Brazzaville    v Étoile du Congo               1-2
+           Patronage Sainte-Anne        v JS Talangaï                   0-2
+           AS Otohô d'Oyo               v Diables Noirs de Brazzaville  1-0
+           AC Léopards de Dolisie       v Racing Club de Brazzaville    3-2
+           Nico-Nicoyé de Pointe-Noire  v Tongo FC Jambon               0-0
+
+▪ Matchday 16
+  Thu Feb 6
+           FC Kondzo                    v Inter Club de Brazzaville     0-1
+  Sat Feb 8
+           Tongo FC Jambon              v AC Léopards de Dolisie        1-1
+           Racing Club de Brazzaville   v AS Cheminots                  0-2
+  Sun Feb 9
+           Patronage Sainte-Anne        v CARA de Brazzaville           0-0
+           Étoile du Congo              v JS Talangaï                   0-0
+           V.Club Mokanda               v AS Otohô d'Oyo                1-2
+           Nico-Nicoyé de Pointe-Noire  v Diables Noirs de Brazzaville  1-1
+
+▪ Matchday 17
+  Thu Feb 13
+           JS Talangaï                  v Tongo FC Jambon               3-0
+  Fri Feb 14
+           Inter Club de Brazzaville    v V.Club Mokanda                1-0
+           Patronage Sainte-Anne        v AS Cheminots                  2-0
+           AS Otohô d'Oyo               v CARA de Brazzaville           0-0
+  Sat Feb 15
+           FC Kondzo                    v Racing Club de Brazzaville    2-1
+           Diables Noirs de Brazzaville v Étoile du Congo               3-0
+  Sun Feb 16
+           AC Léopards de Dolisie       v Nico-Nicoyé de Pointe-Noire   1-0
+
+▪ Matchday 18
+  Sat Feb 22
+           Tongo FC Jambon              v Inter Club de Brazzaville     0-0
+           JS Talangaï                  v Diables Noirs de Brazzaville  0-0
+  Sun Feb 23
+           FC Kondzo                    v Patronage Sainte-Anne         1-1
+           Racing Club de Brazzaville   v Étoile du Congo               0-3
+           AC Léopards de Dolisie       v AS Otohô d'Oyo                0-3
+           Nico-Nicoyé de Pointe-Noire  v CARA de Brazzaville           1-2
+           AS Cheminots                 v V.Club Mokanda                0-0
+
+▪ Matchday 19
+  Thu Feb 27
+           Inter Club de Brazzaville    v Racing Club de Brazzaville    0-1
+  Sat Feb 29
+           Patronage Sainte-Anne        v AC Léopards de Dolisie        1-2
+           FC Kondzo                    v Nico-Nicoyé de Pointe-Noire   0-0
+  Sun Mar 1
+           JS Talangaï                  v CARA de Brazzaville           2-1
+           Diables Noirs de Brazzaville v Tongo FC Jambon               3-2
+           AS Otohô d'Oyo               v AS Cheminots                  3-0
+           V.Club Mokanda               v Étoile du Congo               2-1
+
+▪ Matchday 20
+  Thu Mar 5
+           CARA de Brazzaville          v Inter Club de Brazzaville     3-3
+  Sat Mar 7
+           Racing Club de Brazzaville   v AS Otohô d'Oyo                0-2
+           Tongo FC Jambon              v Étoile du Congo               1-2
+  Sun Mar 8
+           Diables Noirs de Brazzaville v AC Léopards de Dolisie        3-0
+           JS Talangaï                  v V.Club Mokanda                4-0
+           AS Cheminots                 v FC Kondzo                     1-1
+           Nico-Nicoyé de Pointe-Noire  v Patronage Sainte-Anne         2-1
+
+▪ Matchday 21
+  Wed Mar 11
+           Inter Club de Brazzaville    v AS Otohô d'Oyo                1-1
+           CARA de Brazzaville          v Tongo FC Jambon               0-1
+  Thu Mar 12
+           Patronage Sainte-Anne        v Étoile du Congo               3-1
+           Diables Noirs de Brazzaville v Racing Club de Brazzaville    1-0
+           AS Cheminots                 v AC Léopards de Dolisie        1-0
+           Nico-Nicoyé de Pointe-Noire  v V.Club Mokanda                1-0
+  Fri Mar 13
+           JS Talangaï                  v FC Kondzo                     0-1
+
+▪ Matchday 22
+  Sun Mar 15
+           Patronage Sainte-Anne        v Diables Noirs de Brazzaville  0-2
+           CARA de Brazzaville          v Étoile du Congo               0-0
+           AS Cheminots                 v Inter Club de Brazzaville     2-0
+           V.Club Mokanda               v Tongo FC Jambon               1-0
+  Mon Mar 16
+           Racing Club de Brazzaville   v JS Talangaï                   3-0
+           AS Otohô d'Oyo               v Nico-Nicoyé de Pointe-Noire   2-0
+           AC Léopards de Dolisie       v FC Kondzo                     0-0
