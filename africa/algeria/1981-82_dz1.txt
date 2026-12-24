@@ -4,6 +4,7 @@
 # Teams      16
 # Matches    240
 # Source     https://www.rsssf.org/tablesa/alg82.html
+# Source     https://fr.wikipedia.org/wiki/Championnat_d%27Alg%C3%A9rie_de_football_1981-1982
 
 
 ▪ Matchday 1
@@ -152,7 +153,7 @@
            USM El Harrach v MC Oran         0-0
            Entente Collo  v JS Kabylie      0-0
            USM Bel Abbès  v USM Alger       0-1
-           RC Kouba       v JH Djazaïr      0-0
+           RC Kouba       v ASO Chlef       0-0
            NA Hussein Dey v GC Mascara      3-0
 
 ▪ Matchday 14

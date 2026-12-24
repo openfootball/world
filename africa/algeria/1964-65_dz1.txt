@@ -4,6 +4,8 @@
 # Teams      16
 # Matches    240
 # Source     https://www.rsssf.org/tablesa/alg65.html
+# Source     https://fr.wikipedia.org/wiki/Saison_1964-1965_de_l%27USM_Alger
+# Source     https://fr.wikipedia.org/wiki/Saison_1964-1965_de_l%27USM_Blida
 
 
 ▪ Matchday 1
@@ -328,6 +330,8 @@
            USM Annaba     v USM Alger       4-0
 
 ▪ Matchday 30
+  Sat Jul 3
+           USM Alger      v JSM Tiaret      3-1
   Sun Jul 4
            MO Constantine v MC Alger        2-0
            MSP Batna      v MC Oran         2-0
@@ -335,5 +339,4 @@
            ES Sétif       v ASM Oran        0-1
            USM Annaba     v ES Guelma       5-1
            ES Mostaganem  v CR Belouizdad   1-4
-           MC Saïda       v JSM Tiaret      4-1
-           USM Alger      v USM Blida       3-1
+           MC Saïda       v USM Blida       4-1

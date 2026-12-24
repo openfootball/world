@@ -4,6 +4,7 @@
 # Teams      12
 # Matches    132
 # Source     https://www.rsssf.org/tablesa/alg67.html
+# Source     https://fr.wikipedia.org/wiki/Championnat_d%27Alg%C3%A9rie_de_football_1966-1967
 
 
 ▪ Matchday 1
@@ -38,9 +39,9 @@
 ▪ Matchday 4
   Sun Oct 16 1966
            USM Blida      v ES Guelma       1-3
-           ASM Oran       v RC Kouba        4-1
+           ASM Oran       v CR Belouizdad   4-1
            USM Annaba     v RC Kouba        3-2
-           NA Hussein Dey v USM Annaba      0-0
+           NA Hussein Dey v ES Sétif        0-0
            SCM Oran       v MC Oran         1-1
            MO Constantine v MC Saïda        6-0
 
