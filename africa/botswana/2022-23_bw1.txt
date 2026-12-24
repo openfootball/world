@@ -1,0 +1,375 @@
+= Botswana | Premier League 2022/2023
+
+# Date       Sat Oct 29 2022 - Sat Jun 03 2023 (217d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesb/bots2023.html
+# Left out   Security Systems XI v Sua Flamingoes  2023-05-19 (abandoned)
+
+
+▪ Matchday 1
+  Sat Oct 29 2022
+           Nico United               v Sua Flamingoes             1-0
+           Eleven Angels             v Morupule Wanderers         0-1
+           Botswana Defence Force XI v Gaborone United            0-2
+           Holy Ghost FC             v Jwaneng Galaxy             2-2
+           Orapa United              v Masitaoka FC               3-1
+  Sun Oct 30
+           Township Rollers          v Mogoditshane Fighters      2-0
+           Prisons XI                v Security Systems XI        1-3
+           Police XI                 v Extension Gunners          2-0
+
+▪ Matchday 2
+  Fri Nov 4
+           Township Rollers          v Police XI                  1-1
+  Sat Nov 5
+           Gaborone United           v Holy Ghost FC              2-0
+           Mogoditshane Fighters     v Orapa United               0-2
+           Botswana Defence Force XI v Nico United                0-0
+           Morupule Wanderers        v Prisons XI                 1-1
+           Extension Gunners         v Eleven Angels              2-0
+  Sun Nov 6
+           Masitaoka FC              v Security Systems XI        1-0
+           Jwaneng Galaxy            v Sua Flamingoes             2-1
+
+▪ Matchday 3
+  Fri Nov 11
+           Orapa United              v Gaborone United            0-2
+  Sat Nov 12
+           Sua Flamingoes            v Morupule Wanderers         1-0
+           Botswana Defence Force XI v Township Rollers           0-1
+           Holy Ghost FC             v Extension Gunners          0-1
+           Police XI                 v Mogoditshane Fighters      2-2
+  Sun Nov 13
+           Eleven Angels             v Masitaoka FC               1-0
+           Nico United               v Prisons XI                 0-0
+           Security Systems XI       v Jwaneng Galaxy             1-3
+
+▪ Matchday 4
+  Sat Nov 19
+           Mogoditshane Fighters     v Botswana Defence Force XI  1-0
+           Eleven Angels             v Jwaneng Galaxy             0-1
+  Sun Nov 20
+           Township Rollers          v Nico United                3-0
+           Masitaoka FC              v Holy Ghost FC              2-0
+           Prisons XI                v Sua Flamingoes             1-0
+  Tue Nov 29
+           Morupule Wanderers        v Security Systems XI        0-3
+           Extension Gunners         v Orapa United               1-2
+  Wed Nov 30
+           Gaborone United           v Police XI                  3-0
+
+▪ Matchday 5
+  Sat Nov 26
+           Gaborone United           v Township Rollers           1-1
+           Jwaneng Galaxy            v Orapa United               1-0
+           Prisons XI                v Eleven Angels              0-2
+           Sua Flamingoes            v Security Systems XI        0-2
+           Masitaoka FC              v Police XI                  2-0
+           Extension Gunners         v Botswana Defence Force XI  1-1
+           Morupule Wanderers        v Holy Ghost FC              0-0
+  Sun Nov 27
+           Nico United               v Mogoditshane Fighters      0-0
+
+▪ Matchday 6
+  Fri Dec 2
+           Holy Ghost FC             v Prisons XI                 0-2
+  Sat Dec 3
+           Orapa United              v Morupule Wanderers         4-1
+           Eleven Angels             v Sua Flamingoes             3-2
+           Police XI                 v Jwaneng Galaxy             1-2
+           Township Rollers          v Extension Gunners          3-1
+           Security Systems XI       v Nico United                1-0
+  Sun Dec 4
+           Mogoditshane Fighters     v Gaborone United            0-5
+           Botswana Defence Force XI v Masitaoka FC               2-1
+
+▪ Matchday 7
+  Sat Dec 10
+           Jwaneng Galaxy            v Botswana Defence Force XI  2-0
+           Gaborone United           v Nico United                4-0
+           Extension Gunners         v Mogoditshane Fighters      1-2
+           Masitaoka FC              v Township Rollers           3-0
+           Morupule Wanderers        v Police XI                  2-0
+  Sun Dec 11
+           Prisons XI                v Orapa United               0-4
+           Sua Flamingoes            v Holy Ghost FC              2-0
+           Security Systems XI       v Eleven Angels              2-1
+
+▪ Matchday 8
+  Fri Dec 16
+           Holy Ghost FC             v Security Systems XI        3-3
+  Sat Dec 17
+           Orapa United              v Sua Flamingoes             1-2
+           Police XI                 v Prisons XI                 0-0
+           Gaborone United           v Extension Gunners          4-0
+           Nico United               v Eleven Angels              0-0
+           Botswana Defence Force XI v Morupule Wanderers         1-2
+           Mogoditshane Fighters     v Masitaoka FC               1-1
+  Sun Dec 18
+           Township Rollers          v Jwaneng Galaxy             2-2
+
+▪ Matchday 9
+  Wed Dec 21
+           Masitaoka FC              v Gaborone United            0-2
+           Sua Flamingoes            v Police XI                  0-1
+           Morupule Wanderers        v Township Rollers           0-1
+           Jwaneng Galaxy            v Mogoditshane Fighters      3-0
+           Security Systems XI       v Orapa United               1-2
+  Thu Dec 22
+           Extension Gunners         v Nico United                0-1
+           Eleven Angels             v Holy Ghost FC              3-0
+           Prisons XI                v Botswana Defence Force XI  1-2
+
+▪ Matchday 10
+  Sat Jan 7 2023
+           Township Rollers          v Prisons XI                 1-0
+           Botswana Defence Force XI v Sua Flamingoes             2-1
+           Police XI                 v Security Systems XI        0-2
+           Orapa United              v Eleven Angels              2-0
+           Extension Gunners         v Masitaoka FC               0-1
+  Sun Jan 8
+           Mogoditshane Fighters     v Morupule Wanderers         1-2
+           Nico United               v Holy Ghost FC              1-1
+           Gaborone United           v Jwaneng Galaxy             1-1
+
+▪ Matchday 11
+  Sat Jan 14
+           Masitaoka FC              v Nico United                2-1
+           Jwaneng Galaxy            v Extension Gunners          3-0
+           Morupule Wanderers        v Gaborone United            0-1
+           Security Systems XI       v Botswana Defence Force XI  1-2
+           Sua Flamingoes            v Township Rollers           2-2
+           Prisons XI                v Mogoditshane Fighters      0-0
+  Sun Jan 15
+           Holy Ghost FC             v Orapa United               0-4
+           Eleven Angels             v Police XI                  0-2
+
+▪ Matchday 12
+  Sat Jan 21
+           Botswana Defence Force XI v Eleven Angels              0-0
+           Gaborone United           v Prisons XI                 3-0
+           Police XI                 v Holy Ghost FC              1-0
+           Mogoditshane Fighters     v Sua Flamingoes             1-5
+           Nico United               v Orapa United               1-2
+           Extension Gunners         v Morupule Wanderers         1-1
+  Sun Jan 22
+           Masitaoka FC              v Jwaneng Galaxy             1-4
+           Township Rollers          v Security Systems XI        1-1
+
+▪ Matchday 13
+  Sat Jan 28
+           Prisons XI                v Extension Gunners          0-0
+           Nico United               v Jwaneng Galaxy             2-2
+           Morupule Wanderers        v Masitaoka FC               1-3
+           Sua Flamingoes            v Gaborone United            1-1
+           Security Systems XI       v Mogoditshane Fighters      2-0
+           Eleven Angels             v Township Rollers           1-1
+  Sun Jan 29
+           Holy Ghost FC             v Botswana Defence Force XI  2-4
+           Orapa United              v Police XI                  4-1
+
+▪ Matchday 14
+  Sat Feb 4
+           Botswana Defence Force XI v Orapa United               0-3
+           Police XI                 v Nico United                1-2
+           Township Rollers          v Holy Ghost FC              2-0
+           Mogoditshane Fighters     v Eleven Angels              2-1
+           Jwaneng Galaxy            v Morupule Wanderers         3-1
+  Sun Feb 5
+           Extension Gunners         v Sua Flamingoes             0-0
+           Gaborone United           v Security Systems XI        3-0
+           Masitaoka FC              v Prisons XI                 3-0
+
+▪ Matchday 15
+  Sat Feb 11
+           Gaborone United           v Eleven Angels              1-1
+           Security Systems XI       v Extension Gunners          3-0
+           Prisons XI                v Jwaneng Galaxy             0-7
+           Sua Flamingoes            v Masitaoka FC               3-1
+           Nico United               v Morupule Wanderers         4-1
+           Orapa United              v Township Rollers           1-1
+  Sun Feb 12
+           Holy Ghost FC             v Mogoditshane Fighters      1-0
+           Police XI                 v Botswana Defence Force XI  2-1
+
+▪ Matchday 16
+  Sat Feb 18
+           Eleven Angels             v Mogoditshane Fighters      3-1
+           Orapa United              v Botswana Defence Force XI  1-1
+           Nico United               v Police XI                  0-2
+           Security Systems XI       v Gaborone United            2-2
+           Sua Flamingoes            v Extension Gunners          3-1
+  Sun Feb 19
+           Morupule Wanderers        v Jwaneng Galaxy             0-1
+           Prisons XI                v Masitaoka FC               0-2
+  Wed Feb 22
+           Holy Ghost FC             v Township Rollers           1-1
+
+▪ Matchday 17
+  Sat Feb 25
+           Gaborone United           v Orapa United               2-4
+           Extension Gunners         v Holy Ghost FC              1-2
+           Jwaneng Galaxy            v Security Systems XI        3-1
+  Sun Feb 26
+           Township Rollers          v Botswana Defence Force XI  1-1
+           Morupule Wanderers        v Sua Flamingoes             2-2
+           Mogoditshane Fighters     v Police XI                  1-3
+  Wed Mar 1
+           Masitaoka FC              v Eleven Angels              2-3
+           Prisons XI                v Nico United                1-1
+
+▪ Matchday 18
+  Sat Mar 4
+           Masitaoka FC              v Sua Flamingoes             2-1
+           Eleven Angels             v Gaborone United            2-1
+           Extension Gunners         v Security Systems XI        1-2
+           Jwaneng Galaxy            v Prisons XI                 2-0
+           Township Rollers          v Orapa United               2-1
+  Sun Mar 5
+           Botswana Defence Force XI v Police XI                  2-2
+           Morupule Wanderers        v Nico United                2-0
+           Mogoditshane Fighters     v Holy Ghost FC              0-2
+
+▪ Matchday 19
+  Fri Mar 17
+           Security Systems XI       v Masitaoka FC               0-2
+  Sat Mar 18
+           Prisons XI                v Morupule Wanderers         1-0
+           Nico United               v Botswana Defence Force XI  2-0
+           Eleven Angels             v Extension Gunners          1-0
+  Wed Apr 12
+           Police XI                 v Township Rollers           0-1
+           Holy Ghost FC             v Gaborone United            0-2
+           Orapa United              v Mogoditshane Fighters      8-1
+           Sua Flamingoes            v Jwaneng Galaxy             0-2
+
+▪ Matchday 20
+  Wed Mar 29
+           Masitaoka FC              v Morupule Wanderers         0-1
+           Botswana Defence Force XI v Holy Ghost FC              2-2
+           Extension Gunners         v Prisons XI                 2-2
+           Mogoditshane Fighters     v Security Systems XI        1-6
+  Wed May 10
+           Jwaneng Galaxy            v Nico United                1-1
+           Township Rollers          v Eleven Angels              1-1
+           Police XI                 v Orapa United               0-3
+           Gaborone United           v Sua Flamingoes             3-1
+
+▪ Matchday 21
+  Sat Apr 1
+           Security Systems XI       v Holy Ghost FC              2-0
+           Eleven Angels             v Nico United                1-0
+           Sua Flamingoes            v Orapa United               3-2
+           Morupule Wanderers        v Botswana Defence Force XI  0-2
+           Jwaneng Galaxy            v Township Rollers           1-1
+           Prisons XI                v Police XI                  0-1
+  Sun Apr 2
+           Extension Gunners         v Gaborone United            1-3
+           Masitaoka FC              v Mogoditshane Fighters      0-0
+
+▪ Matchday 22
+  Tue Apr 4
+           Botswana Defence Force XI v Security Systems XI        3-0
+           Police XI                 v Eleven Angels              0-0
+           Orapa United              v Holy Ghost FC              1-2
+  Wed Apr 5
+           Gaborone United           v Morupule Wanderers         0-0
+           Nico United               v Masitaoka FC               2-1
+           Mogoditshane Fighters     v Prisons XI                 0-1
+           Extension Gunners         v Jwaneng Galaxy             1-2
+           Township Rollers          v Sua Flamingoes             1-1
+
+▪ Matchday 23
+  Sat Apr 8
+           Masitaoka FC              v Extension Gunners          2-1
+           Jwaneng Galaxy            v Gaborone United            0-2
+           Morupule Wanderers        v Mogoditshane Fighters      2-0
+           Prisons XI                v Township Rollers           3-2
+           Sua Flamingoes            v Botswana Defence Force XI  2-1
+           Security Systems XI       v Police XI                  1-0
+           Eleven Angels             v Orapa United               1-1
+  Sun Apr 9
+           Holy Ghost FC             v Nico United                2-2
+
+▪ Matchday 24
+  Sat Apr 15
+           Gaborone United           v Masitaoka FC               2-0
+           Police XI                 v Sua Flamingoes             3-2
+           Nico United               v Extension Gunners          2-0
+           Mogoditshane Fighters     v Jwaneng Galaxy             0-2
+           Township Rollers          v Morupule Wanderers         0-0
+           Orapa United              v Security Systems XI        3-1
+  Sun Apr 16
+           Botswana Defence Force XI v Prisons XI                 1-0
+           Holy Ghost FC             v Eleven Angels              2-0
+
+▪ Matchday 25
+  Tue Apr 25
+           Jwaneng Galaxy            v Masitaoka FC               3-1
+           Orapa United              v Nico United                2-0
+           Morupule Wanderers        v Extension Gunners          3-3
+  Wed Apr 26
+           Prisons XI                v Gaborone United            2-2
+           Eleven Angels             v Botswana Defence Force XI  0-0
+           Holy Ghost FC             v Police XI                  1-1
+           Sua Flamingoes            v Mogoditshane Fighters      2-1
+           Security Systems XI       v Township Rollers           1-2
+
+▪ Matchday 26
+  Sat Apr 29
+           Mogoditshane Fighters     v Extension Gunners          1-1
+           Orapa United              v Prisons XI                 4-0
+           Nico United               v Gaborone United            1-0
+           Township Rollers          v Masitaoka FC               1-0
+  Sun Apr 30
+           Eleven Angels             v Security Systems XI        0-2
+           Botswana Defence Force XI v Jwaneng Galaxy             2-1
+           Holy Ghost FC             v Sua Flamingoes             1-0
+           Police XI                 v Morupule Wanderers         1-0
+
+▪ Matchday 27
+  Sat May 13
+           Masitaoka FC              v Botswana Defence Force XI  2-2
+           Extension Gunners         v Township Rollers           2-2
+           Morupule Wanderers        v Orapa United               1-0
+           Prisons XI                v Holy Ghost FC              1-4
+  Sun May 14
+           Sua Flamingoes            v Eleven Angels              1-2
+           Gaborone United           v Mogoditshane Fighters      5-0
+           Jwaneng Galaxy            v Police XI                  1-0
+           Nico United               v Security Systems XI        0-1
+
+▪ Matchday 28
+  Sat May 20
+           Security Systems XI       v Sua Flamingoes             1-2
+           Township Rollers          v Gaborone United            0-2
+           Mogoditshane Fighters     v Nico United                2-3
+           Police XI                 v Masitaoka FC               0-0
+           Orapa United              v Jwaneng Galaxy             0-5
+           Botswana Defence Force XI v Extension Gunners          0-1
+  Sun May 21
+           Holy Ghost FC             v Morupule Wanderers         0-1
+           Eleven Angels             v Prisons XI                 2-0
+
+▪ Matchday 29
+  Wed May 31
+           Extension Gunners         v Police XI                  1-0
+           Morupule Wanderers        v Eleven Angels              1-2
+           Masitaoka FC              v Orapa United               0-1
+           Sua Flamingoes            v Nico United                2-0
+           Security Systems XI       v Prisons XI                 4-0
+           Jwaneng Galaxy            v Holy Ghost FC              2-0
+           Gaborone United           v Botswana Defence Force XI  1-0
+           Mogoditshane Fighters     v Township Rollers           1-2
+
+▪ Matchday 30
+  Sat Jun 3
+           Botswana Defence Force XI v Mogoditshane Fighters      5-1
+           Holy Ghost FC             v Masitaoka FC               0-1
+           Jwaneng Galaxy            v Eleven Angels              2-1
+           Nico United               v Township Rollers           0-2
+           Orapa United              v Extension Gunners          4-0
+           Police XI                 v Gaborone United            1-0
+           Security Systems XI       v Morupule Wanderers         0-0
+           Sua Flamingoes            v Prisons XI                 6-0
