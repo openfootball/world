@@ -1,0 +1,162 @@
+= Guinea Bissau | Guinea-Bissau Campeonato Nacional 2002
+
+# Date       Sat Jan 26 2002 - Sun May 26 2002 (120d)
+# Teams      10
+# Matches    90
+# Source     https://www.rsssf.org/tablesg/gbis02.html
+
+
+▪ Matchday 1
+  Sat Jan 26 2002
+           Estrela Negra de Bissau  v Sporting da Guiné-Bissau  1-3
+           Flamengo de Pefine FC    v Balantas de Mansôa        0-0
+           Desportivo de Farim      v Mansabá                   1-1
+  Sun Jan 27
+           Sport Bissau e Benfica   v Portos de Bissau          1-2
+           FC Mavegro               v UDIB                      2-2
+
+▪ Matchday 2
+  Sat Feb 2
+           Portos de Bissau         v Sporting da Guiné-Bissau  1-0
+           UDIB                     v Sport Bissau e Benfica    1-1
+  Sun Feb 3
+           Balantas de Mansôa       v Estrela Negra de Bissau   0-0
+           Mansabá                  v Flamengo de Pefine FC     1-1
+           FC Mavegro               v Desportivo de Farim       3-1
+
+▪ Matchday 3
+  Tue Feb 5
+           Estrela Negra de Bissau  v Portos de Bissau          0-1
+           Sporting da Guiné-Bissau v UDIB                      1-0
+  Wed Feb 6
+           Sport Bissau e Benfica   v Desportivo de Farim       6-0
+           Flamengo de Pefine FC    v FC Mavegro                4-3
+           Balantas de Mansôa       v Mansabá                   3-0
+
+▪ Matchday 4
+  Sun Feb 10
+           Desportivo de Farim      v Sporting da Guiné-Bissau  0-5
+           FC Mavegro               v Balantas de Mansôa        0-2
+           Flamengo de Pefine FC    v Sport Bissau e Benfica    3-0
+           Estrela Negra de Bissau  v Mansabá                   1-0
+           Portos de Bissau         v UDIB                      0-0
+
+▪ Matchday 5
+  Wed Feb 13
+           Portos de Bissau         v Desportivo de Farim       3-0
+           Sporting da Guiné-Bissau v Flamengo de Pefine FC     4-0
+           UDIB                     v Estrela Negra de Bissau   1-1
+           Mansabá                  v FC Mavegro                0-3
+           Balantas de Mansôa       v Sport Bissau e Benfica    2-2
+
+▪ Matchday 6
+  Sat Feb 16
+           Balantas de Mansôa       v Sporting da Guiné-Bissau  0-0
+           Desportivo de Farim      v UDIB                      1-0
+           Estrela Negra de Bissau  v FC Mavegro                2-2
+  Sun Feb 17
+           Flamengo de Pefine FC    v Portos de Bissau          2-2
+  Tue Feb 19
+           Sport Bissau e Benfica   v Mansabá                   3-0
+
+▪ Matchday 7
+  Sat Feb 23
+           FC Mavegro               v Sport Bissau e Benfica    1-2
+  Sun Feb 24
+           Mansabá                  v Sporting da Guiné-Bissau  0-1
+           Portos de Bissau         v Balantas de Mansôa        0-2
+           UDIB                     v Flamengo de Pefine FC     2-3
+           Estrela Negra de Bissau  v Desportivo de Farim       3-2
+
+▪ Matchday 8
+  Sun Mar 3
+           Desportivo de Farim      v Flamengo de Pefine FC     0-0
+           Sporting da Guiné-Bissau v FC Mavegro                4-1
+           Balantas de Mansôa       v UDIB                      0-0
+           Mansabá                  v Portos de Bissau          0-5
+           Sport Bissau e Benfica   v Estrela Negra de Bissau   2-2
+
+▪ Matchday 9
+  Sat Mar 9
+           FC Mavegro               v Portos de Bissau          2-4
+           UDIB                     v Mansabá                   4-1
+  Sun Mar 10
+           Sporting da Guiné-Bissau v Sport Bissau e Benfica    0-1
+           Desportivo de Farim      v Balantas de Mansôa        2-3
+           Flamengo de Pefine FC    v Estrela Negra de Bissau   1-4
+
+▪ Matchday 10
+  Sat Mar 16
+           Balantas de Mansôa       v Flamengo de Pefine FC     2-1
+           Portos de Bissau         v Sport Bissau e Benfica    1-1
+  Sun Mar 17
+           Sporting da Guiné-Bissau v Estrela Negra de Bissau   1-0
+           Mansabá                  v Desportivo de Farim       1-2
+           UDIB                     v FC Mavegro                2-1
+
+▪ Matchday 11
+  Sun Mar 24
+           Sporting da Guiné-Bissau v Portos de Bissau          1-1
+           Sport Bissau e Benfica   v UDIB                      0-3
+           Estrela Negra de Bissau  v Balantas de Mansôa        0-0
+           Flamengo de Pefine FC    v Mansabá                   3-1
+           Desportivo de Farim      v FC Mavegro                0-2
+
+▪ Matchday 12
+  Sun Mar 31
+           Portos de Bissau         v Estrela Negra de Bissau   2-1
+           UDIB                     v Sporting da Guiné-Bissau  2-1
+           Desportivo de Farim      v Sport Bissau e Benfica    2-4
+           FC Mavegro               v Flamengo de Pefine FC     3-0
+           Mansabá                  v Balantas de Mansôa        2-0
+
+▪ Matchday 13
+  Sun Apr 7
+           Sporting da Guiné-Bissau v Desportivo de Farim       4-0
+           Balantas de Mansôa       v FC Mavegro                0-1
+           Sport Bissau e Benfica   v Flamengo de Pefine FC     2-1
+           UDIB                     v Portos de Bissau          1-0
+  Wed Apr 10
+           Mansabá                  v Estrela Negra de Bissau   1-1
+
+▪ Matchday 14
+  Sun Apr 21
+           Desportivo de Farim      v Portos de Bissau          0-1
+           Flamengo de Pefine FC    v Sporting da Guiné-Bissau  1-3
+           Estrela Negra de Bissau  v UDIB                      0-2
+           FC Mavegro               v Mansabá                   2-0
+           Sport Bissau e Benfica   v Balantas de Mansôa        3-2
+
+▪ Matchday 15
+  Sun Apr 28
+           Sporting da Guiné-Bissau v Balantas de Mansôa        3-1
+           UDIB                     v Desportivo de Farim       4-0
+           FC Mavegro               v Estrela Negra de Bissau   1-0
+           Portos de Bissau         v Flamengo de Pefine FC     1-0
+           Mansabá                  v Sport Bissau e Benfica    0-3
+
+▪ Matchday 16
+  Sun May 5
+           Sport Bissau e Benfica   v FC Mavegro                2-3
+           Sporting da Guiné-Bissau v Mansabá                   3-0
+           Balantas de Mansôa       v Portos de Bissau          2-0
+           Flamengo de Pefine FC    v UDIB                      2-1
+           Desportivo de Farim      v Estrela Negra de Bissau   1-4
+
+▪ Matchday 17
+  Fri May 10
+           FC Mavegro               v Sporting da Guiné-Bissau  0-1
+  Sat May 11
+           Flamengo de Pefine FC    v Desportivo de Farim       0-0
+           UDIB                     v Balantas de Mansôa        1-0
+  Sun May 12
+           Portos de Bissau         v Mansabá                   4-0
+           Estrela Negra de Bissau  v Sport Bissau e Benfica    0-0
+
+▪ Matchday 18
+  Sun May 26
+           Portos de Bissau         v FC Mavegro                3-1
+           Mansabá                  v UDIB                      2-5
+           Sport Bissau e Benfica   v Sporting da Guiné-Bissau  1-1
+           Balantas de Mansôa       v Desportivo de Farim       2-1
+           Estrela Negra de Bissau  v Flamengo de Pefine FC     1-0
