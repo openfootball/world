@@ -1,0 +1,421 @@
+= Niger | Super Ligue 2017/2018
+
+# Date       Fri Dec 22 2017 - Sun Aug 12 2018 (233d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesn/niger2018.html
+
+
+▪ Matchday 1
+  Fri Dec 22 2017
+           AS FAN                   v AS GNN                    1-1
+  Sat Dec 23
+           AS Police                v AS SONIDEP                0-1
+           Akokana FC               v AS Douanes                0-0
+           Espoir FC                v AS NIGELEC                1-3
+           JS Tahoua FC             v Jangorzo FC               1-1
+           Olympic FC               v AS Racing FC de Boukoki   1-0
+  Sun Dec 24
+           Sahel SC                 v Entente FC                2-0
+           US Gendarmerie Nationale v Urana FC                  3-1
+
+▪ Matchday 2
+  Wed Dec 27
+           Sahel SC                 v Urana FC                  2-1
+           US Gendarmerie Nationale v Entente FC                1-0
+  Sat Dec 30
+           AS GNN                   v AS Douanes                2-0
+           AS NIGELEC               v AS Police                 2-1
+           Espoir FC                v AS SONIDEP                0-3
+           Jangorzo FC              v Olympic FC                3-1
+  Sun Dec 31
+           AS FAN                   v Akokana FC                7-1
+           AS Racing FC de Boukoki  v JS Tahoua FC              2-1
+
+▪ Matchday 3
+  Wed Jan 3 2018
+           AS GNN                   v Akokana FC                1-1
+           Olympic FC               v JS Tahoua FC              1-0
+  Fri Jan 5
+           AS Douanes               v AS FAN                    0-1
+  Sat Jan 6
+           Sahel SC                 v US Gendarmerie Nationale  1-2
+           AS Racing FC de Boukoki  v Jangorzo FC               1-1
+           Urana FC                 v Entente FC                1-0
+  Sun Jan 7
+           AS SONIDEP               v AS NIGELEC                2-1
+           AS Police                v Espoir FC                 7-0
+
+▪ Matchday 4
+  Wed Jan 10
+           AS GNN                   v Espoir FC                 4-0
+           Sahel SC                 v Jangorzo FC               1-1
+  Sat Jan 13
+           AS NIGELEC               v AS FAN                    1-1
+           Akokana FC               v AS Police                 1-0
+           AS SONIDEP               v AS Douanes                3-0
+           Entente FC               v JS Tahoua FC              3-3
+  Sun Jan 14
+           Urana FC                 v Olympic FC                0-0
+           US Gendarmerie Nationale v AS Racing FC de Boukoki   1-0
+
+▪ Matchday 5
+  Sat Jan 20
+           Jangorzo FC              v Entente FC                0-0
+           Urana FC                 v AS Racing FC de Boukoki   0-0
+           Akokana FC               v AS SONIDEP                0-0
+           AS Douanes               v AS Police                 1-1
+  Sun Jan 21
+           AS GNN                   v AS NIGELEC                2-3
+           Olympic FC               v US Gendarmerie Nationale  1-1
+  Mon Jan 22
+           AS FAN                   v Espoir FC                 8-1
+  Sun Feb 25
+           JS Tahoua FC             v Sahel SC                  1-0
+
+▪ Matchday 6
+  Tue Jan 23
+           Akokana FC               v AS Racing FC de Boukoki   2-0
+           Urana FC                 v AS SONIDEP                0-0
+  Fri Jan 26
+           AS Douanes               v Espoir FC                 1-0
+  Sat Jan 27
+           JS Tahoua FC             v US Gendarmerie Nationale  2-1
+           Jangorzo FC              v AS NIGELEC                1-1
+           AS Police                v AS FAN                    1-1
+  Sun Jan 28
+           Entente FC               v AS GNN                    1-3
+  Wed Feb 28
+           Sahel SC                 v Olympic FC                1-0
+
+▪ Matchday 7
+  Sat Feb 3
+           Olympic FC               v Entente FC                0-2
+           AS Douanes               v AS NIGELEC                0-1
+  Sun Feb 4
+           Jangorzo FC              v US Gendarmerie Nationale  1-1
+           Espoir FC                v Akokana FC                0-1
+           JS Tahoua FC             v Urana FC                  1-2
+           AS GNN                   v AS Police                 1-0
+  Sun Feb 25
+           AS FAN                   v AS SONIDEP                2-1
+  Sat Mar 3
+           AS Racing FC de Boukoki  v Sahel SC                  0-0
+
+▪ Matchday 8
+  Wed Feb 7
+           AS NIGELEC               v Urana FC                  1-1
+           Jangorzo FC              v Akokana FC                2-2
+           Entente FC               v AS SONIDEP                0-1
+           Espoir FC                v US Gendarmerie Nationale  1-0
+           JS Tahoua FC             v AS Douanes                2-1
+           AS Racing FC de Boukoki  v AS GNN                    0-0
+  Sat Mar 3
+           Olympic FC               v AS FAN                    0-3
+  Wed Mar 7
+           Sahel SC                 v AS Police                 1-0
+
+▪ Matchday 9
+  Sun Feb 11
+           AS GNN                   v Olympic FC                2-1
+           AS NIGELEC               v US Gendarmerie Nationale  0-1
+           Entente FC               v AS Police                 0-3
+           Espoir FC                v Urana FC                  0-0
+           Jangorzo FC              v AS Douanes                1-2
+           JS Tahoua FC             v Akokana FC                1-1
+  Wed Mar 7
+           AS FAN                   v AS Racing FC de Boukoki   2-2
+  Sat Mar 10
+           AS SONIDEP               v Sahel SC                  2-0
+
+▪ Matchday 10
+  Sat Feb 17
+           Espoir FC                v Entente FC                1-0
+           AS Police                v Urana FC                  1-1
+           JS Tahoua FC             v AS GNN                    2-1
+           AS Racing FC de Boukoki  v AS Douanes                0-0
+  Sun Feb 18
+           Olympic FC               v Akokana FC                1-1
+           US Gendarmerie Nationale v AS SONIDEP                0-1
+  Fri Mar 23
+           Sahel SC                 v AS NIGELEC                0-0
+  Mon Mar 26
+           Jangorzo FC              v AS FAN                    0-1
+
+▪ Matchday 11
+  Wed Feb 21
+           Jangorzo FC              v Urana FC                  0-1
+  Thu Feb 22
+           AS Racing FC de Boukoki  v Entente FC                3-2
+           AS NIGELEC               v Akokana FC                0-1
+  Sat Feb 24
+           AS Douanes               v Olympic FC                2-1
+  Sun Feb 25
+           AS Police                v US Gendarmerie Nationale  0-0
+  Wed Feb 28
+           AS SONIDEP               v AS GNN                    2-0
+  Wed Mar 21
+           AS FAN                   v JS Tahoua FC              4-0
+           Sahel SC                 v Espoir FC                 3-1
+
+▪ Matchday 12
+  Sun Mar 11
+           Urana FC                 v AS FAN                    0-1
+           Jangorzo FC              v AS Police                 3-3
+           Entente FC               v AS Douanes                1-1
+           US Gendarmerie Nationale v AS GNN                    0-2
+           Olympic FC               v AS NIGELEC                1-0
+  Wed Mar 14
+           Akokana FC               v Sahel SC                  0-1
+           AS Racing FC de Boukoki  v Espoir FC                 3-2
+  Sat Mar 17
+           AS SONIDEP               v JS Tahoua FC              2-1
+
+▪ Matchday 13
+  Wed Mar 21
+           Entente FC               v Akokana FC                1-1
+           AS GNN                   v Urana FC                  1-0
+  Sat Mar 24
+           Espoir FC                v Olympic FC                1-1
+           AS Police                v JS Tahoua FC              1-0
+  Wed Mar 28
+           AS NIGELEC               v AS Racing FC de Boukoki   2-0
+  Thu Mar 29
+           AS SONIDEP               v Jangorzo FC               2-0
+           AS Douanes               v Sahel SC                  0-2
+  Fri Mar 30
+           AS FAN                   v US Gendarmerie Nationale  2-1
+
+▪ Matchday 14
+  Sun Mar 25
+           US Gendarmerie Nationale v Akokana FC                0-1
+           AS Douanes               v Urana FC                  1-0
+  Sat Mar 31
+           JS Tahoua FC             v Espoir FC                 0-3
+           AS NIGELEC               v Entente FC                3-3
+  Sun Apr 1
+           Olympic FC               v AS Police                 0-2
+           AS Racing FC de Boukoki  v AS SONIDEP                1-4
+           Jangorzo FC              v AS GNN                    1-2
+  Tue Apr 3
+           Sahel SC                 v AS FAN                    2-1
+
+▪ Matchday 15
+  Sat Apr 7
+           AS Police                v AS Racing FC de Boukoki   1-0
+           US Gendarmerie Nationale v AS Douanes                2-1
+           Akokana FC               v Urana FC                  0-0
+           Entente FC               v AS FAN                    1-2
+           Espoir FC                v Jangorzo FC               1-0
+           JS Tahoua FC             v AS NIGELEC                1-1
+  Sun Apr 8
+           AS GNN                   v Sahel SC                  1-0
+           AS SONIDEP               v Olympic FC                5-1
+
+▪ Matchday 16
+  Tue Apr 17
+           AS Douanes               v US Gendarmerie Nationale  3-1
+           AS Racing FC de Boukoki  v AS Police                 1-1
+  Wed Apr 18
+           AS NIGELEC               v JS Tahoua FC              1-2
+           Sahel SC                 v AS GNN                    0-1
+           Jangorzo FC              v Espoir FC                 0-3 [awarded]
+           Urana FC                 v Akokana FC                0-0
+  Thu Apr 19
+           AS FAN                   v Entente FC                6-0
+  Fri Apr 20
+           Olympic FC               v AS SONIDEP                1-1
+
+▪ Matchday 17
+  Sun Apr 22
+           Urana FC                 v Jangorzo FC               1-1
+           Akokana FC               v AS NIGELEC                1-0
+           Espoir FC                v Sahel SC                  0-3
+           US Gendarmerie Nationale v AS Police                 1-0
+  Tue Apr 24
+           Entente FC               v AS Racing FC de Boukoki   1-0
+           JS Tahoua FC             v AS FAN                    1-1
+           Olympic FC               v AS Douanes                1-0
+  Wed Apr 25
+           AS GNN                   v AS SONIDEP                1-2
+
+▪ Matchday 18
+  Wed Apr 25
+           Akokana FC               v Jangorzo FC               2-0
+           Urana FC                 v AS NIGELEC                0-3
+  Fri Apr 27
+           AS Police                v Sahel SC                  1-0
+           US Gendarmerie Nationale v Espoir FC                 1-1
+  Sat Apr 28
+           AS SONIDEP               v Entente FC                1-0
+           AS Douanes               v JS Tahoua FC              2-0
+  Sun Apr 29
+           AS GNN                   v AS Racing FC de Boukoki   0-0
+           AS FAN                   v Olympic FC                1-1
+
+▪ Matchday 19
+  Wed May 2
+           AS Police                v Entente FC                3-0
+           Urana FC                 v Espoir FC                 0-0
+           Akokana FC               v JS Tahoua FC              1-1
+  Thu May 3
+           AS Douanes               v Jangorzo FC               5-1
+  Fri May 4
+           Sahel SC                 v AS SONIDEP                0-2
+  Sat May 5
+           US Gendarmerie Nationale v AS NIGELEC                1-3
+  Sun May 6
+           Olympic FC               v AS GNN                    0-1
+           AS Racing FC de Boukoki  v AS FAN                    2-1
+
+▪ Matchday 20
+  Sun May 6
+           Akokana FC               v Espoir FC                 0-0
+           Urana FC                 v JS Tahoua FC              0-0
+  Tue May 8
+           US Gendarmerie Nationale v Jangorzo FC               3-0
+           AS NIGELEC               v AS Douanes                1-1
+  Wed May 9
+           AS Police                v AS GNN                    2-1
+           Sahel SC                 v AS Racing FC de Boukoki   2-0
+           Entente FC               v Olympic FC                2-1
+  Thu May 10
+           AS SONIDEP               v AS FAN                    1-1
+
+▪ Matchday 21
+  Fri May 11
+           AS NIGELEC               v Jangorzo FC               4-1
+  Sat May 12
+           AS GNN                   v Entente FC                1-1
+           Olympic FC               v Sahel SC                  1-2
+           Espoir FC                v AS Douanes                1-1
+  Sun May 13
+           AS FAN                   v AS Police                 1-2
+           US Gendarmerie Nationale v JS Tahoua FC              3-0
+  Mon May 14
+           AS Racing FC de Boukoki  v Akokana FC                1-0
+           AS SONIDEP               v Urana FC                  1-1
+
+▪ Matchday 22
+  Wed May 16
+           AS SONIDEP               v Akokana FC                1-0
+           AS Police                v AS Douanes                1-2
+           Entente FC               v Jangorzo FC               1-4
+           AS NIGELEC               v AS GNN                    1-2
+           AS Racing FC de Boukoki  v Urana FC                  0-0
+           Espoir FC                v AS FAN                    1-1
+           Sahel SC                 v JS Tahoua FC              1-2
+  Fri May 18
+           US Gendarmerie Nationale v Olympic FC                2-1
+
+▪ Matchday 23
+  Tue Jun 19
+           AS NIGELEC               v Olympic FC                2-1
+           AS Police                v Jangorzo FC               1-1
+  Wed Jun 20
+           Espoir FC                v AS Racing FC de Boukoki   0-0
+           JS Tahoua FC             v AS SONIDEP                0-1
+           Sahel SC                 v Akokana FC                2-3
+  Thu Jun 21
+           AS GNN                   v US Gendarmerie Nationale  2-1
+           AS Douanes               v Entente FC                1-1
+  Fri Jun 22
+           AS FAN                   v Urana FC                  4-2
+
+▪ Matchday 24
+  Sat Jun 23
+           Olympic FC               v Urana FC                  1-0
+           AS Police                v Akokana FC                2-1
+  Sun Jun 24
+           AS Racing FC de Boukoki  v US Gendarmerie Nationale  1-3
+           JS Tahoua FC             v Entente FC                1-1
+  Mon Jun 25
+           Espoir FC                v AS GNN                    2-2
+           AS Douanes               v AS SONIDEP                0-0
+           AS FAN                   v AS NIGELEC                1-2
+           Jangorzo FC              v Sahel SC                  0-1
+
+▪ Matchday 25
+  Wed Jun 27
+           AS SONIDEP               v Espoir FC                 2-0
+           Entente FC               v US Gendarmerie Nationale  0-2
+  Thu Jun 28
+           JS Tahoua FC             v AS Racing FC de Boukoki   1-1
+  Fri Jun 29
+           AS Douanes               v AS GNN                    0-2
+  Sat Jun 30
+           Akokana FC               v AS FAN                    1-0
+           AS Police                v AS NIGELEC                1-1
+  Sun Jul 1
+           Urana FC                 v Sahel SC                  0-0
+  Mon Jul 2
+           Olympic FC               v Jangorzo FC               0-1
+
+▪ Matchday 26
+  Sun Jul 1
+           AS SONIDEP               v US Gendarmerie Nationale  1-0
+           AS GNN                   v JS Tahoua FC              2-0
+           AS FAN                   v Jangorzo FC               2-1
+           Akokana FC               v Olympic FC                1-0
+           Urana FC                 v AS Police                 2-1
+           AS Douanes               v AS Racing FC de Boukoki   2-3
+           Entente FC               v Espoir FC                 1-1
+  Fri Jul 13
+           AS NIGELEC               v Sahel SC                  1-0
+
+▪ Matchday 27
+  Sat Jul 7
+           Espoir FC                v JS Tahoua FC              2-2
+  Sun Jul 8
+           Urana FC                 v AS Douanes                1-1
+  Wed Jul 11
+           AS SONIDEP               v AS Racing FC de Boukoki   2-0
+  Thu Jul 12
+           Akokana FC               v US Gendarmerie Nationale  0-1
+  Sat Jul 14
+           AS Police                v Olympic FC                3-0
+  Mon Jul 16
+           AS GNN                   v Jangorzo FC               2-0
+           AS FAN                   v Sahel SC                  2-1
+           Entente FC               v AS NIGELEC                2-3
+
+▪ Matchday 28
+  Sun Jul 15
+           Urana FC                 v US Gendarmerie Nationale  1-0
+  Thu Jul 19
+           Entente FC               v Sahel SC                  1-0
+           AS Douanes               v Akokana FC                1-1
+  Fri Jul 20
+           AS SONIDEP               v AS Police                 1-1
+  Sat Jul 21
+           Jangorzo FC              v JS Tahoua FC              4-1
+  Sun Jul 22
+           AS NIGELEC               v Espoir FC                 0-0
+           AS GNN                   v AS FAN                    0-1
+  Mon Jul 23
+           AS Racing FC de Boukoki  v Olympic FC                0-3
+
+▪ Matchday 29
+  Fri Jul 27
+           US Gendarmerie Nationale v Sahel SC                  0-0
+  Sat Jul 28
+           AS FAN                   v AS Douanes                1-1
+           AS NIGELEC               v AS SONIDEP                1-1
+  Sun Jul 29
+           Espoir FC                v AS Police                 1-2
+           JS Tahoua FC             v Olympic FC                2-2
+           Entente FC               v Urana FC                  0-0
+           Jangorzo FC              v AS Racing FC de Boukoki   3-0
+           Akokana FC               v AS GNN                    0-0
+
+▪ Matchday 30
+  Sat Aug 11
+           US Gendarmerie Nationale v AS FAN                    3-2
+           Sahel SC                 v AS Douanes                0-2
+  Sun Aug 12
+           Jangorzo FC              v AS SONIDEP                1-0
+           Urana FC                 v AS GNN                    2-0
+           JS Tahoua FC             v AS Police                 2-2
+           AS Racing FC de Boukoki  v AS NIGELEC                1-1
+           Akokana FC               v Entente FC                1-1
+           Olympic FC               v Espoir FC                 2-2
