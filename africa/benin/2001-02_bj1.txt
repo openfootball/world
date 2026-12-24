@@ -1,0 +1,138 @@
+= Benin | Ligue 1 2001/2002
+
+# Date       Sat Oct 13 2001 - Sun Apr 14 2002 (183d)
+# Teams      9
+# Matches    72
+# Source     https://www.rsssf.org/tablesb/benin02.html
+
+
+▪ Matchday 1
+  Sat Oct 13 2001
+           Etoile Sportive de Porto Novo v Postel FC                      1-4
+  Sun Oct 14
+           Buffles FC du Borgou          v Energie FC                     2-0
+           ASACO                         v AS Panthères FC                3-1
+           Variétés                      v Mogas 90 FC                    0-0
+
+▪ Matchday 2
+  Sun Oct 21
+           AS Cavaliers FC               v Postel FC                      0-0
+           Mogas 90 FC                   v AS Panthères FC                1-0
+           Etoile Sportive de Porto Novo v Energie FC                     0-3
+           Variétés                      v ASACO                          1-0
+
+▪ Matchday 3
+  Sun Oct 28
+           Mogas 90 FC                   v AS Cavaliers FC                2-0
+           Energie FC                    v AS Panthères FC                1-1
+  Wed Oct 31
+           ASACO                         v Buffles FC du Borgou           0-2
+  Sun Dec 16
+           Postel FC                     v Variétés                       3-0
+
+▪ Matchday 4
+  Thu Nov 1
+           Postel FC                     v Mogas 90 FC                    2-2
+  Sun Nov 4
+           Buffles FC du Borgou          v Etoile Sportive de Porto Novo  3-1
+           AS Panthères FC               v AS Cavaliers FC                2-1
+  Wed Nov 7
+           Variétés                      v Energie FC                     0-0
+
+▪ Matchday 5
+  Sun Nov 11
+           Mogas 90 FC                   v ASACO                          1-0
+           Postel FC                     v Buffles FC du Borgou           2-0
+           Variétés                      v Etoile Sportive de Porto Novo  1-0
+           Energie FC                    v AS Cavaliers FC                2-0
+
+▪ Matchday 6
+  Sun Nov 18
+           Mogas 90 FC                   v Energie FC                     3-0
+           Buffles FC du Borgou          v AS Panthères FC                0-0
+           AS Cavaliers FC               v Variétés                       0-0
+           Etoile Sportive de Porto Novo v ASACO                          1-1
+
+▪ Matchday 7
+  Sun Nov 25
+           Mogas 90 FC                   v Etoile Sportive de Porto Novo  3-0
+           Buffles FC du Borgou          v AS Cavaliers FC                3-2
+           Variétés                      v AS Panthères FC                0-1
+           ASACO                         v Postel FC                      2-2
+
+▪ Matchday 8
+  Sun Dec 2
+           Variétés                      v Buffles FC du Borgou           2-0
+           AS Panthères FC               v Etoile Sportive de Porto Novo  1-0
+           AS Cavaliers FC               v ASACO                          2-2
+           Postel FC                     v Energie FC                     0-0
+
+▪ Matchday 9
+  Sun Dec 9
+           Postel FC                     v AS Panthères FC                0-1
+           Buffles FC du Borgou          v Mogas 90 FC                    1-1
+           Etoile Sportive de Porto Novo v AS Cavaliers FC                0-0
+           ASACO                         v Energie FC                     1-3
+
+▪ Matchday 10
+  Sun Feb 17 2002
+           Postel FC                     v Etoile Sportive de Porto Novo  1-0
+           Energie FC                    v Buffles FC du Borgou           0-1
+           AS Panthères FC               v ASACO                          1-0
+           Mogas 90 FC                   v Variétés                       0-0
+
+▪ Matchday 11
+  Sun Feb 24
+           Postel FC                     v AS Cavaliers FC                3-0 [awarded]
+           AS Panthères FC               v Mogas 90 FC                    0-2
+           Energie FC                    v Etoile Sportive de Porto Novo  2-1
+           ASACO                         v Variétés                       2-0
+
+▪ Matchday 12
+  Sun Mar 3
+           AS Cavaliers FC               v Mogas 90 FC                    0-4
+           AS Panthères FC               v Energie FC                     1-0
+           Buffles FC du Borgou          v ASACO                          3-0 [awarded]
+           Variétés                      v Postel FC                      1-0
+
+▪ Matchday 13
+  Sun Mar 10
+           Mogas 90 FC                   v Postel FC                      0-1
+           Etoile Sportive de Porto Novo v Buffles FC du Borgou           1-5
+           AS Cavaliers FC               v AS Panthères FC                2-0
+           Energie FC                    v Variétés                       0-0
+
+▪ Matchday 14
+  Sun Mar 17
+           ASACO                         v Mogas 90 FC                    1-3
+           Buffles FC du Borgou          v Postel FC                      3-0
+           Etoile Sportive de Porto Novo v Variétés                       0-3
+           AS Cavaliers FC               v Energie FC                     1-1
+
+▪ Matchday 15
+  Sun Mar 24
+           Energie FC                    v Mogas 90 FC                    2-2
+           AS Panthères FC               v Buffles FC du Borgou           0-1
+           Variétés                      v AS Cavaliers FC                0-2
+           ASACO                         v Etoile Sportive de Porto Novo  3-1
+
+▪ Matchday 16
+  Sun Mar 31
+           Etoile Sportive de Porto Novo v Mogas 90 FC                    0-3
+           AS Cavaliers FC               v Buffles FC du Borgou           0-3
+           AS Panthères FC               v Variétés                       0-1
+           Postel FC                     v ASACO                          2-1
+
+▪ Matchday 17
+  Sun Apr 7
+           Buffles FC du Borgou          v Variétés                       1-0
+           Etoile Sportive de Porto Novo v AS Panthères FC                1-1
+           ASACO                         v AS Cavaliers FC                1-3
+           Energie FC                    v Postel FC                      1-0
+
+▪ Matchday 18
+  Sun Apr 14
+           AS Panthères FC               v Postel FC                      1-0
+           Mogas 90 FC                   v Buffles FC du Borgou           0-2
+           AS Cavaliers FC               v Etoile Sportive de Porto Novo  3-0 [awarded]
+           Energie FC                    v ASACO                          1-0
