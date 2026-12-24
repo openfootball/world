@@ -4,6 +4,7 @@
 # Teams      16
 # Matches    240
 # Source     https://www.rsssf.org/tablesa/alg75.html
+# Source     https://fr.wikipedia.org/wiki/Championnat_d%27Alg%C3%A9rie_de_football_1974-1975
 
 
 ▪ Matchday 1
@@ -30,14 +31,14 @@
 
 ▪ Matchday 3
   Sun Sep 22
-           USM Alger      v JS Kabylie      0-3
-           USM Sétif      v MC Oran         1-2
-           HAMR Annaba    v CR Belouizdad   2-0
-           MO Constantine v NA Hussein Dey  2-0
-           USM Blida      v ES Sétif        1-0
-           RC Kouba       v MC Saïda        3-0
-           USM Bel Abbès  v USM Khenchela   1-1
-           WA Boufarik    v MC Alger        0-0
+           JS Kabylie     v WA Boufarik     0-1
+           MC Oran        v USM Alger       2-2
+           CR Belouizdad  v USM Sétif       8-2
+           NA Hussein Dey v HAMR Annaba     3-1
+           ES Sétif       v MO Constantine  0-1
+           MC Saïda       v USM Blida       2-0
+           USM Khenchela  v RC Kouba        1-1
+           MC Alger       v USM Bel Abbès   5-1
 
 ▪ Matchday 4
   Sun Sep 29
