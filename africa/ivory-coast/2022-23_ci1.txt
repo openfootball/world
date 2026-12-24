@@ -1,0 +1,430 @@
+= Ivory Coast | Ligue 1 2022/2023
+
+# Date       Sat Sep 10 2022 - Sun Jun 11 2023 (274d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesi/ivo2023.html
+# Left out   ES Bafing v CO Korhogo  2022-11-28 (abandoned)
+# Left out   ASEC Mimosas v Bouaké FC  2022-12-18 (abandoned)
+
+
+▪ Matchday 1
+  Sat Sep 10 2022
+           Stade d'Abidjan                    v Bouaké FC                           0-0
+           Limane Yacouba Sylla FC Sassandra  v ES Bafing                           1-0
+  Sun Sep 11
+           SOL FC                             v Académie de Football Amadou Diallo  0-0
+           Stella Club d'Adjamé               v CO Korhogo                          0-0
+  Mon Sep 12
+           AS Denguélé d'Odienné              v AS Indénié d'Abengourou             3-0
+           Racing Club d'Abidjan              v USC Bassam                          1-1
+  Wed Sep 21
+           Sporting Club de Gagnoa            v FC San-Pédro                        1-0
+  Thu Sep 29
+           ASEC Mimosas                       v SO Armée                            2-1
+
+▪ Matchday 2
+  Sat Sep 17
+           USC Bassam                         v Académie de Football Amadou Diallo  1-0
+           AS Indénié d'Abengourou            v Stade d'Abidjan                     0-1
+  Sun Sep 18
+           SO Armée                           v Racing Club d'Abidjan               1-1
+           FC San-Pédro                       v Limane Yacouba Sylla FC Sassandra   0-0
+  Mon Sep 19
+           Bouaké FC                          v Stella Club d'Adjamé                0-4
+           AS Denguélé d'Odienné              v SOL FC                              1-1
+  Sun Sep 25
+           CO Korhogo                         v Sporting Club de Gagnoa             0-0
+           ES Bafing                          v ASEC Mimosas                        1-3
+
+▪ Matchday 3
+  Fri Sep 30
+           SOL FC                             v USC Bassam                          3-0
+           Stade d'Abidjan                    v AS Denguélé d'Odienné               1-0
+  Sat Oct 1
+           Limane Yacouba Sylla FC Sassandra  v CO Korhogo                          1-1
+           Stella Club d'Adjamé               v AS Indénié d'Abengourou             2-0
+  Sun Oct 2
+           Académie de Football Amadou Diallo v SO Armée                            1-1
+           ASEC Mimosas                       v FC San-Pédro                        0-0
+  Mon Oct 3
+           Bouaké FC                          v Sporting Club de Gagnoa             0-1
+           Racing Club d'Abidjan              v ES Bafing                           0-1
+
+▪ Matchday 4
+  Sat Oct 8
+           FC San-Pédro                       v Stella Club d'Adjamé                1-1
+           Bouaké FC                          v AS Denguélé d'Odienné               1-2
+  Sun Oct 9
+           Académie de Football Amadou Diallo v Racing Club d'Abidjan               2-0
+           SO Armée                           v Limane Yacouba Sylla FC Sassandra   1-1
+  Mon Oct 10
+           CO Korhogo                         v Stade d'Abidjan                     1-4
+           AS Indénié d'Abengourou            v SOL FC                              1-0
+  Thu Oct 27
+           ES Bafing                          v Sporting Club de Gagnoa             2-1
+           USC Bassam                         v ASEC Mimosas                        0-0
+
+▪ Matchday 5
+  Sat Oct 15
+           Stade d'Abidjan                    v FC San-Pédro                        1-2
+           AS Indénié d'Abengourou            v Bouaké FC                           2-3
+  Sun Oct 16
+           Stella Club d'Adjamé               v ES Bafing                           0-1
+           Limane Yacouba Sylla FC Sassandra  v USC Bassam                          1-1
+  Mon Oct 17
+           SOL FC                             v Racing Club d'Abidjan               1-0
+           AS Denguélé d'Odienné              v CO Korhogo                          3-2
+  Thu Nov 17
+           Sporting Club de Gagnoa            v SO Armée                            0-0
+           ASEC Mimosas                       v Académie de Football Amadou Diallo  0-0
+
+▪ Matchday 6
+  Sat Oct 22
+           ES Bafing                          v Stade d'Abidjan                     3-2
+           Académie de Football Amadou Diallo v Limane Yacouba Sylla FC Sassandra   2-0
+  Sun Oct 23
+           Bouaké FC                          v SOL FC                              1-0
+           FC San-Pédro                       v AS Denguélé d'Odienné               0-1
+  Mon Oct 24
+           USC Bassam                         v Sporting Club de Gagnoa             0-1
+           CO Korhogo                         v AS Indénié d'Abengourou             0-1
+  Thu Nov 24
+           SO Armée                           v Stella Club d'Adjamé                1-0
+           ASEC Mimosas                       v Racing Club d'Abidjan               2-1
+
+▪ Matchday 7
+  Fri Oct 28
+           AS Indénié d'Abengourou            v FC San-Pédro                        1-0
+           Limane Yacouba Sylla FC Sassandra  v Racing Club d'Abidjan               1-1
+  Sun Oct 30
+           Stella Club d'Adjamé               v USC Bassam                          1-0
+           AS Denguélé d'Odienné              v ES Bafing                           3-2
+  Mon Oct 31
+           Bouaké FC                          v CO Korhogo                          1-0
+  Thu Dec 1
+           Sporting Club de Gagnoa            v Académie de Football Amadou Diallo  1-1
+           SOL FC                             v ASEC Mimosas                        1-1
+           Stade d'Abidjan                    v SO Armée                            1-3
+
+▪ Matchday 8
+  Sat Nov 5
+           CO Korhogo                         v SOL FC                              1-1
+           ES Bafing                          v AS Indénié d'Abengourou             2-0
+  Sun Nov 6
+           FC San-Pédro                       v Bouaké FC                           3-0
+           Académie de Football Amadou Diallo v Stella Club d'Adjamé                1-1
+  Mon Nov 7
+           USC Bassam                         v Stade d'Abidjan                     1-2
+           SO Armée                           v AS Denguélé d'Odienné               2-1
+  Thu Dec 8
+           Racing Club d'Abidjan              v Sporting Club de Gagnoa             4-2
+           ASEC Mimosas                       v Limane Yacouba Sylla FC Sassandra   1-1
+
+▪ Matchday 9
+  Fri Nov 18
+           SOL FC                             v Limane Yacouba Sylla FC Sassandra   1-2
+           Bouaké FC                          v ES Bafing                           2-1
+  Sat Nov 19
+           Stella Club d'Adjamé               v Racing Club d'Abidjan               1-2
+           AS Denguélé d'Odienné              v USC Bassam                          1-1
+  Sun Nov 20
+           Sporting Club de Gagnoa            v ASEC Mimosas                        0-1
+           CO Korhogo                         v FC San-Pédro                        1-0
+           Stade d'Abidjan                    v Académie de Football Amadou Diallo  0-0
+  Mon Nov 21
+           AS Indénié d'Abengourou            v SO Armée                            2-2
+
+▪ Matchday 10
+  Fri Nov 25
+           USC Bassam                         v AS Indénié d'Abengourou             1-1
+           Académie de Football Amadou Diallo v AS Denguélé d'Odienné               1-0
+  Sat Nov 26
+           Limane Yacouba Sylla FC Sassandra  v Sporting Club de Gagnoa             3-1
+           FC San-Pédro                       v SOL FC                              0-1
+  Sun Nov 27
+           SO Armée                           v Bouaké FC                           3-1
+           ASEC Mimosas                       v Stella Club d'Adjamé                1-0
+  Mon Nov 28
+           Racing Club d'Abidjan              v Stade d'Abidjan                     2-0
+  Tue Dec 27
+           ES Bafing                          v CO Korhogo                          1-2
+
+▪ Matchday 11
+  Fri Dec 2
+           Bouaké FC                          v USC Bassam                          0-1
+           FC San-Pédro                       v ES Bafing                           4-0
+  Sat Dec 3
+           AS Denguélé d'Odienné              v Racing Club d'Abidjan               0-1
+           Stella Club d'Adjamé               v Limane Yacouba Sylla FC Sassandra   1-2
+  Sun Dec 4
+           SOL FC                             v Sporting Club de Gagnoa             0-1
+           Stade d'Abidjan                    v ASEC Mimosas                        0-2
+  Mon Dec 5
+           CO Korhogo                         v SO Armée                            0-3
+           AS Indénié d'Abengourou            v Académie de Football Amadou Diallo  1-1
+
+▪ Matchday 12
+  Fri Dec 9
+           USC Bassam                         v CO Korhogo                          3-0
+           Académie de Football Amadou Diallo v Bouaké FC                           1-0
+  Sat Dec 10
+           SO Armée                           v FC San-Pédro                        3-2
+           ES Bafing                          v SOL FC                              0-1
+  Sun Dec 11
+           Sporting Club de Gagnoa            v Stella Club d'Adjamé                2-0
+           Limane Yacouba Sylla FC Sassandra  v Stade d'Abidjan                     2-0
+           ASEC Mimosas                       v AS Denguélé d'Odienné               2-0
+  Mon Dec 12
+           Racing Club d'Abidjan              v AS Indénié d'Abengourou             0-2
+
+▪ Matchday 13
+  Tue Dec 13
+           FC San-Pédro                       v USC Bassam                          2-0
+           CO Korhogo                         v Académie de Football Amadou Diallo  0-1
+  Wed Dec 14
+           SOL FC                             v Stella Club d'Adjamé                0-0
+           Stade d'Abidjan                    v Sporting Club de Gagnoa             0-0
+  Thu Dec 15
+           Bouaké FC                          v Racing Club d'Abidjan               2-1
+           AS Indénié d'Abengourou            v ASEC Mimosas                        0-2
+  Fri Dec 16
+           ES Bafing                          v SO Armée                            1-2
+           AS Denguélé d'Odienné              v Limane Yacouba Sylla FC Sassandra   1-1
+
+▪ Matchday 14
+  Sat Dec 17
+           Académie de Football Amadou Diallo v FC San-Pédro                        2-0
+           Stella Club d'Adjamé               v Stade d'Abidjan                     2-1
+  Sun Dec 18
+           Racing Club d'Abidjan              v CO Korhogo                          1-1
+  Mon Dec 19
+           ASEC Mimosas                       v Bouaké FC                           1-1
+           Sporting Club de Gagnoa            v AS Denguélé d'Odienné               2-1
+           Limane Yacouba Sylla FC Sassandra  v AS Indénié d'Abengourou             0-0
+           USC Bassam                         v ES Bafing                           3-1
+  Tue Dec 20
+           SOL FC                             v SO Armée                            1-0
+
+▪ Matchday 15
+  Wed Dec 21
+           CO Korhogo                         v ASEC Mimosas                        1-1
+           FC San-Pédro                       v Racing Club d'Abidjan               2-0
+  Thu Dec 22
+           Bouaké FC                          v Limane Yacouba Sylla FC Sassandra   1-1
+           AS Denguélé d'Odienné              v Stella Club d'Adjamé                1-1
+  Fri Dec 23
+           AS Indénié d'Abengourou            v Sporting Club de Gagnoa             1-2
+           Stade d'Abidjan                    v SOL FC                              1-1
+  Sat Dec 24
+           ES Bafing                          v Académie de Football Amadou Diallo  0-0
+           SO Armée                           v USC Bassam                          1-1
+
+▪ Matchday 16
+  Fri Feb 3 2023
+           CO Korhogo                         v Stella Club d'Adjamé                2-0
+           SO Armée                           v ASEC Mimosas                        0-1
+  Sat Feb 4
+           ES Bafing                          v Limane Yacouba Sylla FC Sassandra   0-0
+           Bouaké FC                          v Stade d'Abidjan                     0-0
+           FC San-Pédro                       v Sporting Club de Gagnoa             1-1
+  Sun Feb 5
+           USC Bassam                         v Racing Club d'Abidjan               2-3
+           Académie de Football Amadou Diallo v SOL FC                              2-0
+  Mon Feb 6
+           AS Indénié d'Abengourou            v AS Denguélé d'Odienné               0-2
+
+▪ Matchday 17
+  Tue Feb 7
+           ASEC Mimosas                       v ES Bafing                           0-0
+  Wed Feb 15
+           Sporting Club de Gagnoa            v CO Korhogo                          2-1
+           Limane Yacouba Sylla FC Sassandra  v FC San-Pédro                        0-2
+           Stella Club d'Adjamé               v Bouaké FC                           1-1
+  Thu Feb 16
+           SOL FC                             v AS Denguélé d'Odienné               1-2
+           Académie de Football Amadou Diallo v USC Bassam                          1-1
+  Fri Feb 17
+           Stade d'Abidjan                    v AS Indénié d'Abengourou             1-1
+           Racing Club d'Abidjan              v SO Armée                            2-2
+
+▪ Matchday 18
+  Sat Feb 18
+           Sporting Club de Gagnoa            v Bouaké FC                           2-2
+           CO Korhogo                         v Limane Yacouba Sylla FC Sassandra   2-4
+  Sun Feb 19
+           USC Bassam                         v SOL FC                              0-3
+  Mon Feb 20
+           AS Indénié d'Abengourou            v Stella Club d'Adjamé                1-1
+           ES Bafing                          v Racing Club d'Abidjan               1-2
+  Tue Feb 21
+           AS Denguélé d'Odienné              v Stade d'Abidjan                     0-1
+           SO Armée                           v Académie de Football Amadou Diallo  2-0
+  Thu Apr 6
+           FC San-Pédro                       v ASEC Mimosas                        1-1
+
+▪ Matchday 19
+  Mon Feb 27
+           SOL FC                             v AS Indénié d'Abengourou             0-0
+  Tue Feb 28
+           AS Denguélé d'Odienné              v Bouaké FC                           1-0
+           Limane Yacouba Sylla FC Sassandra  v SO Armée                            0-0
+  Wed Mar 1
+           Sporting Club de Gagnoa            v ES Bafing                           2-1
+           Stella Club d'Adjamé               v FC San-Pédro                        3-0
+           Stade d'Abidjan                    v CO Korhogo                          3-1
+  Thu Mar 2
+           ASEC Mimosas                       v USC Bassam                          4-2
+           Racing Club d'Abidjan              v Académie de Football Amadou Diallo  1-1
+
+▪ Matchday 20
+  Sat Mar 4
+           CO Korhogo                         v AS Denguélé d'Odienné               1-0
+           SO Armée                           v Sporting Club de Gagnoa             0-2
+           FC San-Pédro                       v Stade d'Abidjan                     0-2
+           Bouaké FC                          v AS Indénié d'Abengourou             1-0
+  Sun Mar 5
+           ES Bafing                          v Stella Club d'Adjamé                1-3
+           Racing Club d'Abidjan              v SOL FC                              3-1
+  Mon Mar 6
+           USC Bassam                         v Limane Yacouba Sylla FC Sassandra   0-1
+  Thu Apr 13
+           Académie de Football Amadou Diallo v ASEC Mimosas                        2-2
+
+▪ Matchday 21
+  Fri Mar 10
+           AS Denguélé d'Odienné              v FC San-Pédro                        0-2
+           Stade d'Abidjan                    v ES Bafing                           0-0
+  Sat Mar 11
+           Sporting Club de Gagnoa            v USC Bassam                          2-0
+           Limane Yacouba Sylla FC Sassandra  v Académie de Football Amadou Diallo  0-1
+           Stella Club d'Adjamé               v SO Armée                            0-1
+  Sun Mar 12
+           AS Indénié d'Abengourou            v CO Korhogo                          1-0
+           SOL FC                             v Bouaké FC                           3-1
+  Mon Mar 13
+           Racing Club d'Abidjan              v ASEC Mimosas                        1-1
+
+▪ Matchday 22
+  Fri Mar 17
+           CO Korhogo                         v Bouaké FC                           2-1
+           USC Bassam                         v Stella Club d'Adjamé                0-1
+  Sat Mar 18
+           SO Armée                           v Stade d'Abidjan                     1-0
+           FC San-Pédro                       v AS Indénié d'Abengourou             3-1
+  Sun Mar 19
+           Racing Club d'Abidjan              v Limane Yacouba Sylla FC Sassandra   1-1
+           Académie de Football Amadou Diallo v Sporting Club de Gagnoa             1-0
+  Mon Mar 20
+           ES Bafing                          v AS Denguélé d'Odienné               0-2
+  Wed Apr 19
+           ASEC Mimosas                       v SOL FC                              1-0
+
+▪ Matchday 23
+  Fri Apr 7
+           Stella Club d'Adjamé               v Académie de Football Amadou Diallo  1-0
+           SOL FC                             v CO Korhogo                          1-0
+  Sat Apr 8
+           Sporting Club de Gagnoa            v Racing Club d'Abidjan               2-2
+           AS Denguélé d'Odienné              v SO Armée                            1-2
+           AS Indénié d'Abengourou            v ES Bafing                           1-2
+  Sun Apr 9
+           Bouaké FC                          v FC San-Pédro                        1-2
+           Stade d'Abidjan                    v USC Bassam                          3-2
+           Limane Yacouba Sylla FC Sassandra  v ASEC Mimosas                        0-1
+
+▪ Matchday 24
+  Fri Apr 14
+           SO Armée                           v AS Indénié d'Abengourou             2-0
+           ES Bafing                          v Bouaké FC                           1-1
+  Sat Apr 15
+           Racing Club d'Abidjan              v Stella Club d'Adjamé                2-1
+           Limane Yacouba Sylla FC Sassandra  v SOL FC                              1-3
+  Sun Apr 16
+           Académie de Football Amadou Diallo v Stade d'Abidjan                     0-1
+           ASEC Mimosas                       v Sporting Club de Gagnoa             2-0
+  Mon Apr 17
+           USC Bassam                         v AS Denguélé d'Odienné               2-0
+           FC San-Pédro                       v CO Korhogo                          1-0
+
+▪ Matchday 25
+  Fri Apr 21
+           AS Indénié d'Abengourou            v USC Bassam                          0-0
+  Sat Apr 22
+           Stade d'Abidjan                    v Racing Club d'Abidjan               1-3
+           CO Korhogo                         v ES Bafing                           2-1
+  Sun Apr 23
+           Bouaké FC                          v SO Armée                            0-0
+           Sporting Club de Gagnoa            v Limane Yacouba Sylla FC Sassandra   2-1
+           SOL FC                             v FC San-Pédro                        0-1
+           AS Denguélé d'Odienné              v Académie de Football Amadou Diallo  0-3
+  Thu May 4
+           Stella Club d'Adjamé               v ASEC Mimosas                        0-1
+
+▪ Matchday 26
+  Fri May 5
+           ES Bafing                          v FC San-Pédro                        0-2
+           Racing Club d'Abidjan              v AS Denguélé d'Odienné               1-1
+  Sat May 6
+           Académie de Football Amadou Diallo v AS Indénié d'Abengourou             0-0
+           Sporting Club de Gagnoa            v SOL FC                              2-1
+           SO Armée                           v CO Korhogo                          1-1
+  Sun May 7
+           USC Bassam                         v Bouaké FC                           0-0
+           Limane Yacouba Sylla FC Sassandra  v Stella Club d'Adjamé                0-1
+  Thu May 25
+           ASEC Mimosas                       v Stade d'Abidjan                     2-0
+
+▪ Matchday 27
+  Fri May 12
+           SOL FC                             v ES Bafing                           1-1
+           AS Indénié d'Abengourou            v Racing Club d'Abidjan               1-3
+  Sat May 13
+           CO Korhogo                         v USC Bassam                          1-1
+           Bouaké FC                          v Académie de Football Amadou Diallo  1-3
+           Stella Club d'Adjamé               v Sporting Club de Gagnoa             0-1
+  Sun May 14
+           Stade d'Abidjan                    v Limane Yacouba Sylla FC Sassandra   2-1
+           FC San-Pédro                       v SO Armée                            2-2
+  Sun May 28
+           AS Denguélé d'Odienné              v ASEC Mimosas                        0-1
+
+▪ Matchday 28
+  Fri May 19
+           Limane Yacouba Sylla FC Sassandra  v AS Denguélé d'Odienné               2-2
+           SO Armée                           v ES Bafing                           0-0
+  Sat May 20
+           Sporting Club de Gagnoa            v Stade d'Abidjan                     2-3
+           USC Bassam                         v FC San-Pédro                        0-1
+           Racing Club d'Abidjan              v Bouaké FC                           4-0
+  Sun May 21
+           Stella Club d'Adjamé               v SOL FC                              1-0
+           Académie de Football Amadou Diallo v CO Korhogo                          0-0
+  Mon May 22
+           ASEC Mimosas                       v AS Indénié d'Abengourou             1-0
+
+▪ Matchday 29
+  Fri Jun 2
+           Stade d'Abidjan                    v Stella Club d'Adjamé                0-1
+  Sat Jun 3
+           AS Indénié d'Abengourou            v Limane Yacouba Sylla FC Sassandra   2-1
+           AS Denguélé d'Odienné              v Sporting Club de Gagnoa             1-0
+  Sun Jun 4
+           ES Bafing                          v USC Bassam                          1-0
+           Bouaké FC                          v ASEC Mimosas                        1-0
+           CO Korhogo                         v Racing Club d'Abidjan               4-3
+  Mon Jun 5
+           FC San-Pédro                       v Académie de Football Amadou Diallo  2-1
+           SO Armée                           v SOL FC                              5-0
+
+▪ Matchday 30
+  Sat Jun 10
+           SOL FC                             v Stade d'Abidjan                     1-0
+  Sun Jun 11
+           ASEC Mimosas                       v CO Korhogo                          0-0
+           Racing Club d'Abidjan              v FC San-Pédro                        2-3
+           Limane Yacouba Sylla FC Sassandra  v Bouaké FC                           2-2
+           Sporting Club de Gagnoa            v AS Indénié d'Abengourou             1-2
+           Académie de Football Amadou Diallo v ES Bafing                           0-0
+           USC Bassam                         v SO Armée                            0-3
+           Stella Club d'Adjamé               v AS Denguélé d'Odienné               2-0
