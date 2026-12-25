@@ -1,0 +1,271 @@
+= Seychelles | Premier League 2017
+
+# Date       Thu Mar 02 2017 - Thu Nov 30 2017 (273d)
+# Teams      12
+# Matches    133
+# Stages     Barclays League Division One (132)  Promotion/Relegation Playoff (1)
+# Source     https://www.rsssf.org/tabless/sey2017.html
+
+
+▪ Barclays League Division One, Matchday 1
+  Thu Mar 2 2017
+           Foresters FC               v La Passe FC                 2-2
+  Fri Mar 3
+           Côte d'Or FC               v The Lions                   2-1
+           Defence Forces FC          v Saint Louis Suns United FC  0-3
+  Sat Mar 4
+           Saint Michel United FC     v Revengers FC                5-0
+           Anse Réunion FC            v Northern Dynamo FC          1-0
+           Lightstars FC              v Bosco FC                    3-1
+
+▪ Barclays League Division One, Matchday 2
+  Thu Mar 9
+           Northern Dynamo FC         v Defence Forces FC           4-2
+  Fri Mar 10
+           Côte d'Or FC               v Foresters FC                0-0
+           Bosco FC                   v Anse Réunion FC             1-0
+  Sat Mar 11
+           Saint Louis Suns United FC v Lightstars FC               1-1
+           La Passe FC                v Saint Michel United FC      4-5
+           Revengers FC               v The Lions                   2-3
+
+▪ Barclays League Division One, Matchday 3
+  Thu Mar 16
+           The Lions                  v Saint Louis Suns United FC  2-2
+  Fri Mar 17
+           Saint Michel United FC     v Northern Dynamo FC          1-1
+           Revengers FC               v Côte d'Or FC                1-2
+  Sat Mar 18
+           Lightstars FC              v Foresters FC                2-2
+           Bosco FC                   v La Passe FC                 0-4
+           Anse Réunion FC            v Defence Forces FC           3-1
+
+▪ Barclays League Division One, Matchday 4
+  Thu Mar 23
+           Northern Dynamo FC         v Foresters FC                6-1
+  Fri Mar 24
+           Côte d'Or FC               v Defence Forces FC           5-0
+           Bosco FC                   v The Lions                   0-0
+  Sat Mar 25
+           Saint Michel United FC     v Anse Réunion FC             5-0
+           Revengers FC               v Saint Louis Suns United FC  0-3
+           La Passe FC                v Lightstars FC               1-0
+
+▪ Barclays League Division One, Matchday 5
+  Thu Mar 30
+           Foresters FC               v Anse Réunion FC             2-0
+  Fri Mar 31
+           Defence Forces FC          v Revengers FC                0-0
+  Sat Apr 1
+           Saint Michel United FC     v Bosco FC                    0-0
+           La Passe FC                v The Lions                   1-3
+  Tue May 2
+           Saint Louis Suns United FC v Northern Dynamo FC          2-0
+  Wed May 3
+           Côte d'Or FC               v Lightstars FC               1-1
+
+▪ Barclays League Division One, Matchday 6
+  Thu Apr 6
+           Defence Forces FC          v Bosco FC                    2-0
+  Fri Apr 7
+           La Passe FC                v Côte d'Or FC                0-2
+  Sat Apr 8
+           Lightstars FC              v Saint Michel United FC      3-4
+           Foresters FC               v Revengers FC                0-1
+           Anse Réunion FC            v Saint Louis Suns United FC  0-2
+  Tue May 16
+           The Lions                  v Northern Dynamo FC          1-1
+
+▪ Barclays League Division One, Matchday 7
+  Thu May 4
+           Defence Forces FC          v Foresters FC                0-2
+  Fri May 5
+           Northern Dynamo FC         v La Passe FC                 4-1
+  Sat May 6
+           Saint Louis Suns United FC v Bosco FC                    3-0
+           Lightstars FC              v Revengers FC                3-0
+           Anse Réunion FC            v Côte d'Or FC                1-0
+  Wed Jun 14
+           Saint Michel United FC     v The Lions                   2-1
+
+▪ Barclays League Division One, Matchday 8
+  Wed May 10
+           Lightstars FC              v Defence Forces FC           3-0
+  Thu May 11
+           The Lions                  v Foresters FC                3-0
+  Fri May 12
+           Northern Dynamo FC         v Côte d'Or FC                1-4
+  Sat May 13
+           Revengers FC               v Bosco FC                    2-1
+           Saint Louis Suns United FC v Saint Michel United FC      2-1
+           La Passe FC                v Anse Réunion FC             1-1
+
+▪ Barclays League Division One, Matchday 9
+  Thu May 18
+           Foresters FC               v Saint Michel United FC      1-1
+  Fri May 19
+           Bosco FC                   v Northern Dynamo FC          1-2
+           Anse Réunion FC            v Lightstars FC               1-3
+  Sat May 20
+           Côte d'Or FC               v Saint Louis Suns United FC  4-1
+           Defence Forces FC          v The Lions                   2-3
+           La Passe FC                v Revengers FC                4-1
+  Tue May 23
+           The Lions                  v Anse Réunion FC             0-1
+  Wed May 24
+           Bosco FC                   v Côte d'Or FC                2-2
+
+▪ Barclays League Division One, Matchday 10
+  Fri May 26
+           Anse Réunion FC            v Revengers FC                1-0
+           Lightstars FC              v Northern Dynamo FC          1-0
+  Sat May 27
+           Côte d'Or FC               v Saint Michel United FC      4-1
+           Saint Louis Suns United FC v Foresters FC                3-0
+  Sat Jun 10
+           La Passe FC                v Defence Forces FC           4-1
+
+▪ Barclays League Division One, Matchday 11
+  Tue May 30
+           Saint Michel United FC     v Defence Forces FC           3-0
+  Wed May 31
+           Foresters FC               v Bosco FC                    1-1
+  Thu Jun 1
+           The Lions                  v Lightstars FC               1-0
+  Fri Jun 2
+           Saint Louis Suns United FC v La Passe FC                 0-2
+  Sat Jun 3
+           Northern Dynamo FC         v Revengers FC                1-2
+
+▪ Barclays League Division One, Matchday 12
+  Thu Jul 20
+           Defence Forces FC          v Saint Michel United FC      2-1
+  Fri Jul 21
+           Foresters FC               v Lightstars FC               0-0
+           Revengers FC               v La Passe FC                 1-2
+  Sat Jul 22
+           Northern Dynamo FC         v Saint Louis Suns United FC  0-2
+           Côte d'Or FC               v Bosco FC                    4-2
+           Anse Réunion FC            v The Lions                   0-1
+
+▪ Barclays League Division One, Matchday 13
+  Thu Jul 27
+           Bosco FC                   v Saint Louis Suns United FC  1-4
+  Fri Jul 28
+           Côte d'Or FC               v Anse Réunion FC             5-0
+           Northern Dynamo FC         v Lightstars FC               3-0
+  Sat Jul 29
+           La Passe FC                v Foresters FC                1-2
+           Revengers FC               v Defence Forces FC           0-3
+           The Lions                  v Saint Michel United FC      0-1
+
+▪ Barclays League Division One, Matchday 14
+  Wed Aug 2
+           The Lions                  v Bosco FC                    1-0
+  Thu Aug 3
+           Defence Forces FC          v Northern Dynamo FC          0-1
+  Fri Aug 4
+           Saint Michel United FC     v Saint Louis Suns United FC  0-1
+           Revengers FC               v Lightstars FC               1-2
+  Sat Aug 5
+           Foresters FC               v Côte d'Or FC                1-3
+           Anse Réunion FC            v La Passe FC                 1-3
+
+▪ Barclays League Division One, Matchday 15
+  Wed Aug 16
+           Foresters FC               v Northern Dynamo FC          1-2
+  Thu Aug 17
+           Bosco FC                   v Defence Forces FC           0-3
+  Fri Aug 18
+           Revengers FC               v Anse Réunion FC             0-1
+           Saint Michel United FC     v La Passe FC                 2-4
+  Sat Aug 19
+           Saint Louis Suns United FC v Côte d'Or FC                1-0
+           Lightstars FC              v The Lions                   4-0
+
+▪ Barclays League Division One, Matchday 16
+  Thu Aug 31
+           The Lions                  v Defence Forces FC           2-2
+  Fri Sep 1
+           Lightstars FC              v Côte d'Or FC                0-0
+           La Passe FC                v Saint Louis Suns United FC  1-2
+  Sat Sep 2
+           Anse Réunion FC            v Saint Michel United FC      1-2
+           Revengers FC               v Foresters FC                3-2
+           Bosco FC                   v Northern Dynamo FC          1-2
+
+▪ Barclays League Division One, Matchday 17
+  Wed Sep 27
+           The Lions                  v Revengers FC                2-2
+  Thu Sep 28
+           Northern Dynamo FC         v Saint Michel United FC      2-3
+  Sat Sep 30
+           Anse Réunion FC            v Bosco FC                    2-2
+           Foresters FC               v Saint Louis Suns United FC  0-2
+           Lightstars FC              v La Passe FC                 2-4
+  Fri Nov 3
+           Defence Forces FC          v Côte d'Or FC                1-5
+
+▪ Barclays League Division One, Matchday 18
+  Thu Oct 12
+           Saint Louis Suns United FC v Defence Forces FC           1-0
+  Fri Oct 13
+           Côte d'Or FC               v Northern Dynamo FC          4-2
+           The Lions                  v La Passe FC                 1-2
+  Sat Oct 14
+           Lightstars FC              v Anse Réunion FC             0-2
+           Revengers FC               v Saint Michel United FC      4-2
+           Bosco FC                   v Foresters FC                1-4
+
+▪ Barclays League Division One, Matchday 19
+  Wed Oct 25
+           Foresters FC               v Defence Forces FC           1-1
+  Thu Oct 26
+           Saint Michel United FC     v Lightstars FC               0-0
+  Fri Oct 27
+           Saint Louis Suns United FC v Anse Réunion FC             1-1
+  Sat Oct 28
+           Côte d'Or FC               v Revengers FC                4-1
+           La Passe FC                v Bosco FC                    5-2
+           Northern Dynamo FC         v The Lions                   0-2
+
+▪ Barclays League Division One, Matchday 20
+  Wed Nov 8
+           Bosco FC                   v Saint Michel United FC      2-3
+  Thu Nov 9
+           Côte d'Or FC               v La Passe FC                 3-5
+  Fri Nov 10
+           Revengers FC               v Northern Dynamo FC          1-3
+  Sat Nov 11
+           Anse Réunion FC            v Foresters FC                1-0
+           Defence Forces FC          v Lightstars FC               4-3
+           Saint Louis Suns United FC v The Lions                   4-0
+
+▪ Barclays League Division One, Matchday 21
+  Wed Nov 15
+           Foresters FC               v The Lions                   1-1
+  Thu Nov 16
+           Defence Forces FC          v Anse Réunion FC             3-0
+  Fri Nov 17
+           Bosco FC                   v Revengers FC                2-4
+  Sat Nov 18
+           La Passe FC                v Northern Dynamo FC          2-1
+           Lightstars FC              v Saint Louis Suns United FC  0-3
+           Saint Michel United FC     v Côte d'Or FC                1-2
+
+▪ Barclays League Division One, Matchday 22
+  Tue Nov 21
+           The Lions                  v Côte d'Or FC                0-6
+  Thu Nov 23
+           Northern Dynamo FC         v Anse Réunion FC             2-0
+  Fri Nov 24
+           Saint Louis Suns United FC v Revengers FC                5-1
+  Sat Nov 25
+           Bosco FC                   v Lightstars FC               2-6
+           Defence Forces FC          v La Passe FC                 3-3
+  Tue Nov 28
+           Saint Michel United FC     v Foresters FC                2-2
+
+▪ Promotion/Relegation Playoff
+  Thu Nov 30
+           Revengers FC               v Northern Dynamo FC          3-2

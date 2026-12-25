@@ -1,0 +1,194 @@
+= Seychelles | Premier League 2006
+
+# Date       Sat Apr 15 2006 - Sat Sep 30 2006 (168d)
+# Teams      10
+# Matches    90
+# Source     https://www.rsssf.org/tabless/sey06.html
+
+
+▪ Matchday 1
+  Sat Apr 15 2006
+           La Passe FC            v Super Magic Brothers    4-1
+           Northern Dynamo FC     v St Louis FC             3-2
+           Lightstars FC          v Anse Réunion FC         1-1
+  Mon Apr 17
+           The Lions              v Saint Michel United FC  0-3
+  Tue Apr 18
+           Sunshine SC            v Red Star FC             0-3
+
+▪ Matchday 2
+  Fri Apr 28
+           Northern Dynamo FC     v The Lions               1-0
+  Sat Apr 29
+           Saint Michel United FC v La Passe FC             2-0
+           Lightstars FC          v Red Star FC             2-1
+           Anse Réunion FC        v Sunshine SC             2-0
+           St Louis FC            v Super Magic Brothers    3-0
+
+▪ Matchday 3
+  Tue May 2
+           Red Star FC            v Northern Dynamo FC      2-1
+  Wed May 3
+           Anse Réunion FC        v La Passe FC             1-1
+           Saint Michel United FC v Lightstars FC           0-0
+  Thu May 4
+           Sunshine SC            v St Louis FC             1-3
+  Mon May 22
+           The Lions              v Super Magic Brothers    0-0
+
+▪ Matchday 4
+  Fri May 12
+           Northern Dynamo FC     v Saint Michel United FC  0-4
+  Sat May 13
+           St Louis FC            v Red Star FC             0-0
+           Lightstars FC          v Sunshine SC             1-2
+           La Passe FC            v The Lions               4-1
+  Sun May 14
+           Super Magic Brothers   v Anse Réunion FC         1-3
+
+▪ Matchday 5
+  Thu May 18
+           Super Magic Brothers   v Lightstars FC           4-2
+  Fri May 19
+           Sunshine SC            v The Lions               1-0
+  Sat May 20
+           Anse Réunion FC        v Red Star FC             2-2
+           Saint Michel United FC v St Louis FC             2-1
+  Sun May 21
+           Northern Dynamo FC     v La Passe FC             1-2
+
+▪ Matchday 6
+  Thu May 25
+           Saint Michel United FC v Sunshine SC             2-0
+  Fri May 26
+           Red Star FC            v Super Magic Brothers    0-3
+  Sat May 27
+           The Lions              v Anse Réunion FC         2-0
+           Lightstars FC          v Northern Dynamo FC      3-1
+           La Passe FC            v St Louis FC             1-1
+
+▪ Matchday 7
+  Mon May 29
+           Super Magic Brothers   v Saint Michel United FC  3-3
+  Tue May 30
+           Red Star FC            v The Lions               3-2
+  Wed May 31
+           La Passe FC            v Lightstars FC           2-0
+           St Louis FC            v Anse Réunion FC         0-0
+  Thu Jun 1
+           Northern Dynamo FC     v Sunshine SC             2-1
+
+▪ Matchday 8
+  Tue Jun 6
+           Northern Dynamo FC     v Super Magic Brothers    0-2
+  Thu Jun 8
+           Sunshine SC            v La Passe FC             1-0
+  Sat Jun 10
+           Saint Michel United FC v Red Star FC             2-1
+           Lightstars FC          v The Lions               2-1
+           Anse Réunion FC        v Northern Dynamo FC      1-0
+
+▪ Matchday 9
+  Tue Jun 13
+           Super Magic Brothers   v Sunshine SC             4-0
+  Sat Jun 17
+           Anse Réunion FC        v Saint Michel United FC  0-0
+  Tue Jul 4
+           St Louis FC            v The Lions               3-1
+  Wed Jul 5
+           La Passe FC            v Red Star FC             1-0
+
+▪ Matchday 10
+  Sat Jul 8
+           St Louis FC            v Northern Dynamo FC      1-1
+  Tue Jul 11
+           Red Star FC            v Sunshine SC             1-1
+  Wed Jul 12
+           Super Magic Brothers   v La Passe FC             1-1
+           Anse Réunion FC        v Lightstars FC           1-0
+  Thu Jul 13
+           Saint Michel United FC v The Lions               5-0
+
+▪ Matchday 11
+  Fri Aug 4
+           Super Magic Brothers   v St Louis FC             1-2
+  Sat Aug 5
+           La Passe FC            v Saint Michel United FC  1-2
+           Red Star FC            v Lightstars FC           3-2
+  Sun Aug 6
+           Sunshine SC            v Anse Réunion FC         0-1
+  Tue Aug 8
+           The Lions              v Northern Dynamo FC      0-4
+           La Passe FC            v Anse Réunion FC         0-1
+           St Louis FC            v Sunshine SC             3-1
+
+▪ Matchday 12
+  Sat Aug 12
+           Lightstars FC          v Saint Michel United FC  1-1
+           La Passe FC            v Sunshine SC             5-1
+           Super Magic Brothers   v The Lions               2-2
+  Sun Aug 13
+           Northern Dynamo FC     v Red Star FC             3-1
+
+▪ Matchday 13
+  Thu Aug 17
+           Sunshine SC            v Lightstars FC           2-1
+  Fri Aug 18
+           Saint Michel United FC v Northern Dynamo FC      0-1
+  Sat Aug 19
+           Anse Réunion FC        v Super Magic Brothers    2-1
+           Red Star FC            v St Louis FC             1-1
+  Sun Aug 20
+           The Lions              v La Passe FC             1-4
+
+▪ Matchday 14
+  Fri Sep 8
+           The Lions              v Sunshine SC             3-2
+  Sat Sep 9
+           Lightstars FC          v Super Magic Brothers    0-1
+           La Passe FC            v Northern Dynamo FC      2-1
+           Saint Michel United FC v St Louis FC             4-0
+  Sun Sep 10
+           Red Star FC            v Anse Réunion FC         2-2
+           St Louis FC            v Lightstars FC           2-2
+
+▪ Matchday 15
+  Wed Sep 13
+           Sunshine SC            v Saint Michel United FC  0-1
+  Thu Sep 14
+           Super Magic Brothers   v Red Star FC             2-1
+  Fri Sep 15
+           Northern Dynamo FC     v Lightstars FC           1-0
+  Sat Sep 16
+           Anse Réunion FC        v The Lions               5-0
+           St Louis FC            v La Passe FC             0-0
+
+▪ Matchday 16
+  Mon Sep 18
+           Saint Michel United FC v Super Magic Brothers    1-2
+  Tue Sep 19
+           The Lions              v Red Star FC             0-6
+  Wed Sep 20
+           Lightstars FC          v La Passe FC             0-0
+           Northern Dynamo FC     v Sunshine SC             2-1
+  Sat Sep 23
+           Anse Réunion FC        v St Louis FC             4-1
+
+▪ Matchday 17
+  Sat Sep 23
+           Red Star FC            v Saint Michel United FC  0-1
+  Sun Sep 24
+           The Lions              v Lightstars FC           1-6
+  Mon Sep 25
+           Sunshine SC            v Super Magic Brothers    2-2
+  Tue Sep 26
+           Northern Dynamo FC     v Anse Réunion FC         0-1
+           St Louis FC            v The Lions               9-0
+
+▪ Matchday 18
+  Fri Sep 29
+           Super Magic Brothers   v Northern Dynamo FC      0-0
+  Sat Sep 30
+           Lightstars FC          v St Louis FC             0-0
+           La Passe FC            v Red Star FC             0-1
+           Saint Michel United FC v Anse Réunion FC         0-1

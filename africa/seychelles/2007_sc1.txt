@@ -1,0 +1,131 @@
+= Seychelles | Premier League 2007
+
+# Date       Wed May 23 2007 - Sat Nov 03 2007 (164d)
+# Teams      9
+# Matches    72
+# Source     https://www.rsssf.org/tabless/sey07.html
+
+
+  Wed May 23 2007
+           Super Magic Brothers       v Northern Dynamo FC          0-4
+  Fri May 25
+           Red Star FC                v Saint Michel United FC      0-2
+           Foresters FC               v Saint Louis Suns United FC  0-1
+  Sat May 26
+           Anse Réunion FC            v Lightstars FC               1-0
+  Fri Jun 8
+           Red Star FC                v Foresters FC                4-1
+  Sat Jun 9
+           La Passe FC                v Lightstars FC               0-2
+           Saint Louis Suns United FC v Super Magic Brothers        1-2
+  Sun Jun 10
+           Saint Michel United FC     v Northern Dynamo FC          2-0
+  Wed Jun 20
+           Foresters FC               v Super Magic Brothers        1-1
+           Anse Réunion FC            v La Passe FC                 1-0
+  Fri Jun 22
+           Saint Michel United FC     v Lightstars FC               1-1
+  Sat Jun 23
+           Northern Dynamo FC         v Saint Louis Suns United FC  0-5
+           La Passe FC                v Red Star FC                 5-1
+  Tue Jun 26
+           Super Magic Brothers       v Anse Réunion FC             1-0
+  Wed Jun 27
+           Northern Dynamo FC         v Red Star FC                 1-1
+  Sat Jun 30
+           Saint Louis Suns United FC v Anse Réunion FC             3-1
+           Lightstars FC              v Foresters FC                2-1
+           La Passe FC                v Saint Michel United FC      1-1
+  Tue Jul 3
+           Super Magic Brothers       v Lightstars FC               3-2
+  Wed Jul 4
+           Red Star FC                v Anse Réunion FC             2-3
+  Fri Jul 6
+           Saint Louis Suns United FC v La Passe FC                 2-1
+  Sat Jul 7
+           Foresters FC               v Saint Michel United FC      1-5
+           Anse Réunion FC            v Northern Dynamo FC          5-0
+  Wed Jul 11
+           Saint Michel United FC     v Super Magic Brothers        1-0
+  Sat Jul 14
+           Lightstars FC              v Northern Dynamo FC          2-1
+           Anse Réunion FC            v Saint Michel United FC      1-2
+           Red Star FC                v Saint Louis Suns United FC  1-2
+  Sun Jul 15
+           La Passe FC                v Foresters FC                2-2
+  Fri Jul 20
+           Northern Dynamo FC         v Foresters FC                3-1
+  Sat Jul 21
+           Lightstars FC              v Red Star FC                 1-0
+           La Passe FC                v Super Magic Brothers        0-2
+           Saint Michel United FC     v Saint Louis Suns United FC  3-3
+  Mon Jul 23
+           Foresters FC               v Anse Réunion FC             1-1
+  Thu Aug 23
+           Northern Dynamo FC         v La Passe FC                 1-1
+  Fri Aug 24
+           Super Magic Brothers       v Red Star FC                 3-1
+  Sat Aug 25
+           Saint Louis Suns United FC v Lightstars FC               3-0
+  Wed Aug 29
+           Northern Dynamo FC         v Super Magic Brothers        0-1
+  Fri Aug 31
+           Saint Louis Suns United FC v Foresters FC                2-1
+  Sat Sep 1
+           Saint Michel United FC     v Red Star FC                 5-0
+           Lightstars FC              v Anse Réunion FC             1-2
+  Wed Sep 12
+           Lightstars FC              v La Passe FC                 1-3
+  Thu Sep 13
+           Super Magic Brothers       v Saint Louis Suns United FC  2-1
+  Fri Sep 14
+           Foresters FC               v Red Star FC                 2-1
+  Sat Sep 15
+           Northern Dynamo FC         v Saint Michel United FC      1-4
+  Wed Sep 19
+           Super Magic Brothers       v Foresters FC                5-1
+           La Passe FC                v Anse Réunion FC             2-1
+  Fri Sep 21
+           Saint Louis Suns United FC v Northern Dynamo FC          3-1
+  Sat Sep 22
+           Red Star FC                v La Passe FC                 0-3
+           Lightstars FC              v Saint Michel United FC      1-3
+  Tue Sep 25
+           Northern Dynamo FC         v Anse Réunion FC             0-2
+  Wed Sep 26
+           Foresters FC               v Lightstars FC               2-1
+  Fri Sep 28
+           Saint Michel United FC     v La Passe FC                 2-1
+  Sat Sep 29
+           Anse Réunion FC            v Super Magic Brothers        1-0
+           Red Star FC                v Northern Dynamo FC          2-1
+  Tue Oct 2
+           Foresters FC               v La Passe FC                 1-2
+  Wed Oct 3
+           Super Magic Brothers       v Saint Michel United FC      1-1
+  Sat Oct 6
+           Saint Michel United FC     v Foresters FC                0-1
+           Anse Réunion FC            v Saint Louis Suns United FC  0-0
+           Lightstars FC              v Super Magic Brothers        2-1
+  Thu Oct 11
+           Northern Dynamo FC         v Lightstars FC               0-0
+  Fri Oct 12
+           Red Star FC                v Super Magic Brothers        0-3
+  Sat Oct 13
+           Saint Michel United FC     v Anse Réunion FC             1-0
+           La Passe FC                v Saint Louis Suns United FC  0-0
+  Wed Oct 17
+           Foresters FC               v Northern Dynamo FC          1-1
+  Fri Oct 19
+           Super Magic Brothers       v La Passe FC                 2-0
+  Sat Oct 20
+           Saint Louis Suns United FC v Red Star FC                 3-1
+           Anse Réunion FC            v Foresters FC                1-3
+  Fri Oct 26
+           Red Star FC                v Lightstars FC               1-3
+  Sat Oct 27
+           Saint Louis Suns United FC v Saint Michel United FC      1-2
+           La Passe FC                v Northern Dynamo FC          1-3
+  Sat Nov 3
+           Lightstars FC              v Saint Louis Suns United FC  2-1
+           Anse Réunion FC            v Red Star FC                 2-0 [awarded]

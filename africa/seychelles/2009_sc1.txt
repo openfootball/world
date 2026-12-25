@@ -1,0 +1,126 @@
+= Seychelles | Premier League 2009
+
+# Date       Thu Mar 05 2009 - Sat Aug 22 2009 (170d)
+# Teams      8
+# Matches    56
+# Source     https://www.rsssf.org/tabless/sey09.html
+
+
+▪ Matchday 1
+  Thu Mar 5 2009
+           Saint Michel United FC     v Northern Dynamo FC          4-1
+  Fri Mar 6
+           Super Magic Brothers       v Lightstars FC               0-2
+  Sat Mar 7
+           Saint Louis Suns United FC v Anse Réunion FC             0-1
+           La Passe FC                v Foresters FC                5-0
+
+▪ Matchday 2
+  Fri Mar 13
+           Northern Dynamo FC         v Saint Louis Suns United FC  0-3
+  Sat Mar 14
+           Lightstars FC              v La Passe FC                 1-1
+           Foresters FC               v Super Magic Brothers        0-3
+           Anse Réunion FC            v Saint Michel United FC      2-4
+
+▪ Matchday 3
+  Thu Mar 19
+           Saint Michel United FC     v Foresters FC                5-1
+  Fri Mar 20
+           Super Magic Brothers       v Northern Dynamo FC          2-2
+  Sat Mar 21
+           Saint Louis Suns United FC v Lightstars FC               4-1
+           La Passe FC                v Anse Réunion FC             1-0
+
+▪ Matchday 4
+  Fri Mar 27
+           Foresters FC               v Saint Louis Suns United FC  0-0
+  Sat Mar 28
+           Anse Réunion FC            v Super Magic Brothers        0-2
+           Northern Dynamo FC         v La Passe FC                 1-1
+           Lightstars FC              v Saint Michel United FC      0-0
+
+▪ Matchday 5
+  Thu Apr 2
+           Foresters FC               v Lightstars FC               0-3
+  Fri Apr 3
+           Northern Dynamo FC         v Anse Réunion FC             2-1
+  Sat Apr 4
+           Saint Louis Suns United FC v Saint Michel United FC      1-4
+           La Passe FC                v Super Magic Brothers        2-1
+
+▪ Matchday 6
+  Fri Apr 17
+           Super Magic Brothers       v Saint Louis Suns United FC  1-4
+  Sat Apr 18
+           Saint Michel United FC     v La Passe FC                 2-2
+           Lightstars FC              v Northern Dynamo FC          7-0
+           Anse Réunion FC            v Foresters FC                2-2
+
+▪ Matchday 7
+  Thu Apr 23
+           Super Magic Brothers       v Saint Michel United FC      1-2
+  Fri Apr 24
+           Northern Dynamo FC         v Foresters FC                0-1
+  Sat Apr 25
+           Saint Louis Suns United FC v La Passe FC                 1-1
+           Anse Réunion FC            v Lightstars FC               2-0
+
+▪ Matchday 8
+  Fri Jul 3
+           Foresters FC               v La Passe FC                 1-5
+  Sat Jul 4
+           Northern Dynamo FC         v Saint Michel United FC      2-3
+           Lightstars FC              v Super Magic Brothers        0-0
+           Anse Réunion FC            v Saint Louis Suns United FC  1-0
+
+▪ Matchday 9
+  Thu Jul 9
+           Saint Louis Suns United FC v Northern Dynamo FC          1-1
+  Fri Jul 10
+           Saint Michel United FC     v Anse Réunion FC             1-0
+  Sat Jul 11
+           Super Magic Brothers       v Foresters FC                2-1
+           La Passe FC                v Lightstars FC               0-0
+
+▪ Matchday 10
+  Fri Jul 17
+           Northern Dynamo FC         v Super Magic Brothers        3-2
+  Sat Jul 18
+           Foresters FC               v Saint Michel United FC      1-4
+           Lightstars FC              v Saint Louis Suns United FC  0-2
+           Anse Réunion FC            v La Passe FC                 1-0
+
+▪ Matchday 11
+  Thu Jul 23
+           Saint Michel United FC     v Lightstars FC               5-1
+  Fri Jul 24
+           Saint Louis Suns United FC v Foresters FC                2-0
+  Sat Jul 25
+           Super Magic Brothers       v Anse Réunion FC             2-1
+           La Passe FC                v Northern Dynamo FC          3-0
+
+▪ Matchday 12
+  Fri Jul 31
+           Super Magic Brothers       v La Passe FC                 1-1
+  Sat Aug 1
+           Saint Michel United FC     v Saint Louis Suns United FC  2-1
+           Lightstars FC              v Foresters FC                2-0
+           Anse Réunion FC            v Northern Dynamo FC          1-0
+
+▪ Matchday 13
+  Thu Aug 6
+           Saint Louis Suns United FC v Super Magic Brothers        4-1
+  Fri Aug 7
+           Northern Dynamo FC         v Lightstars FC               3-3
+  Sat Aug 8
+           Foresters FC               v Anse Réunion FC             0-1
+           La Passe FC                v Saint Michel United FC      3-1
+
+▪ Matchday 14
+  Fri Aug 21
+           Foresters FC               v Northern Dynamo FC          1-3
+  Sat Aug 22
+           Saint Michel United FC     v Super Magic Brothers        5-1
+           Lightstars FC              v Anse Réunion FC             1-3
+           La Passe FC                v Saint Louis Suns United FC  2-0
