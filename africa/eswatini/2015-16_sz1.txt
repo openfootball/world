@@ -1,0 +1,236 @@
+= Eswatini | Premier League of Eswatini 2015/2016
+
+# Date       Sat Aug 22 2015 - Sun May 15 2016 (267d)
+# Teams      12
+# Matches    132
+# Source     https://www.rsssf.org/tabless/swaz2016.html
+
+
+▪ Matchday 1
+  Sat Aug 22 2015
+           Manzini Sundowns    v Malanti Chiefs       1-1
+           Bad Boys FC         v Mbabane Midas City   1-0
+           Manzini Sea Birds   v Red Lions            1-1
+  Sun Aug 23
+           Young Buffaloes     v Green Mamba FC       1-0
+           Manzini Wanderers   v Royal Leopards       0-3
+           Mbabane Highlanders v Mbabane Swallows     0-0
+
+▪ Matchday 2
+  Tue Sep 8
+           Green Mamba FC      v Mbabane Highlanders  0-3
+           Young Buffaloes     v Manzini Wanderers    2-0
+  Wed Sep 9
+           Mbabane Swallows    v Manzini Sea Birds    1-1
+           Royal Leopards      v Manzini Sundowns     0-0
+  Thu Sep 10
+           Mbabane Midas City  v Red Lions            0-1
+           Malanti Chiefs      v Bad Boys FC          1-4
+
+▪ Matchday 3
+  Tue Sep 15
+           Red Lions           v Malanti Chiefs       1-0
+           Mbabane Highlanders v Young Buffaloes      0-2
+  Wed Sep 16
+           Manzini Sea Birds   v Green Mamba FC       0-3
+           Mbabane Midas City  v Mbabane Swallows     1-0
+  Thu Sep 17
+           Bad Boys FC         v Royal Leopards       1-1
+           Manzini Sundowns    v Manzini Wanderers    1-1
+
+▪ Matchday 4
+  Sat Oct 3
+           Manzini Sea Birds   v Mbabane Highlanders  1-3
+           Manzini Wanderers   v Bad Boys FC          1-0
+           Young Buffaloes     v Manzini Sundowns     1-0
+           Royal Leopards      v Red Lions            1-0
+           Green Mamba FC      v Mbabane Midas City   1-2
+  Sun Oct 4
+           Malanti Chiefs      v Mbabane Swallows     1-5
+
+▪ Matchday 5
+  Fri Oct 23
+           Young Buffaloes     v Manzini Sea Birds    3-1
+           Bad Boys FC         v Manzini Sundowns     2-1
+  Sat Oct 24
+           Malanti Chiefs      v Green Mamba FC       0-0
+           Mbabane Midas City  v Mbabane Highlanders  1-2
+  Sun Oct 25
+           Red Lions           v Manzini Wanderers    1-1
+           Mbabane Swallows    v Royal Leopards       2-1
+
+▪ Matchday 6
+  Sat Oct 31
+           Bad Boys FC         v Young Buffaloes      0-1
+           Manzini Sundowns    v Red Lions            0-1
+           Manzini Sea Birds   v Mbabane Midas City   0-1
+           Royal Leopards      v Green Mamba FC       2-1
+  Sun Nov 1
+           Mbabane Highlanders v Malanti Chiefs       3-0
+           Manzini Wanderers   v Mbabane Swallows     1-3
+
+▪ Matchday 7
+  Wed Nov 4
+           Red Lions           v Bad Boys FC          1-1
+           Mbabane Midas City  v Young Buffaloes      2-0
+  Thu Nov 5
+           Mbabane Swallows    v Manzini Sundowns     0-2
+           Royal Leopards      v Mbabane Highlanders  1-1
+  Fri Nov 6
+           Malanti Chiefs      v Manzini Sea Birds    1-1
+           Green Mamba FC      v Manzini Wanderers    2-2
+
+▪ Matchday 8
+  Fri Nov 20
+           Young Buffaloes     v Red Lions            2-1
+  Sat Nov 21
+           Malanti Chiefs      v Mbabane Midas City   0-1
+           Manzini Sundowns    v Green Mamba FC       1-0
+           Manzini Wanderers   v Mbabane Highlanders  0-1
+  Sun Nov 22
+           Bad Boys FC         v Mbabane Swallows     1-7
+           Manzini Sea Birds   v Royal Leopards       0-2
+
+▪ Matchday 9
+  Fri Nov 27
+           Green Mamba FC      v Bad Boys FC          2-2
+           Manzini Wanderers   v Manzini Sea Birds    3-2
+  Sat Nov 28
+           Malanti Chiefs      v Young Buffaloes      1-3
+           Mbabane Swallows    v Red Lions            5-0
+  Sun Nov 29
+           Royal Leopards      v Mbabane Midas City   3-2
+           Mbabane Highlanders v Manzini Sundowns     2-0
+
+▪ Matchday 10
+  Sat Dec 12
+           Bad Boys FC         v Mbabane Highlanders  1-2
+           Manzini Sundowns    v Manzini Sea Birds    0-0
+           Red Lions           v Green Mamba FC       1-1
+           Royal Leopards      v Malanti Chiefs       3-0
+  Sun Dec 13
+           Mbabane Swallows    v Young Buffaloes      3-1
+           Mbabane Midas City  v Manzini Wanderers    2-1
+
+▪ Matchday 11
+  Fri Dec 18
+           Manzini Sea Birds   v Bad Boys FC          2-1
+           Green Mamba FC      v Mbabane Swallows     1-1
+  Sat Dec 19
+           Manzini Sundowns    v Mbabane Midas City   1-0
+           Manzini Wanderers   v Malanti Chiefs       2-1
+  Sun Dec 20
+           Young Buffaloes     v Royal Leopards       1-2
+           Mbabane Highlanders v Red Lions            3-1
+
+▪ Matchday 12
+  Tue Dec 22
+           Bad Boys FC         v Green Mamba FC       1-6
+           Manzini Sea Birds   v Manzini Wanderers    2-0
+  Wed Dec 23
+           Mbabane Midas City  v Royal Leopards       0-0
+           Young Buffaloes     v Malanti Chiefs       1-0
+           Red Lions           v Mbabane Swallows     0-3
+           Manzini Sundowns    v Mbabane Highlanders  2-1
+
+▪ Matchday 13
+  Sat Jan 2 2016
+           Young Buffaloes     v Mbabane Midas City   3-0
+           Manzini Wanderers   v Green Mamba FC       1-1
+           Manzini Sundowns    v Mbabane Swallows     2-1
+           Manzini Sea Birds   v Malanti Chiefs       1-0
+  Sun Jan 3
+           Mbabane Highlanders v Royal Leopards       1-2
+           Bad Boys FC         v Red Lions            0-2
+
+▪ Matchday 14
+  Tue Jan 12
+           Royal Leopards      v Bad Boys FC          1-0
+           Malanti Chiefs      v Red Lions            1-0
+  Wed Jan 13
+           Green Mamba FC      v Manzini Sea Birds    3-2
+           Manzini Wanderers   v Manzini Sundowns     0-0
+           Mbabane Swallows    v Mbabane Midas City   1-0
+           Young Buffaloes     v Mbabane Highlanders  0-1
+
+▪ Matchday 15
+  Tue Jan 26
+           Bad Boys FC         v Manzini Wanderers    0-1
+           Mbabane Highlanders v Manzini Sea Birds    2-0
+  Wed Jan 27
+           Manzini Sundowns    v Young Buffaloes      2-2
+           Mbabane Midas City  v Green Mamba FC       1-1
+           Red Lions           v Royal Leopards       1-1
+           Mbabane Swallows    v Malanti Chiefs       0-0
+
+▪ Matchday 16
+  Sat Jan 30
+           Bad Boys FC         v Malanti Chiefs       2-1
+           Manzini Sundowns    v Royal Leopards       1-2
+           Red Lions           v Mbabane Midas City   0-2
+           Manzini Sea Birds   v Mbabane Swallows     1-4
+  Sun Jan 31
+           Manzini Wanderers   v Young Buffaloes      1-1
+           Mbabane Highlanders v Green Mamba FC       0-1
+
+▪ Matchday 17
+  Sat Feb 27
+           Bad Boys FC         v Manzini Sea Birds    0-1
+           Mbabane Midas City  v Manzini Sundowns     1-0
+           Royal Leopards      v Young Buffaloes      1-1
+  Sun Feb 28
+           Malanti Chiefs      v Manzini Wanderers    2-2
+           Red Lions           v Mbabane Highlanders  1-2
+  Tue Mar 1
+           Mbabane Swallows    v Green Mamba FC       2-2
+
+▪ Matchday 18
+  Fri Mar 4
+           Mbabane Midas City  v Malanti Chiefs       2-2
+           Red Lions           v Young Buffaloes      0-5
+  Sat Mar 5
+           Green Mamba FC      v Manzini Sundowns     2-1
+           Mbabane Swallows    v Bad Boys FC          1-1
+  Sun Mar 6
+           Royal Leopards      v Manzini Sea Birds    1-1
+           Mbabane Highlanders v Manzini Wanderers    0-2
+
+▪ Matchday 19
+  Sat Apr 2
+           Mbabane Midas City  v Bad Boys FC          1-1
+           Royal Leopards      v Manzini Wanderers    0-2
+           Green Mamba FC      v Young Buffaloes      0-0
+  Sun Apr 3
+           Mbabane Swallows    v Mbabane Highlanders  1-2
+           Red Lions           v Manzini Sea Birds    3-3
+           Malanti Chiefs      v Manzini Sundowns     3-2
+
+▪ Matchday 20
+  Sat Apr 23
+           Mbabane Swallows    v Manzini Wanderers    6-0
+  Sun Apr 24
+           Mbabane Midas City  v Manzini Sea Birds    2-1
+           Red Lions           v Manzini Sundowns     2-0
+           Malanti Chiefs      v Mbabane Highlanders  0-1
+           Young Buffaloes     v Bad Boys FC          0-0
+           Green Mamba FC      v Royal Leopards       0-2
+
+▪ Matchday 21
+  Sat Apr 30
+           Green Mamba FC      v Red Lions            5-0
+           Manzini Wanderers   v Mbabane Midas City   0-1
+  Sun May 1
+           Mbabane Highlanders v Bad Boys FC          2-2
+           Malanti Chiefs      v Royal Leopards       1-2
+           Manzini Sea Birds   v Manzini Sundowns     1-0
+           Young Buffaloes     v Mbabane Swallows     1-1
+
+▪ Matchday 22
+  Sat May 14
+           Green Mamba FC      v Malanti Chiefs       3-1
+  Sun May 15
+           Manzini Wanderers   v Red Lions            0-1
+           Mbabane Highlanders v Mbabane Midas City   2-1
+           Manzini Sea Birds   v Young Buffaloes      0-4
+           Royal Leopards      v Mbabane Swallows     3-1
+           Manzini Sundowns    v Bad Boys FC          1-0

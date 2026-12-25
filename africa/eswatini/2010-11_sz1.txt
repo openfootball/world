@@ -1,0 +1,317 @@
+= Eswatini | Premier League of Eswatini 2010/2011
+
+# Date       Sun Aug 22 2010 - Sun May 22 2011 (273d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tabless/swaz2011.html
+# Left out   Hub Sundowns v Umbelebele/Jomo Cosmos  2010-11-16 (abandoned)
+# Left out   Hellenic FC v Mhlambanyatsi Rovers  2011-05-07 (abandoned)
+# Left out   Moneni Pirates v Mbabane Highlanders  2011-05-13 (abandoned)
+
+
+▪ Matchday 1
+  Sun Aug 22 2010
+           Manzini Wanderers      v Mbabane Highlanders     1-1
+           Mbabane Swallows       v Young Buffaloes         1-1
+  Sat Aug 28
+           Mhlambanyatsi Rovers   v Moneni Pirates          0-2
+           Hellenic FC            v Umbelebele/Jomo Cosmos  1-0
+  Wed Sep 22
+           Manzini Sundowns       v Royal Leopards          1-0
+           Malanti Chiefs         v Green Mamba FC          1-3
+
+▪ Matchday 2
+  Fri Sep 10
+           Moneni Pirates         v Malanti Chiefs          0-1
+           Manzini Sundowns       v Young Buffaloes         1-0
+  Sat Sep 11
+           Mbabane Highlanders    v Umbelebele/Jomo Cosmos  2-1
+           Manzini Wanderers      v Mhlambanyatsi Rovers    2-0
+  Wed Sep 15
+           Royal Leopards         v Hellenic FC             5-1
+           Green Mamba FC         v Mbabane Swallows        1-2
+
+▪ Matchday 3
+  Sat Sep 18
+           Hellenic FC            v Malanti Chiefs          0-2
+           Mbabane Highlanders    v Mbabane Swallows        1-3
+  Sun Sep 19
+           Moneni Pirates         v Royal Leopards          0-1
+           Manzini Sundowns       v Manzini Wanderers       1-1
+           Mhlambanyatsi Rovers   v Young Buffaloes         1-1
+           Green Mamba FC         v Umbelebele/Jomo Cosmos  2-3
+
+▪ Matchday 4
+  Sat Sep 25
+           Mbabane Swallows       v Malanti Chiefs          2-2
+           Green Mamba FC         v Manzini Wanderers       1-1
+  Sun Sep 26
+           Young Buffaloes        v Royal Leopards          0-1
+           Mbabane Highlanders    v Hellenic FC             1-2
+           Umbelebele/Jomo Cosmos v Mhlambanyatsi Rovers    2-2
+           Moneni Pirates         v Manzini Sundowns        0-2
+
+▪ Matchday 5
+  Thu Sep 30
+           Hellenic FC            v Manzini Sundowns        2-0
+  Fri Oct 1
+           Young Buffaloes        v Green Mamba FC          0-4
+  Sat Oct 2
+           Royal Leopards         v Manzini Wanderers       1-1
+           Mhlambanyatsi Rovers   v Mbabane Swallows        1-1
+           Malanti Chiefs         v Umbelebele/Jomo Cosmos  0-0
+           Mbabane Highlanders    v Moneni Pirates          1-0
+
+▪ Matchday 6
+  Fri Oct 15
+           Royal Leopards         v Mbabane Swallows        2-1
+  Sat Oct 16
+           Manzini Wanderers      v Moneni Pirates          3-0
+           Mbabane Highlanders    v Mhlambanyatsi Rovers    1-0
+  Sun Oct 17
+           Green Mamba FC         v Hellenic FC             3-0
+           Malanti Chiefs         v Young Buffaloes         3-2
+  Wed Oct 20
+           Umbelebele/Jomo Cosmos v Manzini Sundowns        2-5
+
+▪ Matchday 7
+  Sat Oct 23
+           Mhlambanyatsi Rovers   v Manzini Sundowns        0-1
+           Umbelebele/Jomo Cosmos v Manzini Wanderers       2-2
+           Hellenic FC            v Mbabane Swallows        0-2
+           Royal Leopards         v Green Mamba FC          1-2
+  Sun Oct 24
+           Young Buffaloes        v Moneni Pirates          1-1
+           Mbabane Highlanders    v Malanti Chiefs          2-2
+
+▪ Matchday 8
+  Fri Oct 29
+           Hellenic FC            v Manzini Wanderers       1-3
+  Sat Oct 30
+           Malanti Chiefs         v Mhlambanyatsi Rovers    1-1
+           Mbabane Swallows       v Moneni Pirates          2-1
+           Royal Leopards         v Mbabane Highlanders     2-0
+           Manzini Sundowns       v Green Mamba FC          0-0
+  Tue Nov 2
+           Umbelebele/Jomo Cosmos v Young Buffaloes         1-2
+           Eleven Men In Flight   v Manzini Wanderers       0-3
+           Hub Sundowns           v Mbabane Swallows        2-8
+
+▪ Matchday 9
+  Fri Nov 5
+           Manzini Sundowns       v Malanti Chiefs          0-0
+  Sat Nov 6
+           Eleven Men In Flight   v Hub Sundowns            0-2
+           Young Buffaloes        v Hellenic FC             1-0
+           Mhlambanyatsi Rovers   v Royal Leopards          2-2
+           Moneni Pirates         v Umbelebele/Jomo Cosmos  1-0
+  Sun Nov 7
+           Mbabane Highlanders    v Green Mamba FC          0-0
+           Mbabane Swallows       v Manzini Wanderers       1-1
+           Mbabane Highlanders    v Eleven Men In Flight    3-1
+           Hub Sundowns           v Moneni Pirates          0-2
+
+▪ Matchday 10
+  Sat Nov 13
+           Manzini Wanderers      v Young Buffaloes         2-1
+           Umbelebele/Jomo Cosmos v Mbabane Swallows        2-3
+           Manzini Sundowns       v Mbabane Highlanders     2-2
+           Hellenic FC            v Moneni Pirates          4-1
+           Mhlambanyatsi Rovers   v Eleven Men In Flight    2-1
+           Green Mamba FC         v Hub Sundowns            2-1
+  Sun Nov 14
+           Malanti Chiefs         v Royal Leopards          1-1
+  Wed Nov 17
+           Eleven Men In Flight   v Young Buffaloes         0-2
+  Sat Nov 27
+           Green Mamba FC         v Mhlambanyatsi Rovers    2-1
+
+▪ Matchday 11
+  Wed Nov 17
+           Mhlambanyatsi Rovers   v Hellenic FC             1-2
+  Sat Nov 20
+           Mbabane Swallows       v Manzini Sundowns        2-1
+           Malanti Chiefs         v Manzini Wanderers       0-2
+           Moneni Pirates         v Green Mamba FC          1-0
+           Hellenic FC            v Eleven Men In Flight    0-2
+  Sun Nov 21
+           Royal Leopards         v Umbelebele/Jomo Cosmos  1-2
+           Young Buffaloes        v Mbabane Highlanders     1-2
+           Hub Sundowns           v Mhlambanyatsi Rovers    2-1
+           Eleven Men In Flight   v Royal Leopards          1-1
+  Sat Nov 27
+           Eleven Men In Flight   v Manzini Sundowns        0-2
+  Sun Nov 28
+           Hub Sundowns           v Mbabane Highlanders     1-1
+           Hub Sundowns           v Umbelebele/Jomo Cosmos  1-1
+           Mbabane Swallows       v Eleven Men In Flight    2-3
+  Sat Dec 4
+           Manzini Wanderers      v Hub Sundowns            1-2
+  Sun Dec 5
+           Eleven Men In Flight   v Malanti Chiefs          2-4
+           Manzini Sundowns       v Hub Sundowns            0-1
+           Eleven Men In Flight   v Green Mamba FC          2-10
+           Hellenic FC            v Hub Sundowns            4-1
+           Eleven Men In Flight   v Moneni Pirates          1-3
+           Young Buffaloes        v Hub Sundowns            2-1
+
+▪ Matchday 14
+  Thu Dec 30
+           Moneni Pirates         v Eleven Men In Flight    0-0
+  Fri Dec 31
+           Mbabane Swallows       v Hub Sundowns            0-1
+           Young Buffaloes        v Mhlambanyatsi Rovers    1-1
+  Sat Jan 1 2011
+           Mbabane Highlanders    v Manzini Sundowns        1-0
+           Manzini Wanderers      v Green Mamba FC          1-0
+  Sun Jan 2
+           Umbelebele/Jomo Cosmos v Malanti Chiefs          1-0
+  Wed Jan 12
+           Hellenic FC            v Royal Leopards          1-1
+           Hub Sundowns           v Royal Leopards          0-5
+
+▪ Matchday 15
+  Fri Jan 7
+           Malanti Chiefs         v Hellenic FC             2-3
+           Moneni Pirates         v Hub Sundowns            0-0
+  Sat Jan 8
+           Mhlambanyatsi Rovers   v Manzini Wanderers       2-1
+           Royal Leopards         v Eleven Men In Flight    1-0
+  Wed Jan 12
+           Umbelebele/Jomo Cosmos v Mbabane Highlanders     2-1
+           Young Buffaloes        v Mbabane Swallows        4-1
+           Green Mamba FC         v Manzini Sundowns        0-0
+
+▪ Matchday 16
+  Fri Jan 14
+           Hub Sundowns           v Manzini Sundowns        0-3
+  Sat Jan 15
+           Mhlambanyatsi Rovers   v Mbabane Highlanders     0-3
+           Manzini Wanderers      v Hellenic FC             3-2
+           Malanti Chiefs         v Mbabane Swallows        2-2
+           Royal Leopards         v Moneni Pirates          0-2
+  Sun Jan 16
+           Green Mamba FC         v Young Buffaloes         3-0
+           Umbelebele/Jomo Cosmos v Eleven Men In Flight    3-2
+           Eleven Men In Flight   v Umbelebele/Jomo Cosmos  1-2
+           Malanti Chiefs         v Hub Sundowns            0-1
+
+▪ Matchday 17
+  Sat Jan 22
+           Umbelebele/Jomo Cosmos v Moneni Pirates          1-2
+           Hub Sundowns           v Young Buffaloes         1-1
+           Mbabane Swallows       v Hellenic FC             5-1
+  Sun Jan 23
+           Eleven Men In Flight   v Mhlambanyatsi Rovers    1-1
+           Green Mamba FC         v Malanti Chiefs          1-3
+           Mbabane Highlanders    v Manzini Wanderers       1-1
+  Wed Jan 26
+           Royal Leopards         v Manzini Sundowns        2-0
+
+▪ Matchday 18
+  Thu Jan 27
+           Malanti Chiefs         v Eleven Men In Flight    3-0
+           Mbabane Swallows       v Mhlambanyatsi Rovers    2-0
+  Wed Feb 2
+           Manzini Wanderers      v Manzini Sundowns        3-0
+           Mbabane Highlanders    v Hellenic FC             0-1
+           Moneni Pirates         v Young Buffaloes         1-0
+           Hub Sundowns           v Royal Leopards          0-3
+  Wed Mar 9
+           Umbelebele/Jomo Cosmos v Green Mamba FC          1-1
+
+▪ Matchday 19
+  Fri Feb 11
+           Manzini Sundowns       v Hellenic FC             2-0
+  Sat Feb 12
+           Moneni Pirates         v Mbabane Swallows        2-1
+           Manzini Wanderers      v Umbelebele/Jomo Cosmos  3-1
+           Royal Leopards         v Mhlambanyatsi Rovers    2-1
+           Eleven Men In Flight   v Green Mamba FC          1-2
+  Wed Feb 16
+           Mbabane Highlanders    v Hub Sundowns            2-2
+  Tue Mar 8
+           Young Buffaloes        v Malanti Chiefs          1-1
+
+▪ Matchday 20
+  Fri Feb 25
+           Hellenic FC            v Green Mamba FC          0-1
+           Hub Sundowns           v Malanti Chiefs          0-0
+  Sat Feb 26
+           Moneni Pirates         v Mhlambanyatsi Rovers    2-3
+           Eleven Men In Flight   v Mbabane Highlanders     1-2
+           Royal Leopards         v Young Buffaloes         0-2
+           Manzini Sundowns       v Umbelebele/Jomo Cosmos  0-0
+  Sun Feb 27
+           Manzini Wanderers      v Mbabane Swallows        1-2
+
+▪ Matchday 21
+  Fri Mar 18
+           Manzini Sundowns       v Mbabane Swallows        2-1
+  Sat Mar 19
+           Mbabane Highlanders    v Royal Leopards          0-1
+           Green Mamba FC         v Moneni Pirates          0-1
+           Hub Sundowns           v Eleven Men In Flight    3-0
+           Mhlambanyatsi Rovers   v Umbelebele/Jomo Cosmos  2-0
+  Sun Mar 20
+           Manzini Wanderers      v Malanti Chiefs          1-2
+  Fri Apr 8
+           Hellenic FC            v Young Buffaloes         0-4
+
+▪ Matchday 22
+  Fri Apr 15
+           Moneni Pirates         v Hellenic FC             0-2 [awarded]
+  Sat Apr 16
+           Green Mamba FC         v Mbabane Highlanders     4-2
+           Young Buffaloes        v Manzini Wanderers       1-1
+           Umbelebele/Jomo Cosmos v Royal Leopards          1-0
+  Sun Apr 17
+           Eleven Men In Flight   v Mbabane Swallows        0-4
+           Mhlambanyatsi Rovers   v Hub Sundowns            2-2
+           Malanti Chiefs         v Manzini Sundowns        2-4
+
+▪ Matchday 23
+  Fri Apr 29
+           Manzini Sundowns       v Eleven Men In Flight    3-1
+  Sat Apr 30
+           Moneni Pirates         v Manzini Wanderers       0-1
+           Hub Sundowns           v Green Mamba FC          1-2
+           Mbabane Swallows       v Royal Leopards          1-1
+           Umbelebele/Jomo Cosmos v Hellenic FC             0-1
+  Mon May 2
+           Mhlambanyatsi Rovers   v Malanti Chiefs          0-0
+           Mbabane Highlanders    v Young Buffaloes         1-1
+
+▪ Matchday 24
+  Fri May 6
+           Malanti Chiefs         v Mbabane Highlanders     1-2
+           Young Buffaloes        v Eleven Men In Flight    5-0
+  Sat May 7
+           Manzini Sundowns       v Moneni Pirates          3-0
+           Hub Sundowns           v Manzini Wanderers       0-6
+           Green Mamba FC         v Royal Leopards          2-0
+           Mbabane Swallows       v Umbelebele/Jomo Cosmos  0-0
+  Wed May 11
+           Hellenic FC            v Mhlambanyatsi Rovers    2-3
+
+▪ Matchday 25
+  Sat May 14
+           Young Buffaloes        v Umbelebele/Jomo Cosmos  4-0
+           Manzini Wanderers      v Eleven Men In Flight    2-1
+           Manzini Sundowns       v Mhlambanyatsi Rovers    1-1
+           Hub Sundowns           v Hellenic FC             0-0
+           Mbabane Swallows       v Green Mamba FC          1-2
+           Royal Leopards         v Malanti Chiefs          1-2
+  Tue May 17
+           Moneni Pirates         v Mbabane Highlanders     0-3
+
+▪ Matchday 26
+  Sat May 21
+           Eleven Men In Flight   v Hellenic FC             1-3
+           Umbelebele/Jomo Cosmos v Hub Sundowns            6-0
+           Young Buffaloes        v Manzini Sundowns        0-0
+           Malanti Chiefs         v Moneni Pirates          2-2
+           Mbabane Swallows       v Mbabane Highlanders     1-2
+  Sun May 22
+           Mhlambanyatsi Rovers   v Green Mamba FC          2-4
+           Manzini Wanderers      v Royal Leopards          2-0

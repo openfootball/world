@@ -1,0 +1,249 @@
+= Eswatini | Premier League of Eswatini 2004/2005
+
+# Date       Sat Sep 25 2004 - Sat Apr 23 2005 (210d)
+# Teams      12
+# Matches    132
+# Source     https://www.rsssf.org/tabless/swaz05.html
+# Left out   Mbabane Swallows v Royal Leopards  2004-11-07 (abandoned)
+# Left out   Hub Sundowns v Mbabane Highlanders  2004-11-19 (abandoned)
+# Left out   Mhlambanyatsi Rovers v Manzini Wanderers  2005-01-22 (abandoned)
+# Left out   Hub Sundowns v Mhlambanyatsi Rovers  2005-04-02 (cancelled)
+
+
+▪ Matchday 1
+  Sat Sep 25 2004
+           Mhlambanyatsi Rovers v Mbabane Highlanders   3-0
+  Sun Sep 26
+           Hub Sundowns         v Manzini Wanderers     1-2
+           Denver Sundowns      v Illovo FC             1-0
+           Moneni Pirates       v Royal Leopards        0-3
+           Mhlume United        v Mbabane Swallows      0-0
+           Young Buffaloes      v Green Mamba FC        0-2
+
+▪ Matchday 2
+  Thu Sep 30
+           Manzini Wanderers    v Denver Sundowns       1-1
+  Fri Oct 1
+           Mbabane Swallows     v Mbabane Highlanders   1-0
+           Mhlume United        v Young Buffaloes       2-0
+  Sat Oct 2
+           Moneni Pirates       v Hub Sundowns          5-1
+           Green Mamba FC       v Illovo FC             3-0
+  Sun Oct 3
+           Royal Leopards       v Mhlambanyatsi Rovers  2-1
+
+▪ Matchday 3
+  Fri Oct 8
+           Denver Sundowns      v Green Mamba FC        1-1
+  Sat Oct 9
+           Mbabane Swallows     v Mhlambanyatsi Rovers  2-4
+           Moneni Pirates       v Mhlume United         0-1
+           Illovo FC            v Hub Sundowns          1-0
+           Young Buffaloes      v Royal Leopards        1-4
+  Sun Oct 10
+           Manzini Wanderers    v Mbabane Highlanders   2-1
+
+▪ Matchday 4
+  Fri Oct 15
+           Young Buffaloes      v Mbabane Highlanders   2-2
+  Sat Oct 16
+           Mhlambanyatsi Rovers v Illovo FC             0-1
+           Mhlume United        v Manzini Wanderers     1-0
+  Sun Oct 17
+           Green Mamba FC       v Moneni Pirates        5-1
+           Royal Leopards       v Denver Sundowns       1-2
+           Hub Sundowns         v Mbabane Swallows      0-3
+
+▪ Matchday 5
+  Fri Oct 22
+           Denver Sundowns      v Hub Sundowns          1-0
+  Sat Oct 23
+           Mbabane Highlanders  v Moneni Pirates        2-0
+           Mbabane Swallows     v Illovo FC             4-0
+           Mhlambanyatsi Rovers v Young Buffaloes       1-1
+  Sun Oct 24
+           Green Mamba FC       v Mhlume United         3-0
+           Royal Leopards       v Manzini Wanderers     1-0
+
+▪ Matchday 6
+  Sat Oct 30
+           Mhlambanyatsi Rovers v Green Mamba FC        2-2
+           Young Buffaloes      v Hub Sundowns          1-0
+           Manzini Wanderers    v Mbabane Swallows      1-0
+           Mhlume United        v Royal Leopards        1-3
+           Mbabane Highlanders  v Denver Sundowns       1-1
+  Sun Oct 31
+           Illovo FC            v Moneni Pirates        0-2
+
+▪ Matchday 7
+  Fri Nov 5
+           Moneni Pirates       v Mhlambanyatsi Rovers  1-2
+  Sat Nov 6
+           Illovo FC            v Mbabane Highlanders   0-1
+           Mhlume United        v Denver Sundowns       3-1
+           Green Mamba FC       v Hub Sundowns          0-0
+  Sun Nov 7
+           Young Buffaloes      v Manzini Wanderers     0-0
+  Wed Nov 24
+           Mbabane Swallows     v Royal Leopards        2-0
+
+▪ Matchday 8
+  Fri Nov 12
+           Denver Sundowns      v Mhlambanyatsi Rovers  1-1
+           Manzini Wanderers    v Moneni Pirates        0-2
+  Sat Nov 13
+           Hub Sundowns         v Mhlume United         0-0
+           Illovo FC            v Young Buffaloes       0-1
+           Green Mamba FC       v Mbabane Swallows      1-3
+  Sun Nov 14
+           Mbabane Highlanders  v Royal Leopards        0-1
+
+▪ Matchday 9
+  Fri Nov 19
+           Moneni Pirates       v Mbabane Swallows      2-1
+           Royal Leopards       v Green Mamba FC        2-1
+  Sat Nov 20
+           Illovo FC            v Manzini Wanderers     2-1
+           Mhlambanyatsi Rovers v Mhlume United         1-0
+  Sun Nov 21
+           Young Buffaloes      v Denver Sundowns       2-2
+  Wed Dec 22
+           Hub Sundowns         v Mbabane Highlanders   0-2
+
+▪ Matchday 10
+  Wed Nov 24
+           Mhlambanyatsi Rovers v Hub Sundowns          1-1
+  Fri Nov 26
+           Moneni Pirates       v Young Buffaloes       1-1
+           Mhlume United        v Mbabane Highlanders   0-1
+           Manzini Wanderers    v Green Mamba FC        0-0
+  Sun Nov 28
+           Royal Leopards       v Illovo FC             0-1
+  Wed Dec 8
+           Denver Sundowns      v Mbabane Swallows      1-4
+
+▪ Matchday 11
+  Fri Dec 3
+           Moneni Pirates       v Denver Sundowns       1-1
+           Mbabane Swallows     v Young Buffaloes       1-0
+           Hub Sundowns         v Royal Leopards        2-1
+  Sat Dec 4
+           Manzini Wanderers    v Mhlambanyatsi Rovers  1-1
+           Illovo FC            v Mhlume United         2-0
+           Mbabane Highlanders  v Green Mamba FC        0-1
+
+▪ Matchday 12
+  Fri Dec 10
+           Hub Sundowns         v Moneni Pirates        1-0
+           Young Buffaloes      v Mhlume United         2-1
+  Sat Dec 11
+           Mhlambanyatsi Rovers v Royal Leopards        2-2
+           Mbabane Highlanders  v Mbabane Swallows      2-1
+           Illovo FC            v Green Mamba FC        0-2
+  Sun Dec 12
+           Denver Sundowns      v Manzini Wanderers     1-3
+
+▪ Matchday 13
+  Fri Dec 17
+           Manzini Wanderers    v Hub Sundowns          0-0
+           Green Mamba FC       v Young Buffaloes       1-0
+  Sat Dec 18
+           Mbabane Highlanders  v Mhlambanyatsi Rovers  0-2
+           Mbabane Swallows     v Mhlume United         7-1
+           Illovo FC            v Denver Sundowns       1-2
+           Royal Leopards       v Moneni Pirates        0-1
+
+▪ Matchday 14
+  Fri Jan 14 2005
+           Mhlambanyatsi Rovers v Denver Sundowns       0-1
+           Mhlume United        v Hub Sundowns          1-0
+           Young Buffaloes      v Illovo FC             0-0
+  Sat Jan 15
+           Royal Leopards       v Mbabane Highlanders   1-0
+           Moneni Pirates       v Manzini Wanderers     0-2
+           Mbabane Swallows     v Green Mamba FC        2-0
+
+▪ Matchday 15
+  Fri Jan 21
+           Young Buffaloes      v Mbabane Swallows      2-3
+           Mhlume United        v Illovo FC             2-2
+  Sat Jan 22
+           Denver Sundowns      v Moneni Pirates        0-0
+           Royal Leopards       v Hub Sundowns          1-1
+           Green Mamba FC       v Mbabane Highlanders   2-1
+  Wed Mar 9
+           Mhlambanyatsi Rovers v Manzini Wanderers     1-2
+
+▪ Matchday 16
+  Thu Feb 3
+           Hub Sundowns         v Young Buffaloes       1-2
+  Fri Feb 4
+           Denver Sundowns      v Mbabane Highlanders   3-1
+  Sat Feb 5
+           Mbabane Swallows     v Manzini Wanderers     1-1
+           Moneni Pirates       v Illovo FC             2-1
+  Sun Feb 6
+           Green Mamba FC       v Mhlambanyatsi Rovers  1-0
+           Royal Leopards       v Mhlume United         1-0
+
+▪ Matchday 17
+  Sat Feb 19
+           Mbabane Swallows     v Hub Sundowns          4-1
+           Manzini Wanderers    v Mhlume United         0-0
+           Moneni Pirates       v Green Mamba FC        0-3
+           Illovo FC            v Mhlambanyatsi Rovers  0-3
+           Denver Sundowns      v Royal Leopards        1-0
+  Sun Feb 20
+           Mbabane Highlanders  v Young Buffaloes       0-0
+
+▪ Matchday 18
+  Thu Feb 24
+           Hub Sundowns         v Green Mamba FC        0-3
+  Fri Feb 25
+           Denver Sundowns      v Mhlume United         3-1
+  Sat Feb 26
+           Royal Leopards       v Mbabane Swallows      1-1
+           Mhlambanyatsi Rovers v Moneni Pirates        0-1
+           Manzini Wanderers    v Young Buffaloes       0-0
+  Sun Feb 27
+           Mbabane Highlanders  v Illovo FC             3-1
+
+▪ Matchday 19
+  Fri Mar 4
+           Denver Sundowns      v Young Buffaloes       1-1
+  Sat Mar 5
+           Green Mamba FC       v Royal Leopards        3-4
+           Manzini Wanderers    v Illovo FC             0-1
+           Mbabane Swallows     v Moneni Pirates        1-0
+           Mhlume United        v Mhlambanyatsi Rovers  2-1
+  Sun Mar 6
+           Mbabane Highlanders  v Hub Sundowns          2-1
+
+▪ Matchday 20
+  Sat Apr 2
+           Young Buffaloes      v Moneni Pirates        1-1
+           Mbabane Highlanders  v Mhlume United         1-0
+           Illovo FC            v Royal Leopards        0-3
+           Mbabane Swallows     v Denver Sundowns       1-0
+  Sun Apr 3
+           Green Mamba FC       v Manzini Wanderers     4-2
+  Wed Apr 20
+           Hub Sundowns         v Mhlambanyatsi Rovers  2-2
+
+▪ Matchday 21
+  Sat Apr 16
+           Mbabane Highlanders  v Manzini Wanderers     1-1
+           Green Mamba FC       v Denver Sundowns       2-1
+           Mhlambanyatsi Rovers v Mbabane Swallows      2-0
+           Mhlume United        v Moneni Pirates        0-0
+           Hub Sundowns         v Illovo FC             1-2
+           Royal Leopards       v Young Buffaloes       2-1
+
+▪ Matchday 22
+  Sat Apr 23
+           Young Buffaloes      v Mhlambanyatsi Rovers  3-2
+           Mhlume United        v Green Mamba FC        2-0 [awarded]
+           Hub Sundowns         v Denver Sundowns       0-3
+           Moneni Pirates       v Mbabane Highlanders   0-3
+           Illovo FC            v Mbabane Swallows      0-0
+           Manzini Wanderers    v Royal Leopards        2-1
