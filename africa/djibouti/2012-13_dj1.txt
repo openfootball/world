@@ -1,0 +1,169 @@
+= Djibouti | Premier League 2012/2013
+
+# Date       Fri Dec 07 2012 - Sat May 25 2013 (169d)
+# Teams      10
+# Matches    90
+# Source     https://www.rsssf.org/tablesd/dji2013.html
+
+
+▪ Matchday 1
+  Fri Dec 7 2012
+           AS Arta/Solar7                 v Gendarmerie Nationale           1-1
+           AS Tadjourah                   v Arhiba                          0-3
+           FC Balbala                     v CF Garde Républicaine/SIAF      1-4
+  Sat Dec 8
+           FC Dikhil                      v AS Ali Sabieh/Djibouti Télécom  1-1
+           AS Port                        v Société Immobilière Djibouti    2-1
+
+▪ Matchday 2
+  Fri Dec 14
+           CF Garde Républicaine/SIAF     v Société Immobilière Djibouti    3-1
+           AS Ali Sabieh/Djibouti Télécom v AS Port                         1-0
+           FC Dikhil                      v FC Balbala                      2-1
+  Sat Dec 15
+           AS Arta/Solar7                 v AS Tadjourah                    1-1
+           Arhiba                         v Gendarmerie Nationale           0-5
+
+▪ Matchday 3
+  Fri Dec 21
+           AS Tadjourah                   v FC Dikhil                       1-0
+           AS Port                        v CF Garde Républicaine/SIAF      0-1
+           AS Arta/Solar7                 v Arhiba                          0-2
+  Sat Dec 22
+           Gendarmerie Nationale          v AS Ali Sabieh/Djibouti Télécom  0-0
+           FC Balbala                     v Société Immobilière Djibouti    2-3
+
+▪ Matchday 4
+  Fri Dec 28
+           AS Port                        v Gendarmerie Nationale           1-0
+           AS Arta/Solar7                 v FC Balbala                      3-0
+           AS Ali Sabieh/Djibouti Télécom v AS Tadjourah                    0-0
+  Sat Dec 29
+           CF Garde Républicaine/SIAF     v FC Dikhil                       0-0
+           Arhiba                         v Société Immobilière Djibouti    1-1
+
+▪ Matchday 5
+  Fri Jan 4 2013
+           FC Balbala                     v AS Port                         1-7
+           Arhiba                         v AS Ali Sabieh/Djibouti Télécom  1-4
+           AS Arta/Solar7                 v CF Garde Républicaine/SIAF      0-3
+  Sat Jan 5
+           Gendarmerie Nationale          v FC Dikhil                       1-4
+           AS Tadjourah                   v Société Immobilière Djibouti    2-1
+
+▪ Matchday 6
+  Fri Jan 11
+           AS Ali Sabieh/Djibouti Télécom v Société Immobilière Djibouti    6-0
+           Arhiba                         v AS Port                         1-3
+           Gendarmerie Nationale          v FC Balbala                      0-0
+  Sat Jan 12
+           AS Tadjourah                   v CF Garde Républicaine/SIAF      4-1
+           AS Arta/Solar7                 v FC Dikhil                       3-1
+
+▪ Matchday 7
+  Fri Jan 18
+           Société Immobilière Djibouti   v FC Dikhil                       0-1
+           AS Arta/Solar7                 v AS Ali Sabieh/Djibouti Télécom  0-0
+           AS Tadjourah                   v AS Port                         2-1
+  Sat Jan 19
+           CF Garde Républicaine/SIAF     v Gendarmerie Nationale           3-1
+           Arhiba                         v FC Balbala                      2-1
+
+▪ Matchday 8
+  Fri Jan 25
+           Arhiba                         v FC Dikhil                       2-3
+           Gendarmerie Nationale          v Société Immobilière Djibouti    2-0
+           AS Tadjourah                   v FC Balbala                      2-1
+  Sat Jan 26
+           AS Arta/Solar7                 v AS Port                         1-3
+           CF Garde Républicaine/SIAF     v AS Ali Sabieh/Djibouti Télécom  0-0
+
+▪ Matchday 9
+  Fri Feb 1
+           AS Arta/Solar7                 v Société Immobilière Djibouti    4-1
+           AS Tadjourah                   v Gendarmerie Nationale           1-2
+           Arhiba                         v CF Garde Républicaine/SIAF      0-2
+  Sat Feb 2
+           FC Dikhil                      v AS Port                         1-0
+           FC Balbala                     v AS Ali Sabieh/Djibouti Télécom  1-8
+
+▪ Matchday 10
+  Fri Mar 15
+           CF Garde Républicaine/SIAF     v FC Balbala                      6-0
+           AS Ali Sabieh/Djibouti Télécom v FC Dikhil                       1-2
+           Société Immobilière Djibouti   v AS Port                         0-2
+  Sat Mar 16
+           Gendarmerie Nationale          v AS Arta/Solar7                  2-0
+           Arhiba                         v AS Tadjourah                    1-1
+
+▪ Matchday 11
+  Fri Mar 22
+           AS Port                        v AS Ali Sabieh/Djibouti Télécom  0-3
+           AS Tadjourah                   v AS Arta/Solar7                  0-0
+           Gendarmerie Nationale          v Arhiba                          0-0
+  Sat Mar 23
+           Société Immobilière Djibouti   v CF Garde Républicaine/SIAF      1-1
+           FC Balbala                     v FC Dikhil                       2-1
+
+▪ Matchday 12
+  Fri Mar 29
+           Arhiba                         v AS Arta/Solar7                  0-3
+           Société Immobilière Djibouti   v FC Balbala                      2-4
+           AS Ali Sabieh/Djibouti Télécom v Gendarmerie Nationale           3-0
+  Sat Mar 30
+           AS Port                        v CF Garde Républicaine/SIAF      2-1
+           FC Dikhil                      v AS Tadjourah                    3-0
+
+▪ Matchday 13
+  Fri Apr 12
+           Société Immobilière Djibouti   v Arhiba                          3-1
+           AS Tadjourah                   v AS Ali Sabieh/Djibouti Télécom  2-3
+           CF Garde Républicaine/SIAF     v FC Dikhil                       0-2
+  Sat Apr 13
+           FC Balbala                     v AS Arta/Solar7                  0-3
+           Gendarmerie Nationale          v AS Port                         0-2
+
+▪ Matchday 14
+  Fri Apr 19
+           CF Garde Républicaine/SIAF     v AS Arta/Solar7                  1-1
+           Société Immobilière Djibouti   v AS Tadjourah                    0-4
+           FC Dikhil                      v Gendarmerie Nationale           1-1
+  Sat Apr 20
+           AS Ali Sabieh/Djibouti Télécom v Arhiba                          7-1
+           AS Port                        v FC Balbala                      4-0
+
+▪ Matchday 15
+  Fri May 3
+           FC Balbala                     v Gendarmerie Nationale           0-2
+           FC Dikhil                      v AS Arta/Solar7                  1-0
+           CF Garde Républicaine/SIAF     v AS Tadjourah                    3-0
+  Sat May 4
+           AS Port                        v Arhiba                          0-1
+           Société Immobilière Djibouti   v AS Ali Sabieh/Djibouti Télécom  0-3
+
+▪ Matchday 16
+  Fri May 10
+           AS Port                        v AS Tadjourah                    1-2
+           FC Balbala                     v Arhiba                          1-0
+           CF Garde Républicaine/SIAF     v Gendarmerie Nationale           0-1
+  Sat May 11
+           AS Ali Sabieh/Djibouti Télécom v AS Arta/Solar7                  3-1
+           Société Immobilière Djibouti   v FC Dikhil                       0-4
+
+▪ Matchday 17
+  Fri May 17
+           AS Ali Sabieh/Djibouti Télécom v CF Garde Républicaine/SIAF      2-1
+           AS Port                        v AS Arta/Solar7                  4-1
+           FC Balbala                     v AS Tadjourah                    1-2
+  Sat May 18
+           FC Dikhil                      v Arhiba                          4-1
+           Société Immobilière Djibouti   v Gendarmerie Nationale           1-3
+
+▪ Matchday 18
+  Fri May 24
+           CF Garde Républicaine/SIAF     v Arhiba                          11-1
+           AS Ali Sabieh/Djibouti Télécom v FC Balbala                      8-0
+           AS Port                        v FC Dikhil                       3-1
+  Sat May 25
+           Gendarmerie Nationale          v AS Tadjourah                    1-3
+           Société Immobilière Djibouti   v AS Arta/Solar7                  0-0

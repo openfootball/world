@@ -1,0 +1,172 @@
+= Djibouti | Premier League 2018/2019
+
+# Date       Fri Nov 09 2018 - Sat Apr 27 2019 (169d)
+# Teams      10
+# Matches    90
+# Source     https://www.rsssf.org/tablesd/dji2019.html
+
+
+▪ Matchday 1
+  Fri Nov 9 2018
+           ACS Hayableh                   v AS Arta/Solar7                  0-0
+           FC Dikhil                      v AS Port                         2-3
+           AS Kartileh/UCIG               v AS Jeunes Jago                  2-2
+  Sat Nov 10
+           AES Djibouti                   v AS Ali Sabieh/Djibouti Télécom  1-1
+           CF Garde Républicaine/SIAF     v Gendarmerie Nationale           0-0
+
+▪ Matchday 2
+  Fri Nov 16
+           AS Ali Sabieh/Djibouti Télécom v CF Garde Républicaine/SIAF      1-1
+           AS Jeunes Jago                 v Gendarmerie Nationale           1-5
+           AES Djibouti                   v AS Kartileh/UCIG                3-0
+  Sat Nov 17
+           AS Arta/Solar7                 v AS Port                         0-1
+           FC Dikhil                      v ACS Hayableh                    3-1
+
+▪ Matchday 3
+  Fri Nov 23
+           Gendarmerie Nationale          v AS Kartileh/UCIG                4-0
+           AS Jeunes Jago                 v CF Garde Républicaine/SIAF      5-4
+           AS Arta/Solar7                 v AS Ali Sabieh/Djibouti Télécom  0-0
+  Sat Nov 24
+           AS Port                        v ACS Hayableh                    1-1
+           AES Djibouti                   v FC Dikhil                       2-0
+
+▪ Matchday 4
+  Fri Nov 30
+           AS Ali Sabieh/Djibouti Télécom v FC Dikhil                       3-1
+           AS Arta/Solar7                 v CF Garde Républicaine/SIAF      0-1
+           AS Kartileh/UCIG               v ACS Hayableh                    0-2
+  Sat Dec 1
+           AS Jeunes Jago                 v AES Djibouti                    0-5
+           Gendarmerie Nationale          v AS Port                         2-2
+
+▪ Matchday 5
+  Fri Dec 7
+           AS Kartileh/UCIG               v CF Garde Républicaine/SIAF      0-4
+           ACS Hayableh                   v AS Jeunes Jago                  4-2
+  Sat Dec 8
+           AS Arta/Solar7                 v AES Djibouti                    1-1
+           FC Dikhil                      v Gendarmerie Nationale           1-1
+           AS Port                        v AS Ali Sabieh/Djibouti Télécom  1-3
+
+▪ Matchday 6
+  Fri Dec 14
+           AS Ali Sabieh/Djibouti Télécom v Gendarmerie Nationale           2-1
+           AS Jeunes Jago                 v FC Dikhil                       0-4
+           AS Kartileh/UCIG               v AS Arta/Solar7                  0-3
+  Sat Dec 15
+           AES Djibouti                   v ACS Hayableh                    1-1
+           CF Garde Républicaine/SIAF     v AS Port                         0-4
+
+▪ Matchday 7
+  Fri Dec 21
+           AS Port                        v AS Kartileh/UCIG                5-0
+           ACS Hayableh                   v AS Ali Sabieh/Djibouti Télécom  1-3
+           Gendarmerie Nationale          v AES Djibouti                    0-1
+  Sat Dec 22
+           CF Garde Républicaine/SIAF     v FC Dikhil                       1-2
+           AS Jeunes Jago                 v AS Arta/Solar7                  0-3
+
+▪ Matchday 8
+  Fri Dec 28
+           AS Ali Sabieh/Djibouti Télécom v AS Jeunes Jago                  3-1
+           Gendarmerie Nationale          v AS Arta/Solar7                  1-2
+           FC Dikhil                      v AS Kartileh/UCIG                3-1
+  Sat Dec 29
+           ACS Hayableh                   v CF Garde Républicaine/SIAF      2-4
+           AES Djibouti                   v AS Port                         2-1
+
+▪ Matchday 9
+  Fri Jan 4 2019
+           CF Garde Républicaine/SIAF     v AES Djibouti                    0-0
+           AS Port                        v AS Jeunes Jago                  4-0
+  Sat Jan 5
+           AS Ali Sabieh/Djibouti Télécom v AS Kartileh/UCIG                7-2
+  Sun Jan 6
+           AS Arta/Solar7                 v FC Dikhil                       2-1
+           ACS Hayableh                   v Gendarmerie Nationale           3-1
+
+▪ Matchday 10
+  Fri Feb 15
+           AS Ali Sabieh/Djibouti Télécom v AES Djibouti                    1-1
+           Gendarmerie Nationale          v CF Garde Républicaine/SIAF      0-2
+           AS Port                        v FC Dikhil                       2-2
+  Sat Feb 16
+           AS Jeunes Jago                 v AS Kartileh/UCIG                4-2
+           AS Arta/Solar7                 v ACS Hayableh                    3-3
+
+▪ Matchday 11
+  Thu Feb 21
+           AS Kartileh/UCIG               v AES Djibouti                    1-6
+           CF Garde Républicaine/SIAF     v AS Ali Sabieh/Djibouti Télécom  1-2
+  Fri Feb 22
+           Gendarmerie Nationale          v AS Jeunes Jago                  4-0
+           AS Port                        v AS Arta/Solar7                  2-2
+           ACS Hayableh                   v FC Dikhil                       1-2
+
+▪ Matchday 12
+  Fri Apr 19
+           AS Ali Sabieh/Djibouti Télécom v AS Arta/Solar7                  1-0
+           ACS Hayableh                   v AS Port                         0-2
+           FC Dikhil                      v AES Djibouti                    1-1
+  Sat Apr 20
+           AS Kartileh/UCIG               v Gendarmerie Nationale           0-4
+           CF Garde Républicaine/SIAF     v AS Jeunes Jago                  11-0
+
+▪ Matchday 13
+  Fri Mar 8
+           Gendarmerie Nationale          v AS Port                         1-2
+           AES Djibouti                   v AS Jeunes Jago                  2-0
+           ACS Hayableh                   v AS Kartileh/UCIG                2-1
+  Sat Mar 9
+           CF Garde Républicaine/SIAF     v AS Arta/Solar7                  1-2
+           FC Dikhil                      v AS Ali Sabieh/Djibouti Télécom  0-0
+
+▪ Matchday 14
+  Thu Mar 14
+           CF Garde Républicaine/SIAF     v AS Kartileh/UCIG                8-0
+  Fri Mar 15
+           AS Ali Sabieh/Djibouti Télécom v AS Port                         1-2
+  Sat Mar 16
+           AS Jeunes Jago                 v ACS Hayableh                    0-3
+           AES Djibouti                   v AS Arta/Solar7                  2-0
+  Sun Mar 17
+           Gendarmerie Nationale          v FC Dikhil                       1-2
+
+▪ Matchday 15
+  Fri Apr 26
+           FC Dikhil                      v AS Jeunes Jago                  5-0
+           AS Arta/Solar7                 v AS Kartileh/UCIG                6-1
+  Sat Apr 27
+           AS Port                        v CF Garde Républicaine/SIAF      5-1
+           ACS Hayableh                   v AES Djibouti                    2-5
+           Gendarmerie Nationale          v AS Ali Sabieh/Djibouti Télécom  2-1
+
+▪ Matchday 16
+  Fri Mar 29
+           AS Ali Sabieh/Djibouti Télécom v ACS Hayableh                    3-0
+           AS Arta/Solar7                 v AS Jeunes Jago                  5-1
+           FC Dikhil                      v CF Garde Républicaine/SIAF      4-2
+  Sat Mar 30
+           AES Djibouti                   v Gendarmerie Nationale           2-0
+           AS Kartileh/UCIG               v AS Port                         2-6
+
+▪ Matchday 17
+  Fri Apr 5
+           ACS Hayableh                   v CF Garde Républicaine/SIAF      3-2
+           AS Port                        v AES Djibouti                    3-0
+           AS Arta/Solar7                 v Gendarmerie Nationale           2-1
+  Sat Apr 6
+           AS Ali Sabieh/Djibouti Télécom v AS Jeunes Jago                  8-0
+           FC Dikhil                      v AS Kartileh/UCIG                1-0
+
+▪ Matchday 18
+  Fri Apr 12
+           AS Kartileh/UCIG               v AS Ali Sabieh/Djibouti Télécom  0-9
+           AS Jeunes Jago                 v AS Port                         1-5
+           AES Djibouti                   v CF Garde Républicaine/SIAF      3-2
+  Sat Apr 13
+           FC Dikhil                      v AS Arta/Solar7                  0-0
+           Gendarmerie Nationale          v ACS Hayableh                    4-1

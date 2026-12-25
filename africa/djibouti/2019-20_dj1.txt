@@ -1,0 +1,175 @@
+= Djibouti | Premier League 2019/2020
+
+# Date       Fri Dec 27 2019 - Sat Sep 05 2020 (253d)
+# Teams      10
+# Matches    90
+# Source     https://www.rsssf.org/tablesd/dji2020.html
+
+
+▪ Matchday 1
+  Fri Dec 27 2019
+           Gendarmerie Nationale          v EAD                             3-0
+           CF Garde Républicaine/SIAF     v FC Dikhil                       2-0
+           ETP                            v AES Djibouti                    0-7
+  Sat Dec 28
+           AS Port                        v AS Ali Sabieh/Djibouti Télécom  2-3
+           AS Arta/Solar7                 v ACS Hayableh                    1-1
+
+▪ Matchday 2
+  Fri Jan 3 2020
+           AS Ali Sabieh/Djibouti Télécom v AS Arta/Solar7                  3-1
+           AES Djibouti                   v ACS Hayableh                    1-1
+           AS Port                        v ETP                             3-0
+  Sat Jan 4
+           EAD                            v FC Dikhil                       1-3
+           CF Garde Républicaine/SIAF     v Gendarmerie Nationale           1-0
+
+▪ Matchday 3
+  Sat Jan 11
+           ACS Hayableh                   v ETP                             0-1
+           FC Dikhil                      v Gendarmerie Nationale           0-1
+           AS Port                        v CF Garde Républicaine/SIAF      1-3
+  Sun Jan 12
+           AS Arta/Solar7                 v AES Djibouti                    1-0
+           EAD                            v AS Ali Sabieh/Djibouti Télécom  2-3
+
+▪ Matchday 4
+  Fri Jan 17
+           ETP                            v Gendarmerie Nationale           0-2
+           EAD                            v AS Arta/Solar7                  1-1
+           AS Ali Sabieh/Djibouti Télécom v CF Garde Républicaine/SIAF      0-1
+  Sat Jan 18
+           ACS Hayableh                   v FC Dikhil                       2-2
+           AES Djibouti                   v AS Port                         1-1
+
+▪ Matchday 5
+  Fri Jan 24
+           EAD                            v AS Port                         0-2
+           ETP                            v AS Arta/Solar7                  1-2
+           Gendarmerie Nationale          v AES Djibouti                    3-1
+  Sat Jan 25
+           CF Garde Républicaine/SIAF     v ACS Hayableh                    2-1
+           FC Dikhil                      v AS Ali Sabieh/Djibouti Télécom  1-1
+
+▪ Matchday 6
+  Fri Jan 31
+           AS Ali Sabieh/Djibouti Télécom v ACS Hayableh                    3-0
+           AES Djibouti                   v CF Garde Républicaine/SIAF      1-0
+           ETP                            v EAD                             1-4
+  Sat Feb 1
+           AS Port                        v Gendarmerie Nationale           1-0
+           AS Arta/Solar7                 v FC Dikhil                       0-0
+
+▪ Matchday 7
+  Fri Feb 7
+           FC Dikhil                      v ETP                             5-2
+           Gendarmerie Nationale          v AS Ali Sabieh/Djibouti Télécom  2-1
+           ACS Hayableh                   v AS Port                         4-5
+  Sat Feb 8
+           AES Djibouti                   v EAD                             3-4
+           AS Arta/Solar7                 v CF Garde Républicaine/SIAF      1-3
+
+▪ Matchday 8
+  Fri Feb 14
+           AS Ali Sabieh/Djibouti Télécom v AES Djibouti                    0-1
+           ACS Hayableh                   v EAD                             2-1
+           CF Garde Républicaine/SIAF     v ETP                             7-2
+  Sat Feb 15
+           Gendarmerie Nationale          v AS Arta/Solar7                  0-3
+           AS Port                        v FC Dikhil                       1-0
+
+▪ Matchday 9
+  Fri Feb 21
+           AS Arta/Solar7                 v AS Port                         4-2
+           FC Dikhil                      v AES Djibouti                    0-3
+           EAD                            v CF Garde Républicaine/SIAF      0-2
+  Sat Feb 22
+           ETP                            v AS Ali Sabieh/Djibouti Télécom  1-4
+           Gendarmerie Nationale          v ACS Hayableh                    1-0
+
+▪ Matchday 10
+  Fri Feb 28
+           AS Ali Sabieh/Djibouti Télécom v AS Port                         6-2
+           ACS Hayableh                   v AS Arta/Solar7                  0-2
+           FC Dikhil                      v CF Garde Républicaine/SIAF      1-0
+  Sat Feb 29
+           EAD                            v Gendarmerie Nationale           1-0
+           AES Djibouti                   v ETP                             5-1
+
+▪ Matchday 11
+  Fri Mar 6
+           ACS Hayableh                   v AES Djibouti                    0-4
+           Gendarmerie Nationale          v CF Garde Républicaine/SIAF      0-0
+           FC Dikhil                      v EAD                             3-0
+  Sat Mar 7
+           ETP                            v AS Port                         0-4
+           AS Arta/Solar7                 v AS Ali Sabieh/Djibouti Télécom  2-3
+
+▪ Matchday 12
+  Fri Mar 13
+           AS Ali Sabieh/Djibouti Télécom v EAD                             6-2
+           CF Garde Républicaine/SIAF     v AS Port                         1-2
+           Gendarmerie Nationale          v FC Dikhil                       0-0
+  Sat Mar 14
+           ETP                            v ACS Hayableh                    0-2
+           AES Djibouti                   v AS Arta/Solar7                  0-1
+
+▪ Matchday 13
+  Wed Jul 29
+           FC Dikhil                      v ACS Hayableh                    1-1
+  Sat Aug 1
+           AS Arta/Solar7                 v EAD                             2-0
+           CF Garde Républicaine/SIAF     v AS Ali Sabieh/Djibouti Télécom  2-1
+  Sun Aug 2
+           AS Port                        v AES Djibouti                    3-0
+           Gendarmerie Nationale          v ETP                             3-0
+
+▪ Matchday 14
+  Thu Aug 6
+           AS Ali Sabieh/Djibouti Télécom v FC Dikhil                       0-2
+  Fri Aug 7
+           AS Arta/Solar7                 v ETP                             14-0
+           ACS Hayableh                   v CF Garde Républicaine/SIAF      2-0
+  Sat Aug 8
+           AES Djibouti                   v Gendarmerie Nationale           2-1
+           AS Port                        v EAD                             2-0
+
+▪ Matchday 15
+  Thu Aug 13
+           CF Garde Républicaine/SIAF     v AES Djibouti                    1-0
+  Fri Aug 14
+           FC Dikhil                      v AS Arta/Solar7                  2-1
+           Gendarmerie Nationale          v AS Port                         1-1
+  Sat Aug 15
+           EAD                            v ETP                             2-2
+           ACS Hayableh                   v AS Ali Sabieh/Djibouti Télécom  2-2
+
+▪ Matchday 16
+  Thu Aug 20
+           AS Ali Sabieh/Djibouti Télécom v Gendarmerie Nationale           4-2
+  Fri Aug 21
+           EAD                            v AES Djibouti                    0-4
+           CF Garde Républicaine/SIAF     v AS Arta/Solar7                  0-0
+  Sat Aug 22
+           AS Port                        v ACS Hayableh                    4-1
+           ETP                            v FC Dikhil                       1-15
+
+▪ Matchday 17
+  Thu Aug 27
+           AS Arta/Solar7                 v Gendarmerie Nationale           3-2
+  Fri Aug 28
+           EAD                            v ACS Hayableh                    1-2
+           FC Dikhil                      v AS Port                         0-0
+  Sat Aug 29
+           AES Djibouti                   v AS Ali Sabieh/Djibouti Télécom  1-2
+           ETP                            v CF Garde Républicaine/SIAF      0-5
+
+▪ Matchday 18
+  Thu Sep 3
+           AS Ali Sabieh/Djibouti Télécom v ETP                             4-0
+  Fri Sep 4
+           AES Djibouti                   v FC Dikhil                       0-3
+           AS Port                        v AS Arta/Solar7                  3-0
+  Sat Sep 5
+           ACS Hayableh                   v Gendarmerie Nationale           1-3
+           CF Garde Républicaine/SIAF     v EAD                             6-1

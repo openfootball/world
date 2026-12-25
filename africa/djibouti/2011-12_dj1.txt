@@ -1,0 +1,172 @@
+= Djibouti | Premier League 2011/2012
+
+# Date       Fri Dec 16 2011 - Mon Apr 23 2012 (129d)
+# Teams      10
+# Matches    90
+# Source     https://www.rsssf.org/tablesd/dji2012.html
+
+
+▪ Matchday 1
+  Fri Dec 16 2011
+           AS Arta/Solar7                 v FC Dikhil                       1-0
+           AS Port                        v Gendarmerie Nationale           3-0
+           Société Immobilière Djibouti   v CF Garde Républicaine/SIAF      1-1
+  Mon Dec 19
+           ONEAD                          v AS Ali Sabieh/Djibouti Télécom  1-5
+           AS Tadjourah                   v APEJAS                          6-1
+
+▪ Matchday 2
+  Fri Dec 23
+           AS Ali Sabieh/Djibouti Télécom v AS Tadjourah                    1-2
+           CF Garde Républicaine/SIAF     v ONEAD                           2-1
+           APEJAS                         v Société Immobilière Djibouti    0-2
+  Mon Dec 26
+           FC Dikhil                      v AS Port                         1-4
+           Gendarmerie Nationale          v AS Arta/Solar7                  0-1
+
+▪ Matchday 3
+  Fri Dec 30
+           FC Dikhil                      v Gendarmerie Nationale           1-1
+           Société Immobilière Djibouti   v AS Tadjourah                    1-0
+           AS Port                        v ONEAD                           3-0
+  Mon Jan 2 2012
+           CF Garde Républicaine/SIAF     v APEJAS                          5-0
+           AS Arta/Solar7                 v AS Ali Sabieh/Djibouti Télécom  1-1
+
+▪ Matchday 4
+  Fri Jan 6
+           AS Tadjourah                   v AS Arta/Solar7                  1-3
+           AS Ali Sabieh/Djibouti Télécom v AS Port                         3-0
+           CF Garde Républicaine/SIAF     v FC Dikhil                       4-1
+  Mon Jan 9
+           APEJAS                         v Gendarmerie Nationale           3-1
+           ONEAD                          v Société Immobilière Djibouti    0-1
+
+▪ Matchday 5
+  Fri Jan 13
+           Gendarmerie Nationale          v Société Immobilière Djibouti    3-2
+           AS Ali Sabieh/Djibouti Télécom v CF Garde Républicaine/SIAF      1-1
+           FC Dikhil                      v APEJAS                          2-2
+  Mon Jan 16
+           AS Port                        v AS Arta/Solar7                  2-0
+           AS Tadjourah                   v ONEAD                           5-0
+
+▪ Matchday 6
+  Fri Jan 20
+           APEJAS                         v AS Ali Sabieh/Djibouti Télécom  0-9
+  Sat Jan 21
+           Gendarmerie Nationale          v AS Tadjourah                    2-3
+  Mon Jan 23
+           Société Immobilière Djibouti   v AS Port                         1-0
+           ONEAD                          v FC Dikhil                       3-2
+           AS Arta/Solar7                 v CF Garde Républicaine/SIAF      2-1
+
+▪ Matchday 7
+  Fri Jan 27
+           ONEAD                          v APEJAS                          2-0
+           FC Dikhil                      v AS Ali Sabieh/Djibouti Télécom  0-5
+           AS Port                        v AS Tadjourah                    2-1
+  Mon Jan 30
+           CF Garde Républicaine/SIAF     v Gendarmerie Nationale           3-2
+           AS Arta/Solar7                 v Société Immobilière Djibouti    1-0
+
+▪ Matchday 8
+  Fri Feb 3
+           Gendarmerie Nationale          v ONEAD                           0-1
+           APEJAS                         v AS Arta/Solar7                  0-3
+           AS Port                        v CF Garde Républicaine/SIAF      0-0
+  Mon Feb 6
+           AS Ali Sabieh/Djibouti Télécom v Société Immobilière Djibouti    1-1
+           AS Tadjourah                   v FC Dikhil                       3-0
+
+▪ Matchday 9
+  Mon Feb 6
+           APEJAS                         v AS Port                         2-5
+  Sat Feb 11
+           AS Arta/Solar7                 v ONEAD                           2-0
+  Mon Feb 13
+           Société Immobilière Djibouti   v FC Dikhil                       2-2
+           CF Garde Républicaine/SIAF     v AS Tadjourah                    0-1
+           AS Ali Sabieh/Djibouti Télécom v Gendarmerie Nationale           3-1
+
+▪ Matchday 10
+  Fri Feb 24
+           APEJAS                         v AS Tadjourah                    0-4
+           AS Ali Sabieh/Djibouti Télécom v ONEAD                           3-1
+           FC Dikhil                      v AS Arta/Solar7                  1-2
+  Mon Feb 27
+           Gendarmerie Nationale          v AS Port                         0-5
+           CF Garde Républicaine/SIAF     v Société Immobilière Djibouti    3-0
+
+▪ Matchday 11
+  Mon Feb 27
+           AS Tadjourah                   v AS Ali Sabieh/Djibouti Télécom  1-1
+  Sat Mar 3
+           AS Arta/Solar7                 v Gendarmerie Nationale           2-2
+  Mon Mar 5
+           ONEAD                          v CF Garde Républicaine/SIAF      0-5
+           Société Immobilière Djibouti   v APEJAS                          7-1
+           AS Port                        v FC Dikhil                       3-0
+
+▪ Matchday 12
+  Sat Mar 10
+           APEJAS                         v CF Garde Républicaine/SIAF      0-5
+           AS Ali Sabieh/Djibouti Télécom v AS Arta/Solar7                  1-0
+  Mon Mar 12
+           Gendarmerie Nationale          v FC Dikhil                       2-1
+           AS Tadjourah                   v Société Immobilière Djibouti    2-1
+           ONEAD                          v AS Port                         0-7
+
+▪ Matchday 13
+  Fri Mar 16
+           AS Arta/Solar7                 v AS Tadjourah                    1-3
+           Gendarmerie Nationale          v APEJAS                          5-0
+           Société Immobilière Djibouti   v ONEAD                           2-0
+  Mon Mar 19
+           AS Port                        v AS Ali Sabieh/Djibouti Télécom  1-0
+           FC Dikhil                      v CF Garde Républicaine/SIAF      2-3
+
+▪ Matchday 14
+  Fri Mar 23
+           Société Immobilière Djibouti   v Gendarmerie Nationale           1-0
+           AS Arta/Solar7                 v AS Port                         0-0
+           ONEAD                          v AS Tadjourah                    0-2
+  Mon Mar 26
+           CF Garde Républicaine/SIAF     v AS Ali Sabieh/Djibouti Télécom  2-1
+           APEJAS                         v FC Dikhil                       0-3
+
+▪ Matchday 15
+  Fri Mar 30
+           FC Dikhil                      v ONEAD                           1-0
+           CF Garde Républicaine/SIAF     v AS Arta/Solar7                  2-2
+  Mon Apr 2
+           AS Ali Sabieh/Djibouti Télécom v APEJAS                          1-1
+           AS Tadjourah                   v Gendarmerie Nationale           1-1
+           AS Port                        v Société Immobilière Djibouti    0-1
+
+▪ Matchday 16
+  Fri Apr 6
+           APEJAS                         v ONEAD                           2-2
+           Gendarmerie Nationale          v CF Garde Républicaine/SIAF      1-2
+           Société Immobilière Djibouti   v AS Arta/Solar7                  2-3
+  Mon Apr 9
+           AS Ali Sabieh/Djibouti Télécom v FC Dikhil                       3-0
+           AS Tadjourah                   v AS Port                         1-1
+
+▪ Matchday 17
+  Fri Apr 13
+           ONEAD                          v Gendarmerie Nationale           1-1
+           Société Immobilière Djibouti   v AS Ali Sabieh/Djibouti Télécom  0-3
+           FC Dikhil                      v AS Tadjourah                    0-3
+  Mon Apr 16
+           AS Arta/Solar7                 v APEJAS                          8-1
+           CF Garde Républicaine/SIAF     v AS Port                         1-2
+
+▪ Matchday 18
+  Fri Apr 20
+           AS Port                        v APEJAS                          14-1
+           AS Tadjourah                   v CF Garde Républicaine/SIAF      0-1
+           Gendarmerie Nationale          v AS Ali Sabieh/Djibouti Télécom  0-2
+  Mon Apr 23
+           ONEAD                          v AS Arta/Solar7                  2-4
+           FC Dikhil                      v Société Immobilière Djibouti    5-3

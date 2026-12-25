@@ -1,0 +1,174 @@
+= Djibouti | Premier League 2017/2018
+
+# Date       Fri Oct 20 2017 - Fri May 18 2018 (210d)
+# Teams      10
+# Matches    90
+# Source     https://www.rsssf.org/tablesd/dji2018.html
+
+
+▪ Matchday 1
+  Fri Oct 20 2017
+           Arhiba                         v AS Ali Sabieh/Djibouti Télécom  0-3
+           AS Kartileh 2/UCIG             v CF Garde Républicaine/SIAF      0-2
+           AES Djibouti                   v AS Port                         2-1
+  Sat Oct 21
+           Gendarmerie Nationale          v FC Dikhil                       2-0
+           AS Arta/Solar7                 v AS Tadjourah                    4-1
+
+▪ Matchday 2
+  Fri Oct 27
+           AS Port                        v AS Tadjourah                    1-1
+           AES Djibouti                   v Gendarmerie Nationale           0-1
+           AS Arta/Solar7                 v FC Dikhil                       0-1
+  Sat Oct 28
+           CF Garde Républicaine/SIAF     v AS Ali Sabieh/Djibouti Télécom  2-2
+           AS Kartileh 2/UCIG             v Arhiba                          3-0
+
+▪ Matchday 3
+  Fri Nov 3
+           AS Ali Sabieh/Djibouti Télécom v AS Kartileh 2/UCIG              0-1
+           Gendarmerie Nationale          v Arhiba                          4-0
+           AS Port                        v AS Arta/Solar7                  1-0
+  Sat Nov 4
+           FC Dikhil                      v CF Garde Républicaine/SIAF      2-4
+           AES Djibouti                   v AS Tadjourah                    6-0
+
+▪ Matchday 4
+  Fri Dec 22
+           AS Tadjourah                   v AS Ali Sabieh/Djibouti Télécom  1-5
+           CF Garde Républicaine/SIAF     v AS Arta/Solar7                  4-1
+           AES Djibouti                   v AS Kartileh 2/UCIG              4-0
+  Sat Dec 23
+           AS Port                        v Gendarmerie Nationale           1-0
+           Arhiba                         v FC Dikhil                       0-3
+
+▪ Matchday 5
+  Fri Nov 17
+           AS Ali Sabieh/Djibouti Télécom v FC Dikhil                       2-1
+           AS Arta/Solar7                 v AES Djibouti                    0-3
+           AS Kartileh 2/UCIG             v AS Port                         1-3
+  Sat Nov 18
+           Arhiba                         v AS Tadjourah                    1-1
+           CF Garde Républicaine/SIAF     v Gendarmerie Nationale           1-1
+
+▪ Matchday 6
+  Fri Nov 24
+           AES Djibouti                   v CF Garde Républicaine/SIAF      1-2
+           AS Port                        v Arhiba                          8-2
+           AS Tadjourah                   v FC Dikhil                       2-2
+  Sat Nov 25
+           AS Arta/Solar7                 v AS Ali Sabieh/Djibouti Télécom  0-1
+           Gendarmerie Nationale          v AS Kartileh 2/UCIG              2-0
+
+▪ Matchday 7
+  Fri Dec 1
+           FC Dikhil                      v AS Kartileh 2/UCIG              2-1
+           Gendarmerie Nationale          v AS Tadjourah                    6-0
+           AS Ali Sabieh/Djibouti Télécom v AES Djibouti                    0-1
+  Sat Dec 2
+           AS Arta/Solar7                 v Arhiba                          0-0
+           CF Garde Républicaine/SIAF     v AS Port                         1-1
+
+▪ Matchday 8
+  Fri Dec 8
+           AS Tadjourah                   v CF Garde Républicaine/SIAF      2-6
+           AS Port                        v FC Dikhil                       4-2
+           Arhiba                         v AES Djibouti                    0-1
+  Sat Dec 9
+           AS Kartileh 2/UCIG             v AS Arta/Solar7                  2-3
+           Gendarmerie Nationale          v AS Ali Sabieh/Djibouti Télécom  0-1
+
+▪ Matchday 9
+  Fri Dec 15
+           AS Ali Sabieh/Djibouti Télécom v AS Port                         4-1
+           Gendarmerie Nationale          v AS Arta/Solar7                  0-0
+           Arhiba                         v CF Garde Républicaine/SIAF      0-3
+  Sat Dec 16
+           AES Djibouti                   v FC Dikhil                       0-0
+           AS Kartileh 2/UCIG             v AS Tadjourah                    1-2
+
+▪ Matchday 10
+  Fri Mar 2 2018
+           AS Port                        v AES Djibouti                    3-2
+           Gendarmerie Nationale          v FC Dikhil                       2-2
+           AS Tadjourah                   v AS Arta/Solar7                  1-1
+  Sat Mar 3
+           Arhiba                         v AS Ali Sabieh/Djibouti Télécom  1-3
+           CF Garde Républicaine/SIAF     v AS Kartileh 2/UCIG              2-0
+
+▪ Matchday 11
+  Fri Mar 9
+           AS Ali Sabieh/Djibouti Télécom v CF Garde Républicaine/SIAF      2-1
+  Sat Mar 10
+           FC Dikhil                      v AS Arta/Solar7                  0-1
+           AS Port                        v AS Tadjourah                    7-1
+           AS Kartileh 2/UCIG             v Arhiba                          1-0
+  Sun Mar 11
+           AES Djibouti                   v Gendarmerie Nationale           1-1
+
+▪ Matchday 12
+  Fri Mar 16
+           AS Arta/Solar7                 v AS Port                         0-3
+           Arhiba                         v Gendarmerie Nationale           1-5
+           CF Garde Républicaine/SIAF     v FC Dikhil                       2-0
+  Sat Mar 17
+           AS Kartileh 2/UCIG             v AS Ali Sabieh/Djibouti Télécom  1-2
+           AS Tadjourah                   v AES Djibouti                    0-6
+
+▪ Matchday 13
+  Fri Mar 23
+           AS Ali Sabieh/Djibouti Télécom v AS Tadjourah                    4-2
+           Gendarmerie Nationale          v AS Port                         2-2
+           FC Dikhil                      v Arhiba                          3-1
+  Sat Mar 24
+           AS Arta/Solar7                 v CF Garde Républicaine/SIAF      2-3
+           AS Kartileh 2/UCIG             v AES Djibouti                    1-0
+
+▪ Matchday 14
+  Fri Mar 30
+           Gendarmerie Nationale          v CF Garde Républicaine/SIAF      1-1
+  Sat Mar 31
+           AS Port                        v AS Kartileh 2/UCIG              2-0
+           FC Dikhil                      v AS Ali Sabieh/Djibouti Télécom  0-1
+  Sun Apr 1
+           AES Djibouti                   v AS Arta/Solar7                  3-0
+  Tue Apr 10
+           AS Tadjourah                   v Arhiba                          1-4
+
+▪ Matchday 15
+  Fri Apr 6
+           AS Ali Sabieh/Djibouti Télécom v AS Arta/Solar7                  2-1
+           AS Kartileh 2/UCIG             v Gendarmerie Nationale           2-1
+           Arhiba                         v AS Port                         2-7
+  Sat Apr 7
+           CF Garde Républicaine/SIAF     v AES Djibouti                    2-0
+           FC Dikhil                      v AS Tadjourah                    6-1
+
+▪ Matchday 16
+  Fri Apr 13
+           AS Kartileh 2/UCIG             v FC Dikhil                       1-1
+           AES Djibouti                   v AS Ali Sabieh/Djibouti Télécom  0-1
+           AS Tadjourah                   v Gendarmerie Nationale           2-3
+           AS Port                        v CF Garde Républicaine/SIAF      1-2
+           Arhiba                         v AS Arta/Solar7                  2-4
+
+▪ Matchday 17
+  Tue May 1
+           FC Dikhil                      v AS Port                         1-2
+  Fri May 4
+           AES Djibouti                   v Arhiba                          5-3
+           AS Arta/Solar7                 v AS Kartileh 2/UCIG              4-2
+  Fri May 11
+           CF Garde Républicaine/SIAF     v AS Tadjourah                    13-3
+  Sat May 12
+           AS Ali Sabieh/Djibouti Télécom v Gendarmerie Nationale           1-0
+
+▪ Matchday 18
+  Thu May 3
+           AS Tadjourah                   v AS Kartileh 2/UCIG              0-1
+  Fri May 11
+           FC Dikhil                      v AES Djibouti                    1-1
+  Fri May 18
+           AS Arta/Solar7                 v Gendarmerie Nationale           1-2
+           AS Port                        v AS Ali Sabieh/Djibouti Télécom  3-2
+           CF Garde Républicaine/SIAF     v Arhiba                          8-1

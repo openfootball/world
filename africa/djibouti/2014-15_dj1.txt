@@ -1,0 +1,168 @@
+= Djibouti | Premier League 2014/2015
+
+# Date       Fri Nov 14 2014 - Mon May 04 2015 (171d)
+# Teams      10
+# Matches    90
+# Source     https://www.rsssf.org/tablesd/dji2015.html
+
+
+▪ Matchday 1
+  Fri Nov 14 2014
+           Gendarmerie Nationale          v AS Jeunes Jago                  0-1
+           AS Ali Sabieh/Djibouti Télécom v CF Garde Républicaine/SIAF      3-2
+           AS Port                        v Horizon Djibouti                3-0
+  Sat Nov 15
+           SDC Group                      v AS Tadjourah                    2-1
+           FC Dikhil                      v AS Arta/Solar7                  1-1
+
+▪ Matchday 2
+  Fri Nov 21
+           Horizon Djibouti               v FC Dikhil                       1-2
+           AS Port                        v SDC Group                       2-0
+           AS Arta/Solar7                 v AS Tadjourah                    1-3
+  Sat Nov 22
+           AS Jeunes Jago                 v CF Garde Républicaine/SIAF      0-2
+           Gendarmerie Nationale          v AS Ali Sabieh/Djibouti Télécom  1-3
+
+▪ Matchday 3
+  Fri Nov 28
+           SDC Group                      v AS Ali Sabieh/Djibouti Télécom  0-4
+           AS Arta/Solar7                 v Horizon Djibouti                1-1
+           CF Garde Républicaine/SIAF     v Gendarmerie Nationale           3-1
+  Sat Nov 29
+           AS Tadjourah                   v AS Jeunes Jago                  3-3
+           FC Dikhil                      v AS Port                         0-1
+
+▪ Matchday 4
+  Fri Dec 5
+           AS Jeunes Jago                 v AS Arta/Solar7                  3-2
+           Gendarmerie Nationale          v AS Port                         2-3
+           AS Ali Sabieh/Djibouti Télécom v AS Tadjourah                    2-1
+  Sat Dec 6
+           Horizon Djibouti               v SDC Group                       1-5
+           CF Garde Républicaine/SIAF     v FC Dikhil                       1-1
+
+▪ Matchday 5
+  Fri Dec 12
+           AS Arta/Solar7                 v AS Port                         1-2
+           AS Tadjourah                   v CF Garde Républicaine/SIAF      2-1
+           Gendarmerie Nationale          v Horizon Djibouti                0-3
+  Sat Dec 13
+           AS Ali Sabieh/Djibouti Télécom v FC Dikhil                       3-0
+           AS Jeunes Jago                 v SDC Group                       1-2
+
+▪ Matchday 6
+  Fri Dec 19
+           FC Dikhil                      v AS Tadjourah                    3-1
+           CF Garde Républicaine/SIAF     v AS Arta/Solar7                  6-1
+           AS Port                        v AS Jeunes Jago                  2-1
+  Sat Dec 20
+           Horizon Djibouti               v AS Ali Sabieh/Djibouti Télécom  0-4
+           SDC Group                      v Gendarmerie Nationale           1-2
+
+▪ Matchday 7
+  Fri Dec 26
+           AS Arta/Solar7                 v AS Ali Sabieh/Djibouti Télécom  0-1
+           AS Tadjourah                   v Gendarmerie Nationale           4-1
+           SDC Group                      v FC Dikhil                       0-0
+  Sat Dec 27
+           AS Port                        v CF Garde Républicaine/SIAF      1-2
+           AS Jeunes Jago                 v Horizon Djibouti                2-2
+
+▪ Matchday 8
+  Fri Jan 2 2015
+           FC Dikhil                      v AS Jeunes Jago                  3-1
+           AS Ali Sabieh/Djibouti Télécom v AS Port                         2-2
+           CF Garde Républicaine/SIAF     v SDC Group                       2-0
+  Sat Jan 3
+           Gendarmerie Nationale          v AS Arta/Solar7                  1-0
+           Horizon Djibouti               v AS Tadjourah                    0-2
+
+▪ Matchday 9
+  Fri Jan 9
+           FC Dikhil                      v Gendarmerie Nationale           1-1
+           CF Garde Républicaine/SIAF     v Horizon Djibouti                3-0
+           AS Jeunes Jago                 v AS Ali Sabieh/Djibouti Télécom  2-4
+  Sat Jan 10
+           AS Port                        v AS Tadjourah                    2-2
+           SDC Group                      v AS Arta/Solar7                  1-3
+
+▪ Matchday 10
+  Fri Mar 6
+           AS Jeunes Jago                 v Gendarmerie Nationale           1-0
+           AS Tadjourah                   v SDC Group                       0-3
+           AS Arta/Solar7                 v FC Dikhil                       0-0
+  Sat Mar 7
+           CF Garde Républicaine/SIAF     v AS Ali Sabieh/Djibouti Télécom  0-3
+           Horizon Djibouti               v AS Port                         1-7
+
+▪ Matchday 11
+  Fri Mar 13
+           AS Tadjourah                   v AS Arta/Solar7                  1-1
+           FC Dikhil                      v Horizon Djibouti                1-1
+           AS Ali Sabieh/Djibouti Télécom v Gendarmerie Nationale           1-2
+  Sat Mar 14
+           SDC Group                      v AS Port                         0-1
+           CF Garde Républicaine/SIAF     v AS Jeunes Jago                  4-0
+
+▪ Matchday 12
+  Fri Mar 20
+           AS Ali Sabieh/Djibouti Télécom v SDC Group                       1-1
+           AS Jeunes Jago                 v AS Tadjourah                    1-1
+           AS Port                        v FC Dikhil                       0-0
+  Sat Mar 21
+           Horizon Djibouti               v AS Arta/Solar7                  0-1
+           Gendarmerie Nationale          v CF Garde Républicaine/SIAF      0-3
+
+▪ Matchday 13
+  Fri Apr 3
+           SDC Group                      v Horizon Djibouti                3-2
+           FC Dikhil                      v CF Garde Républicaine/SIAF      1-0
+           AS Arta/Solar7                 v AS Jeunes Jago                  2-0
+  Sat Apr 4
+           AS Tadjourah                   v AS Ali Sabieh/Djibouti Télécom  1-3
+           AS Port                        v Gendarmerie Nationale           3-1
+
+▪ Matchday 14
+  Fri Apr 10
+           FC Dikhil                      v AS Ali Sabieh/Djibouti Télécom  1-5
+           SDC Group                      v AS Jeunes Jago                  2-0
+           AS Port                        v AS Arta/Solar7                  1-0
+  Sat Apr 11
+           Horizon Djibouti               v Gendarmerie Nationale           0-3
+           CF Garde Républicaine/SIAF     v AS Tadjourah                    2-2
+
+▪ Matchday 15
+  Fri Apr 17
+           AS Ali Sabieh/Djibouti Télécom v Horizon Djibouti                3-2
+           Gendarmerie Nationale          v SDC Group                       2-0
+           AS Tadjourah                   v FC Dikhil                       0-2
+  Sat Apr 18
+           AS Jeunes Jago                 v AS Port                         1-2
+           AS Arta/Solar7                 v CF Garde Républicaine/SIAF      2-1
+
+▪ Matchday 16
+  Mon Apr 20
+           CF Garde Républicaine/SIAF     v AS Port                         1-2
+           Horizon Djibouti               v AS Jeunes Jago                  4-1
+           AS Ali Sabieh/Djibouti Télécom v AS Arta/Solar7                  1-1
+  Tue Apr 21
+           FC Dikhil                      v SDC Group                       1-0
+           Gendarmerie Nationale          v AS Tadjourah                    0-1
+
+▪ Matchday 17
+  Mon Apr 27
+           AS Arta/Solar7                 v Gendarmerie Nationale           1-2
+           AS Tadjourah                   v Horizon Djibouti                1-0
+           SDC Group                      v CF Garde Républicaine/SIAF      0-1
+  Tue Apr 28
+           AS Port                        v AS Ali Sabieh/Djibouti Télécom  0-2
+           AS Jeunes Jago                 v FC Dikhil                       0-6
+
+▪ Matchday 18
+  Mon May 4
+           AS Tadjourah                   v AS Port                         2-1
+           AS Arta/Solar7                 v SDC Group                       1-0
+           Gendarmerie Nationale          v FC Dikhil                       0-2
+           AS Ali Sabieh/Djibouti Télécom v AS Jeunes Jago                  9-0
+           Horizon Djibouti               v CF Garde Républicaine/SIAF      2-6
