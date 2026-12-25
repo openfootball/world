@@ -1,0 +1,496 @@
+= Senegal | Ligue 1 2005
+
+# Date       Sat Jan 08 2005 - Sat Oct 01 2005 (266d)
+# Teams      18
+# Matches    306
+# Source     https://www.rsssf.org/tabless/sene05.html
+# Left out   Guédiawaye FC v ASC Jeanne d'Arc  2005-07-25 (cancelled)
+# Left out   Guédiawaye FC v ASC Jeanne d'Arc  2005-09-08 (cancelled)
+# Left out   US Rail de Thiès v Compagnie Sucrière Sénégalaise  2005-07-30 (cancelled)
+# Left out   ASC Sonacos v Port Autonome de Dakar  2005-08-11 (cancelled)
+# Left out   AS Douanes v Casa Sports  2005-08-20 (abandoned)
+# Left out   ASAC Ndiambour v ETICS de Mboro  2005-08-21 (cancelled)
+# Left out   US Rail de Thiès v Dakar Université Club  2005-09-08 (cancelled)
+# Left out   Port Autonome de Dakar v AS Douanes  2005-09-08 (cancelled)
+
+
+▪ Matchday 1
+  Sat Jan 8 2005
+           ASC Saloum                     v Stade de Mbour                  0-2
+           AS Douanes                     v ASC HLM                         1-1
+           ASC Diaraf                     v US Ouakam                       0-1
+           Compagnie Sucrière Sénégalaise v ASC Sonacos                     0-0
+  Sun Jan 9
+           ASAC Ndiambour                 v Guédiawaye FC                   0-0
+           Dakar Université Club          v Port Autonome de Dakar          1-1
+           ASC Jeanne d'Arc               v Union Sportive de Gorée         2-2
+           Casa Sports                    v ETICS de Mboro                  1-0
+           US Rail de Thiès               v Renaissance Sportive de Yoff    2-1
+
+▪ Matchday 2
+  Fri Jan 14
+           Renaissance Sportive de Yoff   v Dakar Université Club           1-2
+  Sat Jan 15
+           Union Sportive de Gorée        v ASAC Ndiambour                  1-1
+           Guédiawaye FC                  v US Rail de Thiès                0-0
+           ASC Sonacos                    v ASC Saloum                      0-0
+           Port Autonome de Dakar         v ASC Diaraf                      1-2
+  Sun Jan 16
+           ASC HLM                        v Casa Sports                     1-1
+           Compagnie Sucrière Sénégalaise v ASC Jeanne d'Arc                0-0
+           US Ouakam                      v ETICS de Mboro                  1-0
+           Stade de Mbour                 v AS Douanes                      2-1
+
+▪ Matchday 3
+  Tue Jan 25
+           ASC Diaraf                     v Renaissance Sportive de Yoff    1-1
+           AS Douanes                     v ASC Sonacos                     0-0
+           Dakar Université Club          v US Ouakam                       1-2
+  Wed Jan 26
+           ASAC Ndiambour                 v Stade de Mbour                  2-1
+           Casa Sports                    v Guédiawaye FC                   0-0
+           US Rail de Thiès               v Union Sportive de Gorée         0-2
+  Thu Jan 27
+           ETICS de Mboro                 v Port Autonome de Dakar          0-1
+           ASC Saloum                     v Compagnie Sucrière Sénégalaise  2-1
+           ASC Jeanne d'Arc               v ASC HLM                         0-0
+
+▪ Matchday 4
+  Sun Jan 30
+           ASC Saloum                     v US Rail de Thiès                1-0
+           Stade de Mbour                 v ASC Jeanne d'Arc                1-1
+  Mon Jan 31
+           Port Autonome de Dakar         v Casa Sports                     1-0
+           Union Sportive de Gorée        v ETICS de Mboro                  2-0
+  Tue Feb 1
+           ASC HLM                        v ASAC Ndiambour                  1-0
+           Renaissance Sportive de Yoff   v US Ouakam                       1-0
+  Wed Feb 2
+           Guédiawaye FC                  v ASC Diaraf                      0-0
+  Thu Feb 3
+           ASC Sonacos                    v Dakar Université Club           1-0
+  Thu Feb 17
+           Compagnie Sucrière Sénégalaise v AS Douanes                      0-0
+
+▪ Matchday 5
+  Sat Feb 5
+           ASC Diaraf                     v ASC HLM                         1-0
+           ETICS de Mboro                 v Guédiawaye FC                   0-1
+           US Ouakam                      v Port Autonome de Dakar          0-2
+           Casa Sports                    v Renaissance Sportive de Yoff    4-0
+  Sun Feb 6
+           ASAC Ndiambour                 v Compagnie Sucrière Sénégalaise  0-0
+           AS Douanes                     v ASC Saloum                      0-0
+           Dakar Université Club          v Union Sportive de Gorée         0-2
+           ASC Jeanne d'Arc               v ASC Sonacos                     0-1
+           US Rail de Thiès               v Stade de Mbour                  1-1
+
+▪ Matchday 6
+  Sat Feb 12
+           ASC Sonacos                    v US Rail de Thiès                1-0
+  Sun Feb 13
+           ASC HLM                        v ETICS de Mboro                  1-0
+           Guédiawaye FC                  v US Ouakam                       0-0
+           ASC Saloum                     v ASAC Ndiambour                  2-0
+           Renaissance Sportive de Yoff   v Port Autonome de Dakar          0-2
+           Stade de Mbour                 v Casa Sports                     0-1
+  Thu Feb 17
+           Union Sportive de Gorée        v ASC Diaraf                      0-0
+  Wed Mar 9
+           AS Douanes                     v ASC Jeanne d'Arc                0-0
+           Compagnie Sucrière Sénégalaise v Dakar Université Club           0-0
+
+▪ Matchday 7
+  Sat Feb 19
+           ETICS de Mboro                 v Renaissance Sportive de Yoff    2-1
+           Port Autonome de Dakar         v Guédiawaye FC                   4-1
+           ASC Jeanne d'Arc               v ASC Saloum                      1-0
+  Sun Feb 20
+           ASC Diaraf                     v ASC Sonacos                     0-0
+           ASAC Ndiambour                 v AS Douanes                      0-0
+           Dakar Université Club          v Stade de Mbour                  0-0
+           Casa Sports                    v Union Sportive de Gorée         2-1
+           US Rail de Thiès               v ASC HLM                         1-0
+  Mon Feb 21
+           US Ouakam                      v Compagnie Sucrière Sénégalaise  1-0
+
+▪ Matchday 8
+  Thu Mar 3
+           ASC HLM                        v Dakar Université Club           1-1
+           Union Sportive de Gorée        v Port Autonome de Dakar          0-1
+  Sun Mar 6
+           Guédiawaye FC                  v Renaissance Sportive de Yoff    0-0
+           ASC Sonacos                    v Casa Sports                     0-0
+           Compagnie Sucrière Sénégalaise v ETICS de Mboro                  1-1
+           ASC Saloum                     v US Ouakam                       3-1
+           Stade de Mbour                 v ASC Diaraf                      0-1
+  Sun Mar 13
+           ASAC Ndiambour                 v ASC Jeanne d'Arc                0-2
+           AS Douanes                     v US Rail de Thiès                0-0
+
+▪ Matchday 9
+  Wed Mar 16
+           Casa Sports                    v ASC Saloum                      1-0
+  Sat Mar 19
+           ETICS de Mboro                 v ASC Sonacos                     0-1
+  Mon Mar 21
+           Port Autonome de Dakar         v ASC HLM                         1-0
+           ASC Jeanne d'Arc               v Guédiawaye FC                   0-1
+  Wed Apr 6
+           ASC Diaraf                     v Compagnie Sucrière Sénégalaise  0-1
+           Dakar Université Club          v AS Douanes                      0-1
+           US Rail de Thiès               v ASAC Ndiambour                  0-1
+  Thu Apr 7
+           US Ouakam                      v Stade de Mbour                  3-0
+           Renaissance Sportive de Yoff   v Union Sportive de Gorée         1-0
+
+▪ Matchday 10
+  Sat Apr 9
+           ASC Jeanne d'Arc               v Casa Sports                     1-1
+           AS Douanes                     v ETICS de Mboro                  4-2
+  Sun Apr 10
+           ASC HLM                        v Renaissance Sportive de Yoff    1-1
+           Union Sportive de Gorée        v Guédiawaye FC                   0-2
+           ASAC Ndiambour                 v Dakar Université Club           1-1
+           ASC Sonacos                    v US Ouakam                       2-0
+           Compagnie Sucrière Sénégalaise v US Rail de Thiès                3-0
+           ASC Saloum                     v ASC Diaraf                      0-1
+           Stade de Mbour                 v Port Autonome de Dakar          0-0
+
+▪ Matchday 11
+  Wed Apr 13
+           ASC Diaraf                     v AS Douanes                      1-0
+           Guédiawaye FC                  v ASC HLM                         0-0
+           Dakar Université Club          v ASC Saloum                      1-1
+           Port Autonome de Dakar         v ASC Sonacos                     3-0
+           US Ouakam                      v Union Sportive de Gorée         1-1
+           ETICS de Mboro                 v Stade de Mbour                  2-2
+           Casa Sports                    v ASAC Ndiambour                  0-3
+           US Rail de Thiès               v ASC Jeanne d'Arc                1-1
+  Thu Apr 14
+           Renaissance Sportive de Yoff   v Compagnie Sucrière Sénégalaise  0-1
+
+▪ Matchday 12
+  Sat Apr 16
+           AS Douanes                     v US Ouakam                       0-0
+  Sun Apr 17
+           ASC HLM                        v Union Sportive de Gorée         0-2
+           ASAC Ndiambour                 v ASC Diaraf                      0-0
+           ASC Sonacos                    v Renaissance Sportive de Yoff    1-0
+           Compagnie Sucrière Sénégalaise v Port Autonome de Dakar          2-1
+           ASC Saloum                     v ETICS de Mboro                  3-1
+           ASC Jeanne d'Arc               v Dakar Université Club           0-0
+           Stade de Mbour                 v Guédiawaye FC                   0-0
+           US Rail de Thiès               v Casa Sports                     2-0
+
+▪ Matchday 13
+  Sat Apr 23
+           ASC Diaraf                     v ASC Jeanne d'Arc                0-0
+           Dakar Université Club          v US Rail de Thiès                1-0
+  Sun Apr 24
+           Union Sportive de Gorée        v Compagnie Sucrière Sénégalaise  1-1
+           Guédiawaye FC                  v ASC Sonacos                     0-0
+           ETICS de Mboro                 v ASAC Ndiambour                  0-0
+           Port Autonome de Dakar         v ASC Saloum                      1-1
+           Casa Sports                    v AS Douanes                      0-0
+           Renaissance Sportive de Yoff   v Stade de Mbour                  0-0
+  Tue Apr 26
+           US Ouakam                      v ASC HLM                         0-0
+
+▪ Matchday 14
+  Sun May 1
+           ASAC Ndiambour                 v US Ouakam                       1-3
+           ASC Sonacos                    v Union Sportive de Gorée         0-0
+           Dakar Université Club          v Casa Sports                     0-0
+           Compagnie Sucrière Sénégalaise v Guédiawaye FC                   1-1
+           ASC Saloum                     v Renaissance Sportive de Yoff    2-0
+           ASC Jeanne d'Arc               v ETICS de Mboro                  2-1
+           Stade de Mbour                 v ASC HLM                         1-1
+           US Rail de Thiès               v ASC Diaraf                      1-0
+  Mon May 2
+           AS Douanes                     v Port Autonome de Dakar          1-2
+
+▪ Matchday 15
+  Sat May 7
+           ASC HLM                        v ASC Sonacos                     0-2
+           US Ouakam                      v ASC Jeanne d'Arc                1-0
+  Sun May 8
+           ASC Diaraf                     v Dakar Université Club           0-0
+           Guédiawaye FC                  v ASC Saloum                      2-0
+           ETICS de Mboro                 v US Rail de Thiès                2-2
+           Casa Sports                    v Compagnie Sucrière Sénégalaise  1-0
+           Renaissance Sportive de Yoff   v AS Douanes                      0-0
+  Tue May 10
+           Union Sportive de Gorée        v Stade de Mbour                  0-1
+           Port Autonome de Dakar         v ASAC Ndiambour                  2-0 [awarded]
+
+▪ Matchday 16
+  Fri May 13
+           AS Douanes                     v Guédiawaye FC                   0-1
+  Sun May 15
+           ASAC Ndiambour                 v Renaissance Sportive de Yoff    1-1
+           ASC Sonacos                    v Stade de Mbour                  1-2
+           ASC Saloum                     v Union Sportive de Gorée         1-1
+           US Rail de Thiès               v US Ouakam                       0-1
+  Thu May 19
+           ASC Diaraf                     v Casa Sports                     0-0
+  Wed Jun 1
+           Dakar Université Club          v ETICS de Mboro                  3-0
+           ASC Jeanne d'Arc               v Port Autonome de Dakar          1-1
+  Thu Jun 2
+           Compagnie Sucrière Sénégalaise v ASC HLM                         2-0
+
+▪ Matchday 17
+  Sat Jun 4
+           Union Sportive de Gorée        v AS Douanes                      2-1
+           Guédiawaye FC                  v Dakar Université Club           0-0
+           ETICS de Mboro                 v ASC Diaraf                      1-0
+           ASC Sonacos                    v ASAC Ndiambour                  1-0
+           US Ouakam                      v Casa Sports                     3-1
+           Renaissance Sportive de Yoff   v ASC Jeanne d'Arc                0-0
+  Mon Jun 6
+           ASC HLM                        v ASC Saloum                      0-0
+           Port Autonome de Dakar         v US Rail de Thiès                1-0
+           Stade de Mbour                 v Compagnie Sucrière Sénégalaise  0-0
+
+▪ Matchday 18
+  Thu Jun 9
+           ASC HLM                        v AS Douanes                      0-0
+           US Ouakam                      v ASC Diaraf                      0-1
+           Guédiawaye FC                  v ASAC Ndiambour                  0-0
+           Union Sportive de Gorée        v ASC Jeanne d'Arc                0-1
+           ETICS de Mboro                 v Casa Sports                     2-0
+           Renaissance Sportive de Yoff   v US Rail de Thiès                1-2
+  Sun Jun 12
+           Stade de Mbour                 v ASC Saloum                      0-0
+  Mon Jun 13
+           ASC Sonacos                    v Compagnie Sucrière Sénégalaise  0-3
+  Tue Jun 14
+           Port Autonome de Dakar         v Dakar Université Club           2-0
+
+▪ Matchday 19
+  Wed Jun 15
+           ASC Jeanne d'Arc               v Compagnie Sucrière Sénégalaise  3-0
+           Casa Sports                    v ASC HLM                         0-0
+           Dakar Université Club          v Renaissance Sportive de Yoff    1-2
+           ASAC Ndiambour                 v Union Sportive de Gorée         1-1
+           US Rail de Thiès               v Guédiawaye FC                   1-1
+           ASC Saloum                     v ASC Sonacos                     2-0
+           ETICS de Mboro                 v US Ouakam                       1-0
+           AS Douanes                     v Stade de Mbour                  3-0
+  Thu Jul 21
+           ASC Diaraf                     v Port Autonome de Dakar          0-1
+
+▪ Matchday 20
+  Sun Jun 19
+           ASC Sonacos                    v AS Douanes                      0-1
+           US Ouakam                      v Dakar Université Club           0-0
+           Stade de Mbour                 v ASAC Ndiambour                  0-0
+           Guédiawaye FC                  v Casa Sports                     1-0
+           Compagnie Sucrière Sénégalaise v ASC Saloum                      1-0
+           ASC HLM                        v ASC Jeanne d'Arc                0-0
+  Mon Jun 20
+           Renaissance Sportive de Yoff   v ASC Diaraf                      0-0
+           Union Sportive de Gorée        v US Rail de Thiès                0-1
+           Port Autonome de Dakar         v ETICS de Mboro                  3-1
+
+▪ Matchday 21
+  Fri Jun 24
+           ASC Diaraf                     v Guédiawaye FC                   2-0
+           US Ouakam                      v Renaissance Sportive de Yoff    3-3
+  Sat Jun 25
+           AS Douanes                     v Compagnie Sucrière Sénégalaise  2-0
+  Sun Jun 26
+           US Rail de Thiès               v ASC Saloum                      1-0
+           Casa Sports                    v Port Autonome de Dakar          0-2
+           ETICS de Mboro                 v Union Sportive de Gorée         0-2
+           ASAC Ndiambour                 v ASC HLM                         1-2
+  Mon Jun 27
+           ASC Jeanne d'Arc               v Stade de Mbour                  2-1
+           Dakar Université Club          v ASC Sonacos                     2-0
+
+▪ Matchday 22
+  Wed Jun 29
+           ASC HLM                        v ASC Diaraf                      1-1
+  Thu Jun 30
+           Guédiawaye FC                  v ETICS de Mboro                  1-1
+           Port Autonome de Dakar         v US Ouakam                       1-0
+           Renaissance Sportive de Yoff   v Casa Sports                     0-0
+           Compagnie Sucrière Sénégalaise v ASAC Ndiambour                  1-2
+           ASC Saloum                     v AS Douanes                      0-3
+           Union Sportive de Gorée        v Dakar Université Club           0-2
+           ASC Sonacos                    v ASC Jeanne d'Arc                1-1
+           Stade de Mbour                 v US Rail de Thiès                1-2
+
+▪ Matchday 23
+  Sun Jul 3
+           ETICS de Mboro                 v ASC HLM                         0-0
+  Mon Jul 4
+           US Rail de Thiès               v ASC Sonacos                     1-1
+           US Ouakam                      v Guédiawaye FC                   4-1
+           ASAC Ndiambour                 v ASC Saloum                      1-0
+           ASC Diaraf                     v Union Sportive de Gorée         0-0
+  Tue Jul 5
+           Port Autonome de Dakar         v Renaissance Sportive de Yoff    1-0
+           ASC Jeanne d'Arc               v AS Douanes                      1-1
+           Dakar Université Club          v Compagnie Sucrière Sénégalaise  0-1
+  Wed Jul 6
+           Casa Sports                    v Stade de Mbour                  0-0
+
+▪ Matchday 24
+  Wed Jul 13
+           Renaissance Sportive de Yoff   v ETICS de Mboro                  3-1
+           Guédiawaye FC                  v Port Autonome de Dakar          0-1
+           ASC Sonacos                    v ASC Diaraf                      0-0
+           AS Douanes                     v ASAC Ndiambour                  0-0
+           Stade de Mbour                 v Dakar Université Club           1-2
+           ASC HLM                        v US Rail de Thiès                3-0
+  Wed Jul 20
+           ASC Saloum                     v ASC Jeanne d'Arc                2-1
+           Compagnie Sucrière Sénégalaise v US Ouakam                       3-0
+  Thu Jul 21
+           Union Sportive de Gorée        v Casa Sports                     1-1
+
+▪ Matchday 25
+  Sat Jul 16
+           Dakar Université Club          v ASC HLM                         1-2
+           ASC Diaraf                     v Stade de Mbour                  1-0
+  Sun Jul 17
+           Casa Sports                    v ASC Sonacos                     0-2
+           ETICS de Mboro                 v Compagnie Sucrière Sénégalaise  1-5
+           US Ouakam                      v ASC Saloum                      0-0
+           ASC Jeanne d'Arc               v ASAC Ndiambour                  1-0
+  Mon Jul 18
+           Port Autonome de Dakar         v Union Sportive de Gorée         0-1
+           Renaissance Sportive de Yoff   v Guédiawaye FC                   0-1
+           US Rail de Thiès               v AS Douanes                      2-2
+
+▪ Matchday 26
+  Sat Jul 23
+           ASC Sonacos                    v ETICS de Mboro                  3-1
+           AS Douanes                     v Dakar Université Club           2-2
+           Stade de Mbour                 v US Ouakam                       1-1
+  Sun Jul 24
+           ASC Saloum                     v Casa Sports                     0-1
+           ASC HLM                        v Port Autonome de Dakar          1-2
+           Compagnie Sucrière Sénégalaise v ASC Diaraf                      0-0
+           ASAC Ndiambour                 v US Rail de Thiès                2-1
+           Union Sportive de Gorée        v Renaissance Sportive de Yoff    1-1
+  Sun Sep 18
+           Guédiawaye FC                  v ASC Jeanne d'Arc                1-2
+
+▪ Matchday 27
+  Sat Jul 30
+           Dakar Université Club          v ASAC Ndiambour                  0-1
+           ASC Diaraf                     v ASC Saloum                      2-0
+  Sun Jul 31
+           Casa Sports                    v ASC Jeanne d'Arc                2-1
+           Guédiawaye FC                  v Union Sportive de Gorée         1-1
+  Mon Aug 1
+           ETICS de Mboro                 v AS Douanes                      1-0
+           Renaissance Sportive de Yoff   v ASC HLM                         0-3
+           US Ouakam                      v ASC Sonacos                     1-1
+           Port Autonome de Dakar         v Stade de Mbour                  0-0
+  Thu Aug 18
+           US Rail de Thiès               v Compagnie Sucrière Sénégalaise  1-1
+
+▪ Matchday 28
+  Mon Aug 8
+           ASAC Ndiambour                 v Casa Sports                     0-1
+  Wed Aug 10
+           ASC HLM                        v Guédiawaye FC                   2-0
+           ASC Jeanne d'Arc               v US Rail de Thiès                0-1
+           Compagnie Sucrière Sénégalaise v Renaissance Sportive de Yoff    0-1
+  Thu Aug 11
+           AS Douanes                     v ASC Diaraf                      0-1
+           Union Sportive de Gorée        v US Ouakam                       1-0
+           Stade de Mbour                 v ETICS de Mboro                  2-2
+  Thu Aug 18
+           ASC Sonacos                    v Port Autonome de Dakar          2-0
+           ASC Saloum                     v Dakar Université Club           0-1
+
+▪ Matchday 29
+  Sun Aug 14
+           US Ouakam                      v AS Douanes                      1-1
+           Dakar Université Club          v ASC Jeanne d'Arc                2-1
+           Guédiawaye FC                  v Stade de Mbour                  1-2
+           ETICS de Mboro                 v ASC Saloum                      0-1
+           Casa Sports                    v US Rail de Thiès                2-0
+  Mon Aug 15
+           ASC Diaraf                     v ASAC Ndiambour                  0-1
+           Renaissance Sportive de Yoff   v ASC Sonacos                     2-0
+  Thu Aug 25
+           Union Sportive de Gorée        v ASC HLM                         0-2
+           Port Autonome de Dakar         v Compagnie Sucrière Sénégalaise  1-1
+
+▪ Matchday 30
+  Sun Aug 21
+           ASC Jeanne d'Arc               v ASC Diaraf                      2-2
+           Compagnie Sucrière Sénégalaise v Union Sportive de Gorée         2-0
+           ASC Sonacos                    v Guédiawaye FC                   0-1
+           ASC Saloum                     v Port Autonome de Dakar          2-2
+           Stade de Mbour                 v Renaissance Sportive de Yoff    1-1
+           ASC HLM                        v US Ouakam                       1-0
+  Sun Aug 28
+           AS Douanes                     v Casa Sports                     0-1
+  Sun Sep 11
+           ASAC Ndiambour                 v ETICS de Mboro                  2-1
+  Sun Sep 18
+           US Rail de Thiès               v Dakar Université Club           2-2
+
+▪ Matchday 31
+  Sat Aug 27
+           ASC Diaraf                     v US Rail de Thiès                5-0
+           US Ouakam                      v ASAC Ndiambour                  1-1
+           ETICS de Mboro                 v ASC Jeanne d'Arc                0-2
+  Sun Aug 28
+           Renaissance Sportive de Yoff   v ASC Saloum                      2-2
+           ASC HLM                        v Stade de Mbour                  0-1
+  Mon Aug 29
+           Union Sportive de Gorée        v ASC Sonacos                     2-0
+  Sun Sep 11
+           Casa Sports                    v Dakar Université Club           0-3
+  Mon Sep 12
+           Guédiawaye FC                  v Compagnie Sucrière Sénégalaise  0-0
+  Sun Sep 18
+           Port Autonome de Dakar         v AS Douanes                      0-2
+
+▪ Matchday 32
+  Wed Aug 31
+           ASC Jeanne d'Arc               v US Ouakam                       2-0
+           Dakar Université Club          v ASC Diaraf                      1-1
+           US Rail de Thiès               v ETICS de Mboro                  1-2
+           ASAC Ndiambour                 v Port Autonome de Dakar          1-1
+  Thu Sep 1
+           Compagnie Sucrière Sénégalaise v Casa Sports                     2-1
+           AS Douanes                     v Renaissance Sportive de Yoff    1-0
+  Fri Sep 2
+           Stade de Mbour                 v Union Sportive de Gorée         0-1
+  Thu Sep 8
+           ASC Sonacos                    v ASC HLM                         0-0
+           ASC Saloum                     v Guédiawaye FC                   0-1
+
+▪ Matchday 33
+  Wed Sep 21
+           Renaissance Sportive de Yoff   v ASAC Ndiambour                  3-0
+           Stade de Mbour                 v ASC Sonacos                     0-0
+           US Ouakam                      v US Rail de Thiès                1-4
+           Casa Sports                    v ASC Diaraf                      0-1
+           ETICS de Mboro                 v Dakar Université Club           0-3
+  Thu Sep 22
+           Guédiawaye FC                  v AS Douanes                      0-2
+           Union Sportive de Gorée        v ASC Saloum                      1-1
+           Port Autonome de Dakar         v ASC Jeanne d'Arc                3-3
+           ASC HLM                        v Compagnie Sucrière Sénégalaise  2-1
+
+▪ Matchday 34
+  Sat Oct 1
+           AS Douanes                     v Union Sportive de Gorée         0-1
+           Dakar Université Club          v Guédiawaye FC                   1-1
+           ASC Diaraf                     v ETICS de Mboro                  2-0 [awarded]
+           ASAC Ndiambour                 v ASC Sonacos                     0-2
+           Casa Sports                    v US Ouakam                       3-0
+           ASC Jeanne d'Arc               v Renaissance Sportive de Yoff    1-2
+           ASC Saloum                     v ASC HLM                         0-0
+           US Rail de Thiès               v Port Autonome de Dakar          1-1
+           Compagnie Sucrière Sénégalaise v Stade de Mbour                  1-2

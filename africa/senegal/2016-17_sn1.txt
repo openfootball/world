@@ -1,0 +1,292 @@
+= Senegal | Ligue 1 2016/2017
+
+# Date       Fri Nov 04 2016 - Sat Jun 24 2017 (232d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tabless/sene2017.html
+
+
+▪ Matchday 1
+  Fri Nov 4 2016
+           ASC Niary Tally         v AS Douanes               1-0
+  Sat Nov 5
+           Génération Foot         v Casa Sports              1-2
+           Diambars FC             v ASC Jaraaf               1-3
+           Teungueth FC            v ASC La Linguère          3-1
+           US Ouakam               v Mbour Petite Côte        1-1
+  Sun Nov 6
+           ASAC Ndiambour          v Guédiawaye FC            1-1
+           Stade de Mbour          v Union Sportive de Gorée  0-1
+
+▪ Matchday 2
+  Sun Nov 13
+           AS Douanes              v Stade de Mbour           1-2
+           Guédiawaye FC           v ASC Niary Tally          1-0
+           ASC La Linguère         v Génération Foot          3-4
+           Mbour Petite Côte       v Diambars FC              1-1
+           Casa Sports             v ASAC Ndiambour           4-1
+           ASC Jaraaf              v Teungueth FC             1-0
+  Mon Nov 14
+           Union Sportive de Gorée v US Ouakam                1-1
+
+▪ Matchday 3
+  Tue Nov 22
+           Union Sportive de Gorée v AS Douanes               1-1
+           Génération Foot         v ASC Jaraaf               1-1
+           Diambars FC             v US Ouakam                2-1
+           ASAC Ndiambour          v ASC La Linguère          0-0
+           Teungueth FC            v Mbour Petite Côte        3-0
+           ASC Niary Tally         v Casa Sports              4-0
+           Stade de Mbour          v Guédiawaye FC            2-0
+
+▪ Matchday 4
+  Sat Nov 26
+           US Ouakam               v Teungueth FC             2-0
+           Diambars FC             v Union Sportive de Gorée  1-0
+           Casa Sports             v Stade de Mbour           1-0
+           ASC Jaraaf              v ASAC Ndiambour           5-2
+  Sun Nov 27
+           Guédiawaye FC           v AS Douanes               1-4
+           ASC La Linguère         v ASC Niary Tally          1-1
+           Mbour Petite Côte       v Génération Foot          0-0
+
+▪ Matchday 5
+  Sat Dec 3
+           Union Sportive de Gorée v Guédiawaye FC            1-1
+           Génération Foot         v US Ouakam                2-1
+           Teungueth FC            v Diambars FC              0-1
+           ASC Niary Tally         v ASC Jaraaf               1-0
+  Sun Dec 4
+           ASAC Ndiambour          v Mbour Petite Côte        1-2
+           AS Douanes              v Casa Sports              1-0
+  Mon Dec 5
+           Stade de Mbour          v ASC La Linguère          1-0
+
+▪ Matchday 6
+  Wed Dec 14
+           US Ouakam               v ASAC Ndiambour           2-2
+           Diambars FC             v Génération Foot          1-1
+           ASC La Linguère         v AS Douanes               2-0
+           Teungueth FC            v Union Sportive de Gorée  0-0
+           Mbour Petite Côte       v ASC Niary Tally          1-1
+           ASC Jaraaf              v Stade de Mbour           1-1
+  Wed May 3 2017
+           Casa Sports             v Guédiawaye FC            0-3 [awarded]
+
+▪ Matchday 7
+  Sun Dec 18 2016
+           ASC Niary Tally         v US Ouakam                0-1
+           Génération Foot         v Teungueth FC             3-0
+           ASAC Ndiambour          v Diambars FC              1-1
+           Guédiawaye FC           v ASC La Linguère          1-0
+           Union Sportive de Gorée v Casa Sports              1-1
+           Stade de Mbour          v Mbour Petite Côte        1-1
+  Mon Dec 19
+           AS Douanes              v ASC Jaraaf               0-1
+
+▪ Matchday 8
+  Fri Dec 23
+           ASC Jaraaf              v Guédiawaye FC            0-1
+           Génération Foot         v Union Sportive de Gorée  2-0
+           Diambars FC             v ASC Niary Tally          0-0
+           Mbour Petite Côte       v AS Douanes               1-2
+           ASC La Linguère         v Casa Sports              1-1
+           Teungueth FC            v ASAC Ndiambour           2-2
+           US Ouakam               v Stade de Mbour           0-0
+
+▪ Matchday 9
+  Thu Dec 29
+           Stade de Mbour          v Diambars FC              0-0
+           ASC Niary Tally         v Teungueth FC             5-1
+  Fri Dec 30
+           AS Douanes              v US Ouakam                2-1
+           ASAC Ndiambour          v Génération Foot          1-2
+           Guédiawaye FC           v Mbour Petite Côte        4-2
+           Casa Sports             v ASC Jaraaf               2-0
+           Union Sportive de Gorée v ASC La Linguère          0-1
+
+▪ Matchday 10
+  Sat Jan 7 2017
+           Génération Foot         v ASC Niary Tally          2-0
+           Diambars FC             v AS Douanes               3-1
+           Mbour Petite Côte       v Casa Sports              1-0
+  Sun Jan 8
+           ASC Jaraaf              v ASC La Linguère          1-0
+           ASAC Ndiambour          v Union Sportive de Gorée  2-1
+           Teungueth FC            v Stade de Mbour           2-0
+           US Ouakam               v Guédiawaye FC            1-3
+
+▪ Matchday 11
+  Sun Feb 19
+           AS Douanes              v Teungueth FC             1-1
+           ASC La Linguère         v Mbour Petite Côte        3-1
+           Guédiawaye FC           v Diambars FC              0-1
+           Stade de Mbour          v Génération Foot          2-0
+           Casa Sports             v US Ouakam                1-0
+  Wed Mar 1
+           ASC Niary Tally         v ASAC Ndiambour           4-1
+           Union Sportive de Gorée v ASC Jaraaf               0-0
+
+▪ Matchday 12
+  Sat Feb 25
+           US Ouakam               v ASC La Linguère          1-1
+           Diambars FC             v Casa Sports              1-1
+           Génération Foot         v AS Douanes               4-1
+           Teungueth FC            v Guédiawaye FC            0-1
+           ASAC Ndiambour          v Stade de Mbour           1-0
+           ASC Niary Tally         v Union Sportive de Gorée  0-0
+  Sun Feb 26
+           Mbour Petite Côte       v ASC Jaraaf               0-0
+
+▪ Matchday 13
+  Sat Mar 4
+           Union Sportive de Gorée v Mbour Petite Côte        1-2
+           Casa Sports             v Teungueth FC             1-0
+           ASC La Linguère         v Diambars FC              0-0
+           AS Douanes              v ASAC Ndiambour           0-0
+  Sun Mar 5
+           Guédiawaye FC           v Génération Foot          1-1
+           Stade de Mbour          v ASC Niary Tally          0-1
+  Mon Mar 6
+           ASC Jaraaf              v US Ouakam                3-1
+
+▪ Matchday 14
+  Sat Mar 18
+           AS Douanes              v ASC Niary Tally          1-1
+           Casa Sports             v Génération Foot          0-1
+           ASC Jaraaf              v Diambars FC              2-1
+  Sun Mar 19
+           ASC La Linguère         v Teungueth FC             2-4
+           Guédiawaye FC           v ASAC Ndiambour           0-0
+           Mbour Petite Côte       v US Ouakam                1-0
+           Union Sportive de Gorée v Stade de Mbour           0-0
+
+▪ Matchday 15
+  Sat Mar 25
+           US Ouakam               v Union Sportive de Gorée  0-0
+           Génération Foot         v ASC La Linguère          2-0
+           Teungueth FC            v ASC Jaraaf               1-0
+           Diambars FC             v Mbour Petite Côte        0-1
+           ASC Niary Tally         v Guédiawaye FC            0-1
+  Sun Mar 26
+           ASAC Ndiambour          v Casa Sports              2-3
+           Stade de Mbour          v AS Douanes               0-0
+
+▪ Matchday 16
+  Sat Apr 1
+           US Ouakam               v Diambars FC              2-1
+           Casa Sports             v ASC Niary Tally          2-2
+           Guédiawaye FC           v Stade de Mbour           1-0
+           ASC Jaraaf              v Génération Foot          2-3
+  Sun Apr 2
+           ASC La Linguère         v ASAC Ndiambour           2-0
+           Mbour Petite Côte       v Teungueth FC             1-1
+  Wed Apr 5
+           AS Douanes              v Union Sportive de Gorée  3-1
+
+▪ Matchday 17
+  Sat Apr 8
+           Génération Foot         v Mbour Petite Côte        2-0
+           Teungueth FC            v US Ouakam                1-1
+           ASC Niary Tally         v ASC La Linguère          1-0
+  Sun Apr 9
+           ASAC Ndiambour          v ASC Jaraaf               1-2
+           Stade de Mbour          v Casa Sports              2-1
+  Mon Apr 10
+           Union Sportive de Gorée v Diambars FC              0-0
+           AS Douanes              v Guédiawaye FC            1-1
+
+▪ Matchday 18
+  Sat Apr 15
+           US Ouakam               v Génération Foot          1-0
+           Mbour Petite Côte       v ASAC Ndiambour           0-1
+           Diambars FC             v Teungueth FC             2-1
+           Casa Sports             v AS Douanes               0-0
+           ASC La Linguère         v Stade de Mbour           1-1
+           Guédiawaye FC           v Union Sportive de Gorée  1-1
+           ASC Jaraaf              v ASC Niary Tally          0-2
+
+▪ Matchday 19
+  Sat Apr 22
+           ASC Niary Tally         v Mbour Petite Côte        1-3
+           Génération Foot         v Diambars FC              1-1
+           AS Douanes              v ASC La Linguère          1-2
+  Sun Apr 23
+           Stade de Mbour          v ASC Jaraaf               1-2
+           Guédiawaye FC           v Casa Sports              0-1
+           ASAC Ndiambour          v US Ouakam                0-1
+           Union Sportive de Gorée v Teungueth FC             3-0
+
+▪ Matchday 20
+  Sat May 6
+           ASC Jaraaf              v AS Douanes               2-2
+           US Ouakam               v ASC Niary Tally          1-1
+           Teungueth FC            v Génération Foot          0-2
+           Casa Sports             v Union Sportive de Gorée  1-0
+           Diambars FC             v ASAC Ndiambour           2-3
+           Mbour Petite Côte       v Stade de Mbour           1-3
+  Sun May 7
+           ASC La Linguère         v Guédiawaye FC            0-2
+
+▪ Matchday 21
+  Sat May 13
+           Casa Sports             v ASC La Linguère          0-0
+           AS Douanes              v Mbour Petite Côte        2-2
+  Sun May 14
+           Union Sportive de Gorée v Génération Foot          1-2
+           Guédiawaye FC           v ASC Jaraaf               2-0
+           ASAC Ndiambour          v Teungueth FC             1-1
+           Stade de Mbour          v US Ouakam                1-1
+           ASC Niary Tally         v Diambars FC              0-0
+
+▪ Matchday 22
+  Sat May 20
+           US Ouakam               v AS Douanes               0-1
+           ASC Jaraaf              v Casa Sports              6-0
+  Sun May 21
+           Génération Foot         v ASAC Ndiambour           5-0
+           Teungueth FC            v ASC Niary Tally          0-0
+           Diambars FC             v Stade de Mbour           2-1
+           ASC La Linguère         v Union Sportive de Gorée  3-1
+           Mbour Petite Côte       v Guédiawaye FC            1-1
+
+▪ Matchday 23
+  Fri Jun 2
+           ASC Niary Tally         v Génération Foot          2-2
+  Sun Jun 4
+           Union Sportive de Gorée v ASAC Ndiambour           0-1
+           AS Douanes              v Diambars FC              1-3
+           Guédiawaye FC           v US Ouakam                0-0
+           ASC La Linguère         v ASC Jaraaf               0-0
+           Casa Sports             v Mbour Petite Côte        3-1
+           Stade de Mbour          v Teungueth FC             0-0
+
+▪ Matchday 24
+  Sun Jun 11
+           Génération Foot         v Stade de Mbour           4-2
+           ASC Jaraaf              v Union Sportive de Gorée  1-2
+           ASAC Ndiambour          v ASC Niary Tally          2-0
+           Diambars FC             v Guédiawaye FC            0-1
+           Teungueth FC            v AS Douanes               1-1
+           Mbour Petite Côte       v ASC La Linguère          2-1
+           US Ouakam               v Casa Sports              0-0
+
+▪ Matchday 25
+  Sun Jun 18
+           ASC Jaraaf              v Mbour Petite Côte        4-1
+           Union Sportive de Gorée v ASC Niary Tally          3-1
+           AS Douanes              v Génération Foot          1-2
+           Casa Sports             v Diambars FC              2-5
+           ASC La Linguère         v US Ouakam                0-1
+           Guédiawaye FC           v Teungueth FC             1-2
+           Stade de Mbour          v ASAC Ndiambour           1-0
+
+▪ Matchday 26
+  Sat Jun 24
+           Diambars FC             v ASC La Linguère          3-0
+           Génération Foot         v Guédiawaye FC            3-0
+           Mbour Petite Côte       v Union Sportive de Gorée  2-0
+           ASAC Ndiambour          v AS Douanes               0-0
+           ASC Niary Tally         v Stade de Mbour           2-1
+           US Ouakam               v ASC Jaraaf               1-0
+           Teungueth FC            v Casa Sports              0-0
