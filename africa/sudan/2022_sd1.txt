@@ -1,0 +1,368 @@
+= Sudan | Premier League 2022
+
+# Date       Tue Feb 08 2022 - Tue Jul 26 2022 (168d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tabless/soed2022.html
+# Left out   Al-Hilal Omdurman v Al-Ahli Khartoum  2022-03-04 (cancelled)
+# Left out   Al-Merreikh Omdurman v Hay Al-Wadi Nyala  2022-06-17 (abandoned)
+
+
+▪ Matchday 1
+  Tue Feb 8 2022
+           Al-Ahli Shandi         v Hay Al-Wadi Nyala       1-0
+           Al-Hilal Al-Fasher     v Hay Al-Arab Port Sudan  0-0
+           Al-Hilal Obayed        v Al-Ahli Khartoum        2-0
+           Kober Khartoum         v Al-Khartoum SC          1-1
+           Al-Merreikh Omdurman   v Al-Hilal Port Sudan     3-0
+           Al-Amal Atbara         v Tuti Khartoum           0-0
+           Al-Ahli Merowe         v Wad Nobawi              0-0
+  Sat Apr 9
+           Al-Shorta Al-Qadarif   v Al-Hilal Omdurman       0-2
+
+▪ Matchday 2
+  Fri Feb 11
+           Al-Hilal Port Sudan    v Kober Khartoum          1-1
+           Al-Ahli Khartoum       v Al-Hilal Al-Fasher      0-0
+           Wad Nobawi             v Al-Ahli Shandi          0-0
+           Hay Al-Arab Port Sudan v Al-Hilal Obayed         0-2
+           Al-Khartoum SC         v Al-Merreikh Omdurman    0-3
+           Hay Al-Wadi Nyala      v Al-Ahli Merowe          4-2
+           Tuti Khartoum          v Al-Shorta Al-Qadarif    0-0
+  Tue Apr 12
+           Al-Hilal Omdurman      v Al-Amal Atbara          2-1
+
+▪ Matchday 3
+  Tue Feb 15
+           Al-Ahli Shandi         v Tuti Khartoum           0-1
+           Al-Ahli Khartoum       v Al-Khartoum SC          2-1
+           Al-Hilal Al-Fasher     v Al-Shorta Al-Qadarif    3-2
+           Kober Khartoum         v Hay Al-Wadi Nyala       2-1
+           Hay Al-Arab Port Sudan v Al-Hilal Port Sudan     0-1
+           Al-Hilal Obayed        v Al-Amal Atbara          0-0
+  Fri Apr 15
+           Al-Ahli Merowe         v Al-Hilal Omdurman       1-1
+  Sat Apr 16
+           Al-Merreikh Omdurman   v Wad Nobawi              2-0
+
+▪ Matchday 4
+  Fri Feb 18
+           Al-Khartoum SC         v Hay Al-Arab Port Sudan  0-3
+           Al-Shorta Al-Qadarif   v Al-Hilal Obayed         2-0
+           Al-Amal Atbara         v Al-Hilal Al-Fasher      2-0
+           Al-Hilal Port Sudan    v Al-Ahli Khartoum        0-0
+           Wad Nobawi             v Kober Khartoum          1-0
+           Tuti Khartoum          v Al-Ahli Merowe          1-2
+  Wed Apr 13
+           Hay Al-Wadi Nyala      v Al-Merreikh Omdurman    1-4
+  Mon Apr 18
+           Al-Hilal Omdurman      v Al-Ahli Shandi          3-1
+
+▪ Matchday 5
+  Tue Feb 22
+           Hay Al-Arab Port Sudan v Hay Al-Wadi Nyala       0-2
+           Al-Hilal Al-Fasher     v Al-Ahli Shandi          0-1
+           Al-Shorta Al-Qadarif   v Al-Hilal Port Sudan     1-4
+           Al-Amal Atbara         v Al-Khartoum SC          1-3
+           Al-Ahli Khartoum       v Wad Nobawi              1-0
+           Al-Hilal Obayed        v Al-Ahli Merowe          0-2
+  Tue Apr 19
+           Al-Merreikh Omdurman   v Tuti Khartoum           2-1
+  Wed Apr 27
+           Kober Khartoum         v Al-Hilal Omdurman       0-1
+
+▪ Matchday 6
+  Fri Feb 25
+           Al-Ahli Shandi         v Al-Hilal Obayed         1-0
+           Wad Nobawi             v Hay Al-Arab Port Sudan  0-0
+           Tuti Khartoum          v Kober Khartoum          1-1
+           Al-Khartoum SC         v Al-Shorta Al-Qadarif    2-1
+           Al-Hilal Port Sudan    v Al-Amal Atbara          0-0
+           Hay Al-Wadi Nyala      v Al-Ahli Khartoum        0-0
+           Al-Ahli Merowe         v Al-Hilal Al-Fasher      1-0
+  Sat May 14
+           Al-Hilal Omdurman      v Al-Merreikh Omdurman    0-0
+
+▪ Matchday 7
+  Tue Mar 1
+           Al-Hilal Obayed        v Kober Khartoum          0-1
+           Al-Shorta Al-Qadarif   v Al-Ahli Shandi          2-0
+           Wad Nobawi             v Al-Khartoum SC          2-2
+           Hay Al-Arab Port Sudan v Al-Hilal Omdurman       1-2
+           Al-Ahli Khartoum       v Tuti Khartoum           2-1
+           Al-Amal Atbara         v Al-Ahli Merowe          2-1
+           Hay Al-Wadi Nyala      v Al-Hilal Port Sudan     0-0
+  Fri Apr 22
+           Al-Hilal Al-Fasher     v Al-Merreikh Omdurman    1-1
+
+▪ Matchday 8
+  Fri Mar 4
+           Al-Amal Atbara         v Al-Ahli Shandi          0-0
+           Al-Hilal Port Sudan    v Wad Nobawi              1-0
+           Al-Hilal Al-Fasher     v Kober Khartoum          1-0
+           Tuti Khartoum          v Hay Al-Arab Port Sudan  0-0
+           Al-Khartoum SC         v Hay Al-Wadi Nyala       1-2
+           Al-Shorta Al-Qadarif   v Al-Ahli Merowe          1-1
+  Mon Apr 25
+           Al-Hilal Obayed        v Al-Merreikh Omdurman    0-2
+  Sat Jun 11
+           Al-Hilal Omdurman      v Al-Ahli Khartoum        1-0
+
+▪ Matchday 9
+  Mon Mar 7
+           Al-Hilal Obayed        v Al-Hilal Omdurman       0-3
+  Tue Mar 8
+           Al-Hilal Port Sudan    v Al-Ahli Merowe          1-1
+           Al-Hilal Al-Fasher     v Tuti Khartoum           0-1
+           Wad Nobawi             v Al-Shorta Al-Qadarif    0-0
+           Hay Al-Arab Port Sudan v Kober Khartoum          4-1
+           Al-Khartoum SC         v Al-Ahli Shandi          0-1
+           Hay Al-Wadi Nyala      v Al-Amal Atbara          1-2
+  Thu Apr 28
+           Al-Ahli Khartoum       v Al-Merreikh Omdurman    0-0
+
+▪ Matchday 10
+  Fri Mar 11
+           Al-Ahli Shandi         v Al-Hilal Port Sudan     1-0
+           Al-Shorta Al-Qadarif   v Hay Al-Wadi Nyala       0-0
+           Kober Khartoum         v Al-Ahli Khartoum        0-2
+           Al-Ahli Merowe         v Al-Khartoum SC          2-1
+           Al-Amal Atbara         v Wad Nobawi              0-2
+           Tuti Khartoum          v Al-Hilal Obayed         1-0
+  Wed Apr 6
+           Al-Hilal Omdurman      v Al-Hilal Al-Fasher      2-1
+  Fri May 6
+           Al-Merreikh Omdurman   v Hay Al-Arab Port Sudan  2-0
+
+▪ Matchday 11
+  Tue Mar 15
+           Al-Khartoum SC         v Tuti Khartoum           1-2
+           Al-Ahli Khartoum       v Al-Amal Atbara          3-1
+           Al-Hilal Al-Fasher     v Wad Nobawi              3-1
+           Kober Khartoum         v Al-Ahli Merowe          2-2
+           Hay Al-Arab Port Sudan v Al-Shorta Al-Qadarif    1-0
+           Al-Hilal Obayed        v Hay Al-Wadi Nyala       1-0
+  Thu Apr 7
+           Al-Merreikh Omdurman   v Al-Ahli Shandi          3-1
+  Sat Apr 30
+           Al-Hilal Port Sudan    v Al-Hilal Omdurman       0-1
+
+▪ Matchday 12
+  Fri Mar 18
+           Al-Ahli Shandi         v Kober Khartoum          0-1
+           Al-Shorta Al-Qadarif   v Al-Ahli Khartoum        1-1
+           Wad Nobawi             v Al-Hilal Obayed         2-1
+           Tuti Khartoum          v Al-Hilal Port Sudan     0-1
+           Al-Amal Atbara         v Hay Al-Arab Port Sudan  1-1
+           Hay Al-Wadi Nyala      v Al-Hilal Al-Fasher      0-0
+  Sun Apr 10
+           Al-Ahli Merowe         v Al-Merreikh Omdurman    1-3
+  Fri May 6
+           Al-Hilal Omdurman      v Al-Khartoum SC          4-1
+
+▪ Matchday 13
+  Tue Mar 22
+           Hay Al-Arab Port Sudan v Al-Ahli Merowe          0-0
+           Al-Hilal Al-Fasher     v Al-Khartoum SC          1-0
+           Kober Khartoum         v Al-Amal Atbara          0-0
+           Tuti Khartoum          v Wad Nobawi              1-1
+           Al-Merreikh Omdurman   v Al-Shorta Al-Qadarif    1-0
+           Al-Ahli Khartoum       v Al-Ahli Shandi          0-1
+           Al-Hilal Obayed        v Al-Hilal Port Sudan     1-3
+  Thu Apr 21
+           Al-Hilal Omdurman      v Hay Al-Wadi Nyala       1-0
+
+▪ Matchday 14
+  Fri Mar 25
+           Al-Hilal Port Sudan    v Al-Hilal Al-Fasher      1-2
+           Al-Shorta Al-Qadarif   v Kober Khartoum          2-1
+           Al-Ahli Merowe         v Al-Ahli Khartoum        3-0
+           Al-Khartoum SC         v Al-Hilal Obayed         1-1
+           Al-Amal Atbara         v Al-Merreikh Omdurman    1-1
+           Al-Ahli Shandi         v Hay Al-Arab Port Sudan  1-1
+           Hay Al-Wadi Nyala      v Tuti Khartoum           0-3 [awarded]
+  Sun Apr 24
+           Wad Nobawi             v Al-Hilal Omdurman       1-2
+
+▪ Matchday 15
+  Tue Mar 29
+           Al-Hilal Al-Fasher     v Al-Hilal Obayed         1-1
+           Wad Nobawi             v Hay Al-Wadi Nyala       2-1
+           Al-Khartoum SC         v Al-Hilal Port Sudan     2-3
+           Al-Amal Atbara         v Al-Shorta Al-Qadarif    2-1
+           Al-Ahli Merowe         v Al-Ahli Shandi          0-2
+  Wed Mar 30
+           Al-Ahli Khartoum       v Hay Al-Arab Port Sudan  0-1
+  Mon May 9
+           Kober Khartoum         v Al-Merreikh Omdurman    0-2
+  Tue May 10
+           Tuti Khartoum          v Al-Hilal Omdurman       1-1
+
+▪ Matchday 16
+  Tue May 17
+           Hay Al-Wadi Nyala      v Al-Ahli Shandi          0-1
+           Hay Al-Arab Port Sudan v Al-Hilal Al-Fasher      0-1
+           Al-Khartoum SC         v Kober Khartoum          2-3
+           Al-Hilal Port Sudan    v Al-Merreikh Omdurman    0-0
+           Al-Ahli Khartoum       v Al-Hilal Obayed         1-0
+           Tuti Khartoum          v Al-Amal Atbara          1-0
+           Wad Nobawi             v Al-Ahli Merowe          1-1
+           Al-Hilal Omdurman      v Al-Shorta Al-Qadarif    5-0
+
+▪ Matchday 17
+  Fri May 20
+           Al-Amal Atbara         v Al-Hilal Omdurman       0-7
+           Al-Hilal Al-Fasher     v Al-Ahli Khartoum        0-3
+           Al-Ahli Merowe         v Hay Al-Wadi Nyala       1-1
+           Al-Shorta Al-Qadarif   v Tuti Khartoum           0-0
+           Al-Merreikh Omdurman   v Al-Khartoum SC          2-2
+           Kober Khartoum         v Al-Hilal Port Sudan     1-0
+           Al-Ahli Shandi         v Wad Nobawi              1-1
+           Al-Hilal Obayed        v Hay Al-Arab Port Sudan  2-1
+
+▪ Matchday 18
+  Tue Jun 14
+           Al-Khartoum SC         v Al-Ahli Khartoum        0-0
+           Al-Shorta Al-Qadarif   v Al-Hilal Al-Fasher      2-0
+           Wad Nobawi             v Al-Merreikh Omdurman    0-1
+           Al-Hilal Port Sudan    v Hay Al-Arab Port Sudan  0-0
+           Hay Al-Wadi Nyala      v Kober Khartoum          1-0
+           Al-Amal Atbara         v Al-Hilal Obayed         0-1
+           Al-Hilal Omdurman      v Al-Ahli Merowe          2-1
+  Wed Jun 15
+           Tuti Khartoum          v Al-Ahli Shandi          2-1
+
+▪ Matchday 19
+  Fri Jun 17
+           Al-Hilal Al-Fasher     v Al-Amal Atbara          2-2
+           Hay Al-Arab Port Sudan v Al-Khartoum SC          0-0
+           Kober Khartoum         v Wad Nobawi              0-0
+           Al-Hilal Obayed        v Al-Shorta Al-Qadarif    1-3
+           Al-Ahli Khartoum       v Al-Hilal Port Sudan     0-2
+  Sat Jun 18
+           Al-Ahli Shandi         v Al-Hilal Omdurman       1-2
+           Al-Merreikh Omdurman   v Hay Al-Wadi Nyala       0-0
+           Al-Ahli Merowe         v Tuti Khartoum           2-0
+
+▪ Matchday 20
+  Tue Jun 21
+           Hay Al-Wadi Nyala      v Hay Al-Arab Port Sudan  0-0
+           Al-Ahli Shandi         v Al-Hilal Al-Fasher      0-1
+           Al-Ahli Merowe         v Al-Hilal Obayed         1-0
+           Tuti Khartoum          v Al-Merreikh Omdurman    1-2
+           Al-Hilal Port Sudan    v Al-Shorta Al-Qadarif    3-1
+           Al-Khartoum SC         v Al-Amal Atbara          1-0
+           Wad Nobawi             v Al-Ahli Khartoum        1-0
+           Al-Hilal Omdurman      v Kober Khartoum          1-0
+
+▪ Matchday 21
+  Fri Jun 24
+           Al-Amal Atbara         v Al-Hilal Port Sudan     0-1
+           Al-Ahli Khartoum       v Hay Al-Wadi Nyala       1-2
+           Al-Hilal Al-Fasher     v Al-Ahli Merowe          1-1
+           Kober Khartoum         v Tuti Khartoum           4-1
+           Al-Hilal Obayed        v Al-Ahli Shandi          1-0
+           Hay Al-Arab Port Sudan v Wad Nobawi              0-1
+           Al-Shorta Al-Qadarif   v Al-Khartoum SC          2-0
+           Al-Merreikh Omdurman   v Al-Hilal Omdurman       1-0
+
+▪ Matchday 22
+  Tue Jun 28
+           Al-Hilal Omdurman      v Hay Al-Arab Port Sudan  0-0
+           Kober Khartoum         v Al-Hilal Obayed         1-1
+           Tuti Khartoum          v Al-Ahli Khartoum        0-1
+           Al-Merreikh Omdurman   v Al-Hilal Al-Fasher      1-0
+           Al-Khartoum SC         v Wad Nobawi              1-1
+           Al-Ahli Shandi         v Al-Shorta Al-Qadarif    1-0
+  Wed Jun 29
+           Al-Hilal Port Sudan    v Hay Al-Wadi Nyala       2-0
+           Al-Ahli Merowe         v Al-Amal Atbara          0-0
+
+▪ Matchday 23
+  Fri Jul 1
+           Al-Merreikh Omdurman   v Al-Hilal Obayed         4-0
+           Kober Khartoum         v Al-Hilal Al-Fasher      2-1
+           Al-Ahli Merowe         v Al-Shorta Al-Qadarif    2-3
+           Hay Al-Arab Port Sudan v Tuti Khartoum           1-0
+           Al-Ahli Shandi         v Al-Amal Atbara          2-2
+           Al-Ahli Khartoum       v Al-Hilal Omdurman       0-1
+  Sat Jul 2
+           Hay Al-Wadi Nyala      v Al-Khartoum SC          0-2
+           Wad Nobawi             v Al-Hilal Port Sudan     1-2
+
+▪ Matchday 24
+  Tue Jul 5
+           Al-Hilal Omdurman      v Al-Hilal Obayed         1-0
+           Al-Ahli Shandi         v Al-Khartoum SC          1-2
+           Al-Ahli Merowe         v Al-Hilal Port Sudan     1-2
+           Al-Merreikh Omdurman   v Al-Ahli Khartoum        2-0
+           Al-Amal Atbara         v Hay Al-Wadi Nyala       1-1
+           Al-Shorta Al-Qadarif   v Wad Nobawi              1-1
+           Kober Khartoum         v Hay Al-Arab Port Sudan  0-1
+           Tuti Khartoum          v Al-Hilal Al-Fasher      0-2
+
+▪ Matchday 25
+  Fri Jul 8
+           Al-Ahli Khartoum       v Kober Khartoum          0-2
+           Wad Nobawi             v Al-Amal Atbara          0-2
+           Hay Al-Arab Port Sudan v Al-Merreikh Omdurman    1-1
+           Al-Hilal Port Sudan    v Al-Ahli Shandi          0-2
+           Hay Al-Wadi Nyala      v Al-Shorta Al-Qadarif    2-1
+           Al-Khartoum SC         v Al-Ahli Merowe          1-2
+           Al-Hilal Obayed        v Tuti Khartoum           0-1
+           Al-Hilal Al-Fasher     v Al-Hilal Omdurman       0-2
+
+▪ Matchday 26
+  Tue Jul 12
+           Al-Hilal Omdurman      v Al-Hilal Port Sudan     2-2
+           Al-Shorta Al-Qadarif   v Hay Al-Arab Port Sudan  0-1
+           Hay Al-Wadi Nyala      v Al-Hilal Obayed         2-1
+           Tuti Khartoum          v Al-Khartoum SC          0-0
+           Al-Amal Atbara         v Al-Ahli Khartoum        0-2
+           Wad Nobawi             v Al-Hilal Al-Fasher      1-1
+           Al-Ahli Merowe         v Kober Khartoum          0-3
+           Al-Ahli Shandi         v Al-Merreikh Omdurman    0-2
+
+▪ Matchday 27
+  Fri Jul 15
+           Al-Hilal Port Sudan    v Tuti Khartoum           1-1
+           Al-Merreikh Omdurman   v Al-Ahli Merowe          3-0
+           Al-Hilal Obayed        v Wad Nobawi              1-2
+           Kober Khartoum         v Al-Ahli Shandi          1-1
+           Al-Ahli Khartoum       v Al-Shorta Al-Qadarif    0-1
+           Al-Hilal Al-Fasher     v Hay Al-Wadi Nyala       0-0
+           Hay Al-Arab Port Sudan v Al-Amal Atbara          0-1
+           Al-Khartoum SC         v Al-Hilal Omdurman       0-4
+
+▪ Matchday 28
+  Tue Jul 19
+           Al-Khartoum SC         v Al-Hilal Al-Fasher      1-2
+           Al-Ahli Merowe         v Hay Al-Arab Port Sudan  1-1
+           Al-Ahli Shandi         v Al-Ahli Khartoum        0-1
+           Hay Al-Wadi Nyala      v Al-Hilal Omdurman       0-1
+           Wad Nobawi             v Tuti Khartoum           1-0
+           Al-Amal Atbara         v Kober Khartoum          0-0
+           Al-Hilal Port Sudan    v Al-Hilal Obayed         2-3
+           Al-Shorta Al-Qadarif   v Al-Merreikh Omdurman    0-2
+
+▪ Matchday 29
+  Fri Jul 22
+           Al-Ahli Khartoum       v Al-Ahli Merowe          2-1
+           Al-Hilal Obayed        v Al-Khartoum SC          3-1
+           Al-Merreikh Omdurman   v Al-Amal Atbara          2-0
+           Kober Khartoum         v Al-Shorta Al-Qadarif    0-0
+           Al-Hilal Al-Fasher     v Al-Hilal Port Sudan     3-0
+           Al-Hilal Omdurman      v Wad Nobawi              2-0
+           Hay Al-Arab Port Sudan v Al-Ahli Shandi          0-2
+           Tuti Khartoum          v Hay Al-Wadi Nyala       0-0
+
+▪ Matchday 30
+  Tue Jul 26
+           Al-Ahli Shandi         v Al-Ahli Merowe          2-1
+           Al-Hilal Obayed        v Al-Hilal Al-Fasher      0-0
+           Al-Hilal Omdurman      v Tuti Khartoum           3-0
+           Al-Shorta Al-Qadarif   v Al-Amal Atbara          0-1
+           Hay Al-Wadi Nyala      v Wad Nobawi              2-0
+           Al-Merreikh Omdurman   v Kober Khartoum          4-1
+           Al-Hilal Port Sudan    v Al-Khartoum SC          9-3
+           Hay Al-Arab Port Sudan v Al-Ahli Khartoum        0-0
