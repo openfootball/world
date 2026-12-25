@@ -1,0 +1,104 @@
+= Morocco | Botola Pro 1935/1936
+
+# Date       Sun Oct 06 1935 - Sun May 10 1936 (217d)
+# Teams      8
+# Matches    53
+# Source     https://www.rsssf.org/tablesm/maro36.html
+# No date    USM Casablanca v Racing de Casablanca  3-1
+# No date    ASPTT Casablanca v SA Marrakech  0-2
+# No date    US Safi v USA Casablanca  2-0
+
+
+▪ Matchday 1
+  Sun Oct 6 1935
+           USM Casablanca       v SA Marrakech          3-2
+           ASPTT Casablanca     v Racing de Casablanca  0-1
+           Olympique Marocain   v USA Casablanca        4-1
+           US Safi              v Stade Marocain        2-0
+
+▪ Matchday 2
+  Sun Oct 13
+           Racing de Casablanca v USM Casablanca        0-0
+           USA Casablanca       v US Safi               4-3
+           Olympique Marocain   v Stade Marocain        2-3
+           SA Marrakech         v ASPTT Casablanca      5-0
+
+▪ Matchday 3
+  Sun Nov 10
+           USM Casablanca       v USA Casablanca        2-0
+           ASPTT Casablanca     v Stade Marocain        2-2
+           Olympique Marocain   v SA Marrakech          1-1
+           US Safi              v Racing de Casablanca  2-2
+
+▪ Matchday 4
+  Sun Nov 17
+           USA Casablanca       v ASPTT Casablanca      3-2
+           Racing de Casablanca v Olympique Marocain    1-1
+           Stade Marocain       v USM Casablanca        3-1
+           SA Marrakech         v US Safi               1-2
+
+▪ Matchday 6
+  Sun Dec 8
+           ASPTT Casablanca     v Olympique Marocain    1-1
+           Racing de Casablanca v USA Casablanca        6-0
+           Stade Marocain       v SA Marrakech          5-2
+           US Safi              v USM Casablanca        0-0
+  Sun Dec 15
+           ASPTT Casablanca     v USM Casablanca        0-0
+           USA Casablanca       v Stade Marocain        3-2
+           SA Marrakech         v Racing de Casablanca  0-2
+           Olympique Marocain   v US Safi               5-0
+
+▪ Matchday 7
+  Sun Jan 19 1936
+           USM Casablanca       v Olympique Marocain    1-2
+           USA Casablanca       v SA Marrakech          1-0
+           Stade Marocain       v Racing de Casablanca  5-1
+           US Safi              v ASPTT Casablanca      0-0
+
+▪ Matchday 8
+  Sun Feb 16
+           USA Casablanca       v Olympique Marocain    1-1
+           ASPTT Casablanca     v Racing de Casablanca  1-1
+           SA Marrakech         v USM Casablanca        1-1
+           Stade Marocain       v US Safi               2-0
+
+▪ Matchday 9
+  Sun Feb 2
+           Olympique Marocain   v Stade Marocain        1-1
+
+▪ Matchday 10
+  Sun Mar 8
+           USA Casablanca       v USM Casablanca        0-2
+           Racing de Casablanca v US Safi               4-0
+           Stade Marocain       v ASPTT Casablanca      5-0
+           SA Marrakech         v Olympique Marocain    4-2
+
+▪ Matchday 11
+  Sun Mar 15
+           USM Casablanca       v Stade Marocain        3-1
+           ASPTT Casablanca     v USA Casablanca        1-3
+           Olympique Marocain   v Racing de Casablanca  1-0
+           US Safi              v SA Marrakech          2-1
+
+▪ Matchday 12
+  Sun Mar 22
+           USA Casablanca       v Racing de Casablanca  3-1
+           USM Casablanca       v US Safi               2-0
+           Olympique Marocain   v ASPTT Casablanca      2-0
+           SA Marrakech         v Stade Marocain        8-1
+
+▪ Matchday 13
+  Sun Apr 12
+           Racing de Casablanca v SA Marrakech          1-4
+           ASPTT Casablanca     v USM Casablanca        0-1
+           Stade Marocain       v USA Casablanca        1-2
+  Sun May 10
+           US Safi              v Olympique Marocain    2-2
+
+▪ Matchday 14
+  Sun Apr 19
+           ASPTT Casablanca     v US Safi               1-0
+           Racing de Casablanca v Stade Marocain        2-3
+           Olympique Marocain   v USM Casablanca        3-1
+           SA Marrakech         v USA Casablanca        2-0
