@@ -1,0 +1,372 @@
+= Zambia | Super League 2015
+
+# Date       Sat Mar 14 2015 - Wed Nov 18 2015 (249d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesz/zamb2015.html
+
+
+▪ Matchday 1
+  Sat Mar 14 2015
+           Nchanga Rangers    v Forest Rangers      2-0
+           Lusaka Dynamos     v Choma Eagles        0-1
+           Nakambala Leopards v Nkwazi              0-0
+           NAPSA Stars        v National Assembly   3-1
+  Sun Mar 15
+           Nkana              v Red Arrows          0-1
+           Mufulira Wanderers v Konkola Blades      0-1
+  Wed Apr 22
+           Zanaco             v Power Dynamos       1-0
+           Green Buffaloes    v ZESCO United        0-0
+
+▪ Matchday 2
+  Sat Mar 21
+           Red Arrows         v Nchanga Rangers     1-1
+           Forest Rangers     v Zanaco              0-1
+           Konkola Blades     v Nkana               0-0
+           Power Dynamos      v Lusaka Dynamos      3-0
+           Nkwazi             v Mufulira Wanderers  0-1
+           Choma Eagles       v Green Buffaloes     1-0
+           ZESCO United       v NAPSA Stars         2-0
+  Sun Mar 22
+           National Assembly  v Nakambala Leopards  1-1
+
+▪ Matchday 3
+  Sat Apr 4
+           Red Arrows         v Konkola Blades      1-1
+           Lusaka Dynamos     v Forest Rangers      1-1
+           NAPSA Stars        v Choma Eagles        0-0
+  Sun Apr 5
+           Nchanga Rangers    v Zanaco              1-1
+           Nkana              v Nkwazi              1-2
+           Mufulira Wanderers v National Assembly   2-1
+  Wed May 6
+           Green Buffaloes    v Power Dynamos       1-2
+           Nakambala Leopards v ZESCO United        1-2
+
+▪ Matchday 4
+  Sat Apr 11
+           Konkola Blades     v Nchanga Rangers     0-0
+           Zanaco             v Lusaka Dynamos      1-1
+           Nkwazi             v Red Arrows          2-0
+           Forest Rangers     v Green Buffaloes     0-3
+           National Assembly  v Nkana               0-1
+           Power Dynamos      v NAPSA Stars         3-0
+           Choma Eagles       v Nakambala Leopards  1-1
+  Sun Apr 12
+           ZESCO United       v Mufulira Wanderers  4-1
+
+▪ Matchday 5
+  Sat Apr 18
+           Nchanga Rangers    v Lusaka Dynamos      0-0
+           Konkola Blades     v Nkwazi              3-0
+           Red Arrows         v National Assembly   1-2
+           Nakambala Leopards v Power Dynamos       0-1
+           Mufulira Wanderers v Choma Eagles        0-0
+           NAPSA Stars        v Forest Rangers      0-2
+           Green Buffaloes    v Zanaco              0-3
+  Sun Apr 19
+           Nkana              v ZESCO United        0-0
+
+▪ Matchday 6
+  Sat Apr 25
+           Lusaka Dynamos     v Green Buffaloes     1-1
+           Zanaco             v NAPSA Stars         4-0
+           Nkwazi             v Nchanga Rangers     1-0
+           National Assembly  v Konkola Blades      1-1
+           ZESCO United       v Red Arrows          3-2
+           Forest Rangers     v Nakambala Leopards  1-0
+           Choma Eagles       v Nkana               0-0
+           Power Dynamos      v Mufulira Wanderers  1-1
+
+▪ Matchday 7
+  Sat May 2
+           Nchanga Rangers    v Green Buffaloes     0-1
+           Konkola Blades     v ZESCO United        0-1
+           Nkwazi             v National Assembly   2-1
+           NAPSA Stars        v Lusaka Dynamos      1-2
+           Nakambala Leopards v Zanaco              1-2
+           Red Arrows         v Choma Eagles        3-0
+           Mufulira Wanderers v Forest Rangers      2-1
+  Sun May 3
+           Nkana              v Power Dynamos       1-0
+
+▪ Matchday 8
+  Sat May 9
+           National Assembly  v Nchanga Rangers     2-1
+           Lusaka Dynamos     v Nakambala Leopards  1-0
+           Choma Eagles       v Konkola Blades      1-2
+           Forest Rangers     v Nkana               0-1
+  Wed May 20
+           Green Buffaloes    v NAPSA Stars         2-0
+           Zanaco             v Mufulira Wanderers  3-2
+  Wed Jun 3
+           ZESCO United       v Nkwazi              1-2
+  Mon Jul 6
+           Power Dynamos      v Red Arrows          1-0
+
+▪ Matchday 9
+  Sat May 16
+           Nchanga Rangers    v NAPSA Stars         1-2
+           National Assembly  v ZESCO United        0-1
+           Nakambala Leopards v Green Buffaloes     0-1
+           Nkwazi             v Choma Eagles        2-1
+           Mufulira Wanderers v Lusaka Dynamos      2-0
+           Konkola Blades     v Power Dynamos       0-1
+           Nkana              v Zanaco              1-1
+           Red Arrows         v Forest Rangers      3-1
+
+▪ Matchday 10
+  Sat May 23
+           Choma Eagles       v National Assembly   1-2
+           Lusaka Dynamos     v Nkana               3-0
+           Forest Rangers     v Konkola Blades      2-1
+  Sun May 24
+           Green Buffaloes    v Mufulira Wanderers  2-1
+           NAPSA Stars        v Nakambala Leopards  0-1
+  Wed Jun 3
+           Zanaco             v Red Arrows          2-0
+  Wed Jun 24
+           Power Dynamos      v Nkwazi              3-1
+           ZESCO United       v Nchanga Rangers     2-1
+
+▪ Matchday 11
+  Sat May 30
+           Nchanga Rangers    v Nakambala Leopards  0-0
+           Mufulira Wanderers v NAPSA Stars         2-1
+           Nkana              v Green Buffaloes     2-0
+           Nkwazi             v Forest Rangers      0-1
+           Konkola Blades     v Zanaco              0-1
+  Wed Jun 10
+           National Assembly  v Power Dynamos       0-1
+           Red Arrows         v Lusaka Dynamos      1-1
+  Sun Jul 5
+           ZESCO United       v Choma Eagles        1-0
+
+▪ Matchday 12
+  Sat Jun 6
+           Choma Eagles       v Nchanga Rangers     3-1
+           Nakambala Leopards v Mufulira Wanderers  0-0
+           Forest Rangers     v National Assembly   1-0
+           Lusaka Dynamos     v Konkola Blades      2-1
+           Zanaco             v Nkwazi              1-1
+           NAPSA Stars        v Nkana               1-0
+           Green Buffaloes    v Red Arrows          1-1
+  Thu Jul 9
+           Power Dynamos      v ZESCO United        0-2
+
+▪ Matchday 13
+  Sun Jun 14
+           National Assembly  v Zanaco              3-2
+           Nkana              v Nakambala Leopards  0-0
+           ZESCO United       v Forest Rangers      1-2
+           Nkwazi             v Lusaka Dynamos      2-2
+           Konkola Blades     v Green Buffaloes     1-1
+           Nchanga Rangers    v Mufulira Wanderers  3-0
+           Red Arrows         v NAPSA Stars         1-0
+           Choma Eagles       v Power Dynamos       1-1
+
+▪ Matchday 14
+  Sat Jun 20
+           Lusaka Dynamos     v National Assembly   2-0
+           Power Dynamos      v Nchanga Rangers     1-1
+           Mufulira Wanderers v Nkana               2-0
+           Forest Rangers     v Choma Eagles        2-1
+  Sun Jun 21
+           NAPSA Stars        v Konkola Blades      0-0
+           Green Buffaloes    v Nkwazi              0-0
+  Wed Jun 24
+           Nakambala Leopards v Red Arrows          0-0
+  Sun Jul 12
+           Zanaco             v ZESCO United        0-1
+
+▪ Matchday 15
+  Sat Jun 27
+           Nchanga Rangers    v Nkana               1-0
+           Power Dynamos      v Forest Rangers      1-0
+           Red Arrows         v Mufulira Wanderers  0-0
+           Choma Eagles       v Zanaco              3-3
+           Konkola Blades     v Nakambala Leopards  2-0
+           ZESCO United       v Lusaka Dynamos      4-0
+           Nkwazi             v NAPSA Stars         1-0
+           National Assembly  v Green Buffaloes     0-2
+
+▪ Matchday 16
+  Sat Jul 18
+           Power Dynamos      v Zanaco              1-0
+           Konkola Blades     v Mufulira Wanderers  0-1
+           Choma Eagles       v Lusaka Dynamos      3-0
+           Nkwazi             v Nakambala Leopards  2-0
+           National Assembly  v NAPSA Stars         0-2
+  Sun Jul 19
+           Forest Rangers     v Nchanga Rangers     0-3 [awarded]
+           ZESCO United       v Green Buffaloes     2-1
+  Wed Jul 22
+           Red Arrows         v Nkana               1-1
+
+▪ Matchday 17
+  Sat Jul 25
+           Lusaka Dynamos     v Power Dynamos       1-2
+           Zanaco             v Forest Rangers      1-0
+           Nchanga Rangers    v Red Arrows          2-3
+           Mufulira Wanderers v Nkwazi              1-1
+           Nkana              v Konkola Blades      1-1
+           Nakambala Leopards v National Assembly   2-0
+  Sun Jul 26
+           Green Buffaloes    v Choma Eagles        0-3
+           NAPSA Stars        v ZESCO United        0-0
+
+▪ Matchday 18
+  Sun Aug 2
+           Zanaco             v Nchanga Rangers     3-2
+           Forest Rangers     v Lusaka Dynamos      0-3
+           Nkwazi             v Nkana               0-1
+           Power Dynamos      v Green Buffaloes     0-1
+           National Assembly  v Mufulira Wanderers  0-1
+           Choma Eagles       v NAPSA Stars         0-0
+           ZESCO United       v Nakambala Leopards  0-0
+  Mon Aug 3
+           Konkola Blades     v Red Arrows          1-2
+
+▪ Matchday 19
+  Sat Aug 8
+           Nchanga Rangers    v Konkola Blades      1-0
+           Lusaka Dynamos     v Zanaco              0-2
+           Red Arrows         v Nkwazi              0-0
+           Green Buffaloes    v Forest Rangers      1-0
+           Nkana              v National Assembly   3-1
+           Nakambala Leopards v Choma Eagles        0-1
+           Mufulira Wanderers v ZESCO United        0-3 [awarded]
+  Sun Aug 9
+           NAPSA Stars        v Power Dynamos       0-1
+
+▪ Matchday 20
+  Sat Aug 15
+           Forest Rangers     v NAPSA Stars         0-1
+           ZESCO United       v Nkana               5-3
+           Lusaka Dynamos     v Nchanga Rangers     2-0
+           Nkwazi             v Konkola Blades      4-1
+           National Assembly  v Red Arrows          0-1
+           Choma Eagles       v Mufulira Wanderers  2-1
+           Zanaco             v Green Buffaloes     1-1
+  Sun Aug 16
+           Power Dynamos      v Nakambala Leopards  2-0
+
+▪ Matchday 21
+  Sat Aug 22
+           Nchanga Rangers    v Nkwazi              1-0
+           Konkola Blades     v National Assembly   3-0
+           NAPSA Stars        v Zanaco              0-1
+           Green Buffaloes    v Lusaka Dynamos      1-0
+           Red Arrows         v ZESCO United        0-2
+           Nakambala Leopards v Forest Rangers      2-1
+           Nkana              v Choma Eagles        2-0
+           Mufulira Wanderers v Power Dynamos       1-0
+
+▪ Matchday 22
+  Sat Aug 29
+           Lusaka Dynamos     v NAPSA Stars         0-1
+           Power Dynamos      v Nkana               2-1
+           Green Buffaloes    v Nchanga Rangers     1-1
+           Zanaco             v Nakambala Leopards  0-0
+           Choma Eagles       v Red Arrows          0-1
+           National Assembly  v Nkwazi              1-0
+  Sun Aug 30
+           Forest Rangers     v Mufulira Wanderers  0-2
+           ZESCO United       v Konkola Blades      1-0
+
+▪ Matchday 23
+  Sat Sep 5
+           Nchanga Rangers    v National Assembly   2-0
+           NAPSA Stars        v Green Buffaloes     0-1
+           Konkola Blades     v Choma Eagles        1-2
+           Mufulira Wanderers v Zanaco              0-2
+           Red Arrows         v Power Dynamos       1-1
+           Nkana              v Forest Rangers      1-0
+           Nakambala Leopards v Lusaka Dynamos      0-0
+  Wed Sep 23
+           Nkwazi             v ZESCO United        1-1
+
+▪ Matchday 24
+  Sat Sep 12
+           Green Buffaloes    v Nakambala Leopards  2-1
+           NAPSA Stars        v Nchanga Rangers     0-0
+           ZESCO United       v National Assembly   3-1
+           Power Dynamos      v Konkola Blades      1-1
+           Forest Rangers     v Red Arrows          0-0
+           Choma Eagles       v Nkwazi              1-2
+  Sun Sep 13
+           Lusaka Dynamos     v Mufulira Wanderers  1-3
+           Zanaco             v Nkana               1-0
+
+▪ Matchday 25
+  Sat Sep 26
+           Nkana              v Lusaka Dynamos      4-1
+           Nkwazi             v Power Dynamos       0-0
+           Nakambala Leopards v NAPSA Stars         0-0
+           National Assembly  v Choma Eagles        1-1
+           Mufulira Wanderers v Green Buffaloes     0-1
+           Red Arrows         v Zanaco              0-0
+  Sun Sep 27
+           Konkola Blades     v Forest Rangers      0-1
+           Nchanga Rangers    v ZESCO United        1-2
+
+▪ Matchday 26
+  Sat Oct 3
+           NAPSA Stars        v Mufulira Wanderers  0-1
+           Green Buffaloes    v Nkana               2-1
+           Nakambala Leopards v Nchanga Rangers     1-0
+           Forest Rangers     v Nkwazi              1-0
+           Power Dynamos      v National Assembly   2-0
+           Choma Eagles       v ZESCO United        2-2
+  Sun Oct 4
+           Lusaka Dynamos     v Red Arrows          1-2
+           Zanaco             v Konkola Blades      2-0
+
+▪ Matchday 27
+  Wed Oct 7
+           Nchanga Rangers    v Choma Eagles        1-0
+           Konkola Blades     v Lusaka Dynamos      1-0
+           Nkwazi             v Zanaco              1-1
+           National Assembly  v Forest Rangers      0-1
+           Red Arrows         v Green Buffaloes     1-0
+           ZESCO United       v Power Dynamos       3-0
+  Thu Oct 8
+           Nkana              v NAPSA Stars         0-1
+  Fri Oct 9
+           Mufulira Wanderers v Nakambala Leopards  1-1
+
+▪ Matchday 28
+  Wed Oct 28
+           Lusaka Dynamos     v Nkwazi              0-1
+           Zanaco             v National Assembly   4-1
+           Forest Rangers     v ZESCO United        1-1
+           Power Dynamos      v Choma Eagles        3-1
+           Nakambala Leopards v Nkana               0-0
+           NAPSA Stars        v Red Arrows          1-1
+           Green Buffaloes    v Konkola Blades      1-1
+  Thu Oct 29
+           Mufulira Wanderers v Nchanga Rangers     2-0
+
+▪ Matchday 29
+  Sat Oct 31
+           ZESCO United       v Zanaco              0-4
+           Red Arrows         v Nakambala Leopards  1-3
+           Nkwazi             v Green Buffaloes     2-2
+           National Assembly  v Lusaka Dynamos      1-1
+  Sun Nov 1
+           Nchanga Rangers    v Power Dynamos       1-2
+           Nkana              v Mufulira Wanderers  3-0
+           Konkola Blades     v NAPSA Stars         1-1
+           Choma Eagles       v Forest Rangers      1-0
+
+▪ Matchday 30
+  Wed Nov 18
+           Forest Rangers     v Power Dynamos       1-0
+           Green Buffaloes    v National Assembly   2-0
+           Lusaka Dynamos     v ZESCO United        1-2
+           Mufulira Wanderers v Red Arrows          1-1
+           Nakambala Leopards v Konkola Blades      2-1
+           NAPSA Stars        v Nkwazi              2-0
+           Nkana              v Nchanga Rangers     2-0
+           Zanaco             v Choma Eagles        1-0
