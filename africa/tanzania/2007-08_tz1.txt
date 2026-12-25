@@ -1,0 +1,328 @@
+= Tanzania | Tanzanian Premier League 2007/2008
+
+# Date       Sat Sep 22 2007 - Sun Apr 27 2008 (218d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablest/tanz08.html
+# Left out   Manyema Rangers v Young Africans  2008-04-09 (abandoned)
+
+
+▪ Matchday 1
+  Sat Sep 22 2007
+           Young Africans  v Ashanti United   0-1
+           Kagera Sugar    v Toto Africans    0-0
+           Prisons Mbeya   v Pan African      4-2
+           Manyema Rangers v Mtibwa Sugar     0-0
+           Polisi Dodoma   v JKT Tanzania     1-1
+  Sun Sep 23
+           Coastal Union   v Simba SC         1-0
+           Polisi Tanzania v Moro United      2-0
+
+▪ Matchday 2
+  Wed Sep 26
+           Prisons Mbeya   v Ashanti United   2-0
+           Simba SC        v Polisi Tanzania  0-0
+           Coastal Union   v Young Africans   1-0
+           Kagera Sugar    v JKT Tanzania     2-1
+  Thu Sep 27
+           Manyema Rangers v Polisi Dodoma    1-1
+           Moro United     v Pan African      1-0
+           Toto Africans   v Mtibwa Sugar     0-1
+
+▪ Matchday 3
+  Sat Sep 29
+           Ashanti United  v Moro United      0-0
+           Simba SC        v Pan African      1-1
+  Sun Sep 30
+           Prisons Mbeya   v Manyema Rangers  3-1
+           Young Africans  v Polisi Dodoma    2-0
+           Coastal Union   v Polisi Tanzania  0-0
+           Kagera Sugar    v Mtibwa Sugar     2-1
+           Toto Africans   v JKT Tanzania     1-1
+
+▪ Matchday 4
+  Wed Oct 3
+           Polisi Tanzania v Young Africans   1-0
+           Manyema Rangers v Simba SC         0-0
+  Thu Oct 4
+           Moro United     v Toto Africans    1-1
+           JKT Tanzania    v Prisons Mbeya    1-2
+           Coastal Union   v Polisi Dodoma    2-3
+           Pan African     v Kagera Sugar     1-1
+  Fri Oct 5
+           Mtibwa Sugar    v Ashanti United   1-0
+
+▪ Matchday 5
+  Sat Oct 6
+           Manyema Rangers v Polisi Tanzania  0-1
+           Young Africans  v Kagera Sugar     1-0
+  Sun Oct 7
+           Ashanti United  v Pan African      2-1
+           Prisons Mbeya   v Coastal Union    2-0
+           JKT Tanzania    v Moro United      2-0
+           Polisi Dodoma   v Toto Africans    0-1
+           Mtibwa Sugar    v Simba SC         1-3
+
+▪ Matchday 6
+  Wed Oct 10
+           JKT Tanzania    v Coastal Union    1-0
+           Prisons Mbeya   v Simba SC         1-0
+           Polisi Dodoma   v Polisi Tanzania  0-0
+           Moro United     v Mtibwa Sugar     1-0
+           Manyema Rangers v Pan African      1-1
+  Thu Oct 11
+           Young Africans  v Toto Africans    2-0
+           Ashanti United  v Kagera Sugar     0-0
+
+▪ Matchday 7
+  Sat Oct 13
+           Coastal Union   v Moro United      0-0
+           Pan African     v Polisi Dodoma    1-1
+           Simba SC        v Kagera Sugar     2-1
+  Sun Oct 14
+           Prisons Mbeya   v Toto Africans    1-0
+           Ashanti United  v Manyema Rangers  0-0
+           Mtibwa Sugar    v Young Africans   1-1
+           JKT Tanzania    v Polisi Tanzania  1-0
+
+▪ Matchday 8
+  Wed Oct 17
+           Young Africans  v Moro United      0-0
+           Polisi Dodoma   v Prisons Mbeya    2-2
+           Manyema Rangers v JKT Tanzania     0-0
+  Thu Oct 18
+           Pan African     v Mtibwa Sugar     0-1
+           Kagera Sugar    v Coastal Union    0-0
+           Simba SC        v Ashanti United   0-0
+  Fri Oct 19
+           Toto Africans   v Polisi Tanzania  2-2
+
+▪ Matchday 9
+  Sat Oct 20
+           Pan African     v Young Africans   0-0
+           Mtibwa Sugar    v Prisons Mbeya    1-1
+           Manyema Rangers v Moro United      0-0
+  Sun Oct 21
+           Simba SC        v JKT Tanzania     0-0
+           Kagera Sugar    v Polisi Dodoma    3-2
+           Toto Africans   v Coastal Union    1-0
+  Mon Oct 22
+           Polisi Tanzania v Ashanti United   3-0
+
+▪ Matchday 10
+  Wed Oct 24
+           Young Africans  v Simba SC         0-1
+           Coastal Union   v Pan African      0-1
+           Kagera Sugar    v Prisons Mbeya    1-0
+  Thu Oct 25
+           Polisi Dodoma   v Moro United      0-0
+           Toto Africans   v Manyema Rangers  1-0
+           Polisi Tanzania v Mtibwa Sugar     0-1
+           Ashanti United  v JKT Tanzania     1-1
+
+▪ Matchday 11
+  Sat Oct 27
+           Kagera Sugar    v Manyema Rangers  1-1
+           Polisi Tanzania v Pan African      0-2
+  Sun Oct 28
+           Ashanti United  v Polisi Dodoma    1-1
+           Toto Africans   v Simba SC         3-2
+           JKT Tanzania    v Young Africans   0-1
+           Mtibwa Sugar    v Coastal Union    2-0
+  Mon Oct 29
+           Moro United     v Prisons Mbeya    1-1
+
+▪ Matchday 12
+  Wed Oct 31
+           Simba SC        v Moro United      1-1
+           JKT Tanzania    v Pan African      1-0
+           Polisi Dodoma   v Mtibwa Sugar     1-1
+  Thu Nov 1
+           Prisons Mbeya   v Young Africans   1-2
+           Ashanti United  v Toto Africans    0-2
+  Fri Nov 2
+           Polisi Tanzania v Kagera Sugar     0-1
+           Coastal Union   v Manyema Rangers  1-1
+
+▪ Matchday 13
+  Sun Nov 4
+           JKT Tanzania    v Mtibwa Sugar     1-2
+           Polisi Dodoma   v Simba SC         1-1
+           Young Africans  v Manyema Rangers  1-0
+  Mon Nov 5
+           Moro United     v Kagera Sugar     3-0
+           Ashanti United  v Coastal Union    0-2
+           Pan African     v Toto Africans    0-0
+  Tue Nov 6
+           Prisons Mbeya   v Polisi Tanzania  1-2
+
+▪ Matchday 14
+  Sat Jan 26 2008
+           Ashanti United  v Young Africans   1-2
+           Moro United     v Polisi Tanzania  1-0
+           JKT Tanzania    v Polisi Dodoma    2-1
+           Toto Africans   v Kagera Sugar     0-0
+  Sun Jan 27
+           Mtibwa Sugar    v Manyema Rangers  0-2
+           Simba SC        v Coastal Union    0-2 [awarded]
+  Wed Jan 30
+           Pan African     v Prisons Mbeya    0-1
+
+▪ Matchday 15
+  Fri Feb 1
+           Polisi Tanzania v Simba SC         0-3
+           Young Africans  v Coastal Union    4-0
+           JKT Tanzania    v Kagera Sugar     2-1
+           Polisi Dodoma   v Manyema Rangers  1-1
+  Sat Feb 2
+           Ashanti United  v Prisons Mbeya    0-1
+           Mtibwa Sugar    v Toto Africans    2-1
+  Sun Feb 3
+           Pan African     v Moro United      2-2
+
+▪ Matchday 16
+  Thu Feb 7
+           Mtibwa Sugar    v Kagera Sugar     0-0
+  Fri Feb 8
+           Polisi Dodoma   v Young Africans   0-3
+           Polisi Tanzania v Coastal Union    2-0
+  Sat Feb 9
+           Pan African     v Simba SC         1-4
+           JKT Tanzania    v Toto Africans    1-2
+  Sun Feb 10
+           Moro United     v Ashanti United   0-1
+           Manyema Rangers v Prisons Mbeya    1-4
+
+▪ Matchday 17
+  Mon Feb 11
+           Young Africans  v Polisi Tanzania  3-0
+  Wed Feb 13
+           Simba SC        v Manyema Rangers  0-0
+           Prisons Mbeya   v JKT Tanzania     0-0
+           Polisi Dodoma   v Coastal Union    2-0
+  Thu Feb 14
+           Kagera Sugar    v Pan African      1-0
+           Toto Africans   v Moro United      2-2
+  Fri Feb 15
+           Ashanti United  v Mtibwa Sugar     2-0
+
+▪ Matchday 18
+  Sat Feb 16
+           Polisi Tanzania v Manyema Rangers  1-0
+           Coastal Union   v Prisons Mbeya    0-0
+  Sun Feb 17
+           Moro United     v JKT Tanzania     2-1
+           Toto Africans   v Polisi Dodoma    1-1
+  Mon Feb 18
+           Pan African     v Ashanti United   0-1
+  Wed Feb 20
+           Simba SC        v Mtibwa Sugar     1-1
+  Wed Apr 23
+           Kagera Sugar    v Young Africans   3-1
+
+▪ Matchday 19
+  Fri Feb 22
+           Mtibwa Sugar    v Moro United      0-1
+           Pan African     v Manyema Rangers  2-0
+  Sat Feb 23
+           Toto Africans   v Young Africans   1-2
+  Sun Feb 24
+           Simba SC        v Prisons Mbeya    3-1
+           Kagera Sugar    v Ashanti United   2-2
+           Coastal Union   v JKT Tanzania     1-0
+           Polisi Tanzania v Polisi Dodoma    1-1
+
+▪ Matchday 20
+  Wed Feb 27
+           Young Africans  v Mtibwa Sugar     1-1
+  Sat Mar 1
+           Moro United     v Coastal Union    0-0
+           Polisi Dodoma   v Pan African      1-0
+           Toto Africans   v Prisons Mbeya    1-1
+           Manyema Rangers v Ashanti United   0-1
+  Sun Mar 2
+           Polisi Tanzania v JKT Tanzania     1-1
+  Sat Apr 19
+           Kagera Sugar    v Simba SC         0-1
+
+▪ Matchday 21
+  Wed Mar 5
+           Mtibwa Sugar    v Pan African      0-0
+  Thu Mar 6
+           Polisi Tanzania v Toto Africans    0-1
+           Prisons Mbeya   v Polisi Dodoma    1-1
+           JKT Tanzania    v Manyema Rangers  2-1
+           Coastal Union   v Kagera Sugar     1-0
+  Sat Mar 8
+           Moro United     v Young Africans   1-2
+           Ashanti United  v Simba SC         0-4
+
+▪ Matchday 22
+  Sun Mar 9
+           Prisons Mbeya   v Mtibwa Sugar     0-0
+           Polisi Dodoma   v Kagera Sugar     1-0
+           Coastal Union   v Toto Africans    0-0
+  Wed Mar 12
+           JKT Tanzania    v Simba SC         0-1
+  Thu Mar 13
+           Young Africans  v Pan African      2-1
+  Sun Mar 16
+           Moro United     v Manyema Rangers  0-1
+           Ashanti United  v Polisi Tanzania  1-4
+
+▪ Matchday 23
+  Wed Mar 12
+           Manyema Rangers v Toto Africans    1-0
+  Sun Mar 16
+           Prisons Mbeya   v Kagera Sugar     1-2
+  Wed Mar 19
+           Pan African     v Coastal Union    2-1
+  Sat Mar 22
+           Mtibwa Sugar    v Polisi Tanzania  2-0
+  Sun Mar 23
+           Moro United     v Polisi Dodoma    0-1
+  Mon Mar 24
+           JKT Tanzania    v Ashanti United   1-0
+  Sun Apr 27
+           Simba SC        v Young Africans   0-0
+
+▪ Matchday 24
+  Fri Apr 11
+           Polisi Dodoma   v Ashanti United   0-0
+           Coastal Union   v Mtibwa Sugar     0-1
+  Sat Apr 12
+           Prisons Mbeya   v Moro United      1-0
+  Mon Apr 14
+           Simba SC        v Toto Africans    3-0
+  Tue Apr 15
+           Manyema Rangers v Kagera Sugar     0-1
+  Wed Apr 16
+           Pan African     v Polisi Tanzania  0-2
+  Thu Apr 17
+           Young Africans  v JKT Tanzania     0-0
+
+▪ Matchday 25
+  Wed Apr 9
+           Moro United     v Simba SC         1-1
+  Fri Apr 11
+           Kagera Sugar    v Polisi Tanzania  2-1
+  Sun Apr 20
+           Young Africans  v Prisons Mbeya    2-2
+           Mtibwa Sugar    v Polisi Dodoma    1-3
+           Toto Africans   v Ashanti United   1-3
+  Tue Apr 22
+           Pan African     v JKT Tanzania     2-3
+  Thu Apr 24
+           Manyema Rangers v Coastal Union    3-6
+
+▪ Matchday 26
+  Thu Apr 10
+           Manyema Rangers v Young Africans   0-1
+  Wed Apr 23
+           Simba SC        v Polisi Dodoma    2-2
+  Sun Apr 27
+           Mtibwa Sugar    v JKT Tanzania     1-0
+           Kagera Sugar    v Moro United      2-3
+           Coastal Union   v Ashanti United   0-1
+           Toto Africans   v Pan African      4-2
+           Polisi Tanzania v Prisons Mbeya    0-1

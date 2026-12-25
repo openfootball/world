@@ -1,0 +1,417 @@
+= Tanzania | Tanzanian Premier League 2017/2018
+
+# Date       Sat Aug 26 2017 - Mon May 28 2018 (275d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablest/tanz2018.html
+# Left out   Prisons Mbeya v Mbao  2018-03-03 (abandoned)
+
+
+▪ Matchday 1
+  Sat Aug 26 2017
+           Simba SC       v Ruvu Shooting   7-0
+           Ndanda         v Azam FC         0-1
+           Kagera Sugar   v Mbao            0-1
+           Njombe Mji     v Prisons Mbeya   1-2
+           Mwadui         v Singida United  2-1
+           Mbeya City     v Majimaji        1-0
+           Mtibwa Sugar   v Stand United    1-0
+  Sun Aug 27
+           Young Africans v Lipuli          1-1
+
+▪ Matchday 2
+  Sat Sep 9
+           Azam FC        v Simba SC        0-0
+           Prisons Mbeya  v Majimaji        2-2
+  Sun Sep 10
+           Kagera Sugar   v Ruvu Shooting   1-1
+           Lipuli         v Stand United    1-0
+           Mbeya City     v Ndanda          0-1
+           Mtibwa Sugar   v Mwadui          1-0
+           Njombe Mji     v Young Africans  0-1
+           Singida United v Mbao            2-1
+
+▪ Matchday 3
+  Fri Sep 15
+           Azam FC        v Kagera Sugar    1-0
+  Sat Sep 16
+           Majimaji       v Young Africans  1-1
+           Mtibwa Sugar   v Mbao            2-1
+           Prisons Mbeya  v Ndanda          0-0
+           Lipuli         v Ruvu Shooting   0-0
+           Stand United   v Singida United  0-1
+  Sun Sep 17
+           Mbeya City     v Njombe Mji      1-0
+           Simba SC       v Mwadui          3-0
+
+▪ Matchday 4
+  Thu Sep 21
+           Mbao           v Simba SC        2-2
+  Sat Sep 23
+           Majimaji       v Njombe Mji      0-1
+           Mwadui         v Prisons Mbeya   1-3
+           Young Africans v Ndanda          1-0
+  Sun Sep 24
+           Azam FC        v Lipuli          1-0
+           Ruvu Shooting  v Mtibwa Sugar    1-1
+           Singida United v Kagera Sugar    1-0
+           Stand United   v Mbeya City      2-1
+
+▪ Matchday 5
+  Sat Sep 30
+           Majimaji       v Kagera Sugar    0-0
+           Mbao           v Prisons Mbeya   1-1
+           Mwadui         v Mbeya City      2-2
+           Ndanda         v Lipuli          2-1
+           Ruvu Shooting  v Njombe Mji      1-1
+           Singida United v Azam FC         1-1
+           Young Africans v Mtibwa Sugar    0-0
+  Sun Oct 1
+           Stand United   v Simba SC        1-2
+
+▪ Matchday 6
+  Fri Oct 13
+           Mbao           v Mbeya City      2-2
+  Sat Oct 14
+           Kagera Sugar   v Young Africans  1-2
+           Mwadui         v Azam FC         1-1
+           Ndanda         v Majimaji        1-1
+           Njombe Mji     v Lipuli          0-0
+           Ruvu Shooting  v Singida United  0-0
+  Sun Oct 15
+           Simba SC       v Mtibwa Sugar    1-1
+           Prisons Mbeya  v Stand United    0-0
+
+▪ Matchday 7
+  Fri Oct 20
+           Mwadui         v Kagera Sugar    1-1
+  Sat Oct 21
+           Lipuli         v Majimaji        1-0
+           Mbao           v Azam FC         0-0
+           Mbeya City     v Ruvu Shooting   2-0
+           Mtibwa Sugar   v Prisons Mbeya   1-0
+           Ndanda         v Singida United  0-0
+           Simba SC       v Njombe Mji      4-0
+  Sun Oct 22
+           Stand United   v Young Africans  0-4
+
+▪ Matchday 8
+  Fri Oct 27
+           Azam FC        v Mbeya City      1-0
+  Sat Oct 28
+           Young Africans v Simba SC        1-1
+  Sun Oct 29
+           Kagera Sugar   v Ndanda          2-1
+           Lipuli         v Mbao            2-1
+           Majimaji       v Mwadui          1-1
+           Mtibwa Sugar   v Singida United  0-0
+           Njombe Mji     v Stand United    0-0
+  Mon Oct 30
+           Prisons Mbeya  v Ruvu Shooting   1-0
+
+▪ Matchday 9
+  Fri Nov 3
+           Majimaji       v Stand United    1-0
+  Sat Nov 4
+           Azam FC        v Ruvu Shooting   1-0
+           Kagera Sugar   v Prisons Mbeya   1-1
+           Ndanda         v Mtibwa Sugar    0-0
+           Njombe Mji     v Mbao            0-0
+           Singida United v Young Africans  0-0
+  Sun Nov 5
+           Lipuli         v Mwadui          1-1
+           Mbeya City     v Simba SC        0-1
+
+▪ Matchday 10
+  Fri Nov 17
+           Singida United v Lipuli          1-0
+  Sat Nov 18
+           Majimaji       v Mbao            2-1
+           Ruvu Shooting  v Ndanda          1-0
+           Stand United   v Mwadui          0-0
+           Prisons Mbeya  v Simba SC        0-1
+  Sun Nov 19
+           Mtibwa Sugar   v Kagera Sugar    0-1
+           Njombe Mji     v Azam FC         0-1
+           Young Africans v Mbeya City      5-0
+
+▪ Matchday 11
+  Fri Nov 24
+           Ndanda         v Njombe Mji      1-1
+  Sat Nov 25
+           Kagera Sugar   v Stand United    0-0
+           Mbao           v Mwadui          1-0
+           Ruvu Shooting  v Majimaji        2-1
+           Singida United v Mbeya City      2-1
+           Young Africans v Prisons Mbeya   1-1
+  Sun Nov 26
+           Simba SC       v Lipuli          1-1
+  Mon Nov 27
+           Azam FC        v Mtibwa Sugar    1-1
+
+▪ Matchday 12
+  Fri Dec 29
+           Azam FC        v Stand United    3-0
+  Sat Dec 30
+           Lipuli         v Prisons Mbeya   0-1
+           Mtibwa Sugar   v Majimaji        2-1
+           Ndanda         v Simba SC        0-2
+  Sun Dec 31
+           Njombe Mji     v Singida United  1-3
+           Mbao           v Young Africans  2-0
+  Mon Jan 1 2018
+           Mwadui         v Ruvu Shooting   2-1
+  Tue Jan 2
+           Mbeya City     v Kagera Sugar    0-0
+
+▪ Matchday 13
+  Sat Jan 13
+           Lipuli         v Mtibwa Sugar    0-1
+           Stand United   v Ruvu Shooting   1-0
+           Ndanda         v Mbao            1-1
+  Sun Jan 14
+           Prisons Mbeya  v Mbeya City      3-2
+  Mon Jan 15
+           Njombe Mji     v Kagera Sugar    1-0
+  Wed Jan 17
+           Young Africans v Mwadui          0-0
+  Thu Jan 18
+           Majimaji       v Azam FC         1-1
+           Simba SC       v Singida United  4-0
+
+▪ Matchday 14
+  Fri Jan 19
+           Mbeya City     v Lipuli          0-0
+  Sat Jan 20
+           Mtibwa Sugar   v Njombe Mji      0-0
+           Mbao           v Stand United    0-1
+  Sun Jan 21
+           Prisons Mbeya  v Azam FC         0-2
+           Ruvu Shooting  v Young Africans  0-1
+           Mwadui         v Ndanda          1-1
+  Mon Jan 22
+           Kagera Sugar   v Simba SC        0-2
+           Majimaji       v Singida United  1-1
+
+▪ Matchday 15
+  Thu Jan 25
+           Stand United   v Ndanda          0-1
+  Fri Jan 26
+           Ruvu Shooting  v Mbao            2-0
+  Sat Jan 27
+           Azam FC        v Young Africans  1-2
+           Mwadui         v Njombe Mji      2-2
+           Kagera Sugar   v Lipuli          0-0
+           Mbeya City     v Mtibwa Sugar    0-0
+  Sun Jan 28
+           Singida United v Prisons Mbeya   1-0
+           Simba SC       v Majimaji        4-0
+
+▪ Matchday 16
+  Sat Feb 3
+           Singida United v Mwadui          3-2
+           Lipuli         v Young Africans  0-2
+           Prisons Mbeya  v Njombe Mji      2-0
+           Majimaji       v Mbeya City      1-2
+           Azam FC        v Ndanda          3-1
+  Sun Feb 4
+           Ruvu Shooting  v Simba SC        0-3
+           Stand United   v Mtibwa Sugar    2-1
+           Mbao           v Kagera Sugar    2-1
+
+▪ Matchday 17
+  Tue Feb 6
+           Young Africans v Njombe Mji      4-0
+  Wed Feb 7
+           Mwadui         v Mtibwa Sugar    3-1
+           Simba SC       v Azam FC         1-0
+           Mbao           v Singida United  1-2
+           Stand United   v Lipuli          0-3
+           Majimaji       v Prisons Mbeya   0-0
+           Ndanda         v Mbeya City      2-2
+  Thu Feb 8
+           Ruvu Shooting  v Kagera Sugar    2-0
+
+▪ Matchday 18
+  Sun Feb 11
+           Njombe Mji     v Mbeya City      0-0
+           Mbao           v Mtibwa Sugar    0-0
+           Ndanda         v Prisons Mbeya   0-0
+           Singida United v Stand United    0-1
+           Ruvu Shooting  v Lipuli          3-1
+  Mon Feb 12
+           Kagera Sugar   v Azam FC         1-1
+  Wed Feb 14
+           Young Africans v Majimaji        4-1
+  Thu Feb 15
+           Mwadui         v Simba SC        2-2
+
+▪ Matchday 19
+  Fri Feb 16
+           Lipuli         v Azam FC         0-0
+  Sat Feb 17
+           Njombe Mji     v Majimaji        1-1
+           Kagera Sugar   v Singida United  1-1
+  Sun Feb 18
+           Mbeya City     v Stand United    0-0
+  Mon Feb 19
+           Mtibwa Sugar   v Ruvu Shooting   1-2
+           Prisons Mbeya  v Mwadui          1-0
+  Mon Feb 26
+           Simba SC       v Mbao            5-0
+  Wed Feb 28
+           Ndanda         v Young Africans  1-2
+
+▪ Matchday 20
+  Fri Mar 2
+           Simba SC       v Stand United    3-3
+  Sat Mar 3
+           Njombe Mji     v Ruvu Shooting   2-1
+           Azam FC        v Singida United  1-0
+           Kagera Sugar   v Majimaji        2-1
+  Sun Mar 4
+           Mbeya City     v Mwadui          0-0
+           Lipuli         v Ndanda          2-1
+           Prisons Mbeya  v Mbao            1-0
+  Sun May 13
+           Mtibwa Sugar   v Young Africans  1-0
+
+▪ Matchday 21
+  Wed Mar 7
+           Mbeya City     v Mbao            2-1
+           Singida United v Ruvu Shooting   1-1
+  Thu Mar 8
+           Lipuli         v Njombe Mji      2-1
+           Stand United   v Prisons Mbeya   0-0
+           Majimaji       v Ndanda          0-1
+           Azam FC        v Mwadui          1-0
+  Fri Mar 9
+           Young Africans v Kagera Sugar    3-0
+  Mon Apr 9
+           Mtibwa Sugar   v Simba SC        0-1
+
+▪ Matchday 22
+  Sun Mar 11
+           Prisons Mbeya  v Mtibwa Sugar    2-1
+           Ruvu Shooting  v Mbeya City      2-2
+           Majimaji       v Lipuli          0-0
+           Singida United v Ndanda          0-0
+           Azam FC        v Mbao            2-1
+  Mon Mar 12
+           Young Africans v Stand United    3-1
+  Tue Mar 13
+           Kagera Sugar   v Mwadui          1-0
+  Tue Apr 3
+           Njombe Mji     v Simba SC        0-2
+
+▪ Matchday 23
+  Fri Apr 6
+           Singida United v Mtibwa Sugar    0-3
+           Mbao           v Lipuli          0-0
+  Sat Apr 7
+           Mwadui         v Majimaji        3-2
+  Sun Apr 8
+           Mbeya City     v Azam FC         0-0
+           Stand United   v Njombe Mji      3-1
+           Ndanda         v Kagera Sugar    1-1
+           Ruvu Shooting  v Prisons Mbeya   0-0
+  Sun Apr 29
+           Simba SC       v Young Africans  1-0
+
+▪ Matchday 24
+  Wed Apr 11
+           Young Africans v Singida United  1-1
+           Stand United   v Majimaji        1-3
+           Mbao           v Njombe Mji      2-1
+           Prisons Mbeya  v Kagera Sugar    1-1
+           Mwadui         v Lipuli          2-1
+  Thu Apr 12
+           Simba SC       v Mbeya City      3-1
+           Mtibwa Sugar   v Ndanda          1-0
+  Fri Apr 13
+           Ruvu Shooting  v Azam FC         2-0
+
+▪ Matchday 25
+  Sun Apr 15
+           Lipuli         v Singida United  1-0
+           Mwadui         v Stand United    1-3
+           Mbao           v Majimaji        2-2
+           Azam FC        v Njombe Mji      0-0
+  Mon Apr 16
+           Simba SC       v Prisons Mbeya   2-0
+           Ndanda         v Ruvu Shooting   1-3
+           Kagera Sugar   v Mtibwa Sugar    2-1
+  Sun Apr 22
+           Mbeya City     v Young Africans  1-1
+
+▪ Matchday 26
+  Sat Apr 21
+           Lipuli         v Simba SC        1-1
+  Fri Apr 27
+           Njombe Mji     v Ndanda          2-0
+           Mbeya City     v Singida United  1-1
+  Sat Apr 28
+           Mtibwa Sugar   v Azam FC         0-1
+           Majimaji       v Ruvu Shooting   3-1
+           Stand United   v Kagera Sugar    0-0
+  Mon Apr 30
+           Mwadui         v Mbao            1-0
+  Thu May 10
+           Prisons Mbeya  v Young Africans  2-0
+
+▪ Matchday 27
+  Fri May 4
+           Ruvu Shooting  v Mwadui          1-1
+  Sat May 5
+           Singida United v Njombe Mji      4-0
+           Prisons Mbeya  v Lipuli          1-0
+  Sun May 6
+           Kagera Sugar   v Mbeya City      0-0
+           Simba SC       v Ndanda          1-0
+           Majimaji       v Mtibwa Sugar    0-0
+           Stand United   v Azam FC         2-1
+  Tue May 22
+           Young Africans v Mbao            1-0
+
+▪ Matchday 28
+  Thu May 10
+           Mbao           v Ndanda          1-0
+  Fri May 11
+           Azam FC        v Majimaji        2-0
+  Sat May 12
+           Kagera Sugar   v Njombe Mji      3-1
+           Singida United v Simba SC        0-1
+  Sun May 13
+           Mbeya City     v Prisons Mbeya   0-0
+  Mon May 14
+           Ruvu Shooting  v Stand United    1-0
+  Wed May 16
+           Mtibwa Sugar   v Lipuli          1-2
+  Sat May 19
+           Mwadui         v Young Africans  1-0
+
+▪ Matchday 29
+  Fri May 18
+           Stand United   v Mbao            0-1
+  Sat May 19
+           Lipuli         v Mbeya City      1-0
+           Simba SC       v Kagera Sugar    0-1
+           Singida United v Majimaji        3-2
+  Sun May 20
+           Njombe Mji     v Mtibwa Sugar    0-1
+           Azam FC        v Prisons Mbeya   4-1
+  Wed May 23
+           Ndanda         v Mwadui          3-0
+  Fri May 25
+           Young Africans v Ruvu Shooting   2-2
+
+▪ Matchday 30
+  Mon May 28
+           Lipuli         v Kagera Sugar    1-2
+           Prisons Mbeya  v Singida United  1-0
+           Ndanda         v Stand United    3-1
+           Mtibwa Sugar   v Mbeya City      0-0
+           Njombe Mji     v Mwadui          0-2
+           Mbao           v Ruvu Shooting   1-1
+           Majimaji       v Simba SC        1-1
+           Young Africans v Azam FC         1-3

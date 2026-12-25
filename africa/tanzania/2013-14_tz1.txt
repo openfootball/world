@@ -1,0 +1,300 @@
+= Tanzania | Tanzanian Premier League 2013/2014
+
+# Date       Sat Aug 24 2013 - Sat Apr 19 2014 (238d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablest/tanz2014.html
+
+
+▪ Matchday 1
+  Sat Aug 24 2013
+           Young Africans v Ashanti United  5-1
+           Mtibwa Sugar   v Azam FC         1-1
+           JKT Oljoro     v Coastal Union   0-2
+           Mgambo JKT     v JKT Tanzania    0-2
+           Rhino Rangers  v Simba SC        2-2
+           Mbeya City     v Kagera Sugar    0-0
+           Ruvu Shooting  v Prisons Mbeya   3-0
+
+▪ Matchday 2
+  Wed Aug 28
+           Mtibwa Sugar   v Kagera Sugar    1-0
+           Rhino Rangers  v Azam FC         0-2
+           JKT Tanzania   v Prisons Mbeya   3-0
+           Mbeya City     v Ruvu Shooting   2-1
+           Mgambo JKT     v Ashanti United  1-0
+           JKT Oljoro     v Simba SC        0-1
+           Young Africans v Coastal Union   1-1
+
+▪ Matchday 3
+  Sat Sep 14
+           Simba SC       v Mtibwa Sugar    2-0
+           Coastal Union  v Prisons Mbeya   0-0
+           Ruvu Shooting  v Mgambo JKT      1-0
+           JKT Oljoro     v Rhino Rangers   1-1
+           Mbeya City     v Young Africans  1-1
+           Ashanti United v JKT Tanzania    0-1
+           Kagera Sugar   v Azam FC         1-1
+
+▪ Matchday 4
+  Wed Sep 18
+           Azam FC        v Ashanti United  1-1
+           Ruvu Shooting  v JKT Tanzania    1-0
+           Coastal Union  v Rhino Rangers   1-1
+           Kagera Sugar   v JKT Oljoro      2-1
+           Mtibwa Sugar   v Mbeya City      0-0
+           Simba SC       v Mgambo JKT      6-0
+           Prisons Mbeya  v Young Africans  1-1
+
+▪ Matchday 5
+  Sat Sep 21
+           Mgambo JKT     v Rhino Rangers   1-1
+           Prisons Mbeya  v Mtibwa Sugar    1-1
+           Kagera Sugar   v Ashanti United  3-0
+           Simba SC       v Mbeya City      2-2
+  Sun Sep 22
+           JKT Tanzania   v JKT Oljoro      0-1
+           Azam FC        v Young Africans  3-2
+           Coastal Union  v Ruvu Shooting   1-0
+
+▪ Matchday 6
+  Sat Sep 28
+           Young Africans v Ruvu Shooting   1-0
+           Mbeya City     v Coastal Union   1-1
+           Rhino Rangers  v Kagera Sugar    0-1
+           Mgambo JKT     v JKT Oljoro      0-0
+  Sun Sep 29
+           Simba SC       v JKT Tanzania    2-0
+           Prisons Mbeya  v Azam FC         1-1
+           Ashanti United v Mtibwa Sugar    2-2
+
+▪ Matchday 7
+  Wed Sep 25
+           Rhino Rangers  v Ashanti United  2-0
+  Sat Oct 5
+           Ruvu Shooting  v Simba SC        1-1
+           JKT Tanzania   v Kagera Sugar    2-1
+           Coastal Union  v Azam FC         0-0
+           JKT Oljoro     v Mbeya City      1-2
+  Sun Oct 6
+           Mgambo JKT     v Prisons Mbeya   0-1
+           Young Africans v Mtibwa Sugar    2-0
+
+▪ Matchday 8
+  Wed Oct 9
+           Azam FC        v Mgambo JKT      2-0
+           Mtibwa Sugar   v JKT Tanzania    2-1
+           Rhino Rangers  v Mbeya City      1-3
+           JKT Oljoro     v Ruvu Shooting   2-2
+  Sat Oct 12
+           Kagera Sugar   v Young Africans  1-2
+           Simba SC       v Prisons Mbeya   1-0
+           Ashanti United v Coastal Union   2-1
+
+▪ Matchday 9
+  Sun Oct 13
+           Ruvu Shooting  v Rhino Rangers   1-0
+           Mgambo JKT     v Mbeya City      0-1
+           Azam FC        v JKT Tanzania    3-0
+           Mtibwa Sugar   v JKT Oljoro      5-2
+  Wed Oct 16
+           Ashanti United v Prisons Mbeya   2-1
+  Sat Oct 19
+           Kagera Sugar   v Coastal Union   1-0
+  Sun Oct 20
+           Simba SC       v Young Africans  3-3
+
+▪ Matchday 10
+  Sat Oct 19
+           JKT Oljoro     v Azam FC         0-1
+           Mtibwa Sugar   v Mgambo JKT      4-1
+           Mbeya City     v JKT Tanzania    1-0
+           Ashanti United v Ruvu Shooting   2-2
+  Wed Oct 23
+           Coastal Union  v Simba SC        0-0
+           Prisons Mbeya  v Kagera Sugar    1-1
+           Young Africans v Rhino Rangers   3-0
+
+▪ Matchday 11
+  Mon Oct 28
+           Coastal Union  v Mtibwa Sugar    3-0
+           JKT Oljoro     v Ashanti United  0-0
+           Simba SC       v Azam FC         1-2
+           Ruvu Shooting  v Kagera Sugar    1-1
+  Tue Oct 29
+           Prisons Mbeya  v Mbeya City      0-2
+           Young Africans v Mgambo JKT      3-0
+           Rhino Rangers  v JKT Tanzania    1-0
+
+▪ Matchday 12
+  Thu Oct 31
+           Simba SC       v Kagera Sugar    1-1
+  Fri Nov 1
+           JKT Tanzania   v Young Africans  0-4
+  Sat Nov 2
+           Azam FC        v Ruvu Shooting   3-0
+           Mtibwa Sugar   v Rhino Rangers   1-0
+           Mbeya City     v Ashanti United  1-0
+           Mgambo JKT     v Coastal Union   0-0
+  Sun Nov 3
+           Prisons Mbeya  v JKT Oljoro      0-1
+
+▪ Matchday 13
+  Wed Nov 6
+           JKT Tanzania   v Coastal Union   1-0
+           Ashanti United v Simba SC        2-4
+           Kagera Sugar   v Mgambo JKT      2-0
+           Ruvu Shooting  v Mtibwa Sugar    2-2
+  Thu Nov 7
+           Rhino Rangers  v Prisons Mbeya   0-0
+           Azam FC        v Mbeya City      3-3
+           Young Africans v JKT Oljoro      3-0
+
+▪ Matchday 14
+  Sat Jan 25 2014
+           Ashanti United v Young Africans  1-2
+           Azam FC        v Mtibwa Sugar    1-0
+           Coastal Union  v JKT Oljoro      1-1
+           Kagera Sugar   v Mbeya City      0-1
+  Sun Jan 26
+           JKT Tanzania   v Mgambo JKT      3-2
+           Simba SC       v Rhino Rangers   1-0
+  Sat Feb 8
+           Prisons Mbeya  v Ruvu Shooting   3-1
+
+▪ Matchday 15
+  Wed Jan 29
+           Ruvu Shooting  v Mbeya City      1-1
+           Coastal Union  v Young Africans  0-0
+           Azam FC        v Rhino Rangers   1-0
+           Kagera Sugar   v Mtibwa Sugar    0-0
+  Sat Feb 1
+           Ashanti United v Mgambo JKT      0-2
+           Simba SC       v JKT Oljoro      4-0
+  Wed Feb 19
+           Prisons Mbeya  v JKT Tanzania    6-0
+
+▪ Matchday 16
+  Sun Feb 2
+           Young Africans v Mbeya City      1-0
+           Azam FC        v Kagera Sugar    4-0
+  Wed Feb 5
+           Prisons Mbeya  v Coastal Union   0-0
+           Mtibwa Sugar   v Simba SC        1-1
+           Rhino Rangers  v JKT Oljoro      2-2
+           JKT Tanzania   v Ashanti United  0-1
+           Mgambo JKT     v Ruvu Shooting   0-0
+
+▪ Matchday 17
+  Sun Feb 9
+           Mgambo JKT     v Simba SC        1-0
+           JKT Oljoro     v Kagera Sugar    1-1
+           Rhino Rangers  v Coastal Union   0-1
+           Mbeya City     v Mtibwa Sugar    2-1
+  Wed Feb 12
+           JKT Tanzania   v Ruvu Shooting   0-2
+  Wed Feb 26
+           Ashanti United v Azam FC         0-4
+  Wed Mar 26
+           Young Africans v Prisons Mbeya   5-0
+
+▪ Matchday 18
+  Sat Feb 15
+           Rhino Rangers  v Mgambo JKT      1-1
+           Ashanti United v Kagera Sugar    0-0
+           Mtibwa Sugar   v Prisons Mbeya   0-1
+           JKT Oljoro     v JKT Tanzania    0-0
+           Mbeya City     v Simba SC        1-1
+           Ruvu Shooting  v Coastal Union   1-0
+  Wed Mar 19
+           Young Africans v Azam FC         1-1
+
+▪ Matchday 19
+  Sat Feb 22
+           Ruvu Shooting  v Young Africans  0-7
+           Kagera Sugar   v Rhino Rangers   1-0
+           Mtibwa Sugar   v Ashanti United  2-1
+           Coastal Union  v Mbeya City      2-0
+           JKT Oljoro     v Mgambo JKT      1-2
+  Sun Feb 23
+           Simba SC       v JKT Tanzania    2-3
+           Azam FC        v Prisons Mbeya   2-2
+
+▪ Matchday 20
+  Sun Mar 2
+           Mbeya City     v JKT Oljoro      0-0
+           Simba SC       v Ruvu Shooting   3-2
+           Kagera Sugar   v JKT Tanzania    1-0
+           Ashanti United v Rhino Rangers   1-0
+           Prisons Mbeya  v Mgambo JKT      1-1
+  Sat Mar 15
+           Azam FC        v Coastal Union   4-0
+           Mtibwa Sugar   v Young Africans  0-0
+
+▪ Matchday 21
+  Sat Mar 8
+           Mbeya City     v Rhino Rangers   3-1
+           Ruvu Shooting  v JKT Oljoro      1-0
+           Coastal Union  v Ashanti United  0-0
+  Sun Mar 9
+           Prisons Mbeya  v Simba SC        0-0
+           JKT Tanzania   v Mtibwa Sugar    2-1
+  Wed Mar 26
+           Mgambo JKT     v Azam FC         0-2
+  Wed Apr 9
+           Young Africans v Kagera Sugar    2-1
+
+▪ Matchday 22
+  Sat Mar 15
+           Kagera Sugar   v Prisons Mbeya   2-1
+  Sat Mar 22
+           JKT Tanzania   v Mbeya City      0-2
+           Rhino Rangers  v Young Africans  0-3
+  Sun Mar 23
+           Mgambo JKT     v Mtibwa Sugar    2-2
+           Ruvu Shooting  v Ashanti United  2-0
+           Simba SC       v Coastal Union   0-1
+           Azam FC        v JKT Oljoro      1-0
+
+▪ Matchday 23
+  Sat Mar 29
+           Ashanti United v JKT Oljoro      2-1
+  Sun Mar 30
+           Mbeya City     v Prisons Mbeya   1-0
+           Kagera Sugar   v Ruvu Shooting   0-0
+           Mtibwa Sugar   v Coastal Union   3-1
+           JKT Tanzania   v Rhino Rangers   3-1
+           Azam FC        v Simba SC        2-1
+           Mgambo JKT     v Young Africans  2-1
+
+▪ Matchday 24
+  Sat Apr 5
+           Kagera Sugar   v Simba SC        1-1
+           Ashanti United v Mbeya City      1-1
+  Sun Apr 6
+           Coastal Union  v Mgambo JKT      0-2
+           JKT Oljoro     v Prisons Mbeya   2-1
+           Rhino Rangers  v Mtibwa Sugar    1-0
+           Young Africans v JKT Tanzania    5-1
+  Thu Apr 10
+           Ruvu Shooting  v Azam FC         0-3
+
+▪ Matchday 25
+  Sun Apr 13
+           Mtibwa Sugar   v Ruvu Shooting   0-1
+           Coastal Union  v JKT Tanzania    0-1
+           Mgambo JKT     v Kagera Sugar    0-0
+           Simba SC       v Ashanti United  0-1
+           Mbeya City     v Azam FC         1-2
+           JKT Oljoro     v Young Africans  1-2
+           Prisons Mbeya  v Rhino Rangers   4-3
+
+▪ Matchday 26
+  Sat Apr 19
+           Coastal Union  v Kagera Sugar    0-1
+           JKT Oljoro     v Mtibwa Sugar    1-1
+           JKT Tanzania   v Azam FC         0-1
+           Mbeya City     v Mgambo JKT      1-0
+           Rhino Rangers  v Ruvu Shooting   0-2
+           Prisons Mbeya  v Ashanti United  1-0
+           Young Africans v Simba SC        1-1
