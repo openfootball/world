@@ -1,0 +1,245 @@
+= Gambia | GFA League First Division 2017/2018
+
+# Date       Sat Nov 18 2017 - Tue May 22 2018 (185d)
+# Teams      12
+# Matches    132
+# Source     https://www.rsssf.org/tablesg/gamb2018.html
+# Left out   Bombada FC v Brikama United  2017-11-25 (abandoned)
+
+
+▪ Matchday 1
+  Sat Nov 18 2017
+           GAMTEL FC                 v Hawks FC                   1-0
+           Marimoo                   v Real de Banjul FC          1-0
+  Sun Nov 19
+           Banjul United             v Bombada FC                 2-1
+           Brikama United            v Fortune                    0-2 [awarded]
+           RS Tallinding             v Steve Biko FC              1-1
+  Tue Nov 21
+           Gambia Armed Forces FC    v Gambia Ports Authority FC  1-1
+
+▪ Matchday 2
+  Sat Nov 25
+           Hawks FC                  v Marimoo                    1-1
+           Steve Biko FC             v Banjul United              1-2
+           Gambia Armed Forces FC    v Fortune                    2-1
+  Sun Nov 26
+           Real de Banjul FC         v RS Tallinding              2-1
+  Tue Nov 28
+           Gambia Ports Authority FC v GAMTEL FC                  1-1
+  Thu Feb 15 2018
+           Bombada FC                v Brikama United             1-2
+
+▪ Matchday 3
+  Fri Dec 1 2017
+           Banjul United             v Brikama United             1-1
+  Sun Dec 3
+           Hawks FC                  v Gambia Ports Authority FC  0-0
+           Fortune                   v Bombada FC                 1-0
+           Gambia Armed Forces FC    v GAMTEL FC                  0-1
+  Mon Dec 4
+           Marimoo                   v RS Tallinding              0-0
+           Steve Biko FC             v Real de Banjul FC          0-0
+
+▪ Matchday 4
+  Sat Dec 9
+           Brikama United            v Real de Banjul FC          1-1
+           RS Tallinding             v Hawks FC                   1-0
+  Sun Dec 10
+           GAMTEL FC                 v Fortune                    0-0
+  Tue Dec 12
+           Gambia Ports Authority FC v Banjul United              2-0
+           Steve Biko FC             v Bombada FC                 3-3
+  Wed Dec 13
+           Marimoo                   v Gambia Armed Forces FC     0-2
+
+▪ Matchday 5
+  Sun Dec 17
+           Brikama United            v Steve Biko FC              1-0
+  Mon Dec 18
+           Bombada FC                v Marimoo                    1-1
+           Real de Banjul FC         v Banjul United              1-0
+           Gambia Ports Authority FC v Fortune                    1-1
+  Sun Feb 11 2018
+           GAMTEL FC                 v RS Tallinding              1-1
+  Sat Feb 17
+           Hawks FC                  v Gambia Armed Forces FC     1-3
+
+▪ Matchday 6
+  Wed Dec 20 2017
+           GAMTEL FC                 v Brikama United             0-0
+           Banjul United             v Marimoo                    0-1
+           Steve Biko FC             v Gambia Armed Forces FC     0-0
+  Sat Dec 23
+           RS Tallinding             v Gambia Ports Authority FC  1-0
+  Sun Dec 24
+           Bombada FC                v Real de Banjul FC          0-3
+           Fortune                   v Hawks FC                   0-0
+
+▪ Matchday 7
+  Sat Jan 6 2018
+           Brikama United            v Hawks FC                   0-0
+  Sun Jan 7
+           Bombada FC                v Gambia Ports Authority FC  0-0
+  Mon Jan 8
+           Banjul United             v Fortune                    0-1
+           GAMTEL FC                 v Real de Banjul FC          1-0
+  Tue Jan 9
+           Gambia Armed Forces FC    v RS Tallinding              0-0
+  Wed Jan 10
+           Marimoo                   v Steve Biko FC              0-0
+
+▪ Matchday 8
+  Tue Jan 16
+           Hawks FC                  v Bombada FC                 2-0
+           Marimoo                   v Brikama United             1-1
+           Steve Biko FC             v Gambia Ports Authority FC  0-0
+  Wed Jan 17
+           Banjul United             v GAMTEL FC                  2-4
+           Fortune                   v RS Tallinding              2-2
+           Gambia Armed Forces FC    v Real de Banjul FC          2-1
+
+▪ Matchday 9
+  Tue Jan 23
+           Brikama United            v RS Tallinding              2-0
+           Hawks FC                  v Real de Banjul FC          2-2
+           Gambia Armed Forces FC    v Banjul United              1-1
+  Wed Jan 24
+           Bombada FC                v GAMTEL FC                  0-4
+           Marimoo                   v Gambia Ports Authority FC  0-1
+           Steve Biko FC             v Fortune                    0-0
+
+▪ Matchday 10
+  Tue Jan 30
+           Fortune                   v Marimoo                    1-1
+  Wed Jan 31
+           Hawks FC                  v Banjul United              1-0
+           Real de Banjul FC         v Gambia Ports Authority FC  0-1
+  Sat Feb 3
+           Gambia Armed Forces FC    v Brikama United             1-1
+  Sun Feb 4
+           RS Tallinding             v Bombada FC                 3-2
+           Steve Biko FC             v GAMTEL FC                  0-2
+
+▪ Matchday 11
+  Tue Feb 6
+           Gambia Ports Authority FC v Brikama United             1-0
+           Steve Biko FC             v Hawks FC                   1-1
+  Wed Feb 7
+           Fortune                   v Real de Banjul FC          1-2
+           Marimoo                   v GAMTEL FC                  0-1
+           RS Tallinding             v Banjul United              0-1
+  Wed Feb 28
+           Bombada FC                v Gambia Armed Forces FC     0-1
+
+▪ Matchday 12
+  Tue Mar 6
+           Marimoo                   v Bombada FC                 2-2
+           Banjul United             v Real de Banjul FC          2-1
+           RS Tallinding             v GAMTEL FC                  0-1
+  Wed Mar 7
+           Hawks FC                  v Gambia Armed Forces FC     1-1
+           Steve Biko FC             v Brikama United             0-1
+           Fortune                   v Gambia Ports Authority FC  2-3
+
+▪ Matchday 13
+  Mon Mar 12
+           GAMTEL FC                 v Bombada FC                 3-1
+           Fortune                   v Steve Biko FC              2-0
+           Real de Banjul FC         v Hawks FC                   1-0
+  Tue Mar 13
+           RS Tallinding             v Brikama United             0-1
+           Gambia Ports Authority FC v Marimoo                    0-1
+           Banjul United             v Gambia Armed Forces FC     0-0
+
+▪ Matchday 14
+  Mon Mar 19
+           Banjul United             v Steve Biko FC              0-0
+           Marimoo                   v Hawks FC                   1-3
+           Brikama United            v Bombada FC                 2-0
+  Tue Mar 20
+           GAMTEL FC                 v Gambia Ports Authority FC  0-0
+           Gambia Armed Forces FC    v Fortune                    0-1
+           Real de Banjul FC         v RS Tallinding              2-1
+
+▪ Matchday 15
+  Sun Mar 25
+           GAMTEL FC                 v Marimoo                    1-1
+           Hawks FC                  v Steve Biko FC              0-0
+  Mon Mar 26
+           Real de Banjul FC         v Fortune                    1-0
+           Banjul United             v RS Tallinding              2-2
+           Brikama United            v Gambia Ports Authority FC  1-1
+           Gambia Armed Forces FC    v Bombada FC                 2-0
+
+▪ Matchday 16
+  Thu Mar 29
+           Banjul United             v Gambia Ports Authority FC  1-0
+           Real de Banjul FC         v Brikama United             1-0
+           Bombada FC                v Steve Biko FC              1-0
+  Fri Mar 30
+           Gambia Armed Forces FC    v Marimoo                    0-0
+           Fortune                   v GAMTEL FC                  0-0
+  Sat Mar 31
+           Hawks FC                  v RS Tallinding              1-2
+
+▪ Matchday 17
+  Mon Apr 9
+           Brikama United            v Banjul United              2-2
+  Tue Apr 10
+           Gambia Ports Authority FC v Hawks FC                   1-2
+  Wed Apr 11
+           GAMTEL FC                 v Gambia Armed Forces FC     1-1
+           Real de Banjul FC         v Steve Biko FC              1-0
+           Bombada FC                v Fortune                    1-1
+           RS Tallinding             v Marimoo                    0-0
+
+▪ Matchday 18
+  Sat Apr 14
+           Real de Banjul FC         v Marimoo                    2-1
+           Gambia Ports Authority FC v Gambia Armed Forces FC     2-1
+           Hawks FC                  v GAMTEL FC                  1-3
+           Fortune                   v Brikama United             2-2
+  Sun Apr 15
+           Steve Biko FC             v RS Tallinding              1-1
+           Bombada FC                v Banjul United              0-0
+
+▪ Matchday 19
+  Tue Apr 24
+           Real de Banjul FC         v Gambia Armed Forces FC     2-0
+           Brikama United            v Marimoo                    1-0
+           Gambia Ports Authority FC v Steve Biko FC              0-1
+  Wed Apr 25
+           RS Tallinding             v Fortune                    1-0
+           Bombada FC                v Hawks FC                   2-3
+           GAMTEL FC                 v Banjul United              2-0
+
+▪ Matchday 20
+  Tue May 8
+           GAMTEL FC                 v Steve Biko FC              1-0
+           Banjul United             v Hawks FC                   0-0
+           Brikama United            v Gambia Armed Forces FC     1-0
+           Marimoo                   v Fortune                    0-0
+           Gambia Ports Authority FC v Real de Banjul FC          1-0
+  Wed May 9
+           Bombada FC                v RS Tallinding              3-3
+
+▪ Matchday 21
+  Mon May 14
+           Hawks FC                  v Brikama United             0-2
+           RS Tallinding             v Gambia Armed Forces FC     0-1
+           Gambia Ports Authority FC v Bombada FC                 0-1
+  Tue May 15
+           Real de Banjul FC         v GAMTEL FC                  2-0
+           Fortune                   v Banjul United              2-1
+           Steve Biko FC             v Marimoo                    0-2
+
+▪ Matchday 22
+  Mon May 21
+           Gambia Ports Authority FC v RS Tallinding              1-0
+           Hawks FC                  v Fortune                    0-2
+  Tue May 22
+           Real de Banjul FC         v Bombada FC                 1-0
+           Brikama United            v GAMTEL FC                  1-2
+           Gambia Armed Forces FC    v Steve Biko FC              1-1
+           Marimoo                   v Banjul United              0-1

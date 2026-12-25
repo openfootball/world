@@ -1,0 +1,375 @@
+= Gambia | GFA League First Division 2025/2026
+
+# Date       Tue Dec 16 2025 - Mon Jun 22 2026 (188d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesg/gamb2026.html
+
+
+▪ Matchday 1
+  Tue Dec 16 2025
+           Bombada FC                v BST Galaxy                 1-1
+           Steve Biko FC             v Fortune                    1-2
+           Samger FC                 v Hawks FC                   0-1
+  Wed Dec 17
+           Hart Academy              v Falcons                    2-0
+           TMT                       v Team Rhino                 1-1
+           Greater Tomorrow          v Real de Banjul FC          0-3
+  Thu Dec 18
+           Medina United             v Gambia Ports Authority FC  0-2
+           Brikama United            v Gambian Dutch Lions        5-4
+
+▪ Matchday 2
+  Mon Dec 22
+           Falcons                   v Bombada FC                 1-1
+           Fortune                   v Greater Tomorrow           2-1
+           Gambia Ports Authority FC v Samger FC                  1-0
+           Team Rhino                v Steve Biko FC              0-0
+  Tue Dec 23
+           Gambian Dutch Lions       v BST Galaxy                 2-0
+           Hawks FC                  v Brikama United             1-1
+           Real de Banjul FC         v Hart Academy               1-1
+           TMT                       v Medina United              0-2
+
+▪ Matchday 3
+  Sat Dec 27
+           BST Galaxy                v Hawks FC                   2-0
+           Greater Tomorrow          v Steve Biko FC              0-0
+  Sun Dec 28
+           Brikama United            v Gambia Ports Authority FC  0-1
+           Gambian Dutch Lions       v Falcons                    2-0
+           Hart Academy              v Fortune                    0-0
+           Samger FC                 v TMT                        0-1
+  Mon Dec 29
+           Bombada FC                v Real de Banjul FC          2-0
+           Medina United             v Team Rhino                 2-1
+
+▪ Matchday 4
+  Sat Jan 3 2026
+           Hawks FC                  v Falcons                    0-0
+           Steve Biko FC             v Hart Academy               1-1
+           TMT                       v Brikama United             0-1
+           Gambia Ports Authority FC v BST Galaxy                 0-0
+  Sun Jan 4
+           Team Rhino                v Greater Tomorrow           4-1
+  Thu Feb 5
+           Fortune                   v Bombada FC                 2-3
+           Real de Banjul FC         v Gambian Dutch Lions        0-2
+           Medina United             v Samger FC                  0-0
+
+▪ Matchday 5
+  Fri Jan 9
+           Hawks FC                  v Real de Banjul FC          1-0
+           Brikama United            v Medina United              1-0
+           Hart Academy              v Greater Tomorrow           0-0
+           Samger FC                 v Team Rhino                 0-1
+           Gambian Dutch Lions       v Fortune                    1-1
+  Sat Jan 10
+           Bombada FC                v Steve Biko FC              1-1
+           Falcons                   v Gambia Ports Authority FC  0-2
+           BST Galaxy                v TMT                        0-1
+
+▪ Matchday 6
+  Tue Jan 13
+           Fortune                   v Hawks FC                   1-0
+           TMT                       v Falcons                    0-0
+           Medina United             v BST Galaxy                 0-1
+  Wed Jan 14
+           Gambia Ports Authority FC v Real de Banjul FC          0-0
+           Greater Tomorrow          v Bombada FC                 1-0
+           Samger FC                 v Brikama United             3-1
+  Thu Jan 15
+           Gambian Dutch Lions       v Steve Biko FC              0-0
+  Fri Jan 16
+           Team Rhino                v Hart Academy               1-2
+
+▪ Matchday 7
+  Mon Jan 19
+           Gambia Ports Authority FC v Fortune                    1-1
+           BST Galaxy                v Samger FC                  1-1
+  Tue Jan 20
+           Hart Academy              v Bombada FC                 0-1
+           Brikama United            v Team Rhino                 0-1
+           Real de Banjul FC         v TMT                        1-1
+           Hawks FC                  v Steve Biko FC              1-0
+           Gambian Dutch Lions       v Greater Tomorrow           0-0
+           Falcons                   v Medina United              2-1
+
+▪ Matchday 8
+  Fri Jan 23
+           Brikama United            v BST Galaxy                 1-1
+           Hart Academy              v Gambian Dutch Lions        0-0
+           Samger FC                 v Falcons                    0-0
+  Sat Jan 24
+           Greater Tomorrow          v Hawks FC                   0-1
+           Medina United             v Real de Banjul FC          0-2
+           Team Rhino                v Bombada FC                 1-1
+           TMT                       v Fortune                    0-1
+  Mon Jan 26
+           Steve Biko FC             v Gambia Ports Authority FC  1-2
+
+▪ Matchday 9
+  Fri Jan 30
+           Hawks FC                  v Hart Academy               2-1
+           Falcons                   v Brikama United             1-0
+           TMT                       v Steve Biko FC              1-1
+           Gambian Dutch Lions       v Bombada FC                 1-1
+  Sat Jan 31
+           Real de Banjul FC         v Samger FC                  1-1
+           BST Galaxy                v Team Rhino                 1-0
+           Fortune                   v Medina United              0-2
+           Gambia Ports Authority FC v Greater Tomorrow           0-0
+
+▪ Matchday 10
+  Tue Feb 3
+           Medina United             v Steve Biko FC              2-2
+           Team Rhino                v Gambian Dutch Lions        0-0
+           Bombada FC                v Hawks FC                   4-3
+           BST Galaxy                v Falcons                    2-2
+           Hart Academy              v Gambia Ports Authority FC  3-2
+  Wed Feb 4
+           Brikama United            v Real de Banjul FC          1-2
+           Greater Tomorrow          v TMT                        1-0
+           Samger FC                 v Fortune                    1-1
+
+▪ Matchday 11
+  Sat Feb 7
+           Hawks FC                  v Gambian Dutch Lions        0-0
+           Gambia Ports Authority FC v Bombada FC                 1-0
+           Real de Banjul FC         v BST Galaxy                 3-1
+           TMT                       v Hart Academy               1-3
+  Sun Feb 8
+           Medina United             v Greater Tomorrow           0-1
+           Steve Biko FC             v Samger FC                  1-1
+           Falcons                   v Team Rhino                 0-0
+           Fortune                   v Brikama United             0-0
+
+▪ Matchday 12
+  Thu Feb 12
+           Gambian Dutch Lions       v Gambia Ports Authority FC  0-0
+           Falcons                   v Real de Banjul FC          0-0
+           Bombada FC                v TMT                        2-0
+           Samger FC                 v Greater Tomorrow           2-3
+  Fri Feb 13
+           Brikama United            v Steve Biko FC              2-1
+           BST Galaxy                v Fortune                    0-2
+           Hart Academy              v Medina United              2-0
+           Team Rhino                v Hawks FC                   2-0
+
+▪ Matchday 13
+  Mon Feb 16
+           Gambia Ports Authority FC v Hawks FC                   1-0
+           Fortune                   v Falcons                    0-1
+           Real de Banjul FC         v Team Rhino                 1-0
+           TMT                       v Gambian Dutch Lions        1-0
+  Tue Feb 17
+           Greater Tomorrow          v Brikama United             0-0
+           Medina United             v Bombada FC                 1-1
+           Samger FC                 v Hart Academy               1-3
+           Steve Biko FC             v BST Galaxy                 0-0
+
+▪ Matchday 14
+  Fri Feb 20
+           Falcons                   v Steve Biko FC              0-2
+           Hawks FC                  v TMT                        0-0
+           Bombada FC                v Samger FC                  1-2
+           Real de Banjul FC         v Fortune                    0-0
+  Sat Feb 21
+           Brikama United            v Hart Academy               3-1
+           BST Galaxy                v Greater Tomorrow           1-1
+           Gambian Dutch Lions       v Medina United              1-2
+           Team Rhino                v Gambia Ports Authority FC  1-1
+
+▪ Matchday 15
+  Sat Feb 28
+           Gambian Dutch Lions       v Samger FC                  1-0
+           Team Rhino                v Fortune                    0-1
+           Falcons                   v Greater Tomorrow           1-0
+           Hawks FC                  v Medina United              0-2
+           Real de Banjul FC         v Steve Biko FC              2-1
+  Sun Mar 1
+           Bombada FC                v Brikama United             1-0
+           BST Galaxy                v Hart Academy               0-0
+           Gambia Ports Authority FC v TMT                        1-1
+
+▪ Matchday 16
+  Thu Mar 5
+           Medina United             v Hawks FC                   1-1
+           Fortune                   v Team Rhino                 1-1
+           TMT                       v Gambia Ports Authority FC  1-1
+  Fri Mar 6
+           Hart Academy              v BST Galaxy                 1-1
+           Steve Biko FC             v Real de Banjul FC          0-0
+           Samger FC                 v Gambian Dutch Lions        0-0
+           Brikama United            v Bombada FC                 2-1
+           Greater Tomorrow          v Falcons                    0-3
+
+▪ Matchday 17
+  Fri Mar 13
+           Greater Tomorrow          v Fortune                    1-2
+           Medina United             v TMT                        2-1
+  Sat Mar 14
+           Steve Biko FC             v Team Rhino                 1-0
+           Hart Academy              v Real de Banjul FC          0-1
+           Samger FC                 v Gambia Ports Authority FC  2-0
+           Brikama United            v Hawks FC                   2-1
+  Sun Mar 15
+           Bombada FC                v Falcons                    2-2
+           BST Galaxy                v Gambian Dutch Lions        1-0
+
+▪ Matchday 18
+  Mon Mar 23
+           TMT                       v Samger FC                  1-0
+           Team Rhino                v Medina United              0-1
+           Steve Biko FC             v Greater Tomorrow           1-0
+           Fortune                   v Hart Academy               2-1
+  Tue Mar 24
+           Hawks FC                  v BST Galaxy                 2-0
+           Gambia Ports Authority FC v Brikama United             0-0
+           Falcons                   v Gambian Dutch Lions        0-0
+           Real de Banjul FC         v Bombada FC                 0-0
+
+▪ Matchday 19
+  Tue Apr 7
+           Bombada FC                v Fortune                    1-0
+           Hart Academy              v Steve Biko FC              1-0
+           Samger FC                 v Medina United              0-1
+           Greater Tomorrow          v Team Rhino                 1-2
+  Wed Apr 8
+           Falcons                   v Hawks FC                   0-0
+           Brikama United            v TMT                        1-0
+           BST Galaxy                v Gambia Ports Authority FC  0-0
+           Gambian Dutch Lions       v Real de Banjul FC          2-2
+
+▪ Matchday 20
+  Sun Apr 12
+           Medina United             v Brikama United             1-2
+           Greater Tomorrow          v Hart Academy               2-2
+           Team Rhino                v Samger FC                  0-1
+           Steve Biko FC             v Bombada FC                 0-1
+  Mon Apr 13
+           Real de Banjul FC         v Hawks FC                   0-0
+           Fortune                   v Gambian Dutch Lions        0-0
+           Gambia Ports Authority FC v Falcons                    0-1
+           TMT                       v BST Galaxy                 0-2
+
+▪ Matchday 21
+  Sat Apr 18
+           Real de Banjul FC         v Gambia Ports Authority FC  0-1
+           Brikama United            v Samger FC                  0-0
+           Hawks FC                  v Fortune                    2-2
+           Hart Academy              v Team Rhino                 0-1
+           BST Galaxy                v Medina United              1-3
+           Steve Biko FC             v Gambian Dutch Lions        0-2
+           Falcons                   v TMT                        0-0
+  Mon Apr 20
+           Bombada FC                v Greater Tomorrow           0-0
+
+▪ Matchday 22
+  Thu Apr 30
+           Bombada FC                v Hart Academy               2-2
+           Team Rhino                v Brikama United             1-3
+           Samger FC                 v BST Galaxy                 1-3
+           Greater Tomorrow          v Gambian Dutch Lions        4-2
+  Sun May 3
+           Medina United             v Falcons                    1-0
+           Steve Biko FC             v Hawks FC                   2-1
+           TMT                       v Real de Banjul FC          1-1
+           Fortune                   v Gambia Ports Authority FC  1-0
+
+▪ Matchday 23
+  Wed May 6
+           BST Galaxy                v Brikama United             1-0
+           Bombada FC                v Team Rhino                 1-1
+           Gambia Ports Authority FC v Steve Biko FC              1-0
+           Real de Banjul FC         v Medina United              1-2
+           Falcons                   v Samger FC                  0-1
+           Gambian Dutch Lions       v Hart Academy               3-2
+           Hawks FC                  v Greater Tomorrow           0-1
+  Thu May 7
+           Fortune                   v TMT                        0-0
+
+▪ Matchday 24
+  Tue May 12
+           Bombada FC                v Gambian Dutch Lions        2-0
+           Team Rhino                v BST Galaxy                 2-1
+           Samger FC                 v Real de Banjul FC          0-0
+           Hart Academy              v Hawks FC                   3-2
+  Wed May 13
+           Brikama United            v Falcons                    0-0
+           Steve Biko FC             v TMT                        2-0
+           Medina United             v Fortune                    2-1
+           Greater Tomorrow          v Gambia Ports Authority FC  3-1
+
+▪ Matchday 25
+  Sat May 16
+           Gambia Ports Authority FC v Hart Academy               2-0
+  Sun May 17
+           Gambian Dutch Lions       v Team Rhino                 0-1
+           Fortune                   v Samger FC                  0-0
+           Hawks FC                  v Bombada FC                 3-1
+           Real de Banjul FC         v Brikama United             2-2
+           Steve Biko FC             v Medina United              1-1
+           TMT                       v Greater Tomorrow           0-0
+  Mon May 18
+           Falcons                   v BST Galaxy                 1-1
+
+▪ Matchday 26
+  Mon May 25
+           Bombada FC                v Gambia Ports Authority FC  2-0
+           Team Rhino                v Falcons                    1-0
+           Samger FC                 v Steve Biko FC              1-1
+           Greater Tomorrow          v Medina United              0-1
+           Hart Academy              v TMT                        0-1
+           Gambian Dutch Lions       v Hawks FC                   3-1
+           BST Galaxy                v Real de Banjul FC          0-1
+           Brikama United            v Fortune                    1-2
+
+▪ Matchday 27
+  Thu Jun 4
+           Fortune                   v BST Galaxy                 4-0
+           Real de Banjul FC         v Falcons                    2-0
+           TMT                       v Bombada FC                 0-1
+  Fri Jun 5
+           Hawks FC                  v Team Rhino                 0-0
+           Greater Tomorrow          v Samger FC                  1-1
+           Medina United             v Hart Academy               0-0
+           Steve Biko FC             v Brikama United             1-1
+  Sat Jun 6
+           Gambia Ports Authority FC v Gambian Dutch Lions        1-0
+
+▪ Matchday 28
+  Wed Jun 10
+           Hawks FC                  v Gambia Ports Authority FC  0-0
+           Team Rhino                v Real de Banjul FC          2-2
+  Thu Jun 11
+           Brikama United            v Greater Tomorrow           3-0
+           BST Galaxy                v Steve Biko FC              2-2
+           Falcons                   v Fortune                    1-2
+           Gambian Dutch Lions       v TMT                        3-4
+           Hart Academy              v Samger FC                  1-1
+  Fri Jun 12
+           Bombada FC                v Medina United              0-1
+
+▪ Matchday 29
+  Tue Jun 16
+           Greater Tomorrow          v BST Galaxy                 0-1
+           Steve Biko FC             v Falcons                    1-1
+           TMT                       v Hawks FC                   1-1
+  Wed Jun 17
+           Fortune                   v Real de Banjul FC          1-0
+           Hart Academy              v Brikama United             3-1
+           Medina United             v Gambian Dutch Lions        2-1
+           Gambia Ports Authority FC v Team Rhino                 4-0
+           Samger FC                 v Bombada FC                 2-1
+
+▪ Matchday 30
+  Mon Jun 22
+           Hawks FC                  v Samger FC                  1-1
+           BST Galaxy                v Bombada FC                 4-1
+           Falcons                   v Hart Academy               2-1
+           Fortune                   v Steve Biko FC              1-0
+           Gambian Dutch Lions       v Brikama United             3-3
+           Gambia Ports Authority FC v Medina United              0-1
+           Real de Banjul FC         v Greater Tomorrow           2-3
+           Team Rhino                v TMT                        1-2

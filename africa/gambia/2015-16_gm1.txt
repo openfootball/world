@@ -1,0 +1,232 @@
+= Gambia | GFA League First Division 2015/2016
+
+# Date       Sat Nov 28 2015 - Sun May 29 2016 (183d)
+# Teams      12
+# Matches    132
+# Source     https://www.rsssf.org/tablesg/gamb2016.html
+
+
+▪ Matchday 1
+  Sat Nov 28 2015
+           Gambia Armed Forces FC    v Samger FC                  1-1
+           Banjul United             v Wallidan FC                1-2
+           Bombada FC                v Steve Biko FC              1-1
+  Sun Nov 29
+           Brikama United            v Serekunda United           1-0
+           GAMTEL FC                 v Real de Banjul FC          1-1
+           Gambia Ports Authority FC v Hawks FC                   0-0
+
+▪ Matchday 2
+  Sat Dec 5
+           Real de Banjul FC         v Gambia Armed Forces FC     0-1
+           Serekunda United          v Bombada FC                 0-0
+           Steve Biko FC             v Banjul United              1-1
+  Sun Dec 6
+           GAMTEL FC                 v Hawks FC                   2-1
+           Samger FC                 v Brikama United             0-0
+           Wallidan FC               v Gambia Ports Authority FC  0-1
+
+▪ Matchday 3
+  Sat Dec 12
+           Gambia Armed Forces FC    v Hawks FC                   0-0
+           Banjul United             v Serekunda United           3-1
+           Bombada FC                v Samger FC                  0-3
+  Sun Dec 13
+           Brikama United            v Real de Banjul FC          0-0
+           Gambia Ports Authority FC v GAMTEL FC                  1-0
+           Steve Biko FC             v Wallidan FC                0-1
+
+▪ Matchday 4
+  Sat Dec 19
+           Gambia Armed Forces FC    v Gambia Ports Authority FC  0-0
+           Serekunda United          v Steve Biko FC              0-1
+           Wallidan FC               v GAMTEL FC                  0-1
+  Sun Dec 20
+           Bombada FC                v Real de Banjul FC          2-2
+           Hawks FC                  v Brikama United             0-0
+           Samger FC                 v Banjul United              0-0
+
+▪ Matchday 5
+  Sat Jan 9 2016
+           Serekunda United          v Wallidan FC                1-1
+           Steve Biko FC             v Samger FC                  0-1
+           Bombada FC                v Hawks FC                   2-2
+  Sun Jan 10
+           Banjul United             v Real de Banjul FC          1-2
+           Gambia Armed Forces FC    v GAMTEL FC                  1-0
+           Brikama United            v Gambia Ports Authority FC  1-1
+
+▪ Matchday 6
+  Sat Jan 16
+           Hawks FC                  v Banjul United              1-1
+           GAMTEL FC                 v Brikama United             0-0
+           Bombada FC                v Gambia Ports Authority FC  0-1
+  Sun Jan 17
+           Wallidan FC               v Gambia Armed Forces FC     1-0
+           Steve Biko FC             v Real de Banjul FC          1-0
+           Samger FC                 v Serekunda United           1-1
+
+▪ Matchday 7
+  Sat Jan 23
+           Bombada FC                v GAMTEL FC                  2-2
+           Steve Biko FC             v Hawks FC                   1-0
+           Banjul United             v Gambia Ports Authority FC  1-2
+  Sun Jan 24
+           Serekunda United          v Real de Banjul FC          0-1
+           Brikama United            v Gambia Armed Forces FC     1-0
+           Samger FC                 v Wallidan FC                0-0
+
+▪ Matchday 8
+  Sat Jan 30
+           Wallidan FC               v Brikama United             1-1
+           GAMTEL FC                 v Banjul United              0-0
+           Gambia Armed Forces FC    v Bombada FC                 0-0
+  Sun Jan 31
+           Serekunda United          v Hawks FC                   0-0
+           Gambia Ports Authority FC v Steve Biko FC              1-0
+           Real de Banjul FC         v Samger FC                  2-2
+
+▪ Matchday 9
+  Sat Feb 6
+           Steve Biko FC             v GAMTEL FC                  0-0
+           Serekunda United          v Gambia Ports Authority FC  0-0
+           Banjul United             v Gambia Armed Forces FC     1-2
+  Sun Feb 7
+           Hawks FC                  v Samger FC                  2-1
+           Real de Banjul FC         v Wallidan FC                1-1
+           Bombada FC                v Brikama United             1-2
+
+▪ Matchday 10
+  Sat Feb 13
+           Brikama United            v Banjul United              1-0
+           Gambia Armed Forces FC    v Steve Biko FC              1-0
+  Sun Feb 14
+           Samger FC                 v Gambia Ports Authority FC  1-2
+           Hawks FC                  v Real de Banjul FC          1-2
+  Wed Mar 2
+           GAMTEL FC                 v Serekunda United           2-1
+           Wallidan FC               v Bombada FC                 0-2
+
+▪ Matchday 11
+  Sat Feb 20
+           Banjul United             v Bombada FC                 2-2
+           Serekunda United          v Gambia Armed Forces FC     1-0
+           Steve Biko FC             v Brikama United             1-0
+  Sun Feb 21
+           Hawks FC                  v Wallidan FC                1-0
+           Real de Banjul FC         v Gambia Ports Authority FC  0-0
+           Samger FC                 v GAMTEL FC                  0-2
+
+▪ Matchday 12
+  Sat Mar 12
+           Gambia Ports Authority FC v Banjul United              2-0
+           Bombada FC                v GAMTEL FC                  0-2
+           Hawks FC                  v Steve Biko FC              1-0
+  Sun Mar 13
+           Real de Banjul FC         v Serekunda United           0-0
+           Gambia Armed Forces FC    v Brikama United             1-1
+  Mon Mar 14
+           Wallidan FC               v Samger FC                  1-1
+
+▪ Matchday 13
+  Sat Mar 19
+           Gambia Ports Authority FC v Gambia Armed Forces FC     0-0
+           Steve Biko FC             v Serekunda United           1-0
+           GAMTEL FC                 v Wallidan FC                0-0
+  Sun Mar 20
+           Banjul United             v Samger FC                  1-2
+           Real de Banjul FC         v Bombada FC                 1-0
+           Brikama United            v Hawks FC                   0-0
+
+▪ Matchday 14
+  Wed Mar 23
+           Samger FC                 v Gambia Armed Forces FC     2-2
+           Wallidan FC               v Banjul United              0-1
+  Thu Mar 24
+           Serekunda United          v Brikama United             0-1
+           Hawks FC                  v Gambia Ports Authority FC  1-0
+           Real de Banjul FC         v GAMTEL FC                  2-1
+           Steve Biko FC             v Bombada FC                 0-1
+
+▪ Matchday 15
+  Fri Apr 1
+           Brikama United            v Steve Biko FC              2-0
+           Gambia Ports Authority FC v Real de Banjul FC          1-0
+  Sat Apr 2
+           GAMTEL FC                 v Samger FC                  2-2
+  Sun Apr 3
+           Gambia Armed Forces FC    v Serekunda United           1-2
+           Bombada FC                v Banjul United              2-2
+           Wallidan FC               v Hawks FC                   0-5
+
+▪ Matchday 16
+  Sat Apr 9
+           Bombada FC                v Serekunda United           2-1
+           Gambia Armed Forces FC    v Real de Banjul FC          0-1
+           Banjul United             v Steve Biko FC              1-1
+  Sun Apr 10
+           Brikama United            v Samger FC                  5-1
+           Hawks FC                  v GAMTEL FC                  1-1
+           Gambia Ports Authority FC v Wallidan FC                2-1
+
+▪ Matchday 17
+  Wed Apr 20
+           Banjul United             v Hawks FC                   2-2
+           Bombada FC                v Gambia Ports Authority FC  1-2
+  Thu Apr 21
+           Serekunda United          v Samger FC                  0-0
+           Real de Banjul FC         v Steve Biko FC              1-0
+           Brikama United            v GAMTEL FC                  3-0
+  Wed May 11
+           Gambia Armed Forces FC    v Wallidan FC                0-0
+
+▪ Matchday 18
+  Fri Apr 29
+           Banjul United             v Brikama United             1-1
+           Steve Biko FC             v Gambia Armed Forces FC     0-0
+           Bombada FC                v Wallidan FC                2-3
+  Sat Apr 30
+           Serekunda United          v GAMTEL FC                  2-1
+           Real de Banjul FC         v Hawks FC                   4-0
+           Samger FC                 v Gambia Ports Authority FC  1-2
+
+▪ Matchday 19
+  Sat May 7
+           Banjul United             v GAMTEL FC                  1-1
+           Steve Biko FC             v Gambia Ports Authority FC  0-0
+           Bombada FC                v Gambia Armed Forces FC     3-1
+  Sun May 8
+           Brikama United            v Wallidan FC                1-0
+           Samger FC                 v Real de Banjul FC          0-1
+           Hawks FC                  v Serekunda United           0-0
+
+▪ Matchday 20
+  Sat May 14
+           GAMTEL FC                 v Gambia Ports Authority FC  0-0
+           Serekunda United          v Banjul United              0-0
+           Wallidan FC               v Steve Biko FC              0-2
+  Sun May 15
+           Real de Banjul FC         v Brikama United             0-0
+           Hawks FC                  v Gambia Armed Forces FC     0-0
+  Mon May 16
+           Bombada FC                v Samger FC                  0-1
+
+▪ Matchday 21
+  Sun May 22
+           Brikama United            v Bombada FC                 0-0
+           Real de Banjul FC         v Wallidan FC                2-0
+           Gambia Armed Forces FC    v Banjul United              2-2
+           Gambia Ports Authority FC v Serekunda United           2-2
+           Steve Biko FC             v GAMTEL FC                  0-1
+  Mon May 23
+           Samger FC                 v Hawks FC                   0-0
+
+▪ Matchday 22
+  Sat May 28
+           Hawks FC                  v Bombada FC                 1-2
+           Wallidan FC               v Serekunda United           1-1
+           Real de Banjul FC         v Banjul United              1-0
+  Sun May 29
+           Gambia Ports Authority FC v Brikama United             1-2
+           Steve Biko FC             v Samger FC                  0-0
+           GAMTEL FC                 v Gambia Armed Forces FC     2-0

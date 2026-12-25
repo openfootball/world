@@ -1,0 +1,205 @@
+= Gambia | GFA League First Division 2003/2004
+
+# Date       Thu Dec 18 2003 - Sun Jun 20 2004 (185d)
+# Teams      10
+# Matches    90
+# Source     https://www.rsssf.org/tablesg/gamb04.html
+
+
+▪ Matchday 1
+  Thu Dec 18 2003
+           Real de Banjul FC         v RS Tallinding              0-0
+  Fri Dec 19
+           Gambia Armed Forces FC    v Steve Biko FC              4-2
+  Sat Dec 20
+           Wallidan FC               v Bakau United FC            3-1
+  Sun Dec 21
+           Sait Matty FC             v Starlight Gunners FC       3-2
+           Hawks FC                  v Gambia Ports Authority FC  2-1
+
+▪ Matchday 2
+  Fri Dec 26
+           Gambia Ports Authority FC v Bakau United FC            3-0
+  Sat Dec 27
+           Real de Banjul FC         v Gambia Armed Forces FC     1-0
+  Sun Dec 28
+           Steve Biko FC             v RS Tallinding              2-0
+           Starlight Gunners FC      v Wallidan FC                1-4
+  Thu Jan 29 2004
+           Sait Matty FC             v Hawks FC                   0-3
+
+▪ Matchday 3
+  Fri Jan 2
+           RS Tallinding             v Bakau United FC            2-2
+  Sat Jan 3
+           Hawks FC                  v Starlight Gunners FC       3-0
+  Sun Jan 4
+           Real de Banjul FC         v Gambia Ports Authority FC  0-0
+           Gambia Armed Forces FC    v Sait Matty FC              2-1
+  Fri Jan 30
+           Wallidan FC               v Steve Biko FC              2-1
+
+▪ Matchday 4
+  Thu Jan 8
+           Hawks FC                  v Real de Banjul FC          1-0
+  Fri Jan 9
+           Steve Biko FC             v Starlight Gunners FC       2-1
+  Sat Jan 10
+           Bakau United FC           v Gambia Armed Forces FC     1-0
+  Sun Jan 11
+           Sait Matty FC             v RS Tallinding              2-1
+           Gambia Ports Authority FC v Wallidan FC                1-1
+
+▪ Matchday 5
+  Thu Jan 15
+           Gambia Ports Authority FC v Steve Biko FC              0-2
+  Fri Jan 16
+           Real de Banjul FC         v Sait Matty FC              1-1
+  Sat Jan 17
+           Gambia Armed Forces FC    v Wallidan FC                0-0
+  Sun Jan 18
+           Bakau United FC           v Hawks FC                   1-0
+           RS Tallinding             v Starlight Gunners FC       1-2
+
+▪ Matchday 6
+  Wed Jan 21
+           Sait Matty FC             v Wallidan FC                0-1
+  Thu Jan 22
+           Hawks FC                  v RS Tallinding              1-0
+  Fri Jan 23
+           Real de Banjul FC         v Starlight Gunners FC       0-1
+  Sat Jan 24
+           Gambia Armed Forces FC    v Gambia Ports Authority FC  1-2
+  Sun Jan 25
+           Bakau United FC           v Steve Biko FC              0-1
+
+▪ Matchday 7
+  Wed Feb 4
+           Gambia Armed Forces FC    v RS Tallinding              3-0
+  Thu Feb 5
+           Hawks FC                  v Steve Biko FC              3-0
+  Fri Feb 6
+           Gambia Ports Authority FC v Sait Matty FC              4-0
+  Sat Feb 7
+           Starlight Gunners FC      v Bakau United FC            0-2
+  Thu Feb 12
+           Wallidan FC               v Real de Banjul FC          0-1
+
+▪ Matchday 8
+  Fri Feb 13
+           Sait Matty FC             v Steve Biko FC              1-2
+  Sat Feb 14
+           Gambia Ports Authority FC v Starlight Gunners FC       4-0
+           Bakau United FC           v Real de Banjul FC          4-2
+  Sun Feb 15
+           Gambia Armed Forces FC    v Hawks FC                   2-3
+  Sat Feb 28
+           RS Tallinding             v Wallidan FC                1-1
+
+▪ Matchday 9
+  Sat Feb 21
+           Starlight Gunners FC      v Gambia Armed Forces FC     0-0
+           Gambia Ports Authority FC v RS Tallinding              0-0
+  Sun Feb 22
+           Steve Biko FC             v Real de Banjul FC          0-2
+  Wed Feb 25
+           Hawks FC                  v Wallidan FC                1-0
+           Sait Matty FC             v Bakau United FC            0-0
+
+▪ Matchday 10
+  Thu Mar 25
+           Starlight Gunners FC      v Steve Biko FC              2-3
+  Fri Mar 26
+           Gambia Armed Forces FC    v Bakau United FC            2-0
+  Sun Mar 28
+           RS Tallinding             v Sait Matty FC              1-1
+           Wallidan FC               v Gambia Ports Authority FC  2-0
+  Wed Mar 31
+           Real de Banjul FC         v Hawks FC                   2-1
+
+▪ Matchday 11
+  Wed Apr 14
+           Wallidan FC               v Gambia Armed Forces FC     1-0
+  Thu Apr 15
+           Starlight Gunners FC      v RS Tallinding              1-2
+  Fri Apr 16
+           Hawks FC                  v Bakau United FC            4-1
+  Sat Apr 17
+           Steve Biko FC             v Gambia Ports Authority FC  0-3
+           Sait Matty FC             v Real de Banjul FC          0-0
+
+▪ Matchday 12
+  Fri Apr 23
+           Gambia Ports Authority FC v Real de Banjul FC          0-1
+  Sat Apr 24
+           Bakau United FC           v RS Tallinding              5-0
+  Sun Apr 25
+           Starlight Gunners FC      v Hawks FC                   0-2
+           Sait Matty FC             v Gambia Armed Forces FC     0-1
+  Sun May 16
+           Steve Biko FC             v Wallidan FC                0-2
+
+▪ Matchday 13
+  Thu Apr 29
+           Bakau United FC           v Sait Matty FC              1-2
+  Fri Apr 30
+           Real de Banjul FC         v Steve Biko FC              3-3
+  Tue May 4
+           Wallidan FC               v Hawks FC                   3-1
+  Wed May 5
+           Gambia Armed Forces FC    v Starlight Gunners FC       2-1
+           RS Tallinding             v Gambia Ports Authority FC  1-3
+
+▪ Matchday 14
+  Sun May 9
+           Gambia Ports Authority FC v Hawks FC                   2-0
+  Mon May 10
+           RS Tallinding             v Real de Banjul FC          1-3
+  Tue May 11
+           Starlight Gunners FC      v Sait Matty FC              1-1
+  Wed May 12
+           Steve Biko FC             v Gambia Armed Forces FC     0-1
+  Thu May 13
+           Bakau United FC           v Wallidan FC                1-2
+
+▪ Matchday 15
+  Sun May 23
+           Hawks FC                  v Gambia Armed Forces FC     0-0
+           Wallidan FC               v RS Tallinding              2-0
+           Steve Biko FC             v Sait Matty FC              2-0
+           Starlight Gunners FC      v Gambia Ports Authority FC  0-0
+           Real de Banjul FC         v Bakau United FC            0-0
+
+▪ Matchday 16
+  Wed Jun 2
+           Wallidan FC               v Sait Matty FC              1-1
+  Thu Jun 3
+           Steve Biko FC             v Bakau United FC            2-1
+  Fri Jun 4
+           RS Tallinding             v Hawks FC                   0-3
+  Sat Jun 5
+           Starlight Gunners FC      v Real de Banjul FC          0-0
+  Sun Jun 6
+           Gambia Ports Authority FC v Gambia Armed Forces FC     1-0
+
+▪ Matchday 17
+  Wed Jun 9
+           Sait Matty FC             v Gambia Ports Authority FC  2-1
+  Thu Jun 10
+           RS Tallinding             v Gambia Armed Forces FC     0-1
+           Bakau United FC           v Starlight Gunners FC       2-1
+  Fri Jun 11
+           Real de Banjul FC         v Wallidan FC                0-1
+  Sat Jun 12
+           Steve Biko FC             v Hawks FC                   3-2
+
+▪ Matchday 18
+  Thu Jun 17
+           RS Tallinding             v Steve Biko FC              1-0
+  Fri Jun 18
+           Bakau United FC           v Gambia Ports Authority FC  0-1
+  Sat Jun 19
+           Gambia Armed Forces FC    v Real de Banjul FC          1-0
+  Sun Jun 20
+           Wallidan FC               v Starlight Gunners FC       1-1
+           Hawks FC                  v Sait Matty FC              2-2
