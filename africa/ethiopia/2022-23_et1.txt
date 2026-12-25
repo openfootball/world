@@ -1,0 +1,436 @@
+= Ethiopia | Ethiopian Premier League 2022/2023
+
+# Date       Fri Sep 30 2022 - Sat Jul 08 2023 (281d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablese/ethi2023.html
+# Left out   EEPCO v Sidama Coffee  2023-02-25 (abandoned)
+# Left out   Sidama Coffee v Welayta Dicha  2023-05-28 (abandoned)
+
+
+▪ Matchday 1
+  Fri Sep 30 2022
+           Wolkite City      v Arba Minch City    1-0
+           Bahir Dar City    v EEPCO              2-1
+  Sat Oct 1
+           Ethiopia Medhin   v Saint George       1-7
+           Dire Dawa City    v Sidama Coffee      2-2
+  Sun Oct 2
+           Welayta Dicha     v Ethiopian Coffee   0-0
+           Awassa City       v Legetafo Legedadi  1-2
+  Mon Oct 3
+           Fasil City        v Adama City         2-1
+           Defence           v Hadiya Hossana     1-0
+
+▪ Matchday 2
+  Wed Oct 5
+           Bahir Dar City    v Wolkite City       0-1
+           Arba Minch City   v Ethiopia Medhin    3-4
+  Thu Oct 6
+           EEPCO             v Saint George       0-1
+           Legetafo Legedadi v Dire Dawa City     1-1
+  Fri Oct 7
+           Hadiya Hossana    v Sidama Coffee      4-1
+           Adama City        v Defence            2-0
+  Mon Oct 10
+           Ethiopian Coffee  v Awassa City        1-2
+  Sun Dec 4
+           Welayta Dicha     v Fasil City         1-0
+
+▪ Matchday 3
+  Wed Oct 12
+           Defence           v Arba Minch City    1-2
+  Thu Oct 13
+           Welayta Dicha     v EEPCO              1-1
+           Sidama Coffee     v Saint George       1-5
+  Fri Oct 14
+           Ethiopia Medhin   v Legetafo Legedadi  4-1
+           Awassa City       v Adama City         0-1
+  Sat Oct 15
+           Dire Dawa City    v Hadiya Hossana     1-3
+           Wolkite City      v Ethiopian Coffee   0-1
+  Sat Oct 29
+           Fasil City        v Bahir Dar City     0-0
+
+▪ Matchday 4
+  Tue Oct 18
+           Adama City        v Saint George       1-2
+           Wolkite City      v Awassa City        3-4
+  Wed Oct 19
+           Arba Minch City   v Hadiya Hossana     0-0
+           Bahir Dar City    v Dire Dawa City     1-1
+  Thu Oct 20
+           Ethiopian Coffee  v Sidama Coffee      1-0
+           EEPCO             v Legetafo Legedadi  3-0
+  Fri Oct 21
+           Fasil City        v Defence            0-1
+           Welayta Dicha     v Ethiopia Medhin    0-1
+
+▪ Matchday 5
+  Mon Oct 24
+           Awassa City       v Dire Dawa City     2-2
+           EEPCO             v Adama City         2-2
+  Tue Oct 25
+           Wolkite City      v Sidama Coffee      0-1
+           Fasil City        v Saint George       1-0
+  Wed Oct 26
+           Bahir Dar City    v Legetafo Legedadi  2-0
+           Defence           v Ethiopia Medhin    1-2
+  Thu Oct 27
+           Welayta Dicha     v Hadiya Hossana     0-1
+           Ethiopian Coffee  v Arba Minch City    2-0
+
+▪ Matchday 6
+  Fri Nov 4
+           Ethiopia Medhin   v Bahir Dar City     2-3
+           Dire Dawa City    v Ethiopian Coffee   3-1
+  Sat Nov 5
+           Defence           v Welayta Dicha      0-1
+           Wolkite City      v EEPCO              2-1
+  Sun Nov 6
+           Awassa City       v Fasil City         2-0
+           Saint George      v Arba Minch City    1-1
+  Mon Nov 7
+           Sidama Coffee     v Adama City         2-0
+           Hadiya Hossana    v Legetafo Legedadi  1-0
+
+▪ Matchday 7
+  Thu Nov 10
+           Saint George      v Wolkite City       2-2
+           Dire Dawa City    v Defence            1-1
+  Fri Nov 11
+           Ethiopia Medhin   v EEPCO              2-0
+           Sidama Coffee     v Awassa City        0-1
+  Sun Dec 25
+           Hadiya Hossana    v Fasil City         0-0
+           Adama City        v Ethiopian Coffee   0-3
+  Mon Dec 26
+           Legetafo Legedadi v Welayta Dicha      3-4
+           Arba Minch City   v Bahir Dar City     0-2
+
+▪ Matchday 8
+  Wed Nov 16
+           Hadiya Hossana    v Awassa City        2-2
+           Sidama Coffee     v Ethiopia Medhin    0-4
+  Thu Nov 17
+           Adama City        v Welayta Dicha      1-2
+           Saint George      v Defence            0-0
+  Fri Nov 18
+           Ethiopian Coffee  v Bahir Dar City     1-3
+           Dire Dawa City    v EEPCO              2-1
+  Sat Nov 19
+           Arba Minch City   v Fasil City         1-1
+           Legetafo Legedadi v Wolkite City       0-3
+
+▪ Matchday 9
+  Tue Nov 22
+           Defence           v Sidama Coffee      0-2
+           Awassa City       v Saint George       0-3
+  Wed Nov 23
+           Ethiopia Medhin   v Dire Dawa City     1-3
+           EEPCO             v Ethiopian Coffee   2-4
+  Thu Nov 24
+           Wolkite City      v Hadiya Hossana     0-0
+           Welayta Dicha     v Arba Minch City    0-0
+  Fri Nov 25
+           Fasil City        v Legetafo Legedadi  3-0
+           Bahir Dar City    v Adama City         1-0
+
+▪ Matchday 10
+  Mon Nov 28
+           Defence           v EEPCO              1-1
+           Ethiopia Medhin   v Awassa City        0-0
+  Tue Nov 29
+           Dire Dawa City    v Wolkite City       2-2
+           Sidama Coffee     v Fasil City         2-4
+  Wed Nov 30
+           Saint George      v Welayta Dicha      3-0
+           Hadiya Hossana    v Bahir Dar City     0-2
+  Thu Dec 1
+           Legetafo Legedadi v Ethiopian Coffee   2-2
+           Arba Minch City   v Adama City         1-0
+
+▪ Matchday 11
+  Tue Dec 6
+           Adama City        v Legetafo Legedadi  3-0
+           Bahir Dar City    v Saint George       0-0
+  Wed Dec 7
+           EEPCO             v Arba Minch City    2-2
+           Awassa City       v Defence            0-2
+  Thu Dec 8
+           Ethiopian Coffee  v Hadiya Hossana     0-1
+           Wolkite City      v Ethiopia Medhin    1-2
+  Fri Dec 9
+           Fasil City        v Dire Dawa City     1-2
+  Sun Feb 12 2023
+           Welayta Dicha     v Sidama Coffee      1-1
+
+▪ Matchday 12
+  Mon Dec 12 2022
+           Defence           v Wolkite City       1-1
+           Hadiya Hossana    v Adama City         0-0
+  Tue Dec 13
+           Dire Dawa City    v Welayta Dicha      0-1
+           Sidama Coffee     v Bahir Dar City     1-1
+  Wed Dec 14
+           Awassa City       v EEPCO              1-0
+  Thu Dec 15
+           Ethiopia Medhin   v Fasil City         0-0
+           Legetafo Legedadi v Arba Minch City    1-1
+  Sat Feb 11 2023
+           Saint George      v Ethiopian Coffee   1-1
+
+▪ Matchday 13
+  Mon Dec 19 2022
+           Bahir Dar City    v Defence            2-3
+           EEPCO             v Hadiya Hossana     0-0
+  Tue Dec 20
+           Fasil City        v Wolkite City       0-0
+           Ethiopian Coffee  v Ethiopia Medhin    0-1
+  Wed Dec 21
+           Adama City        v Dire Dawa City     2-0
+           Welayta Dicha     v Awassa City        1-1
+  Thu Dec 22
+           Legetafo Legedadi v Saint George       0-4
+           Arba Minch City   v Sidama Coffee      3-3
+
+▪ Matchday 14
+  Thu Feb 16 2023
+           Ethiopia Medhin   v Adama City         2-2
+           Dire Dawa City    v Arba Minch City    1-3
+  Fri Feb 17
+           Awassa City       v Bahir Dar City     1-1
+           Fasil City        v EEPCO              2-1
+  Sat Feb 18
+           Sidama Coffee     v Legetafo Legedadi  2-0
+           Saint George      v Hadiya Hossana     1-0
+  Sun Feb 19
+           Defence           v Ethiopian Coffee   3-3
+           Wolkite City      v Welayta Dicha      1-0
+
+▪ Matchday 15
+  Thu Feb 23
+           Arba Minch City   v Awassa City        1-1
+           Adama City        v Wolkite City       3-1
+  Fri Feb 24
+           Hadiya Hossana    v Ethiopia Medhin    0-1
+           Legetafo Legedadi v Defence            0-3 [awarded]
+  Tue Feb 28
+           EEPCO             v Sidama Coffee      0-1
+           Ethiopian Coffee  v Fasil City         1-1
+  Wed Mar 1
+           Saint George      v Dire Dawa City     2-1
+           Bahir Dar City    v Welayta Dicha      0-0
+
+▪ Matchday 16
+  Thu Mar 2
+           Hadiya Hossana    v Defence            1-2
+  Mon Mar 6
+           Legetafo Legedadi v Awassa City        0-1
+           Ethiopian Coffee  v Welayta Dicha      0-0
+  Tue Mar 7
+           Sidama Coffee     v Dire Dawa City     0-3 [awarded]
+           Saint George      v Ethiopia Medhin    2-1
+  Wed Mar 8
+           EEPCO             v Bahir Dar City     1-3
+           Adama City        v Fasil City         2-1
+  Thu Mar 9
+           Arba Minch City   v Wolkite City       2-2
+
+▪ Matchday 17
+  Sat Mar 11
+           Awassa City       v Ethiopian Coffee   0-0
+  Sat Apr 1
+           Defence           v Adama City         2-3
+           Sidama Coffee     v Hadiya Hossana     0-1
+  Sun Apr 2
+           Fasil City        v Welayta Dicha      2-1
+           Saint George      v EEPCO              2-0
+  Mon Apr 3
+           Ethiopia Medhin   v Arba Minch City    2-1
+           Dire Dawa City    v Legetafo Legedadi  1-2
+  Tue Apr 4
+           Wolkite City      v Bahir Dar City     0-4
+
+▪ Matchday 18
+  Fri Apr 7
+           Saint George      v Sidama Coffee      1-1
+           Arba Minch City   v Defence            2-1
+  Sat Apr 8
+           Ethiopian Coffee  v Wolkite City       1-0
+           Bahir Dar City    v Fasil City         2-1
+  Sun Apr 9
+           Adama City        v Awassa City        0-2
+           EEPCO             v Welayta Dicha      1-1
+  Mon Apr 10
+           Hadiya Hossana    v Dire Dawa City     1-2
+           Legetafo Legedadi v Ethiopia Medhin    1-7
+
+▪ Matchday 19
+  Thu Apr 13
+           Awassa City       v Wolkite City       3-2
+           Sidama Coffee     v Ethiopian Coffee   0-0
+  Fri Apr 14
+           Dire Dawa City    v Bahir Dar City     1-3
+           Hadiya Hossana    v Arba Minch City    2-0
+  Sat Apr 15
+           Legetafo Legedadi v EEPCO              0-0
+           Saint George      v Adama City         2-1
+  Sun Apr 16
+           Ethiopia Medhin   v Welayta Dicha      2-2
+           Defence           v Fasil City         0-1
+
+▪ Matchday 20
+  Wed Apr 19
+           Arba Minch City   v Ethiopian Coffee   1-1
+           Legetafo Legedadi v Bahir Dar City     1-3
+  Thu Apr 20
+           Ethiopia Medhin   v Defence            0-1
+           Hadiya Hossana    v Welayta Dicha      1-0
+  Fri Apr 21
+           Adama City        v EEPCO              2-0
+           Sidama Coffee     v Wolkite City       1-2
+  Sat Apr 22
+           Saint George      v Fasil City         1-0
+           Dire Dawa City    v Awassa City        1-0
+
+▪ Matchday 21
+  Tue Apr 25
+           Legetafo Legedadi v Hadiya Hossana     0-0
+           Adama City        v Sidama Coffee      3-1
+  Wed Apr 26
+           Arba Minch City   v Saint George       0-1
+           Fasil City        v Awassa City        1-0
+  Thu Apr 27
+           EEPCO             v Wolkite City       2-2
+           Welayta Dicha     v Defence            1-0
+  Fri Apr 28
+           Ethiopian Coffee  v Dire Dawa City     4-1
+           Bahir Dar City    v Ethiopia Medhin    2-2
+
+▪ Matchday 22
+  Mon May 1
+           Welayta Dicha     v Legetafo Legedadi  2-0
+           Fasil City        v Hadiya Hossana     2-1
+  Tue May 2
+           Bahir Dar City    v Arba Minch City    2-2
+           Ethiopian Coffee  v Adama City         2-2
+  Wed May 3
+           Defence           v Dire Dawa City     2-1
+           EEPCO             v Ethiopia Medhin    1-2
+  Sat May 6
+           Awassa City       v Sidama Coffee      0-1
+           Wolkite City      v Saint George       1-2
+
+▪ Matchday 23
+  Mon May 8
+           Welayta Dicha     v Adama City         1-1
+           Fasil City        v Arba Minch City    1-1
+  Tue May 9
+           Bahir Dar City    v Ethiopian Coffee   3-1
+           EEPCO             v Dire Dawa City     0-2
+  Wed May 10
+           Ethiopia Medhin   v Sidama Coffee      0-1
+           Awassa City       v Hadiya Hossana     0-0
+  Thu May 11
+           Defence           v Saint George       1-0
+           Wolkite City      v Legetafo Legedadi  3-2
+
+▪ Matchday 24
+  Sun May 14
+           Ethiopian Coffee  v EEPCO              1-0
+           Adama City        v Bahir Dar City     0-1
+  Mon May 15
+           Arba Minch City   v Welayta Dicha      0-0
+           Hadiya Hossana    v Wolkite City       0-0
+  Tue May 16
+           Legetafo Legedadi v Fasil City         0-2
+           Dire Dawa City    v Ethiopia Medhin    0-3
+  Wed May 17
+           Saint George      v Awassa City        1-1
+           Sidama Coffee     v Defence            1-0
+
+▪ Matchday 25
+  Sat May 20
+           Adama City        v Arba Minch City    0-0
+           Ethiopian Coffee  v Legetafo Legedadi  1-1
+  Sun May 21
+           Bahir Dar City    v Hadiya Hossana     1-2
+           Welayta Dicha     v Saint George       1-2
+  Mon May 22
+           Fasil City        v Sidama Coffee      0-1
+           Wolkite City      v Dire Dawa City     1-2
+  Tue May 23
+           Awassa City       v Ethiopia Medhin    2-2
+           EEPCO             v Defence            2-2
+
+▪ Matchday 26
+  Fri May 26
+           Legetafo Legedadi v Adama City         1-0
+  Sat May 27
+           Defence           v Awassa City        1-1
+           Arba Minch City   v EEPCO              4-0
+  Sun May 28
+           Dire Dawa City    v Fasil City         2-1
+  Mon May 29
+           Sidama Coffee     v Welayta Dicha      0-0
+           Ethiopia Medhin   v Wolkite City       0-2
+           Hadiya Hossana    v Ethiopian Coffee   1-2
+  Sat Jun 10
+           Saint George      v Bahir Dar City     2-2
+
+▪ Matchday 27
+  Thu Jun 1
+           Sidama Coffee     v Arba Minch City    1-1
+           Saint George      v Legetafo Legedadi  2-1
+  Fri Jun 2
+           Awassa City       v Welayta Dicha      3-1
+           Dire Dawa City    v Adama City         1-2
+  Sat Jun 3
+           Ethiopia Medhin   v Ethiopian Coffee   2-1
+           Wolkite City      v Fasil City         0-0
+  Sun Jun 4
+           Hadiya Hossana    v EEPCO              2-1
+           Defence           v Bahir Dar City     2-3
+
+▪ Matchday 28
+  Thu Jun 8
+           Arba Minch City   v Legetafo Legedadi  2-1
+           Welayta Dicha     v Dire Dawa City     3-1
+  Fri Jun 9
+           Adama City        v Hadiya Hossana     3-3
+           EEPCO             v Awassa City        1-2
+  Sun Jun 11
+           Wolkite City      v Defence            0-2
+           Fasil City        v Ethiopia Medhin    0-0
+  Sun Jun 25
+           Ethiopian Coffee  v Saint George       1-1
+           Bahir Dar City    v Sidama Coffee      0-4
+
+▪ Matchday 29
+  Thu Jun 29
+           Arba Minch City   v Dire Dawa City     0-1
+           Welayta Dicha     v Wolkite City       0-0
+  Fri Jun 30
+           Adama City        v Ethiopia Medhin    3-0
+           EEPCO             v Fasil City         1-2
+  Sat Jul 1
+           Legetafo Legedadi v Sidama Coffee      3-2
+           Ethiopian Coffee  v Defence            2-1
+  Sun Jul 2
+           Hadiya Hossana    v Saint George       0-2
+           Bahir Dar City    v Awassa City        1-0
+
+▪ Matchday 30
+  Wed Jul 5
+           Fasil City        v Ethiopian Coffee   0-0
+           Sidama Coffee     v EEPCO              1-2
+  Thu Jul 6
+           Wolkite City      v Adama City         1-1
+           Awassa City       v Arba Minch City    1-1
+           Defence           v Legetafo Legedadi  4-1
+  Fri Jul 7
+           Welayta Dicha     v Bahir Dar City     0-1
+           Ethiopia Medhin   v Hadiya Hossana     0-2
+  Sat Jul 8
+           Dire Dawa City    v Saint George       1-1

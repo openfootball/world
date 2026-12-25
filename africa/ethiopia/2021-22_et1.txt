@@ -1,0 +1,359 @@
+= Ethiopia | Ethiopian Premier League 2021/2022
+
+# Date       Sun Oct 17 2021 - Sat Jul 02 2022 (258d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablese/ethi2022.html
+
+
+  Sun Oct 17 2021
+           Awassa City      v Jimma Aba Jifar   1-0
+           Dire Dawa City   v Welayta Dicha     1-0
+  Mon Oct 18
+           Adama City       v Wolkite City      1-1
+           Arba Minch City  v Defence           0-1
+  Tue Oct 19
+           Bahir Dar City   v Addis Ababa City  3-0
+           Ethiopian Coffee v Sidama Coffee     0-0
+  Wed Oct 20
+           Fasil City       v Hadiya Hossana    3-1
+           Sebeta City      v Saint George      0-0
+  Sat Oct 23
+           Jimma Aba Jifar  v Adama City        0-1
+           Welayta Dicha    v Awassa City       1-0
+  Sun Oct 24
+           Addis Ababa City v Arba Minch City   1-2
+           Sidama Coffee    v Dire Dawa City    3-0
+  Mon Oct 25
+           Hadiya Hossana   v Bahir Dar City    0-1
+           Wolkite City     v Fasil City        0-1
+  Tue Oct 26
+           Sebeta City      v Defence           0-1
+           Saint George     v Ethiopian Coffee  4-1
+  Fri Oct 29
+           Awassa City      v Sidama Coffee     2-1
+           Adama City       v Welayta Dicha     0-1
+  Sat Oct 30
+           Bahir Dar City   v Wolkite City      1-1
+           Fasil City       v Jimma Aba Jifar   4-0
+  Sun Oct 31
+           Ethiopian Coffee v Sebeta City       0-0
+           Defence          v Addis Ababa City  0-3
+  Mon Nov 1
+           Dire Dawa City   v Saint George      1-1
+           Arba Minch City  v Hadiya Hossana    1-1
+  Sun Nov 21
+           Arba Minch City  v Bahir Dar City    2-1
+           Wolkite City     v Awassa City       1-0
+  Mon Nov 22
+           Addis Ababa City v Fasil City        2-1
+           Hadiya Hossana   v Adama City        0-0
+  Tue Nov 23
+           Welayta Dicha    v Ethiopian Coffee  3-1
+           Jimma Aba Jifar  v Dire Dawa City    1-3
+  Wed Nov 24
+           Sidama Coffee    v Sebeta City       1-1
+           Defence          v Saint George      0-0
+  Sat Nov 27
+           Awassa City      v Hadiya Hossana    0-0
+           Fasil City       v Arba Minch City   1-1
+  Sun Nov 28
+           Dire Dawa City   v Wolkite City      0-1
+           Adama City       v Addis Ababa City  1-1
+  Mon Nov 29
+           Bahir Dar City   v Defence           0-2
+           Sebeta City      v Welayta Dicha     2-4
+  Tue Nov 30
+           Saint George     v Sidama Coffee     1-1
+           Ethiopian Coffee v Jimma Aba Jifar   2-1
+  Fri Dec 3
+           Sebeta City      v Dire Dawa City    0-0
+           Hadiya Hossana   v Addis Ababa City  0-1
+  Sat Dec 4
+           Welayta Dicha    v Fasil City        0-0
+           Wolkite City     v Arba Minch City   0-0
+  Sun Dec 5
+           Saint George     v Awassa City       2-1
+           Sidama Coffee    v Adama City        1-1
+  Mon Dec 6
+           Ethiopian Coffee v Defence           1-0
+           Jimma Aba Jifar  v Bahir Dar City    0-2
+  Thu Dec 9
+           Addis Ababa City v Wolkite City      0-1
+           Fasil City       v Sidama Coffee     4-0
+  Fri Dec 10
+           Bahir Dar City   v Welayta Dicha     3-1
+           Defence          v Hadiya Hossana    0-2
+  Sat Dec 11
+           Adama City       v Saint George      0-0
+           Awassa City      v Sebeta City       3-1
+  Sun Dec 12
+           Arba Minch City  v Jimma Aba Jifar   0-0
+           Dire Dawa City   v Ethiopian Coffee  0-2
+  Wed Dec 15
+           Defence          v Sidama Coffee     0-0
+           Bahir Dar City   v Fasil City        0-0
+  Thu Dec 16
+           Hadiya Hossana   v Dire Dawa City    3-2
+           Addis Ababa City v Awassa City       1-1
+  Fri Dec 17
+           Welayta Dicha    v Saint George      0-1
+           Wolkite City     v Ethiopian Coffee  0-1
+  Sat Dec 18
+           Arba Minch City  v Adama City        1-1
+           Jimma Aba Jifar  v Sebeta City       0-1
+  Tue Dec 21
+           Fasil City       v Defence           1-0
+           Dire Dawa City   v Addis Ababa City  1-0
+  Wed Dec 22
+           Sidama Coffee    v Welayta Dicha     2-0
+           Ethiopian Coffee v Hadiya Hossana    0-1
+  Thu Dec 23
+           Sebeta City      v Wolkite City      2-3
+           Saint George     v Jimma Aba Jifar   1-0
+  Fri Dec 24
+           Adama City       v Bahir Dar City    1-0
+           Awassa City      v Arba Minch City   1-0
+  Fri Jan 28 2022
+           Ethiopian Coffee v Awassa City       0-2
+           Sidama Coffee    v Bahir Dar City    2-1
+  Sat Jan 29
+           Wolkite City     v Hadiya Hossana    2-2
+           Saint George     v Fasil City        4-0
+  Sun Jan 30
+           Jimma Aba Jifar  v Addis Ababa City  1-0
+           Sebeta City      v Adama City        1-2
+  Mon Jan 31
+           Dire Dawa City   v Defence           1-0
+           Welayta Dicha    v Arba Minch City   1-0
+  Thu Feb 3
+           Hadiya Hossana   v Jimma Aba Jifar   2-4
+           Bahir Dar City   v Saint George      0-2
+  Fri Feb 4
+           Adama City       v Ethiopian Coffee  0-0
+           Fasil City       v Sebeta City       3-0
+  Sat Feb 5
+           Addis Ababa City v Welayta Dicha     1-2
+           Awassa City      v Dire Dawa City    3-2
+  Sun Feb 6
+           Arba Minch City  v Sidama Coffee     1-1
+           Defence          v Wolkite City      3-1
+  Wed Feb 9
+           Fasil City       v Adama City        1-1
+           Hadiya Hossana   v Sebeta City       1-0
+  Thu Feb 10
+           Addis Ababa City v Ethiopian Coffee  0-1
+           Bahir Dar City   v Awassa City       2-0
+  Fri Feb 11
+           Defence          v Welayta Dicha     0-1
+           Arba Minch City  v Dire Dawa City    0-0
+  Sat Feb 12
+           Wolkite City     v Saint George      0-4
+           Jimma Aba Jifar  v Sidama Coffee     0-2
+  Tue Feb 15
+           Awassa City      v Fasil City        2-1
+           Sebeta City      v Addis Ababa City  1-5
+  Wed Feb 16
+           Ethiopian Coffee v Arba Minch City   0-1
+           Dire Dawa City   v Bahir Dar City    0-0
+  Thu Feb 17
+           Saint George     v Hadiya Hossana    0-0
+           Adama City       v Defence           0-1
+  Fri Feb 18
+           Welayta Dicha    v Jimma Aba Jifar   0-1
+           Sidama Coffee    v Wolkite City      0-0
+  Mon Feb 21
+           Sebeta City      v Bahir Dar City    1-1
+           Ethiopian Coffee v Fasil City        1-1
+  Tue Feb 22
+           Dire Dawa City   v Adama City        1-3
+           Awassa City      v Defence           3-2
+  Wed Feb 23
+           Sidama Coffee    v Addis Ababa City  1-0
+           Saint George     v Arba Minch City   1-1
+  Thu Feb 24
+           Jimma Aba Jifar  v Wolkite City      2-3
+           Welayta Dicha    v Hadiya Hossana    1-0
+  Sun Feb 27
+           Fasil City       v Dire Dawa City    4-0
+           Adama City       v Awassa City       0-0
+  Mon Feb 28
+           Arba Minch City  v Sebeta City       1-1
+           Bahir Dar City   v Ethiopian Coffee  1-1
+  Tue Mar 1
+           Hadiya Hossana   v Sidama Coffee     1-2
+           Addis Ababa City v Saint George      1-3
+  Wed Mar 2
+           Defence          v Jimma Aba Jifar   0-0
+           Wolkite City     v Welayta Dicha     0-1
+  Wed Mar 30
+           Saint George     v Sebeta City       3-1
+           Hadiya Hossana   v Fasil City        1-1
+  Thu Mar 31
+           Sidama Coffee    v Ethiopian Coffee  1-1
+           Addis Ababa City v Bahir Dar City    1-1
+  Fri Apr 1
+           Defence          v Arba Minch City   0-0
+           Wolkite City     v Adama City        1-1
+  Sat Apr 2
+           Welayta Dicha    v Dire Dawa City    1-0
+           Jimma Aba Jifar  v Awassa City       0-2
+  Tue Apr 5
+           Ethiopian Coffee v Saint George      0-4
+           Defence          v Sebeta City       0-1
+  Wed Apr 6
+           Fasil City       v Wolkite City      1-2
+           Bahir Dar City   v Hadiya Hossana    0-1
+  Thu Apr 7
+           Dire Dawa City   v Sidama Coffee     0-0
+           Arba Minch City  v Addis Ababa City  2-1
+  Fri Apr 8
+           Awassa City      v Welayta Dicha     1-1
+           Adama City       v Jimma Aba Jifar   1-1
+  Mon Apr 11
+           Hadiya Hossana   v Arba Minch City   4-4
+           Saint George     v Dire Dawa City    3-0
+  Tue Apr 12
+           Addis Ababa City v Defence           2-0
+           Sebeta City      v Ethiopian Coffee  0-2
+  Wed Apr 13
+           Jimma Aba Jifar  v Fasil City        1-2
+           Sidama Coffee    v Awassa City       3-1
+  Thu Apr 14
+           Welayta Dicha    v Adama City        0-0
+           Wolkite City     v Bahir Dar City    0-3 [awarded]
+  Sun Apr 17
+           Saint George     v Defence           0-0
+           Sebeta City      v Sidama Coffee     0-3
+  Mon Apr 18
+           Dire Dawa City   v Jimma Aba Jifar   2-1
+           Ethiopian Coffee v Welayta Dicha     1-0
+  Tue Apr 19
+           Adama City       v Hadiya Hossana    1-2
+           Fasil City       v Addis Ababa City  2-2
+  Wed Apr 20
+           Awassa City      v Wolkite City      1-0
+           Bahir Dar City   v Arba Minch City   0-1
+  Sat Apr 23
+           Jimma Aba Jifar  v Ethiopian Coffee  1-1
+           Sidama Coffee    v Saint George      0-1
+  Sun Apr 24
+           Welayta Dicha    v Sebeta City       0-0
+           Defence          v Bahir Dar City    1-1
+  Mon Apr 25
+           Addis Ababa City v Adama City        0-0
+           Wolkite City     v Dire Dawa City    1-1
+  Tue Apr 26
+           Arba Minch City  v Fasil City        0-1
+           Hadiya Hossana   v Awassa City       3-1
+  Fri Apr 29
+           Bahir Dar City   v Jimma Aba Jifar   0-2
+           Defence          v Ethiopian Coffee  4-0
+  Sat Apr 30
+           Adama City       v Sidama Coffee     1-1
+           Awassa City      v Saint George      0-3
+  Sun May 1
+           Arba Minch City  v Wolkite City      0-3
+           Dire Dawa City   v Sebeta City       2-0
+  Mon May 2
+           Addis Ababa City v Hadiya Hossana    3-3
+           Fasil City       v Welayta Dicha     3-1
+  Sat May 7
+           Jimma Aba Jifar  v Arba Minch City   2-1
+           Ethiopian Coffee v Dire Dawa City    2-1
+           Hadiya Hossana   v Defence           1-2
+  Sun May 8
+           Sebeta City      v Awassa City       0-0
+           Saint George     v Adama City        1-0
+           Welayta Dicha    v Bahir Dar City    0-0
+  Mon May 9
+           Sidama Coffee    v Fasil City        0-1
+           Wolkite City     v Addis Ababa City  1-1
+  Wed May 11
+           Dire Dawa City   v Hadiya Hossana    4-0
+           Sebeta City      v Jimma Aba Jifar   2-1
+           Adama City       v Arba Minch City   0-0
+  Thu May 12
+           Saint George     v Welayta Dicha     0-0
+           Ethiopian Coffee v Wolkite City      4-3
+  Fri May 13
+           Sidama Coffee    v Defence           3-5
+           Awassa City      v Addis Ababa City  2-2
+           Fasil City       v Bahir Dar City    1-0
+  Mon May 16
+           Hadiya Hossana   v Ethiopian Coffee  1-0
+           Jimma Aba Jifar  v Saint George      0-1
+  Tue May 17
+           Addis Ababa City v Dire Dawa City    1-1
+           Bahir Dar City   v Adama City        1-0
+           Arba Minch City  v Awassa City       2-1
+  Wed May 18
+           Wolkite City     v Sebeta City       1-2
+           Defence          v Fasil City        1-2
+           Welayta Dicha    v Sidama Coffee     0-1
+  Sat May 21
+           Addis Ababa City v Jimma Aba Jifar   1-1
+           Awassa City      v Ethiopian Coffee  1-3
+  Sun May 22
+           Adama City       v Sebeta City       3-0
+           Arba Minch City  v Welayta Dicha     0-0
+           Fasil City       v Saint George      1-0
+  Mon May 23
+           Bahir Dar City   v Sidama Coffee     1-3
+           Hadiya Hossana   v Wolkite City      1-1
+           Defence          v Dire Dawa City    0-0
+  Tue Jun 14
+           Sidama Coffee    v Arba Minch City   1-2
+           Saint George     v Bahir Dar City    2-2
+           Wolkite City     v Defence           0-0
+  Wed Jun 15
+           Ethiopian Coffee v Adama City        2-1
+           Welayta Dicha    v Addis Ababa City  0-1
+           Dire Dawa City   v Awassa City       1-3
+  Thu Jun 16
+           Jimma Aba Jifar  v Hadiya Hossana    1-0
+           Sebeta City      v Fasil City        0-1
+  Sat Jun 18
+           Saint George     v Wolkite City      2-0
+           Awassa City      v Bahir Dar City    2-1
+  Sun Jun 19
+           Welayta Dicha    v Defence           0-0
+           Dire Dawa City   v Arba Minch City   0-3
+           Sidama Coffee    v Jimma Aba Jifar   2-1
+  Mon Jun 20
+           Adama City       v Fasil City        0-2
+           Sebeta City      v Hadiya Hossana    0-0
+           Ethiopian Coffee v Addis Ababa City  1-1
+  Wed Jun 22
+           Bahir Dar City   v Dire Dawa City    1-0
+           Wolkite City     v Sidama Coffee     1-1
+  Thu Jun 23
+           Jimma Aba Jifar  v Welayta Dicha     1-2
+           Hadiya Hossana   v Saint George      1-1
+           Addis Ababa City v Sebeta City       4-3
+  Fri Jun 24
+           Arba Minch City  v Ethiopian Coffee  1-0
+           Fasil City       v Awassa City       1-0
+           Defence          v Adama City        0-0
+  Sun Jun 26
+           Wolkite City     v Jimma Aba Jifar   3-0
+           Hadiya Hossana   v Welayta Dicha     2-2
+           Bahir Dar City   v Sebeta City       1-1
+  Mon Jun 27
+           Addis Ababa City v Sidama Coffee     1-2
+           Fasil City       v Ethiopian Coffee  3-0
+           Arba Minch City  v Saint George      0-1
+  Tue Jun 28
+           Defence          v Awassa City       1-2
+           Adama City       v Dire Dawa City    1-1
+  Thu Jun 30
+           Welayta Dicha    v Wolkite City      0-2
+           Sebeta City      v Arba Minch City   1-0
+  Fri Jul 1
+           Saint George     v Addis Ababa City  4-0
+           Dire Dawa City   v Fasil City        3-2
+           Awassa City      v Adama City        2-3
+  Sat Jul 2
+           Jimma Aba Jifar  v Defence           0-1
+           Sidama Coffee    v Hadiya Hossana    2-2
+           Ethiopian Coffee v Bahir Dar City    1-1
