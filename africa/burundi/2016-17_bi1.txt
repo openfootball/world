@@ -1,0 +1,376 @@
+= Burundi | Primus League 2016/2017
+
+# Date       Sat Sep 10 2016 - Sun May 21 2017 (253d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesb/buru2017.html
+# Left out   Magara Star Nyanza v Les Lierres FC Bujumbura  2016-12-03 (abandoned)
+
+
+▪ Matchday 1
+  Sat Sep 10 2016
+           Vital'ô Bujumbura           v Le Messager Ngozi            0-1
+  Tue Sep 13
+           LLB S4A FC Bujumbura        v Les Lierres FC Bujumbura     1-0
+           Le Messager Bujumbura       v Ngozi City Ngozi             0-0
+           Athlético Academy Bujumbura v Muzinga FC Bujumbura         3-0
+           Bujumbura City Bujumbura    v Musongati FC Gitega          3-3
+  Wed Sep 14
+           Inter Star Bujumbura        v Olympic Star Muyinga         2-1
+           Rusizi FC Cibitoke          v Aigle Noir CS Makamba        1-1
+           Magara Star Nyanza          v Flambeau de l'Est Ruyigi     1-3
+
+▪ Matchday 2
+  Sat Sep 17
+           Aigle Noir CS Makamba       v Bujumbura City Bujumbura     1-0
+           Musongati FC Gitega         v Magara Star Nyanza           2-2
+           Flambeau de l'Est Ruyigi    v Inter Star Bujumbura         1-2
+           Olympic Star Muyinga        v Vital'ô Bujumbura            0-0
+           Muzinga FC Bujumbura        v Le Messager Bujumbura        2-0
+           Ngozi City Ngozi            v LLB S4A FC Bujumbura         0-1
+           Les Lierres FC Bujumbura    v Rusizi FC Cibitoke           3-0
+  Sun Sep 18
+           Le Messager Ngozi           v Athlético Academy Bujumbura  0-3
+
+▪ Matchday 3
+  Sat Sep 24
+           Magara Star Nyanza          v Aigle Noir CS Makamba        0-2
+           Bujumbura City Bujumbura    v Flambeau de l'Est Ruyigi     0-1
+           Inter Star Bujumbura        v Le Messager Ngozi            2-1
+           Le Messager Bujumbura       v Les Lierres FC Bujumbura     1-1
+           LLB S4A FC Bujumbura        v Muzinga FC Bujumbura         1-0
+  Sun Sep 25
+           Rusizi FC Cibitoke          v Musongati FC Gitega          1-1
+           Vital'ô Bujumbura           v Ngozi City Ngozi             0-0
+           Athlético Academy Bujumbura v Olympic Star Muyinga         6-0
+
+▪ Matchday 4
+  Sat Oct 8
+           Ngozi City Ngozi            v Rusizi FC Cibitoke           2-0
+           Olympic Star Muyinga        v Muzinga FC Bujumbura         0-1
+           Flambeau de l'Est Ruyigi    v Le Messager Ngozi            1-2
+           Musongati FC Gitega         v Les Lierres FC Bujumbura     4-0
+           Bujumbura City Bujumbura    v Magara Star Nyanza           1-3
+           LLB S4A FC Bujumbura        v Inter Star Bujumbura         1-0
+  Sun Oct 9
+           Aigle Noir CS Makamba       v Vital'ô Bujumbura            0-0
+           Le Messager Bujumbura       v Athlético Academy Bujumbura  0-2
+
+▪ Matchday 5
+  Sat Oct 1
+           Musongati FC Gitega         v Aigle Noir CS Makamba        2-1
+           Magara Star Nyanza          v Inter Star Bujumbura         0-1
+           Olympic Star Muyinga        v Flambeau de l'Est Ruyigi     1-0
+           Les Lierres FC Bujumbura    v Ngozi City Ngozi             2-2
+           Le Messager Ngozi           v Muzinga FC Bujumbura         3-0
+  Sun Oct 2
+           Rusizi FC Cibitoke          v Bujumbura City Bujumbura     1-0
+           Vital'ô Bujumbura           v Athlético Academy Bujumbura  1-1
+           Le Messager Bujumbura       v LLB S4A FC Bujumbura         1-3
+
+▪ Matchday 6
+  Sat Oct 15
+           Aigle Noir CS Makamba       v Olympic Star Muyinga         1-0
+           Ngozi City Ngozi            v Musongati FC Gitega          0-0
+           Flambeau de l'Est Ruyigi    v Les Lierres FC Bujumbura     1-1
+           Le Messager Bujumbura       v Le Messager Ngozi            0-0
+           Inter Star Bujumbura        v Rusizi FC Cibitoke           1-0
+           Muzinga FC Bujumbura        v Vital'ô Bujumbura            1-4
+  Sun Oct 16
+           LLB S4A FC Bujumbura        v Magara Star Nyanza           0-1
+           Bujumbura City Bujumbura    v Athlético Academy Bujumbura  1-0
+
+▪ Matchday 7
+  Wed Oct 19
+           Le Messager Ngozi           v Aigle Noir CS Makamba        1-0
+           Magara Star Nyanza          v Ngozi City Ngozi             5-0
+           Olympic Star Muyinga        v Le Messager Bujumbura        1-0
+           Musongati FC Gitega         v Muzinga FC Bujumbura         1-1
+           Athlético Academy Bujumbura v Inter Star Bujumbura         0-0
+           Vital'ô Bujumbura           v LLB S4A FC Bujumbura         1-0
+           Les Lierres FC Bujumbura    v Bujumbura City Bujumbura     2-2
+           Rusizi FC Cibitoke          v Flambeau de l'Est Ruyigi     6-1
+
+▪ Matchday 8
+  Sat Oct 22
+           Le Messager Ngozi           v Musongati FC Gitega          1-0
+           Les Lierres FC Bujumbura    v Olympic Star Muyinga         3-0
+           Muzinga FC Bujumbura        v Magara Star Nyanza           0-1
+           Flambeau de l'Est Ruyigi    v Ngozi City Ngozi             0-1
+           Bujumbura City Bujumbura    v Vital'ô Bujumbura            0-0
+  Sun Oct 23
+           Aigle Noir CS Makamba       v Athlético Academy Bujumbura  0-1
+           LLB S4A FC Bujumbura        v Rusizi FC Cibitoke           3-1
+           Inter Star Bujumbura        v Le Messager Bujumbura        0-1
+
+▪ Matchday 9
+  Wed Oct 26
+           Athlético Academy Bujumbura v Les Lierres FC Bujumbura     1-0
+           Le Messager Bujumbura       v Aigle Noir CS Makamba        1-3
+           Magara Star Nyanza          v Le Messager Ngozi            0-1
+           Musongati FC Gitega         v Inter Star Bujumbura         5-0
+           Ngozi City Ngozi            v Bujumbura City Bujumbura     1-0
+           Olympic Star Muyinga        v LLB S4A FC Bujumbura         1-0
+           Rusizi FC Cibitoke          v Muzinga FC Bujumbura         2-0
+           Vital'ô Bujumbura           v Flambeau de l'Est Ruyigi     1-1
+
+▪ Matchday 10
+  Sat Oct 29
+           Le Messager Ngozi           v Rusizi FC Cibitoke           0-0
+           Aigle Noir CS Makamba       v Ngozi City Ngozi             3-0
+           Flambeau de l'Est Ruyigi    v Musongati FC Gitega          0-1
+           Inter Star Bujumbura        v Muzinga FC Bujumbura         1-1
+           LLB S4A FC Bujumbura        v Athlético Academy Bujumbura  0-1
+           Magara Star Nyanza          v Le Messager Bujumbura        0-3
+           Bujumbura City Bujumbura    v Olympic Star Muyinga         2-2
+  Sun Oct 30
+           Les Lierres FC Bujumbura    v Vital'ô Bujumbura            0-2
+
+▪ Matchday 11
+  Tue Nov 1
+           Le Messager Bujumbura       v Bujumbura City Bujumbura     0-2
+           Muzinga FC Bujumbura        v Aigle Noir CS Makamba        0-0
+  Wed Nov 2
+           Olympic Star Muyinga        v Ngozi City Ngozi             1-1
+           Le Messager Ngozi           v LLB S4A FC Bujumbura         1-2
+           Inter Star Bujumbura        v Les Lierres FC Bujumbura     0-0
+           Rusizi FC Cibitoke          v Magara Star Nyanza           1-1
+           Vital'ô Bujumbura           v Musongati FC Gitega          0-0
+           Athlético Academy Bujumbura v Flambeau de l'Est Ruyigi     2-0
+
+▪ Matchday 12
+  Sat Nov 5
+           Ngozi City Ngozi            v Inter Star Bujumbura         0-0
+           Aigle Noir CS Makamba       v LLB S4A FC Bujumbura         0-0
+           Bujumbura City Bujumbura    v Le Messager Ngozi            1-0
+           Musongati FC Gitega         v Athlético Academy Bujumbura  0-0
+           Flambeau de l'Est Ruyigi    v Le Messager Bujumbura        1-1
+           Les Lierres FC Bujumbura    v Muzinga FC Bujumbura         0-0
+  Sun Nov 6
+           Magara Star Nyanza          v Olympic Star Muyinga         0-2
+           Rusizi FC Cibitoke          v Vital'ô Bujumbura            0-1
+
+▪ Matchday 13
+  Fri Nov 25
+           Inter Star Bujumbura        v Aigle Noir CS Makamba        0-1
+  Sat Nov 26
+           Le Messager Bujumbura       v Musongati FC Gitega          0-3
+           Muzinga FC Bujumbura        v Flambeau de l'Est Ruyigi     2-0
+           Le Messager Ngozi           v Les Lierres FC Bujumbura     0-0
+           Athlético Academy Bujumbura v Ngozi City Ngozi             1-0
+           Vital'ô Bujumbura           v Magara Star Nyanza           4-0
+  Sun Nov 27
+           LLB S4A FC Bujumbura        v Bujumbura City Bujumbura     1-1
+           Olympic Star Muyinga        v Rusizi FC Cibitoke           1-0
+
+▪ Matchday 14
+  Sat Dec 3
+           Ngozi City Ngozi            v Muzinga FC Bujumbura         1-0
+           Musongati FC Gitega         v LLB S4A FC Bujumbura         1-2
+  Sun Dec 4
+           Aigle Noir CS Makamba       v Flambeau de l'Est Ruyigi     1-0
+           Olympic Star Muyinga        v Le Messager Ngozi            0-0
+           Athlético Academy Bujumbura v Rusizi FC Cibitoke           1-0
+  Mon Dec 5
+           Le Messager Bujumbura       v Vital'ô Bujumbura            0-2
+  Tue Dec 6
+           Magara Star Nyanza          v Les Lierres FC Bujumbura     0-3
+           Inter Star Bujumbura        v Bujumbura City Bujumbura     1-2
+
+▪ Matchday 15
+  Sat Dec 10
+           Les Lierres FC Bujumbura    v Aigle Noir CS Makamba        0-1
+           Bujumbura City Bujumbura    v Muzinga FC Bujumbura         1-0
+           Flambeau de l'Est Ruyigi    v LLB S4A FC Bujumbura         0-1
+           Olympic Star Muyinga        v Musongati FC Gitega          1-0
+  Sun Dec 11
+           Le Messager Ngozi           v Ngozi City Ngozi             3-1
+           Rusizi FC Cibitoke          v Le Messager Bujumbura        0-2 [awarded]
+           Athlético Academy Bujumbura v Magara Star Nyanza           2-1
+           Vital'ô Bujumbura           v Inter Star Bujumbura         5-1
+
+▪ Matchday 16
+  Sat Jan 14 2017
+           Inter Star Bujumbura        v Vital'ô Bujumbura            1-3
+           Aigle Noir CS Makamba       v Les Lierres FC Bujumbura     4-1
+           Magara Star Nyanza          v Athlético Academy Bujumbura  0-4
+           Musongati FC Gitega         v Olympic Star Muyinga         0-0
+           Muzinga FC Bujumbura        v Bujumbura City Bujumbura     0-2
+           Ngozi City Ngozi            v Le Messager Ngozi            0-0
+  Sun Jan 15
+           Le Messager Bujumbura       v Rusizi FC Cibitoke           3-3
+           LLB S4A FC Bujumbura        v Flambeau de l'Est Ruyigi     1-0
+
+▪ Matchday 17
+  Tue Jan 17
+           Bujumbura City Bujumbura    v Inter Star Bujumbura         1-1
+           Les Lierres FC Bujumbura    v Magara Star Nyanza           2-1
+  Wed Jan 18
+           Muzinga FC Bujumbura        v Ngozi City Ngozi             0-0
+           Vital'ô Bujumbura           v Le Messager Bujumbura        2-1
+           Le Messager Ngozi           v Olympic Star Muyinga         1-0
+           Rusizi FC Cibitoke          v Athlético Academy Bujumbura  0-3
+           Flambeau de l'Est Ruyigi    v Aigle Noir CS Makamba        0-0
+           LLB S4A FC Bujumbura        v Musongati FC Gitega          1-1
+
+▪ Matchday 18
+  Sat Jan 21
+           Les Lierres FC Bujumbura    v Le Messager Ngozi            1-4
+           Magara Star Nyanza          v Vital'ô Bujumbura            0-2
+           Aigle Noir CS Makamba       v Inter Star Bujumbura         2-0
+           Musongati FC Gitega         v Le Messager Bujumbura        0-1
+           Flambeau de l'Est Ruyigi    v Muzinga FC Bujumbura         0-0
+           Ngozi City Ngozi            v Athlético Academy Bujumbura  0-0
+           Bujumbura City Bujumbura    v LLB S4A FC Bujumbura         1-2
+  Sun Jan 22
+           Rusizi FC Cibitoke          v Olympic Star Muyinga         1-0
+
+▪ Matchday 19
+  Tue Jan 24
+           Le Messager Bujumbura       v Flambeau de l'Est Ruyigi     1-1
+           Inter Star Bujumbura        v Ngozi City Ngozi             1-0
+  Wed Jan 25
+           Muzinga FC Bujumbura        v Les Lierres FC Bujumbura     1-1
+           Olympic Star Muyinga        v Magara Star Nyanza           1-0
+           LLB S4A FC Bujumbura        v Aigle Noir CS Makamba        4-0
+           Vital'ô Bujumbura           v Rusizi FC Cibitoke           5-0
+           Athlético Academy Bujumbura v Musongati FC Gitega          1-2
+           Le Messager Ngozi           v Bujumbura City Bujumbura     0-0
+
+▪ Matchday 20
+  Sun Jan 29
+           Aigle Noir CS Makamba       v Muzinga FC Bujumbura         0-0
+           Ngozi City Ngozi            v Olympic Star Muyinga         1-1
+           Magara Star Nyanza          v Rusizi FC Cibitoke           4-0
+           Bujumbura City Bujumbura    v Le Messager Bujumbura        0-1
+  Mon Jan 30
+           Les Lierres FC Bujumbura    v Inter Star Bujumbura         0-1
+  Tue Jan 31
+           Flambeau de l'Est Ruyigi    v Athlético Academy Bujumbura  1-2
+  Wed Feb 22
+           LLB S4A FC Bujumbura        v Le Messager Ngozi            1-0
+           Musongati FC Gitega         v Vital'ô Bujumbura            2-1
+
+▪ Matchday 21
+  Sat Feb 25
+           Muzinga FC Bujumbura        v Inter Star Bujumbura         0-0
+           Athlético Academy Bujumbura v LLB S4A FC Bujumbura         0-1
+           Musongati FC Gitega         v Flambeau de l'Est Ruyigi     3-1
+           Vital'ô Bujumbura           v Les Lierres FC Bujumbura     4-1
+           Ngozi City Ngozi            v Aigle Noir CS Makamba        0-0
+  Sun Feb 26
+           Le Messager Bujumbura       v Magara Star Nyanza           1-0
+           Olympic Star Muyinga        v Bujumbura City Bujumbura     0-1
+           Rusizi FC Cibitoke          v Le Messager Ngozi            1-3
+
+▪ Matchday 22
+  Fri Mar 3
+           Muzinga FC Bujumbura        v Rusizi FC Cibitoke           1-3
+  Sat Mar 4
+           LLB S4A FC Bujumbura        v Olympic Star Muyinga         3-0
+           Aigle Noir CS Makamba       v Le Messager Bujumbura        0-0
+           Flambeau de l'Est Ruyigi    v Vital'ô Bujumbura            0-1
+           Le Messager Ngozi           v Magara Star Nyanza           1-1
+           Les Lierres FC Bujumbura    v Athlético Academy Bujumbura  1-0
+  Sun Mar 5
+           Bujumbura City Bujumbura    v Ngozi City Ngozi             0-1
+           Inter Star Bujumbura        v Musongati FC Gitega          1-1
+
+▪ Matchday 23
+  Sun Mar 19
+           Rusizi FC Cibitoke          v LLB S4A FC Bujumbura         2-4
+           Vital'ô Bujumbura           v Bujumbura City Bujumbura     1-1
+           Magara Star Nyanza          v Muzinga FC Bujumbura         1-1
+           Ngozi City Ngozi            v Flambeau de l'Est Ruyigi     0-1
+           Le Messager Bujumbura       v Inter Star Bujumbura         1-0
+           Olympic Star Muyinga        v Les Lierres FC Bujumbura     1-1
+           Athlético Academy Bujumbura v Aigle Noir CS Makamba        2-1
+           Musongati FC Gitega         v Le Messager Ngozi            0-0
+
+▪ Matchday 24
+  Fri Mar 31
+           Olympic Star Muyinga        v Aigle Noir CS Makamba        1-2
+  Sat Apr 1
+           Vital'ô Bujumbura           v Muzinga FC Bujumbura         2-0
+           Les Lierres FC Bujumbura    v Flambeau de l'Est Ruyigi     1-1
+           Musongati FC Gitega         v Ngozi City Ngozi             2-2
+           Athlético Academy Bujumbura v Bujumbura City Bujumbura     1-1
+           Le Messager Ngozi           v Le Messager Bujumbura        2-1
+           Magara Star Nyanza          v LLB S4A FC Bujumbura         0-2
+  Sun Apr 2
+           Rusizi FC Cibitoke          v Inter Star Bujumbura         3-1
+
+▪ Matchday 25
+  Sat Apr 8
+           Flambeau de l'Est Ruyigi    v Rusizi FC Cibitoke           3-0
+           Ngozi City Ngozi            v Magara Star Nyanza           3-2
+           Aigle Noir CS Makamba       v Le Messager Ngozi            2-0
+  Sun Apr 9
+           Inter Star Bujumbura        v Athlético Academy Bujumbura  0-2
+           LLB S4A FC Bujumbura        v Vital'ô Bujumbura            1-1
+  Mon Apr 10
+           Muzinga FC Bujumbura        v Musongati FC Gitega          0-4
+           Le Messager Bujumbura       v Olympic Star Muyinga         0-1
+  Tue Apr 11
+           Bujumbura City Bujumbura    v Les Lierres FC Bujumbura     1-0
+
+▪ Matchday 26
+  Fri Apr 14
+           Inter Star Bujumbura        v Magara Star Nyanza           0-2
+  Sat Apr 15
+           Athlético Academy Bujumbura v Vital'ô Bujumbura            1-1
+           Aigle Noir CS Makamba       v Musongati FC Gitega          1-0
+           Flambeau de l'Est Ruyigi    v Olympic Star Muyinga         2-0
+           LLB S4A FC Bujumbura        v Le Messager Bujumbura        0-0
+  Sun Apr 16
+           Ngozi City Ngozi            v Les Lierres FC Bujumbura     0-1
+           Bujumbura City Bujumbura    v Rusizi FC Cibitoke           1-0
+  Tue Apr 18
+           Muzinga FC Bujumbura        v Le Messager Ngozi            0-1
+
+▪ Matchday 27
+  Sat Apr 22
+           Inter Star Bujumbura        v LLB S4A FC Bujumbura         0-7
+           Magara Star Nyanza          v Bujumbura City Bujumbura     2-0
+           Vital'ô Bujumbura           v Aigle Noir CS Makamba        0-1
+           Athlético Academy Bujumbura v Le Messager Bujumbura        1-0
+           Le Messager Ngozi           v Flambeau de l'Est Ruyigi     1-2
+  Sun Apr 23
+           Muzinga FC Bujumbura        v Olympic Star Muyinga         1-1
+           Les Lierres FC Bujumbura    v Musongati FC Gitega          0-3
+           Rusizi FC Cibitoke          v Ngozi City Ngozi             4-2
+
+▪ Matchday 28
+  Sat May 6
+           Muzinga FC Bujumbura        v LLB S4A FC Bujumbura         0-7
+           Aigle Noir CS Makamba       v Magara Star Nyanza           0-0
+           Flambeau de l'Est Ruyigi    v Bujumbura City Bujumbura     2-0
+           Ngozi City Ngozi            v Vital'ô Bujumbura            0-0
+           Musongati FC Gitega         v Rusizi FC Cibitoke           1-0
+           Le Messager Ngozi           v Inter Star Bujumbura         2-0
+           Olympic Star Muyinga        v Athlético Academy Bujumbura  2-0
+           Les Lierres FC Bujumbura    v Le Messager Bujumbura        4-0
+
+▪ Matchday 29
+  Tue May 16
+           Bujumbura City Bujumbura    v Aigle Noir CS Makamba        2-2
+  Wed May 17
+           Athlético Academy Bujumbura v Le Messager Ngozi            2-1
+           LLB S4A FC Bujumbura        v Ngozi City Ngozi             5-1
+           Magara Star Nyanza          v Musongati FC Gitega          3-3
+           Rusizi FC Cibitoke          v Les Lierres FC Bujumbura     1-3
+           Vital'ô Bujumbura           v Olympic Star Muyinga         0-0
+  Thu May 18
+           Inter Star Bujumbura        v Flambeau de l'Est Ruyigi     1-1
+           Le Messager Bujumbura       v Muzinga FC Bujumbura         6-1
+
+▪ Matchday 30
+  Sun May 21
+           Aigle Noir CS Makamba       v Rusizi FC Cibitoke           2-0
+           Flambeau de l'Est Ruyigi    v Magara Star Nyanza           2-1
+           Le Messager Ngozi           v Vital'ô Bujumbura            1-2
+           Musongati FC Gitega         v Bujumbura City Bujumbura     2-1
+           Muzinga FC Bujumbura        v Athlético Academy Bujumbura  1-0
+           Ngozi City Ngozi            v Le Messager Bujumbura        0-0
+           Olympic Star Muyinga        v Inter Star Bujumbura         3-2
+           Les Lierres FC Bujumbura    v LLB S4A FC Bujumbura         1-3

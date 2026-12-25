@@ -1,0 +1,390 @@
+= Burundi | Primus League 2024/2025
+
+# Date       Fri Aug 23 2024 - Wed May 07 2025 (257d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesb/buru2025.html
+
+
+▪ Matchday 1
+  Fri Aug 23 2024
+           Aigle Noir CS Makamba         v Inter Star Bujumbura           1-0
+           Deira Academy FC Bujumbura    v Royal Vision 2026              5-0
+  Sat Aug 24
+           LLB Amasipiri FC Bujumbura    v Le Messager Ngozi              0-1
+  Sun Aug 25
+           Bumamuru Standard FC Cibitoke v Olympic Star Muyinga           1-1
+           Flambeau du Centre Gitega     v Moso Sugar Company Butemba     2-1
+           Kayanza United Kayanza        v Musongati FC Gitega            0-3
+           Ngozi City Ngozi              v BS Dynamik Bujumbura           2-1
+  Wed Nov 27
+           Vital'ô Bujumbura             v Rukinzo FC Bujumbura           4-3
+
+▪ Matchday 2
+  Fri Aug 30
+           Inter Star Bujumbura          v Ngozi City Ngozi               3-2
+           BS Dynamik Bujumbura          v Kayanza United Kayanza         1-1
+  Sat Aug 31
+           Flambeau du Centre Gitega     v Deira Academy FC Bujumbura     1-1
+           Moso Sugar Company Butemba    v Olympic Star Muyinga           2-3
+           Royal Vision 2026             v Vital'ô Bujumbura              1-1
+  Sun Sep 1
+           Musongati FC Gitega           v LLB Amasipiri FC Bujumbura     9-1
+           Le Messager Ngozi             v Bumamuru Standard FC Cibitoke  2-2
+           Rukinzo FC Bujumbura          v Aigle Noir CS Makamba          2-1
+
+▪ Matchday 3
+  Fri Sep 6
+           Deira Academy FC Bujumbura    v Moso Sugar Company Butemba     2-1
+           LLB Amasipiri FC Bujumbura    v BS Dynamik Bujumbura           1-2
+  Sat Sep 7
+           Aigle Noir CS Makamba         v Royal Vision 2026              2-0
+           Vital'ô Bujumbura             v Flambeau du Centre Gitega      2-2
+  Sun Sep 8
+           Ngozi City Ngozi              v Rukinzo FC Bujumbura           1-1
+           Kayanza United Kayanza        v Inter Star Bujumbura           3-0
+           Olympic Star Muyinga          v Le Messager Ngozi              2-0
+           Bumamuru Standard FC Cibitoke v Musongati FC Gitega            0-0
+
+▪ Matchday 4
+  Fri Sep 13
+           Royal Vision 2026             v Ngozi City Ngozi               1-1
+  Sat Sep 14
+           BS Dynamik Bujumbura          v Bumamuru Standard FC Cibitoke  1-4
+           Inter Star Bujumbura          v LLB Amasipiri FC Bujumbura     1-0
+           Musongati FC Gitega           v Olympic Star Muyinga           3-0
+           Moso Sugar Company Butemba    v Le Messager Ngozi              0-4
+  Sun Sep 15
+           Deira Academy FC Bujumbura    v Vital'ô Bujumbura              0-3
+           Flambeau du Centre Gitega     v Aigle Noir CS Makamba          1-0
+  Thu Dec 5
+           Rukinzo FC Bujumbura          v Kayanza United Kayanza         4-2
+
+▪ Matchday 5
+  Sat Sep 21
+           Aigle Noir CS Makamba         v Deira Academy FC Bujumbura     2-0
+           Ngozi City Ngozi              v Flambeau du Centre Gitega      2-1
+           Vital'ô Bujumbura             v Moso Sugar Company Butemba     5-0
+  Sun Sep 22
+           Kayanza United Kayanza        v Royal Vision 2026              3-1
+           Bumamuru Standard FC Cibitoke v Inter Star Bujumbura           2-1
+           Olympic Star Muyinga          v BS Dynamik Bujumbura           0-0
+           Le Messager Ngozi             v Musongati FC Gitega            0-0
+  Wed Dec 11
+           LLB Amasipiri FC Bujumbura    v Rukinzo FC Bujumbura           1-7
+
+▪ Matchday 6
+  Fri Sep 27
+           Royal Vision 2026             v LLB Amasipiri FC Bujumbura     1-0
+           BS Dynamik Bujumbura          v Le Messager Ngozi              1-2
+  Sat Sep 28
+           Deira Academy FC Bujumbura    v Ngozi City Ngozi               1-3
+           Inter Star Bujumbura          v Olympic Star Muyinga           2-1
+           Moso Sugar Company Butemba    v Musongati FC Gitega            1-4
+  Sun Sep 29
+           Rukinzo FC Bujumbura          v Bumamuru Standard FC Cibitoke  0-2
+           Flambeau du Centre Gitega     v Kayanza United Kayanza         1-1
+           Vital'ô Bujumbura             v Aigle Noir CS Makamba          1-1
+
+▪ Matchday 7
+  Sat Oct 19
+           Aigle Noir CS Makamba         v Moso Sugar Company Butemba     7-0
+           LLB Amasipiri FC Bujumbura    v Flambeau du Centre Gitega      0-1
+  Sat Oct 26
+           Ngozi City Ngozi              v Vital'ô Bujumbura              0-0
+  Sun Oct 27
+           Kayanza United Kayanza        v Deira Academy FC Bujumbura     3-0
+           Le Messager Ngozi             v Inter Star Bujumbura           1-0
+           Bumamuru Standard FC Cibitoke v Royal Vision 2026              2-0
+           Musongati FC Gitega           v BS Dynamik Bujumbura           0-0
+           Olympic Star Muyinga          v Rukinzo FC Bujumbura           3-1
+
+▪ Matchday 8
+  Wed Oct 30
+           Deira Academy FC Bujumbura    v LLB Amasipiri FC Bujumbura     1-2
+           Flambeau du Centre Gitega     v Bumamuru Standard FC Cibitoke  1-0
+           Aigle Noir CS Makamba         v Ngozi City Ngozi               3-1
+  Thu Oct 31
+           Royal Vision 2026             v Olympic Star Muyinga           1-0
+           Moso Sugar Company Butemba    v BS Dynamik Bujumbura           0-0
+           Vital'ô Bujumbura             v Kayanza United Kayanza         5-0
+  Fri Nov 1
+           Inter Star Bujumbura          v Musongati FC Gitega            1-2
+  Sun Dec 8
+           Rukinzo FC Bujumbura          v Le Messager Ngozi              1-2
+
+▪ Matchday 9
+  Tue Nov 5
+           LLB Amasipiri FC Bujumbura    v Vital'ô Bujumbura              0-3
+           BS Dynamik Bujumbura          v Inter Star Bujumbura           0-0
+           Ngozi City Ngozi              v Moso Sugar Company Butemba     0-1
+  Wed Nov 6
+           Bumamuru Standard FC Cibitoke v Deira Academy FC Bujumbura     1-0
+           Kayanza United Kayanza        v Aigle Noir CS Makamba          0-2
+           Olympic Star Muyinga          v Flambeau du Centre Gitega      1-0
+           Musongati FC Gitega           v Rukinzo FC Bujumbura           0-1
+           Le Messager Ngozi             v Royal Vision 2026              1-1
+
+▪ Matchday 10
+  Sat Nov 9
+           Moso Sugar Company Butemba    v Inter Star Bujumbura           0-1
+           Aigle Noir CS Makamba         v LLB Amasipiri FC Bujumbura     3-0 [awarded]
+  Sun Nov 10
+           Flambeau du Centre Gitega     v Le Messager Ngozi              1-0
+           Vital'ô Bujumbura             v Bumamuru Standard FC Cibitoke  0-1
+           Ngozi City Ngozi              v Kayanza United Kayanza         2-1
+  Mon Nov 11
+           Rukinzo FC Bujumbura          v BS Dynamik Bujumbura           3-2
+  Thu Dec 5
+           Royal Vision 2026             v Musongati FC Gitega            1-4
+  Wed Dec 11
+           Deira Academy FC Bujumbura    v Olympic Star Muyinga           0-3
+
+▪ Matchday 11
+  Wed Nov 13
+           LLB Amasipiri FC Bujumbura    v Ngozi City Ngozi               0-2
+           Olympic Star Muyinga          v Vital'ô Bujumbura              1-0
+           Le Messager Ngozi             v Deira Academy FC Bujumbura     3-1
+           Musongati FC Gitega           v Flambeau du Centre Gitega      1-2
+           Kayanza United Kayanza        v Moso Sugar Company Butemba     3-0
+  Thu Nov 14
+           BS Dynamik Bujumbura          v Royal Vision 2026              1-3
+           Inter Star Bujumbura          v Rukinzo FC Bujumbura           1-3
+  Wed Dec 4
+           Bumamuru Standard FC Cibitoke v Aigle Noir CS Makamba          1-1
+
+▪ Matchday 12
+  Sat Nov 16
+           Deira Academy FC Bujumbura    v Musongati FC Gitega            0-2
+           Kayanza United Kayanza        v LLB Amasipiri FC Bujumbura     3-2
+           Ngozi City Ngozi              v Bumamuru Standard FC Cibitoke  2-2
+  Sun Nov 17
+           Royal Vision 2026             v Inter Star Bujumbura           1-2
+           Moso Sugar Company Butemba    v Rukinzo FC Bujumbura           2-5
+           Vital'ô Bujumbura             v Le Messager Ngozi              1-1
+           Flambeau du Centre Gitega     v BS Dynamik Bujumbura           3-1
+  Sun Dec 8
+           Aigle Noir CS Makamba         v Olympic Star Muyinga           1-0
+
+▪ Matchday 13
+  Wed Nov 20
+           Rukinzo FC Bujumbura          v Royal Vision 2026              0-0
+           Bumamuru Standard FC Cibitoke v Kayanza United Kayanza         3-1
+           Musongati FC Gitega           v Vital'ô Bujumbura              0-0
+           Olympic Star Muyinga          v Ngozi City Ngozi               0-0
+           LLB Amasipiri FC Bujumbura    v Moso Sugar Company Butemba     1-3
+  Thu Nov 21
+           BS Dynamik Bujumbura          v Deira Academy FC Bujumbura     1-1
+           Inter Star Bujumbura          v Flambeau du Centre Gitega      1-1
+  Wed Dec 11
+           Le Messager Ngozi             v Aigle Noir CS Makamba          0-0
+
+▪ Matchday 14
+  Sat Nov 23
+           LLB Amasipiri FC Bujumbura    v Bumamuru Standard FC Cibitoke  2-5
+           Moso Sugar Company Butemba    v Royal Vision 2026              0-1
+  Sun Nov 24
+           Deira Academy FC Bujumbura    v Inter Star Bujumbura           0-4
+           Aigle Noir CS Makamba         v Musongati FC Gitega            2-0
+           Kayanza United Kayanza        v Olympic Star Muyinga           0-3 [awarded]
+           Flambeau du Centre Gitega     v Rukinzo FC Bujumbura           0-0
+           Ngozi City Ngozi              v Le Messager Ngozi              3-0
+           Vital'ô Bujumbura             v BS Dynamik Bujumbura           1-0
+
+▪ Matchday 15
+  Fri Nov 29
+           BS Dynamik Bujumbura          v Aigle Noir CS Makamba          0-4
+           Bumamuru Standard FC Cibitoke v Moso Sugar Company Butemba     2-0
+  Sat Nov 30
+           Royal Vision 2026             v Flambeau du Centre Gitega      2-4
+           Rukinzo FC Bujumbura          v Deira Academy FC Bujumbura     6-0
+  Sun Dec 1
+           Inter Star Bujumbura          v Vital'ô Bujumbura              1-0
+           Le Messager Ngozi             v Kayanza United Kayanza         1-0
+           Musongati FC Gitega           v Ngozi City Ngozi               2-0
+           Olympic Star Muyinga          v LLB Amasipiri FC Bujumbura     1-2
+
+▪ Matchday 16
+  Sat Jan 18 2025
+           Deira Academy FC Bujumbura    v Rukinzo FC Bujumbura           0-2
+           Moso Sugar Company Butemba    v Bumamuru Standard FC Cibitoke  0-3
+           Aigle Noir CS Makamba         v BS Dynamik Bujumbura           6-1
+           LLB Amasipiri FC Bujumbura    v Olympic Star Muyinga           0-3 [awarded]
+  Sun Jan 19
+           Kayanza United Kayanza        v Le Messager Ngozi              1-1
+           Ngozi City Ngozi              v Musongati FC Gitega            1-0
+           Vital'ô Bujumbura             v Inter Star Bujumbura           1-2
+           Flambeau du Centre Gitega     v Royal Vision 2026              1-1
+
+▪ Matchday 17
+  Fri Jan 24
+           Inter Star Bujumbura          v Deira Academy FC Bujumbura     4-2
+           Royal Vision 2026             v Moso Sugar Company Butemba     0-2
+  Sat Jan 25
+           BS Dynamik Bujumbura          v Vital'ô Bujumbura              0-0
+           Rukinzo FC Bujumbura          v Flambeau du Centre Gitega      2-2
+  Sun Jan 26
+           Le Messager Ngozi             v Ngozi City Ngozi               1-1
+           Bumamuru Standard FC Cibitoke v LLB Amasipiri FC Bujumbura     3-1
+           Olympic Star Muyinga          v Kayanza United Kayanza         0-0
+           Musongati FC Gitega           v Aigle Noir CS Makamba          0-2
+  Sat Feb 1
+           Deira Academy FC Bujumbura    v BS Dynamik Bujumbura           1-1
+           Moso Sugar Company Butemba    v LLB Amasipiri FC Bujumbura     2-1
+           Royal Vision 2026             v Rukinzo FC Bujumbura           2-1
+  Sun Feb 2
+           Ngozi City Ngozi              v Olympic Star Muyinga           0-1
+           Vital'ô Bujumbura             v Musongati FC Gitega            1-1
+           Kayanza United Kayanza        v Bumamuru Standard FC Cibitoke  0-1
+           Flambeau du Centre Gitega     v Inter Star Bujumbura           3-1
+           Aigle Noir CS Makamba         v Le Messager Ngozi              3-0
+
+▪ Matchday 19
+  Fri Feb 7
+           Inter Star Bujumbura          v Royal Vision 2026              1-2
+           Rukinzo FC Bujumbura          v Moso Sugar Company Butemba     5-0
+  Sat Feb 8
+           BS Dynamik Bujumbura          v Flambeau du Centre Gitega      1-3
+  Sun Feb 9
+           LLB Amasipiri FC Bujumbura    v Kayanza United Kayanza         0-1
+           Le Messager Ngozi             v Vital'ô Bujumbura              1-2
+           Musongati FC Gitega           v Deira Academy FC Bujumbura     1-0
+           Bumamuru Standard FC Cibitoke v Ngozi City Ngozi               2-0
+           Olympic Star Muyinga          v Aigle Noir CS Makamba          2-1
+
+▪ Matchday 20
+  Fri Feb 14
+           Royal Vision 2026             v BS Dynamik Bujumbura           3-3
+  Sat Feb 15
+           Deira Academy FC Bujumbura    v Le Messager Ngozi              1-0
+           Vital'ô Bujumbura             v Olympic Star Muyinga           1-0
+           Moso Sugar Company Butemba    v Kayanza United Kayanza         1-3
+  Sun Feb 16
+           Aigle Noir CS Makamba         v Bumamuru Standard FC Cibitoke  0-0
+           Flambeau du Centre Gitega     v Musongati FC Gitega            0-0
+           Ngozi City Ngozi              v LLB Amasipiri FC Bujumbura     4-2
+           Rukinzo FC Bujumbura          v Inter Star Bujumbura           1-1
+
+▪ Matchday 21
+  Fri Feb 21
+           Inter Star Bujumbura          v Moso Sugar Company Butemba     4-1
+  Sat Feb 22
+           BS Dynamik Bujumbura          v Rukinzo FC Bujumbura           0-2
+           LLB Amasipiri FC Bujumbura    v Aigle Noir CS Makamba          1-3
+  Sun Feb 23
+           Kayanza United Kayanza        v Ngozi City Ngozi               0-1
+           Bumamuru Standard FC Cibitoke v Vital'ô Bujumbura              1-1
+           Olympic Star Muyinga          v Deira Academy FC Bujumbura     1-1
+           Le Messager Ngozi             v Flambeau du Centre Gitega      0-0
+           Musongati FC Gitega           v Royal Vision 2026              1-0
+
+▪ Matchday 22
+  Fri Feb 28
+           Deira Academy FC Bujumbura    v Bumamuru Standard FC Cibitoke  0-1
+           Vital'ô Bujumbura             v LLB Amasipiri FC Bujumbura     1-0
+  Sat Mar 1
+           Royal Vision 2026             v Le Messager Ngozi              2-3
+           Moso Sugar Company Butemba    v Ngozi City Ngozi               2-3
+           Aigle Noir CS Makamba         v Kayanza United Kayanza         5-1
+           Inter Star Bujumbura          v BS Dynamik Bujumbura           2-1
+  Sun Mar 2
+           Flambeau du Centre Gitega     v Olympic Star Muyinga           0-1
+           Rukinzo FC Bujumbura          v Musongati FC Gitega            0-2
+
+▪ Matchday 23
+  Fri Mar 7
+           LLB Amasipiri FC Bujumbura    v Deira Academy FC Bujumbura     2-0
+  Sat Mar 8
+           Ngozi City Ngozi              v Aigle Noir CS Makamba          0-1
+           BS Dynamik Bujumbura          v Moso Sugar Company Butemba     1-0
+  Sun Mar 9
+           Musongati FC Gitega           v Inter Star Bujumbura           2-1
+           Le Messager Ngozi             v Rukinzo FC Bujumbura           1-2
+           Olympic Star Muyinga          v Royal Vision 2026              5-1
+           Kayanza United Kayanza        v Vital'ô Bujumbura              2-4
+           Bumamuru Standard FC Cibitoke v Flambeau du Centre Gitega      1-1
+
+▪ Matchday 24
+  Fri Mar 28
+           Rukinzo FC Bujumbura          v Olympic Star Muyinga           0-0
+  Sat Mar 29
+           BS Dynamik Bujumbura          v Musongati FC Gitega            0-3
+           Deira Academy FC Bujumbura    v Kayanza United Kayanza         1-2
+           Moso Sugar Company Butemba    v Aigle Noir CS Makamba          1-2
+           Inter Star Bujumbura          v Le Messager Ngozi              1-0
+  Sun Mar 30
+           Vital'ô Bujumbura             v Ngozi City Ngozi               2-1
+           Flambeau du Centre Gitega     v LLB Amasipiri FC Bujumbura     3-0
+           Royal Vision 2026             v Bumamuru Standard FC Cibitoke  0-2
+
+▪ Matchday 25
+  Sat Apr 5
+           Ngozi City Ngozi              v Deira Academy FC Bujumbura     0-1
+           LLB Amasipiri FC Bujumbura    v Royal Vision 2026              1-2
+  Sun Apr 6
+           Olympic Star Muyinga          v Inter Star Bujumbura           1-0
+           Musongati FC Gitega           v Moso Sugar Company Butemba     5-1
+           Bumamuru Standard FC Cibitoke v Rukinzo FC Bujumbura           1-1
+           Aigle Noir CS Makamba         v Vital'ô Bujumbura              2-1
+           Kayanza United Kayanza        v Flambeau du Centre Gitega      1-2
+           Le Messager Ngozi             v BS Dynamik Bujumbura           1-0
+
+▪ Matchday 26
+  Fri Apr 11
+           Rukinzo FC Bujumbura          v LLB Amasipiri FC Bujumbura     5-0
+           Moso Sugar Company Butemba    v Vital'ô Bujumbura              0-4
+  Sat Apr 12
+           Royal Vision 2026             v Kayanza United Kayanza         9-2
+           Flambeau du Centre Gitega     v Ngozi City Ngozi               8-0
+           BS Dynamik Bujumbura          v Olympic Star Muyinga           2-1
+  Sun Apr 13
+           Inter Star Bujumbura          v Bumamuru Standard FC Cibitoke  3-2
+           Musongati FC Gitega           v Le Messager Ngozi              0-1
+           Deira Academy FC Bujumbura    v Aigle Noir CS Makamba          0-2
+
+▪ Matchday 27
+  Sat Apr 19
+           LLB Amasipiri FC Bujumbura    v Inter Star Bujumbura           2-5
+           Ngozi City Ngozi              v Royal Vision 2026              1-1
+           Vital'ô Bujumbura             v Deira Academy FC Bujumbura     2-2
+  Sun Apr 20
+           Bumamuru Standard FC Cibitoke v BS Dynamik Bujumbura           2-0
+           Kayanza United Kayanza        v Rukinzo FC Bujumbura           0-2
+           Olympic Star Muyinga          v Musongati FC Gitega            1-2
+           Le Messager Ngozi             v Moso Sugar Company Butemba     2-0
+           Aigle Noir CS Makamba         v Flambeau du Centre Gitega      2-1
+
+▪ Matchday 28
+  Sat Apr 26
+           Moso Sugar Company Butemba    v Deira Academy FC Bujumbura     1-3
+           BS Dynamik Bujumbura          v LLB Amasipiri FC Bujumbura     4-2
+           Royal Vision 2026             v Aigle Noir CS Makamba          0-0
+           Musongati FC Gitega           v Bumamuru Standard FC Cibitoke  2-0
+  Sun Apr 27
+           Rukinzo FC Bujumbura          v Ngozi City Ngozi               3-2
+           Inter Star Bujumbura          v Kayanza United Kayanza         4-3
+           Le Messager Ngozi             v Olympic Star Muyinga           0-0
+           Flambeau du Centre Gitega     v Vital'ô Bujumbura              1-2
+
+▪ Matchday 29
+  Sat May 3
+           Ngozi City Ngozi              v Inter Star Bujumbura           3-0
+           Kayanza United Kayanza        v BS Dynamik Bujumbura           1-2
+           Deira Academy FC Bujumbura    v Flambeau du Centre Gitega      0-3
+           Olympic Star Muyinga          v Moso Sugar Company Butemba     3-0 [awarded]
+           Vital'ô Bujumbura             v Royal Vision 2026              5-2
+           LLB Amasipiri FC Bujumbura    v Musongati FC Gitega            0-3
+           Bumamuru Standard FC Cibitoke v Le Messager Ngozi              0-1
+           Aigle Noir CS Makamba         v Rukinzo FC Bujumbura           2-0
+
+▪ Matchday 30
+  Tue May 6
+           BS Dynamik Bujumbura          v Ngozi City Ngozi               3-2
+           Musongati FC Gitega           v Kayanza United Kayanza         4-1
+           Olympic Star Muyinga          v Bumamuru Standard FC Cibitoke  1-1
+           Rukinzo FC Bujumbura          v Vital'ô Bujumbura              0-1
+  Wed May 7
+           Royal Vision 2026             v Deira Academy FC Bujumbura     2-3
+           Inter Star Bujumbura          v Aigle Noir CS Makamba          0-1
+           Le Messager Ngozi             v LLB Amasipiri FC Bujumbura     1-1
+           Moso Sugar Company Butemba    v Flambeau du Centre Gitega      0-3 [awarded]
