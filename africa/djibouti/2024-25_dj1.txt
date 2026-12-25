@@ -1,0 +1,187 @@
+= Djibouti | Premier League 2024/2025
+
+# Date       Thu Nov 21 2024 - Sun Jun 01 2025 (192d)
+# Teams      10
+# Matches    90
+# Source     https://www.rsssf.org/tablesd/dji2025.html
+
+
+▪ Matchday 1
+  Thu Nov 21 2024
+           AS Port                        v Garde Côtes                     0-0
+           SDC Group                      v Gendarmerie Nationale           1-0
+  Fri Nov 22
+           FC Arta                        v AS Ali Sabieh/Djibouti Télécom  2-2
+           Q5/Nourie Transit              v AS Arta/Solar7                  2-2
+  Sun Nov 24
+           CF Garde Républicaine/SIAF     v FC Dikhil                       1-2
+
+▪ Matchday 2
+  Thu Nov 28
+           AS Arta/Solar7                 v CF Garde Républicaine/SIAF      2-0
+           AS Ali Sabieh/Djibouti Télécom v FC Dikhil                       2-1
+  Fri Nov 29
+           Q5/Nourie Transit              v FC Arta                         3-3
+           Gendarmerie Nationale          v Garde Côtes                     0-0
+  Sun Dec 1
+           AS Port                        v SDC Group                       1-0
+
+▪ Matchday 3
+  Thu Dec 5
+           CF Garde Républicaine/SIAF     v Q5/Nourie Transit               2-1
+           Garde Côtes                    v AS Ali Sabieh/Djibouti Télécom  2-1
+  Fri Dec 6
+           AS Port                        v Gendarmerie Nationale           0-1
+           FC Arta                        v AS Arta/Solar7                  0-2
+  Sun Dec 8
+           SDC Group                      v FC Dikhil                       0-4
+
+▪ Matchday 4
+  Thu Dec 12
+           Gendarmerie Nationale          v FC Dikhil                       0-2
+           AS Port                        v FC Arta                         2-3
+  Fri Dec 13
+           SDC Group                      v CF Garde Républicaine/SIAF      0-1
+           Q5/Nourie Transit              v Garde Côtes                     0-3
+  Sun Dec 15
+           AS Arta/Solar7                 v AS Ali Sabieh/Djibouti Télécom  0-2
+
+▪ Matchday 5
+  Thu Dec 19
+           AS Arta/Solar7                 v FC Dikhil                       2-3
+           Q5/Nourie Transit              v SDC Group                       4-1
+  Fri Dec 20
+           Gendarmerie Nationale          v FC Arta                         3-2
+           AS Ali Sabieh/Djibouti Télécom v AS Port                         0-1
+  Sun Dec 22
+           CF Garde Républicaine/SIAF     v Garde Côtes                     1-1
+
+▪ Matchday 6
+  Thu Dec 26
+           FC Dikhil                      v FC Arta                         0-0
+           CF Garde Républicaine/SIAF     v AS Ali Sabieh/Djibouti Télécom  0-2
+  Fri Dec 27
+           Q5/Nourie Transit              v AS Port                         0-1
+           SDC Group                      v Garde Côtes                     0-1
+  Sun Dec 29
+           AS Arta/Solar7                 v Gendarmerie Nationale           0-0
+
+▪ Matchday 7
+  Thu Jan 2 2025
+           Gendarmerie Nationale          v CF Garde Républicaine/SIAF      1-1
+           AS Ali Sabieh/Djibouti Télécom v Q5/Nourie Transit               3-0
+  Fri Jan 3
+           AS Arta/Solar7                 v AS Port                         0-1
+           FC Dikhil                      v Garde Côtes                     0-1
+  Sun Jan 5
+           FC Arta                        v SDC Group                       1-1
+
+▪ Matchday 8
+  Thu Jan 9
+           SDC Group                      v AS Arta/Solar7                  1-3
+           Garde Côtes                    v FC Arta                         2-1
+  Fri Jan 10
+           FC Dikhil                      v Q5/Nourie Transit               1-1
+           CF Garde Républicaine/SIAF     v AS Port                         0-1
+  Sun Jan 12
+           AS Ali Sabieh/Djibouti Télécom v Gendarmerie Nationale           3-1
+
+▪ Matchday 9
+  Thu Jan 16
+           SDC Group                      v AS Ali Sabieh/Djibouti Télécom  2-3
+           FC Arta                        v CF Garde Républicaine/SIAF      1-2
+  Fri Jan 17
+           Garde Côtes                    v AS Arta/Solar7                  1-0
+           AS Port                        v FC Dikhil                       1-2
+  Sun Jan 19
+           Q5/Nourie Transit              v Gendarmerie Nationale           2-2
+
+▪ Matchday 10
+  Sun Feb 9
+           Gendarmerie Nationale          v SDC Group                       1-1
+  Mon Feb 10
+           AS Ali Sabieh/Djibouti Télécom v FC Arta                         4-1
+           AS Arta/Solar7                 v Q5/Nourie Transit               4-1
+  Tue Feb 11
+           FC Dikhil                      v CF Garde Républicaine/SIAF      1-1
+           Garde Côtes                    v AS Port                         2-3
+
+▪ Matchday 11
+  Sun Feb 16
+           FC Dikhil                      v AS Ali Sabieh/Djibouti Télécom  1-1
+  Mon Feb 17
+           FC Arta                        v Q5/Nourie Transit               1-1
+           Garde Côtes                    v Gendarmerie Nationale           2-2
+  Tue Feb 18
+           SDC Group                      v AS Port                         1-1
+           CF Garde Républicaine/SIAF     v AS Arta/Solar7                  0-0
+
+▪ Matchday 12
+  Sun Feb 23
+           AS Ali Sabieh/Djibouti Télécom v Garde Côtes                     2-2
+           AS Arta/Solar7                 v FC Arta                         1-0
+  Mon Feb 24
+           Gendarmerie Nationale          v AS Port                         1-0
+           Q5/Nourie Transit              v CF Garde Républicaine/SIAF      0-2
+  Tue Feb 25
+           FC Dikhil                      v SDC Group                       2-1
+
+▪ Matchday 13
+  Thu Apr 3
+           Garde Côtes                    v Q5/Nourie Transit               5-1
+           CF Garde Républicaine/SIAF     v SDC Group                       1-0
+  Fri Apr 4
+           AS Ali Sabieh/Djibouti Télécom v AS Arta/Solar7                  3-1
+           FC Dikhil                      v Gendarmerie Nationale           1-2
+  Sun Apr 6
+           FC Arta                        v AS Port                         0-1
+
+▪ Matchday 14
+  Thu Apr 10
+           AS Port                        v AS Ali Sabieh/Djibouti Télécom  0-1
+           FC Arta                        v Gendarmerie Nationale           1-1
+  Fri Apr 11
+           Garde Côtes                    v CF Garde Républicaine/SIAF      1-0
+           FC Dikhil                      v AS Arta/Solar7                  0-0
+  Sun Apr 13
+           SDC Group                      v Q5/Nourie Transit               3-1
+
+▪ Matchday 15
+  Thu Apr 17
+           Garde Côtes                    v SDC Group                       3-0
+           AS Port                        v Q5/Nourie Transit               1-0
+  Fri Apr 18
+           Gendarmerie Nationale          v AS Arta/Solar7                  2-3
+           FC Arta                        v FC Dikhil                       4-2
+  Sun Apr 20
+           AS Ali Sabieh/Djibouti Télécom v CF Garde Républicaine/SIAF      3-0
+
+▪ Matchday 16
+  Thu Apr 24
+           Garde Côtes                    v FC Dikhil                       1-0
+           AS Port                        v AS Arta/Solar7                  1-2
+  Fri Apr 25
+           SDC Group                      v FC Arta                         1-1
+           CF Garde Républicaine/SIAF     v Gendarmerie Nationale           0-2
+  Sun Apr 27
+           Q5/Nourie Transit              v AS Ali Sabieh/Djibouti Télécom  0-2
+
+▪ Matchday 17
+  Thu May 1
+           AS Port                        v CF Garde Républicaine/SIAF      0-0
+           Q5/Nourie Transit              v FC Dikhil                       0-3
+  Fri May 2
+           Gendarmerie Nationale          v AS Ali Sabieh/Djibouti Télécom  0-0
+           AS Arta/Solar7                 v SDC Group                       4-0
+  Sun May 4
+           FC Arta                        v Garde Côtes                     0-0 [awarded]
+
+▪ Matchday 18
+  Sun May 18
+           FC Dikhil                      v AS Port                         2-1
+           Gendarmerie Nationale          v Q5/Nourie Transit               2-0
+  Sat May 24
+           AS Ali Sabieh/Djibouti Télécom v SDC Group                       10-3
+           AS Arta/Solar7                 v Garde Côtes                     1-0
+  Sun Jun 1
+           CF Garde Républicaine/SIAF     v FC Arta                         1-0

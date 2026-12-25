@@ -1,0 +1,173 @@
+= Djibouti | Premier League 2020/2021
+
+# Date       Fri Dec 11 2020 - Sat Apr 24 2021 (134d)
+# Teams      10
+# Matches    90
+# Source     https://www.rsssf.org/tablesd/dji2021.html
+
+
+▪ Matchday 1
+  Fri Dec 11 2020
+           AS Ali Sabieh/Djibouti Télécom v Police Nationale                1-1
+           AS Arta/Solar7                 v Q5/Nourie Transit               6-0
+           CF Garde Républicaine/SIAF     v ACS Hayableh                    0-0
+  Sat Dec 12
+           FC Dikhil                      v Gendarmerie Nationale           2-2
+           AS Port                        v Barwaqo                         2-1
+
+▪ Matchday 2
+  Fri Dec 18
+           Gendarmerie Nationale          v AS Port                         0-3
+  Sun Dec 20
+           ACS Hayableh                   v Barwaqo                         2-0
+           FC Dikhil                      v CF Garde Républicaine/SIAF      1-2
+  Tue Dec 22
+           Police Nationale               v Q5/Nourie Transit               4-0
+           AS Arta/Solar7                 v AS Ali Sabieh/Djibouti Télécom  3-2
+
+▪ Matchday 3
+  Fri Dec 25
+           AS Ali Sabieh/Djibouti Télécom v Q5/Nourie Transit               2-0
+           AS Port                        v ACS Hayableh                    0-0
+           Police Nationale               v Gendarmerie Nationale           1-1
+  Sat Dec 26
+           Barwaqo                        v CF Garde Républicaine/SIAF      0-2
+           FC Dikhil                      v AS Arta/Solar7                  0-2
+
+▪ Matchday 4
+  Fri Jan 1 2021
+           ACS Hayableh                   v FC Dikhil                       2-1
+           Police Nationale               v AS Port                         1-0
+           Gendarmerie Nationale          v AS Arta/Solar7                  4-0
+  Sat Jan 2
+           CF Garde Républicaine/SIAF     v AS Ali Sabieh/Djibouti Télécom  2-1
+           Barwaqo                        v Q5/Nourie Transit               1-0
+
+▪ Matchday 5
+  Fri Jan 8
+           AS Ali Sabieh/Djibouti Télécom v Barwaqo                         5-0
+           Q5/Nourie Transit              v ACS Hayableh                    2-2
+           Police Nationale               v AS Arta/Solar7                  1-2
+  Sun Jan 10
+           CF Garde Républicaine/SIAF     v Gendarmerie Nationale           3-2
+           AS Port                        v FC Dikhil                       3-1
+
+▪ Matchday 6
+  Fri Jan 15
+           CF Garde Républicaine/SIAF     v Police Nationale                0-3
+           ACS Hayableh                   v AS Arta/Solar7                  0-3
+           Gendarmerie Nationale          v Barwaqo                         3-0
+  Sun Jan 17
+           FC Dikhil                      v AS Ali Sabieh/Djibouti Télécom  2-0
+           AS Port                        v Q5/Nourie Transit               4-1
+
+▪ Matchday 7
+  Fri Jan 22
+           AS Ali Sabieh/Djibouti Télécom v Gendarmerie Nationale           0-0
+           Q5/Nourie Transit              v CF Garde Républicaine/SIAF      0-4
+           Barwaqo                        v FC Dikhil                       1-2
+  Sat Jan 23
+           AS Port                        v AS Arta/Solar7                  1-3
+           ACS Hayableh                   v Police Nationale                1-2
+
+▪ Matchday 8
+  Fri Jan 29
+           AS Arta/Solar7                 v CF Garde Républicaine/SIAF      3-2
+           Barwaqo                        v Police Nationale                1-2
+           Gendarmerie Nationale          v ACS Hayableh                    1-1
+  Sat Jan 30
+           AS Ali Sabieh/Djibouti Télécom v AS Port                         1-1
+           FC Dikhil                      v Q5/Nourie Transit               2-2
+
+▪ Matchday 9
+  Fri Feb 5
+           AS Ali Sabieh/Djibouti Télécom v ACS Hayableh                    2-0
+           CF Garde Républicaine/SIAF     v AS Port                         1-1
+           Police Nationale               v FC Dikhil                       2-1
+  Sat Feb 6
+           AS Arta/Solar7                 v Barwaqo                         8-0
+           Q5/Nourie Transit              v Gendarmerie Nationale           0-4
+
+▪ Matchday 10
+  Fri Feb 12
+           Barwaqo                        v AS Port                         0-2
+           Police Nationale               v AS Ali Sabieh/Djibouti Télécom  0-1
+           Gendarmerie Nationale          v FC Dikhil                       0-2
+  Sat Feb 13
+           Q5/Nourie Transit              v AS Arta/Solar7                  0-8
+           ACS Hayableh                   v CF Garde Républicaine/SIAF      1-1
+
+▪ Matchday 11
+  Fri Feb 19
+           AS Ali Sabieh/Djibouti Télécom v AS Arta/Solar7                  1-5
+           AS Port                        v Gendarmerie Nationale           3-0
+           Q5/Nourie Transit              v Police Nationale                2-7
+  Sat Feb 20
+           CF Garde Républicaine/SIAF     v FC Dikhil                       2-2
+           Barwaqo                        v ACS Hayableh                    1-0
+
+▪ Matchday 12
+  Fri Feb 26
+           AS Arta/Solar7                 v FC Dikhil                       6-0
+           Gendarmerie Nationale          v Police Nationale                2-1
+           CF Garde Républicaine/SIAF     v Barwaqo                         7-1
+  Sat Feb 27
+           ACS Hayableh                   v AS Port                         1-1
+           Q5/Nourie Transit              v AS Ali Sabieh/Djibouti Télécom  1-4
+
+▪ Matchday 13
+  Fri Mar 5
+           AS Ali Sabieh/Djibouti Télécom v CF Garde Républicaine/SIAF      1-2
+  Sat Mar 6
+           AS Arta/Solar7                 v Gendarmerie Nationale           0-1
+           AS Port                        v Police Nationale                4-2
+  Sun Mar 7
+           Q5/Nourie Transit              v Barwaqo                         4-2
+           FC Dikhil                      v ACS Hayableh                    1-1
+
+▪ Matchday 14
+  Fri Mar 12
+           ACS Hayableh                   v Q5/Nourie Transit               3-0
+           FC Dikhil                      v AS Port                         0-3
+           Gendarmerie Nationale          v CF Garde Républicaine/SIAF      0-2
+  Sat Mar 13
+           AS Arta/Solar7                 v Police Nationale                3-1
+           Barwaqo                        v AS Ali Sabieh/Djibouti Télécom  0-3
+
+▪ Matchday 15
+  Fri Mar 19
+           AS Ali Sabieh/Djibouti Télécom v FC Dikhil                       2-0
+           AS Arta/Solar7                 v ACS Hayableh                    4-2
+           Q5/Nourie Transit              v AS Port                         0-3
+           Police Nationale               v CF Garde Républicaine/SIAF      2-0
+  Sat Mar 20
+           Barwaqo                        v Gendarmerie Nationale           1-3
+
+▪ Matchday 16
+  Fri Apr 2
+           Police Nationale               v ACS Hayableh                    3-1
+           Gendarmerie Nationale          v AS Ali Sabieh/Djibouti Télécom  1-0
+           AS Arta/Solar7                 v AS Port                         4-2
+  Sat Apr 3
+           FC Dikhil                      v Barwaqo                         5-1
+           CF Garde Républicaine/SIAF     v Q5/Nourie Transit               10-0
+
+▪ Matchday 17
+  Thu Apr 15
+           AS Port                        v AS Ali Sabieh/Djibouti Télécom  2-2
+           Q5/Nourie Transit              v FC Dikhil                       2-10
+  Fri Apr 16
+           CF Garde Républicaine/SIAF     v AS Arta/Solar7                  2-2
+           ACS Hayableh                   v Gendarmerie Nationale           2-1
+  Sat Apr 17
+           Police Nationale               v Barwaqo                         3-0
+
+▪ Matchday 18
+  Thu Apr 22
+           Gendarmerie Nationale          v Q5/Nourie Transit               9-2
+           ACS Hayableh                   v AS Ali Sabieh/Djibouti Télécom  2-1
+  Fri Apr 23
+           FC Dikhil                      v Police Nationale                1-2
+           AS Port                        v CF Garde Républicaine/SIAF      1-1
+  Sat Apr 24
+           Barwaqo                        v AS Arta/Solar7                  1-5
