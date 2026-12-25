@@ -1,0 +1,68 @@
+= Somalia | National League 1954/1955
+
+# Date       Fri Nov 26 1954 - Thu Mar 10 1955 (104d)
+# Teams      6
+# Matches    30
+# Source     https://www.rsssf.org/tabless/soma55.html
+
+
+  Fri Nov 26 1954
+           AS Mogadiscio v Jeenyo FC      0-0
+  Mon Nov 29
+           Polizia       v Autoparco      1-4
+  Fri Dec 3
+           Scuraran      v Sicurezza      0-2
+  Sun Dec 5
+           AS Mogadiscio v Autoparco      0-1
+  Fri Dec 10
+           Polizia       v Jeenyo FC      0-0
+  Sun Dec 12
+           AS Mogadiscio v Sicurezza      2-0
+  Fri Dec 17
+           Scuraran      v Autoparco      2-3
+  Sun Dec 19
+           Jeenyo FC     v Sicurezza      0-5
+  Fri Dec 24
+           Scuraran      v Jeenyo FC      2-4
+  Sun Dec 26
+           Polizia       v AS Mogadiscio  3-2
+  Fri Dec 31
+           Autoparco     v Sicurezza      2-2
+  Sun Jan 2 1955
+           Polizia       v Scuraran       3-0
+  Fri Jan 7
+           Scuraran      v AS Mogadiscio  2-3
+  Sun Jan 9
+           Jeenyo FC     v Autoparco      1-4
+  Sun Jan 16
+           Polizia       v Sicurezza      3-0
+  Fri Jan 21
+           Jeenyo FC     v AS Mogadiscio  2-1
+  Sun Jan 23
+           Polizia       v Autoparco      3-0
+  Thu Jan 27
+           Sicurezza     v Scuraran       2-1
+  Sun Jan 30
+           Autoparco     v AS Mogadiscio  1-0
+  Fri Feb 4
+           Jeenyo FC     v Polizia        1-1
+  Sat Feb 5
+           Sicurezza     v AS Mogadiscio  0-2
+  Fri Feb 11
+           Autoparco     v Scuraran       5-1
+  Sun Feb 13
+           Sicurezza     v Jeenyo FC      3-3
+  Wed Feb 16
+           Jeenyo FC     v Scuraran       5-1
+  Sun Feb 20
+           AS Mogadiscio v Polizia        1-6
+  Fri Feb 25
+           Sicurezza     v Autoparco      2-6
+  Sun Feb 27
+           Scuraran      v Polizia        1-4
+  Fri Mar 4
+           AS Mogadiscio v Scuraran       2-1
+  Sun Mar 6
+           Sicurezza     v Polizia        2-0
+  Thu Mar 10
+           Autoparco     v Jeenyo FC      3-1

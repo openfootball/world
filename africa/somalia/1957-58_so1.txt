@@ -1,0 +1,67 @@
+= Somalia | National League 1957/1958
+
+# Date       Fri Nov 22 1957 - Sun Mar 09 1958 (107d)
+# Teams      6
+# Matches    30
+# Source     https://www.rsssf.org/tabless/soma58.html
+
+
+  Fri Nov 22 1957
+           Autoparco     v Polizia        2-1
+  Sun Nov 24
+           AS Mogadiscio v Scuraran       7-0
+  Fri Nov 29
+           El Gab        v Jeenyo FC      0-2
+  Mon Dec 2
+           Autoparco     v Scuraran       3-1
+  Fri Dec 6
+           AS Mogadiscio v Jeenyo FC      4-1
+  Sun Dec 8
+           Polizia       v El Gab         5-2
+  Fri Dec 13
+           Autoparco     v Jeenyo FC      1-4
+  Sun Dec 15
+           AS Mogadiscio v Polizia        1-2
+  Sun Dec 22
+           Autoparco     v AS Mogadiscio  1-2
+  Fri Dec 27
+           Polizia       v Scuraran       2-1
+  Sun Dec 29
+           AS Mogadiscio v El Gab         6-2
+  Fri Jan 3 1958
+           Polizia       v Jeenyo FC      1-1
+  Sun Jan 5
+           Autoparco     v El Gab         3-1
+  Sun Jan 12
+           Jeenyo FC     v Scuraran       5-0
+  Tue Jan 14
+           Polizia       v Autoparco      1-0
+           El Gab        v Scuraran       3-2
+  Fri Jan 24
+           Scuraran      v AS Mogadiscio  1-6
+  Sun Jan 26
+           Jeenyo FC     v El Gab         1-0
+  Fri Jan 31
+           Scuraran      v Autoparco      1-5
+  Sun Feb 2
+           Jeenyo FC     v AS Mogadiscio  1-2
+  Fri Feb 7
+           Polizia       v El Gab         3-0
+  Mon Feb 10
+           Jeenyo FC     v Autoparco      0-4
+  Fri Feb 14
+           Polizia       v AS Mogadiscio  1-2
+  Sun Feb 16
+           Scuraran      v El Gab         1-2
+  Fri Feb 21
+           AS Mogadiscio v Autoparco      7-1
+  Sun Feb 23
+           Scuraran      v Polizia        0-3
+  Fri Feb 28
+           El Gab        v AS Mogadiscio  0-6
+  Sun Mar 2
+           Jeenyo FC     v Polizia        2-2
+  Fri Mar 7
+           El Gab        v Autoparco      0-5
+  Sun Mar 9
+           Jeenyo FC     v Scuraran       3-3
