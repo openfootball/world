@@ -1,0 +1,411 @@
+= Mali | Première Division 2022/2023
+
+# Date       Sat Oct 15 2022 - Mon Jul 10 2023 (268d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesm/mali2023.html
+# Left out   Binga FC v AS Bougouni  2023-02-10 (abandoned)
+# Left out   AS Police de Bamako v USFAS Bamako  2023-05-12 (abandoned)
+
+
+▪ Matchday 1
+  Sat Oct 15 2022
+           AS Bakaridjan de Barouéli      v Stade Malien de Bamako          2-1
+           US du Cercle de Kita           v AS Police de Bamako             0-1
+           AS Bougouni                    v Cercle Olympique de Bamako      2-0
+  Sun Oct 16
+           USFAS Bamako                   v Binga FC                        0-2
+           Lafia Club de Bamako           v AS de Korofina                  0-2
+  Mon Oct 17
+           Onze Créateurs de Niaréla      v Afrique Football Élite          0-3
+  Thu Nov 17
+           FC Yeelen Olympique            v AS Réal de Bamako               0-1
+  Sun Nov 20
+           Djoliba AC                     v AS Black Stars de Badalabougou  4-2
+
+▪ Matchday 2
+  Fri Oct 21
+           USFAS Bamako                   v AS Police de Bamako             1-0
+  Sat Oct 22
+           US du Cercle de Kita           v Binga FC                        1-0
+  Sat Nov 5
+           FC Yeelen Olympique            v Cercle Olympique de Bamako      1-2
+           Lafia Club de Bamako           v AS Bakaridjan de Barouéli       0-1
+  Sun Nov 6
+           Stade Malien de Bamako         v AS de Korofina                  0-1
+           Onze Créateurs de Niaréla      v AS Black Stars de Badalabougou  1-0
+  Sun Nov 20
+           AS Bougouni                    v AS Réal de Bamako               0-1
+  Wed Nov 23
+           Djoliba AC                     v Afrique Football Élite          1-0
+
+▪ Matchday 3
+  Fri Nov 11
+           Afrique Football Élite         v AS de Korofina                  0-0
+  Sat Nov 12
+           USFAS Bamako                   v FC Yeelen Olympique             2-1
+           AS Bakaridjan de Barouéli      v AS Black Stars de Badalabougou  2-1
+           AS Bougouni                    v US du Cercle de Kita            3-1
+           AS Police de Bamako            v Cercle Olympique de Bamako      1-1
+  Sun Nov 13
+           AS Réal de Bamako              v Binga FC                        2-0
+           Lafia Club de Bamako           v Onze Créateurs de Niaréla       1-0
+  Sun Nov 27
+           Djoliba AC                     v Stade Malien de Bamako          1-0
+
+▪ Matchday 4
+  Fri Nov 25
+           AS Réal de Bamako              v AS Bakaridjan de Barouéli       2-2
+           Cercle Olympique de Bamako     v AS de Korofina                  1-3
+  Sat Nov 26
+           US du Cercle de Kita           v Onze Créateurs de Niaréla       1-1
+           AS Bougouni                    v Lafia Club de Bamako            1-0
+           Binga FC                       v AS Black Stars de Badalabougou  1-0
+           AS Police de Bamako            v Afrique Football Élite          0-1
+  Wed Nov 30
+           USFAS Bamako                   v Djoliba AC                      1-1
+  Thu Dec 1
+           FC Yeelen Olympique            v Stade Malien de Bamako          0-2
+
+▪ Matchday 5
+  Fri Dec 2
+           Afrique Football Élite         v AS Réal de Bamako               1-1
+  Sat Dec 3
+           AS Black Stars de Badalabougou v Cercle Olympique de Bamako      1-0
+           AS de Korofina                 v Binga FC                        0-0
+  Sun Dec 4
+           AS Bakaridjan de Barouéli      v AS Police de Bamako             2-1
+           Onze Créateurs de Niaréla      v FC Yeelen Olympique             0-1
+           Stade Malien de Bamako         v US du Cercle de Kita            2-1
+  Mon Dec 5
+           Lafia Club de Bamako           v USFAS Bamako                    0-0
+           Djoliba AC                     v AS Bougouni                     2-0
+
+▪ Matchday 6
+  Sat Dec 10
+           AS Réal de Bamako              v AS de Korofina                  2-0
+           Cercle Olympique de Bamako     v AS Bakaridjan de Barouéli       1-0
+           AS Bougouni                    v Stade Malien de Bamako          2-0
+           US du Cercle de Kita           v Djoliba AC                      0-0
+           Binga FC                       v Afrique Football Élite          0-0
+  Sun Dec 11
+           AS Police de Bamako            v AS Black Stars de Badalabougou  0-0
+           FC Yeelen Olympique            v Lafia Club de Bamako            1-2
+           USFAS Bamako                   v Onze Créateurs de Niaréla       1-1
+
+▪ Matchday 7
+  Fri Dec 16
+           Afrique Football Élite         v AS Bougouni                     1-0
+           AS Police de Bamako            v Lafia Club de Bamako            1-1
+  Sat Dec 17
+           AS Bakaridjan de Barouéli      v USFAS Bamako                    1-2
+           Binga FC                       v Stade Malien de Bamako          0-3
+           AS de Korofina                 v US du Cercle de Kita            2-0
+           AS Black Stars de Badalabougou v FC Yeelen Olympique             3-1
+  Mon Dec 19
+           Djoliba AC                     v AS Réal de Bamako               1-1
+           Cercle Olympique de Bamako     v Onze Créateurs de Niaréla       0-1
+
+▪ Matchday 8
+  Tue Dec 20
+           AS Black Stars de Badalabougou v Afrique Football Élite          1-0
+  Wed Dec 21
+           Stade Malien de Bamako         v Lafia Club de Bamako            0-0
+           AS de Korofina                 v AS Bakaridjan de Barouéli       0-0
+           US du Cercle de Kita           v USFAS Bamako                    1-1
+           FC Yeelen Olympique            v AS Bougouni                     2-2
+  Thu Dec 22
+           Binga FC                       v AS Police de Bamako             2-0
+           Onze Créateurs de Niaréla      v Djoliba AC                      0-0
+           Cercle Olympique de Bamako     v AS Réal de Bamako               0-3
+
+▪ Matchday 9
+  Mon Dec 26
+           Afrique Football Élite         v Lafia Club de Bamako            0-1
+           Djoliba AC                     v AS Bakaridjan de Barouéli       2-0
+           AS de Korofina                 v Onze Créateurs de Niaréla       0-1
+  Tue Dec 27
+           Cercle Olympique de Bamako     v US du Cercle de Kita            0-0
+           AS Black Stars de Badalabougou v Stade Malien de Bamako          0-0
+           Binga FC                       v FC Yeelen Olympique             1-1
+  Wed Dec 28
+           AS Réal de Bamako              v USFAS Bamako                    1-0
+           AS Police de Bamako            v AS Bougouni                     2-2
+
+▪ Matchday 10
+  Fri Feb 3 2023
+           Binga FC                       v Cercle Olympique de Bamako      0-0
+           AS Police de Bamako            v AS Réal de Bamako               1-0
+           Onze Créateurs de Niaréla      v Stade Malien de Bamako          0-0
+  Sat Feb 4
+           AS Bakaridjan de Barouéli      v Afrique Football Élite          0-1
+           US du Cercle de Kita           v FC Yeelen Olympique             1-1
+           AS Bougouni                    v USFAS Bamako                    3-0
+  Mon Feb 6
+           Djoliba AC                     v Lafia Club de Bamako            2-1
+           AS Black Stars de Badalabougou v AS de Korofina                  2-2
+
+▪ Matchday 11
+  Fri Feb 10
+           AS de Korofina                 v Djoliba AC                      1-1
+  Sat Feb 11
+           AS Bakaridjan de Barouéli      v Onze Créateurs de Niaréla       0-1
+           Afrique Football Élite         v Stade Malien de Bamako          0-2
+           AS Black Stars de Badalabougou v Lafia Club de Bamako            2-1
+  Sun Feb 12
+           USFAS Bamako                   v Cercle Olympique de Bamako      1-1
+           AS Police de Bamako            v FC Yeelen Olympique             2-0
+  Mon Feb 13
+           Binga FC                       v AS Bougouni                     0-0
+  Thu Apr 27
+           AS Réal de Bamako              v US du Cercle de Kita            2-0
+
+▪ Matchday 12
+  Thu Mar 23
+           Djoliba AC                     v AS Police de Bamako             0-0
+           AS Bougouni                    v AS Bakaridjan de Barouéli       1-1
+           US du Cercle de Kita           v AS Black Stars de Badalabougou  0-3
+  Sat Mar 25
+           Lafia Club de Bamako           v AS Réal de Bamako               1-1
+  Mon Mar 27
+           FC Yeelen Olympique            v AS de Korofina                  1-2
+  Wed Mar 29
+           Onze Créateurs de Niaréla      v Binga FC                        0-0
+  Fri Mar 31
+           USFAS Bamako                   v Afrique Football Élite          2-1
+  Thu Apr 20
+           Stade Malien de Bamako         v Cercle Olympique de Bamako      2-0
+
+▪ Matchday 13
+  Sat Apr 1
+           AS Police de Bamako            v Stade Malien de Bamako          0-0
+           AS Bakaridjan de Barouéli      v US du Cercle de Kita            3-1
+  Sun Apr 2
+           Cercle Olympique de Bamako     v Djoliba AC                      0-0
+  Mon Apr 3
+           AS Black Stars de Badalabougou v AS Bougouni                     1-1
+  Tue Apr 4
+           Binga FC                       v Lafia Club de Bamako            1-1
+  Wed Apr 5
+           AS de Korofina                 v USFAS Bamako                    0-0
+  Thu Apr 6
+           Afrique Football Élite         v FC Yeelen Olympique             1-0
+  Fri Apr 7
+           AS Réal de Bamako              v Onze Créateurs de Niaréla       2-3
+
+▪ Matchday 14
+  Sun Apr 9
+           AS Bougouni                    v AS de Korofina                  2-0
+           Binga FC                       v Djoliba AC                      0-0
+           US du Cercle de Kita           v Afrique Football Élite          0-1
+  Tue Apr 11
+           FC Yeelen Olympique            v AS Bakaridjan de Barouéli       0-1
+           USFAS Bamako                   v AS Black Stars de Badalabougou  3-0
+  Thu Apr 13
+           Stade Malien de Bamako         v AS Réal de Bamako               0-0
+  Fri Apr 14
+           Lafia Club de Bamako           v Cercle Olympique de Bamako      2-3
+  Sun Apr 16
+           Onze Créateurs de Niaréla      v AS Police de Bamako             1-2
+
+▪ Matchday 15
+  Sat Apr 15
+           Djoliba AC                     v FC Yeelen Olympique             4-0
+           AS Bakaridjan de Barouéli      v Binga FC                        1-0
+  Sun Apr 16
+           AS Black Stars de Badalabougou v AS Réal de Bamako               0-1
+  Mon Apr 17
+           Afrique Football Élite         v Cercle Olympique de Bamako      0-1
+           Stade Malien de Bamako         v USFAS Bamako                    0-0
+  Tue Apr 18
+           Lafia Club de Bamako           v US du Cercle de Kita            1-1
+  Wed Apr 19
+           AS de Korofina                 v AS Police de Bamako             0-1
+           Onze Créateurs de Niaréla      v AS Bougouni                     2-1
+
+▪ Matchday 16
+  Fri Apr 28
+           AS Black Stars de Badalabougou v Djoliba AC                      0-1
+  Sat Apr 29
+           Stade Malien de Bamako         v AS Bakaridjan de Barouéli       0-0
+  Sun May 7
+           AS de Korofina                 v Lafia Club de Bamako            0-0
+           Afrique Football Élite         v Onze Créateurs de Niaréla       1-1
+  Mon May 8
+           Cercle Olympique de Bamako     v AS Bougouni                     0-0
+           Binga FC                       v USFAS Bamako                    1-1
+  Tue May 9
+           AS Réal de Bamako              v FC Yeelen Olympique             2-0
+           AS Police de Bamako            v US du Cercle de Kita            2-1
+
+▪ Matchday 17
+  Fri May 12
+           Cercle Olympique de Bamako     v FC Yeelen Olympique             3-2
+           Afrique Football Élite         v Djoliba AC                      1-0
+  Sun May 14
+           AS Réal de Bamako              v AS Bougouni                     2-1
+  Mon May 15
+           AS Police de Bamako            v USFAS Bamako                    2-0
+  Tue May 16
+           Binga FC                       v US du Cercle de Kita            0-0
+           AS Bakaridjan de Barouéli      v Lafia Club de Bamako            0-0
+  Wed May 17
+           AS Black Stars de Badalabougou v Onze Créateurs de Niaréla       0-0
+           AS de Korofina                 v Stade Malien de Bamako          0-0
+
+▪ Matchday 18
+  Thu May 18
+           Cercle Olympique de Bamako     v AS Police de Bamako             1-0
+           FC Yeelen Olympique            v USFAS Bamako                    1-4
+  Sat May 20
+           AS de Korofina                 v Afrique Football Élite          0-0
+           Onze Créateurs de Niaréla      v Lafia Club de Bamako            0-0
+           US du Cercle de Kita           v AS Bougouni                     2-0
+           Binga FC                       v AS Réal de Bamako               0-1
+  Sun May 21
+           AS Black Stars de Badalabougou v AS Bakaridjan de Barouéli       1-1
+           Stade Malien de Bamako         v Djoliba AC                      0-0
+
+▪ Matchday 19
+  Tue May 23
+           Lafia Club de Bamako           v AS Bougouni                     3-3
+           AS de Korofina                 v Cercle Olympique de Bamako      1-1
+           Afrique Football Élite         v AS Police de Bamako             3-1
+  Wed May 24
+           Stade Malien de Bamako         v FC Yeelen Olympique             1-0
+           Djoliba AC                     v USFAS Bamako                    0-0
+           AS Bakaridjan de Barouéli      v AS Réal de Bamako               0-1
+           Onze Créateurs de Niaréla      v US du Cercle de Kita            0-0
+           AS Black Stars de Badalabougou v Binga FC                        1-1
+
+▪ Matchday 20
+  Sat May 27
+           Cercle Olympique de Bamako     v AS Black Stars de Badalabougou  2-2
+           AS Bougouni                    v Djoliba AC                      0-2
+           AS Réal de Bamako              v Afrique Football Élite          2-0
+           USFAS Bamako                   v Lafia Club de Bamako            0-0
+  Sun May 28
+           AS Police de Bamako            v AS Bakaridjan de Barouéli       1-0
+           Binga FC                       v AS de Korofina                  2-2
+           US du Cercle de Kita           v Stade Malien de Bamako          0-0
+           FC Yeelen Olympique            v Onze Créateurs de Niaréla       1-2
+
+▪ Matchday 21
+  Wed May 31
+           Djoliba AC                     v US du Cercle de Kita            1-0
+           AS de Korofina                 v AS Réal de Bamako               1-0
+           Afrique Football Élite         v Binga FC                        0-0
+  Thu Jun 1
+           AS Black Stars de Badalabougou v AS Police de Bamako             0-0
+           Stade Malien de Bamako         v AS Bougouni                     0-0
+           Onze Créateurs de Niaréla      v USFAS Bamako                    0-1
+           AS Bakaridjan de Barouéli      v Cercle Olympique de Bamako      1-0
+           Lafia Club de Bamako           v FC Yeelen Olympique             0-1
+
+▪ Matchday 22
+  Sat Jun 3
+           AS Réal de Bamako              v Djoliba AC                      0-0
+           US du Cercle de Kita           v AS de Korofina                  2-0
+  Sun Jun 4
+           Stade Malien de Bamako         v Binga FC                        1-2
+           USFAS Bamako                   v AS Bakaridjan de Barouéli       0-0
+           Onze Créateurs de Niaréla      v Cercle Olympique de Bamako      4-0
+           FC Yeelen Olympique            v AS Black Stars de Badalabougou  2-1
+           Lafia Club de Bamako           v AS Police de Bamako             0-0
+  Mon Jun 5
+           AS Bougouni                    v Afrique Football Élite          2-1
+  Wed Jun 7
+           AS Police de Bamako            v Binga FC                        0-4
+           AS Bakaridjan de Barouéli      v AS de Korofina                  1-0
+  Thu Jun 8
+           AS Réal de Bamako              v Cercle Olympique de Bamako      0-1
+           Afrique Football Élite         v AS Black Stars de Badalabougou  1-1
+           USFAS Bamako                   v US du Cercle de Kita            1-0
+           AS Bougouni                    v FC Yeelen Olympique             3-0
+  Fri Jun 16
+           Lafia Club de Bamako           v Stade Malien de Bamako          1-2
+           Djoliba AC                     v Onze Créateurs de Niaréla       1-2
+
+▪ Matchday 24
+  Sun Jun 11
+           Lafia Club de Bamako           v Afrique Football Élite          0-3
+           US du Cercle de Kita           v Cercle Olympique de Bamako      2-1
+           AS Bougouni                    v AS Police de Bamako             2-1
+           FC Yeelen Olympique            v Binga FC                        0-2
+  Tue Jun 13
+           Stade Malien de Bamako         v AS Black Stars de Badalabougou  0-0
+           Onze Créateurs de Niaréla      v AS de Korofina                  4-2
+           USFAS Bamako                   v AS Réal de Bamako               1-1
+           AS Bakaridjan de Barouéli      v Djoliba AC                      1-0
+
+▪ Matchday 25
+  Sat Jun 17
+           AS Réal de Bamako              v AS Police de Bamako             1-0
+           USFAS Bamako                   v AS Bougouni                     3-0
+           Afrique Football Élite         v AS Bakaridjan de Barouéli       0-1
+           Cercle Olympique de Bamako     v Binga FC                        0-1
+           FC Yeelen Olympique            v US du Cercle de Kita            0-1
+  Mon Jun 19
+           Stade Malien de Bamako         v Onze Créateurs de Niaréla       1-0
+           Lafia Club de Bamako           v Djoliba AC                      0-2
+           AS de Korofina                 v AS Black Stars de Badalabougou  2-1
+
+▪ Matchday 26
+  Wed Jun 21
+           US du Cercle de Kita           v AS Réal de Bamako               1-1
+           Cercle Olympique de Bamako     v USFAS Bamako                    1-2
+           FC Yeelen Olympique            v AS Police de Bamako             0-2
+           AS Bougouni                    v Binga FC                        2-1
+  Thu Jun 22
+           Djoliba AC                     v AS de Korofina                  2-1
+           Onze Créateurs de Niaréla      v AS Bakaridjan de Barouéli       3-1
+           Stade Malien de Bamako         v Afrique Football Élite          0-0
+           Lafia Club de Bamako           v AS Black Stars de Badalabougou  0-2
+
+▪ Matchday 27
+  Sun Jun 25
+           Afrique Football Élite         v USFAS Bamako                    2-0
+           AS Police de Bamako            v Djoliba AC                      0-3
+           AS de Korofina                 v FC Yeelen Olympique             2-1
+           Binga FC                       v Onze Créateurs de Niaréla       1-0
+           AS Black Stars de Badalabougou v US du Cercle de Kita            1-1
+  Mon Jun 26
+           AS Réal de Bamako              v Lafia Club de Bamako            3-0
+           AS Bakaridjan de Barouéli      v AS Bougouni                     3-1
+           Cercle Olympique de Bamako     v Stade Malien de Bamako          1-4
+
+▪ Matchday 28
+  Sat Jul 1
+           US du Cercle de Kita           v AS Bakaridjan de Barouéli       0-0
+           Lafia Club de Bamako           v Binga FC                        0-1
+           AS Bougouni                    v AS Black Stars de Badalabougou  2-2
+           FC Yeelen Olympique            v Afrique Football Élite          1-4
+           Stade Malien de Bamako         v AS Police de Bamako             0-0
+  Sun Jul 2
+           Onze Créateurs de Niaréla      v AS Réal de Bamako               2-3
+           Djoliba AC                     v Cercle Olympique de Bamako      2-0
+           USFAS Bamako                   v AS de Korofina                  0-0
+
+▪ Matchday 29
+  Wed Jul 5
+           AS Police de Bamako            v Onze Créateurs de Niaréla       2-3
+           Afrique Football Élite         v US du Cercle de Kita            0-3
+  Thu Jul 6
+           AS Bakaridjan de Barouéli      v FC Yeelen Olympique             4-1
+           AS de Korofina                 v AS Bougouni                     1-1
+           AS Black Stars de Badalabougou v USFAS Bamako                    1-2
+           Cercle Olympique de Bamako     v Lafia Club de Bamako            1-1
+           AS Réal de Bamako              v Stade Malien de Bamako          2-0
+           Djoliba AC                     v Binga FC                        2-0
+
+▪ Matchday 30
+  Sun Jul 9
+           FC Yeelen Olympique            v Djoliba AC                      1-4
+           AS Réal de Bamako              v AS Black Stars de Badalabougou  6-1
+           Cercle Olympique de Bamako     v Afrique Football Élite          0-4
+           AS Police de Bamako            v AS de Korofina                  0-0
+           Binga FC                       v AS Bakaridjan de Barouéli       1-0
+           AS Bougouni                    v Onze Créateurs de Niaréla       2-1
+  Mon Jul 10
+           USFAS Bamako                   v Stade Malien de Bamako          3-0
+           US du Cercle de Kita           v Lafia Club de Bamako            2-0
