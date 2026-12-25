@@ -1,0 +1,324 @@
+= Malawi | Super League of Malawi 2018
+
+# Date       Sat Apr 14 2018 - Mon Dec 24 2018 (254d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesm/malaw2018.html
+
+
+  Sat Apr 14 2018
+           Dwangwa United          v Red Lions                0-2
+           Karonga United          v Mighty Tigers            0-0
+           Thomas Nyirenda Stars   v Blue Eagles              1-4
+           Mzuzu University        v Nchalo United            0-1
+           Silver Strikers         v Mighty Wanderers         1-2
+  Sun Apr 15
+           MAFCO                   v Red Lions                2-2
+           Kamuzu Barracks         v Nyasa Big Bullets        0-1
+           Master Security Rangers v Civil Service United     1-1
+           Moyale Barracks         v Nchalo United            1-1
+  Sat Apr 21
+           Blue Eagles             v Civil Service United     0-1
+           Mighty Wanderers        v Master Security Rangers  1-0
+           Nchalo United           v Karonga United           0-2
+           MAFCO                   v Mzuzu University         0-1
+           Mighty Tigers           v Moyale Barracks          3-2
+  Sun Apr 22
+           Nyasa Big Bullets       v Moyale Barracks          2-0
+           Dwangwa United          v Mzuzu University         2-0
+           Red Lions               v Karonga United           3-2
+           Silver Strikers         v Kamuzu Barracks          3-0
+  Sat Apr 28
+           Mzuzu University        v Blue Eagles              0-0
+           Mighty Tigers           v MAFCO                    3-0
+           Karonga United          v Civil Service United     1-2
+           Mighty Wanderers        v Nyasa Big Bullets        0-0
+           Nchalo United           v Thomas Nyirenda Stars    2-1
+  Sun Apr 29
+           Kamuzu Barracks         v Master Security Rangers  1-0
+           Moyale Barracks         v Blue Eagles              1-0
+           Red Lions               v Thomas Nyirenda Stars    2-2
+           Silver Strikers         v Dwangwa United           3-0
+  Tue May 1
+           Blue Eagles             v Master Security Rangers  4-0
+           Mighty Tigers           v Mighty Wanderers         2-0
+           Nchalo United           v Nyasa Big Bullets        1-2
+  Sat May 5
+           Mighty Tigers           v Kamuzu Barracks          1-1
+  Sun May 6
+           Thomas Nyirenda Stars   v Master Security Rangers  2-1
+           Mighty Wanderers        v Karonga United           0-0
+           Red Lions               v Kamuzu Barracks          2-3
+           MAFCO                   v Dwangwa United           1-1
+  Wed May 9
+           Civil Service United    v Kamuzu Barracks          2-1
+  Sat May 12
+           Moyale Barracks         v Silver Strikers          0-0
+           Thomas Nyirenda Stars   v Nyasa Big Bullets        0-4
+  Sun May 13
+           Mighty Tigers           v Red Lions                1-1
+  Mon May 14
+           Civil Service United    v Nyasa Big Bullets        1-2
+           Mzuzu University        v Moyale Barracks          1-1
+  Sat May 19
+           Civil Service United    v Mighty Tigers            1-0
+           MAFCO                   v Nchalo United            2-1
+           Master Security Rangers v Silver Strikers          1-2
+  Sun May 20
+           Mzuzu University        v Karonga United           0-0
+           Thomas Nyirenda Stars   v Mighty Tigers            1-0
+           Dwangwa United          v Nchalo United            4-0
+           Red Lions               v Blue Eagles              1-2
+  Sat May 26
+           Nyasa Big Bullets       v Mzuzu University         0-0
+  Sun May 27
+           Dwangwa United          v Master Security Rangers  1-4
+           Karonga United          v Moyale Barracks          1-0
+           Red Lions               v Mzuzu University         1-0
+  Wed May 30
+           Silver Strikers         v Thomas Nyirenda Stars    2-1
+  Sat Jun 2
+           Karonga United          v Nyasa Big Bullets        0-0
+           Thomas Nyirenda Stars   v Civil Service United     5-2
+           Mighty Tigers           v Dwangwa United           3-3
+           Mzuzu University        v Kamuzu Barracks          0-2
+           Blue Eagles             v MAFCO                    1-1
+  Sun Jun 3
+           Master Security Rangers v MAFCO                    1-0
+           Nchalo United           v Silver Strikers          0-1
+           Moyale Barracks         v Kamuzu Barracks          1-1
+  Sat Jun 9
+           MAFCO                   v Karonga United           2-2
+           Nchalo United           v Master Security Rangers  0-0
+  Sun Jun 10
+           Nyasa Big Bullets       v Master Security Rangers  2-0
+           Dwangwa United          v Karonga United           1-0
+           Thomas Nyirenda Stars   v Kamuzu Barracks          1-1
+           Red Lions               v Mighty Wanderers         1-0
+           Civil Service United    v Moyale Barracks          0-2
+  Sat Jun 16
+           Kamuzu Barracks         v Dwangwa United           2-1
+           Karonga United          v Thomas Nyirenda Stars    1-1
+           Nchalo United           v Red Lions                1-0
+  Sun Jun 17
+           Moyale Barracks         v Thomas Nyirenda Stars    4-3
+           MAFCO                   v Civil Service United     0-1
+           Silver Strikers         v Mighty Tigers            1-0
+           Blue Eagles             v Dwangwa United           4-0
+           Master Security Rangers v Mzuzu University         1-0
+  Sat Jun 23
+           Dwangwa United          v Nyasa Big Bullets        2-2
+           Mzuzu University        v Silver Strikers          1-1
+           Civil Service United    v Red Lions                3-2
+           Kamuzu Barracks         v Mighty Wanderers         1-2
+  Sun Jun 24
+           Master Security Rangers v Moyale Barracks          1-0
+           Thomas Nyirenda Stars   v MAFCO                    2-1
+           Nchalo United           v Mighty Tigers            1-1
+           Karonga United          v Silver Strikers          1-2
+           Blue Eagles             v Mighty Wanderers         0-3
+  Sat Jun 30
+           Nchalo United           v Mighty Wanderers         0-2
+           Mighty Tigers           v Mzuzu University         2-0
+           Silver Strikers         v MAFCO                    2-1
+  Sun Jul 1
+           Red Lions               v Moyale Barracks          0-0
+           Mighty Wanderers        v Dwangwa United           0-0
+           Kamuzu Barracks         v MAFCO                    0-0
+  Sat Jul 7
+           Master Security Rangers v Red Lions                1-1
+           Blue Eagles             v Karonga United           2-1
+  Sun Jul 8
+           Civil Service United    v Silver Strikers          1-1
+           Mighty Wanderers        v Thomas Nyirenda Stars    3-1
+           Kamuzu Barracks         v Karonga United           1-1
+           Moyale Barracks         v Dwangwa United           1-0
+           Nyasa Big Bullets       v Mighty Tigers            3-0
+  Sat Jul 14
+           Kamuzu Barracks         v Nchalo United            1-1
+           Thomas Nyirenda Stars   v Dwangwa United           1-0
+           Nyasa Big Bullets       v Red Lions                3-0
+           Moyale Barracks         v Mighty Wanderers         0-1
+           Blue Eagles             v Mighty Tigers            0-3
+  Sun Jul 15
+           Silver Strikers         v Blue Eagles              1-0
+           Master Security Rangers v Mighty Tigers            2-1
+           Mzuzu University        v Mighty Wanderers         2-1
+           Civil Service United    v Nchalo United            2-1
+  Sat Jul 21
+           Mighty Wanderers        v Civil Service United     0-0
+           Silver Strikers         v Nyasa Big Bullets        0-0
+           MAFCO                   v Moyale Barracks          2-1
+           Karonga United          v Master Security Rangers  1-0
+  Sun Jul 22
+           Mzuzu University        v Thomas Nyirenda Stars    2-0
+           MAFCO                   v Nyasa Big Bullets        0-1
+           Blue Eagles             v Kamuzu Barracks          1-0
+  Sat Jul 28
+           Red Lions               v Silver Strikers          1-1
+           Dwangwa United          v Civil Service United     1-0
+           Nyasa Big Bullets       v Blue Eagles              1-0
+  Sun Jul 29
+           Nchalo United           v Blue Eagles              1-2
+           Civil Service United    v Mzuzu University         1-1
+           Mighty Wanderers        v MAFCO                    1-0
+  Sat Aug 11
+           Mighty Wanderers        v Kamuzu Barracks          1-0
+           Civil Service United    v Karonga United           1-1
+           Mighty Tigers           v Silver Strikers          2-1
+           Dwangwa United          v Blue Eagles              1-1
+           Mzuzu University        v Red Lions                0-1
+  Sun Aug 12
+           Nyasa Big Bullets       v Nchalo United            2-0
+           MAFCO                   v Master Security Rangers  0-2
+           Thomas Nyirenda Stars   v Karonga United           2-0
+           Moyale Barracks         v Red Lions                2-1
+  Sat Aug 18
+           Karonga United          v Nchalo United            3-0
+           Mzuzu University        v Nyasa Big Bullets        0-1
+           Mighty Wanderers        v Mighty Tigers            1-0
+           Dwangwa United          v Thomas Nyirenda Stars    2-1
+  Sun Aug 19
+           Moyale Barracks         v Nyasa Big Bullets        3-3
+           Red Lions               v Master Security Rangers  0-0
+           Blue Eagles             v Silver Strikers          0-0
+           Kamuzu Barracks         v Civil Service United     1-0
+  Sat Aug 25
+           Nyasa Big Bullets       v Karonga United           3-1
+           Silver Strikers         v Mzuzu University         1-0
+           Nchalo United           v MAFCO                    0-0
+           Thomas Nyirenda Stars   v Moyale Barracks          2-1
+           Civil Service United    v Mighty Wanderers         0-1
+  Sun Aug 26
+           Master Security Rangers v Mighty Wanderers         1-1
+           Mighty Tigers           v Karonga United           0-1
+           Blue Eagles             v Mzuzu University         1-0
+           Dwangwa United          v Kamuzu Barracks          2-1
+           Red Lions               v MAFCO                    0-1
+  Sat Sep 1
+           Kamuzu Barracks         v Thomas Nyirenda Stars    2-1
+           Moyale Barracks         v Civil Service United     1-1
+           Nyasa Big Bullets       v Mighty Wanderers         1-1
+           MAFCO                   v Silver Strikers          0-0
+  Sun Sep 2
+           Red Lions               v Nchalo United            0-0
+           Master Security Rangers v Blue Eagles              1-1
+           Dwangwa United          v Mighty Tigers            0-1
+           Mzuzu University        v Civil Service United     2-1
+  Sat Sep 8
+           Mzuzu University        v Dwangwa United           2-0
+           Silver Strikers         v Nchalo United            1-0
+           Kamuzu Barracks         v Moyale Barracks          0-0
+           Karonga United          v MAFCO                    2-1
+  Sun Sep 9
+           Red Lions               v Mighty Tigers            1-1
+           Civil Service United    v Thomas Nyirenda Stars    1-0
+           Master Security Rangers v Nchalo United            3-1
+           Blue Eagles             v Moyale Barracks          0-1
+  Sat Sep 15
+           Moyale Barracks         v Master Security Rangers  1-1
+           Mighty Wanderers        v Blue Eagles              3-0
+           Nchalo United           v Kamuzu Barracks          0-2
+           Silver Strikers         v Red Lions                2-0
+  Sun Sep 16
+           Mzuzu University        v Master Security Rangers  2-0
+           Mighty Tigers           v Blue Eagles              3-2
+           Nyasa Big Bullets       v Kamuzu Barracks          6-0
+           Thomas Nyirenda Stars   v Red Lions                1-1
+           Civil Service United    v MAFCO                    2-2
+  Sat Sep 22
+           Silver Strikers         v Civil Service United     1-2
+           Moyale Barracks         v Karonga United           1-1
+           Kamuzu Barracks         v Mzuzu University         0-2
+  Sun Sep 23
+           Thomas Nyirenda Stars   v Mzuzu University         2-1
+  Sat Sep 29
+           Nyasa Big Bullets       v MAFCO                    3-1
+           Mzuzu University        v Mighty Tigers            3-1
+           Karonga United          v Kamuzu Barracks          1-2
+           Blue Eagles             v Nchalo United            3-1
+           Dwangwa United          v Silver Strikers          2-2
+  Sun Sep 30
+           Thomas Nyirenda Stars   v Nchalo United            1-1
+           Civil Service United    v Master Security Rangers  2-2
+           Moyale Barracks         v Mighty Tigers            3-2
+           Mighty Wanderers        v Red Lions                4-1
+  Sat Oct 6
+           Red Lions               v Civil Service United     2-0
+           Dwangwa United          v Moyale Barracks          3-1
+  Sun Oct 7
+           MAFCO                   v Blue Eagles              2-1
+           Kamuzu Barracks         v Silver Strikers          0-1
+           Mighty Tigers           v Thomas Nyirenda Stars    1-1
+  Sat Oct 13
+           Master Security Rangers v Karonga United           3-1
+           Moyale Barracks         v Mzuzu University         1-3
+  Sun Oct 14
+           Silver Strikers         v Karonga United           4-1
+  Mon Oct 15
+           Dwangwa United          v MAFCO                    1-1
+           Civil Service United    v Blue Eagles              1-1
+           Mighty Tigers           v Nchalo United            1-0
+  Sat Oct 20
+           Nchalo United           v Dwangwa United           1-3
+           Kamuzu Barracks         v Blue Eagles              0-0
+           MAFCO                   v Thomas Nyirenda Stars    2-0
+           Karonga United          v Red Lions                2-0
+  Sun Oct 21
+           Nyasa Big Bullets       v Dwangwa United           2-0
+           Silver Strikers         v Moyale Barracks          0-0
+  Sat Oct 27
+           Nchalo United           v Civil Service United     0-2
+           Mighty Wanderers        v Silver Strikers          1-1
+           Karonga United          v Mzuzu University         1-1
+           Blue Eagles             v Nyasa Big Bullets        0-1
+  Sun Oct 28
+           Red Lions               v Dwangwa United           2-0
+           Master Security Rangers v Kamuzu Barracks          0-1
+           Mighty Tigers           v Civil Service United     2-3
+  Sat Nov 3
+           Karonga United          v Mighty Wanderers         0-1
+           Nyasa Big Bullets       v Thomas Nyirenda Stars    2-0
+  Sun Nov 4
+           Mighty Tigers           v Master Security Rangers  0-1
+  Sat Nov 10
+           Moyale Barracks         v MAFCO                    1-0
+           Mighty Wanderers        v Nchalo United            6-1
+           Kamuzu Barracks         v Red Lions                0-0
+           Master Security Rangers v Nyasa Big Bullets        1-0
+  Sun Nov 11
+           Mzuzu University        v MAFCO                    0-0
+           Thomas Nyirenda Stars   v Silver Strikers          0-0
+           Civil Service United    v Dwangwa United           0-2
+  Sat Nov 17
+           Kamuzu Barracks         v Mighty Tigers            1-1
+  Sun Nov 18
+           Blue Eagles             v Thomas Nyirenda Stars    0-2
+           MAFCO                   v Mighty Tigers            4-3
+  Sat Nov 24
+           Karonga United          v Dwangwa United           4-2
+           MAFCO                   v Kamuzu Barracks          1-1
+           Nchalo United           v Mzuzu University         1-1
+  Sun Nov 25
+           Mighty Wanderers        v Mzuzu University         1-0
+           Master Security Rangers v Thomas Nyirenda Stars    1-1
+  Sat Dec 1
+           MAFCO                   v Mighty Wanderers         1-2
+           Blue Eagles             v Red Lions                0-0
+  Sun Dec 2
+           Mighty Tigers           v Nyasa Big Bullets        0-2
+           Dwangwa United          v Mighty Wanderers         1-1
+  Thu Dec 6
+           Silver Strikers         v Master Security Rangers  4-0
+  Sat Dec 15
+           Master Security Rangers v Dwangwa United           1-0
+           Red Lions               v Nyasa Big Bullets        0-3
+           Karonga United          v Blue Eagles              2-1
+           Mighty Wanderers        v Moyale Barracks          7-2
+  Sun Dec 16
+           Nchalo United           v Moyale Barracks          1-0
+  Wed Dec 19
+           Thomas Nyirenda Stars   v Mighty Wanderers         1-1
+           Nyasa Big Bullets       v Silver Strikers          1-1
+  Mon Dec 24
+           Nyasa Big Bullets       v Civil Service United     2-1

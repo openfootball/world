@@ -1,0 +1,286 @@
+= Malawi | Super League of Malawi 2009/2010
+
+# Date       Sat Jun 27 2009 - Sat Feb 27 2010 (245d)
+# Teams      15
+# Matches    210
+# Source     https://www.rsssf.org/tablesm/malaw09.html
+
+
+  Sat Jun 27 2009
+           Zomba United      v Moyale Barracks    2-2
+           Blue Eagles       v Red Lions          0-2 [awarded]
+           Dwangwa United    v Nyasa Big Bullets  0-1
+           Mighty Wanderers  v Mighty Tigers      0-1
+           Eagle Strikers    v ESCOM United       0-0
+  Sun Jun 28
+           Zomba United      v Blackpool FC       0-1
+           Mighty Tigers     v Moyale Barracks    1-3
+           CIVO United       v Nyasa Big Bullets  1-0
+           Dwangwa United    v Red Lions          0-4
+           Nkhata Bay United v ESCOM United       0-5
+  Sat Jul 4
+           Mighty Wanderers  v Dwangwa United     6-1
+           Mighty Tigers     v CIVO United        2-1
+           Moyale Barracks   v Blackpool FC       2-3
+  Sun Jul 5
+           Red Lions         v CIVO United        1-0
+           Nkhata Bay United v Blackpool FC       1-4
+           Zomba United      v Dwangwa United     3-1
+  Wed Jul 8
+           ESCOM United      v Blue Eagles        1-0
+           Silver Strikers   v Eagle Strikers     2-1
+  Thu Jul 9
+           Nyasa Big Bullets v Blue Eagles        2-0
+  Sat Jul 11
+           CIVO United       v Zomba United       2-1
+           Blackpool FC      v Mighty Wanderers   0-1
+           Red Lions         v Nkhata Bay United  0-0
+  Sun Jul 12
+           Moyale Barracks   v Eagle Strikers     2-1
+           Blue Eagles       v Zomba United       2-0
+           Mighty Tigers     v Nkhata Bay United  9-0
+  Sat Jul 18
+           ESCOM United      v Silver Strikers    0-0
+           Red Lions         v Mighty Tigers      1-0
+           CIVO United       v Mighty Wanderers   1-1
+           Blackpool FC      v Nyasa Big Bullets  0-0
+           Nkhata Bay United v EPAC United        1-0
+           Dwangwa United    v Blue Eagles        0-1
+  Sun Jul 19
+           Zomba United      v Silver Strikers    1-2
+           Blue Eagles       v Mighty Wanderers   0-0
+           Eagle Strikers    v EPAC United        3-0
+  Wed Jul 22
+           Nkhata Bay United v Eagle Strikers     0-2
+           Silver Strikers   v EPAC United        1-0
+  Sat Jul 25
+           Moyale Barracks   v Red Lions          1-0
+           Mighty Wanderers  v ESCOM United       1-1
+           Silver Strikers   v Nyasa Big Bullets  0-1
+  Sun Jul 26
+           Dwangwa United    v CIVO United        1-5
+           EPAC United       v Blue Eagles        1-1
+           Mighty Tigers     v Zomba United       4-2
+  Sat Aug 1
+           Eagle Strikers    v Mighty Tigers      2-0
+           Mighty Wanderers  v Nyasa Big Bullets  1-0
+           EPAC United       v ESCOM United       0-1
+  Sun Aug 2
+           Blue Eagles       v Mighty Tigers      0-0
+           Silver Strikers   v CIVO United        0-1
+           Dwangwa United    v ESCOM United       1-2
+           Red Lions         v Blackpool FC       1-1
+  Sat Aug 8
+           Blackpool FC      v Mighty Tigers      1-2
+           ESCOM United      v CIVO United        1-1
+           Moyale Barracks   v Mighty Wanderers   1-2
+           Nyasa Big Bullets v EPAC United        2-1
+           Silver Strikers   v Nkhata Bay United  2-0
+  Sun Aug 9
+           Blue Eagles       v Nkhata Bay United  1-0
+           Dwangwa United    v Moyale Barracks    1-0
+           Zomba United      v ESCOM United       0-2
+           Mighty Tigers     v EPAC United        1-0
+           Blackpool FC      v CIVO United        1-0
+           Eagle Strikers    v Mighty Wanderers   0-1
+  Sat Aug 15
+           Blue Eagles       v Blackpool FC       0-0
+           CIVO United       v Moyale Barracks    1-1
+           Eagle Strikers    v Nyasa Big Bullets  0-0
+           Mighty Wanderers  v Silver Strikers    1-4
+           Red Lions         v ESCOM United       1-2
+  Sun Aug 16
+           EPAC United       v Moyale Barracks    0-2
+           Red Lions         v Zomba United       0-0
+           Nkhata Bay United v Nyasa Big Bullets  0-1
+           Dwangwa United    v Blackpool FC       2-1
+           Mighty Tigers     v Silver Strikers    1-0
+  Sat Aug 22
+           Dwangwa United    v Mighty Tigers      0-1
+           Zomba United      v EPAC United        0-1
+           Nkhata Bay United v CIVO United        1-3
+           Blue Eagles       v Silver Strikers    0-1
+  Sun Aug 23
+           Eagle Strikers    v CIVO United        2-2
+           Red Lions         v EPAC United        1-1
+           Silver Strikers   v Blackpool FC       3-2
+           Zomba United      v Nyasa Big Bullets  0-1
+  Wed Aug 26
+           Moyale Barracks   v Nkhata Bay United  1-0
+  Sat Aug 29
+           Blackpool FC      v Eagle Strikers     1-1
+           Blue Eagles       v CIVO United        0-2
+           Moyale Barracks   v Silver Strikers    0-0
+           Nkhata Bay United v Mighty Wanderers   0-3
+           Red Lions         v Nyasa Big Bullets  3-0
+  Sun Aug 30
+           EPAC United       v Dwangwa United     1-1
+           Red Lions         v Eagle Strikers     1-2
+  Sat Sep 5
+           CIVO United       v EPAC United        1-0
+           Eagle Strikers    v Blue Eagles        1-0
+  Sun Sep 6
+           Nyasa Big Bullets v Mighty Tigers      1-1
+           ESCOM United      v Blackpool FC       2-2
+           Moyale Barracks   v Blue Eagles        0-0
+           Silver Strikers   v Red Lions          1-0
+           Zomba United      v Mighty Wanderers   0-1
+  Sat Sep 19
+           Nyasa Big Bullets v Moyale Barracks    2-0
+           ESCOM United      v Mighty Tigers      2-1
+           Mighty Wanderers  v EPAC United        0-0
+           Nkhata Bay United v Zomba United       1-2
+           Silver Strikers   v Dwangwa United     5-0
+  Sun Sep 20
+           Blackpool FC      v EPAC United        0-1
+           Eagle Strikers    v Zomba United       5-2
+           ESCOM United      v Moyale Barracks    0-0
+  Sat Sep 26
+           Eagle Strikers    v Dwangwa United     1-0
+           ESCOM United      v Nyasa Big Bullets  1-0
+  Sun Sep 27
+           Mighty Wanderers  v Red Lions          1-2
+           Nkhata Bay United v Dwangwa United     1-3
+  Sat Oct 31
+           Nyasa Big Bullets v Eagle Strikers     1-1
+           CIVO United       v Blue Eagles        0-0
+           Moyale Barracks   v Mighty Tigers      1-0
+           Red Lions         v Dwangwa United     2-1
+  Sun Nov 1
+           Blackpool FC      v Dwangwa United     3-0
+           EPAC United       v Silver Strikers    0-3
+           ESCOM United      v Eagle Strikers     0-0
+           Mighty Wanderers  v Zomba United       2-0
+           Nkhata Bay United v Mighty Tigers      0-2
+  Sat Nov 7
+           Nkhata Bay United v Moyale Barracks    2-4
+  Sun Nov 8
+           Blue Eagles       v ESCOM United       1-1
+           Dwangwa United    v EPAC United        2-0
+  Sat Nov 14
+           Blackpool FC      v Nyasa Big Bullets  2-1
+           CIVO United       v Dwangwa United     1-0
+           Nkhata Bay United v Red Lions          0-5
+           Silver Strikers   v Zomba United       3-0
+           Mighty Tigers     v Blue Eagles        2-2
+  Sun Nov 15
+           Eagle Strikers    v Red Lions          0-1
+           EPAC United       v Zomba United       2-3
+           Mighty Wanderers  v Blue Eagles        2-1
+  Sat Nov 21
+           Blackpool FC      v Silver Strikers    0-2
+           Nyasa Big Bullets v Nkhata Bay United  7-1
+           CIVO United       v Mighty Tigers      0-1
+           Dwangwa United    v Eagle Strikers     2-0
+           Moyale Barracks   v EPAC United        3-2
+  Sun Nov 22
+           Blue Eagles       v Eagle Strikers     2-0
+           ESCOM United      v Mighty Wanderers   1-1
+           Red Lions         v Silver Strikers    0-0
+           Zomba United      v Nkhata Bay United  2-1
+  Sat Nov 28
+           Dwangwa United    v Zomba United       0-1
+           ESCOM United      v Nkhata Bay United  8-0
+  Sun Nov 29
+           Blackpool FC      v Nkhata Bay United  4-1
+           EPAC United       v ESCOM United       0-1
+           Moyale Barracks   v Zomba United       1-2
+  Sat Dec 5
+           Dwangwa United    v Mighty Wanderers   2-2
+  Sun Dec 6
+           Blackpool FC      v ESCOM United       0-2
+           EPAC United       v Mighty Wanderers   0-1
+           Nkhata Bay United v Blue Eagles        0-5
+  Sat Dec 12
+           Zomba United      v Eagle Strikers     2-1
+  Sun Dec 13
+           ESCOM United      v Zomba United       1-1
+           Moyale Barracks   v Dwangwa United     2-0
+  Sat Dec 19
+           Blackpool FC      v Red Lions          2-3
+           Blue Eagles       v EPAC United        2-1
+           Nyasa Big Bullets v Mighty Wanderers   0-1
+           Eagle Strikers    v Moyale Barracks    2-2
+  Sun Dec 20
+           Mighty Tigers     v Dwangwa United     1-1
+           Zomba United      v Red Lions          0-1
+  Wed Dec 23
+           CIVO United       v Silver Strikers    1-2
+  Fri Dec 25
+           Red Lions         v ESCOM United       1-1
+           Mighty Tigers     v Blackpool FC       2-0
+  Sat Dec 26
+           Eagle Strikers    v Silver Strikers    1-0
+           EPAC United       v Nyasa Big Bullets  1-3
+           Mighty Wanderers  v CIVO United        2-1
+  Sun Dec 27
+           Blue Eagles       v Nyasa Big Bullets  0-0
+           Nkhata Bay United v Silver Strikers    1-11
+           Zomba United      v CIVO United        2-0
+  Sat Jan 2 2010
+           Dwangwa United    v Silver Strikers    0-1
+           EPAC United       v Blackpool FC       0-1
+           Mighty Tigers     v Eagle Strikers     3-2
+           Zomba United      v Blue Eagles        0-1
+  Sun Jan 3
+           CIVO United       v Blackpool FC       1-0
+           Mighty Wanderers  v Eagle Strikers     1-1
+           Red Lions         v Blue Eagles        2-1
+  Sat Jan 9
+           Blue Eagles       v Moyale Barracks    0-0
+           Nyasa Big Bullets v Zomba United       3-2
+           Eagle Strikers    v Nkhata Bay United  3-0
+           CIVO United       v Red Lions          1-0
+  Sun Jan 10
+           EPAC United       v Red Lions          2-1
+           Silver Strikers   v Moyale Barracks    3-0
+           Mighty Tigers     v Mighty Wanderers   0-0
+  Fri Jan 15
+           Silver Strikers   v Blue Eagles        3-2
+  Sat Jan 16
+           CIVO United       v Nkhata Bay United  7-0
+           Mighty Tigers     v Nyasa Big Bullets  1-3
+  Sun Jan 17
+           Eagle Strikers    v Blackpool FC       1-1
+           EPAC United       v Nkhata Bay United  5-1
+  Sat Jan 23
+           Nyasa Big Bullets v Dwangwa United     4-1
+           Moyale Barracks   v CIVO United        0-5
+           Silver Strikers   v Mighty Tigers      2-3
+  Sun Jan 24
+           Blackpool FC      v Zomba United       1-0
+           ESCOM United      v Dwangwa United     4-0
+           Nkhata Bay United v Mighty Wanderers   0-1
+  Sat Jan 30
+           Nyasa Big Bullets v Silver Strikers    0-3
+           CIVO United       v ESCOM United       0-1
+           Red Lions         v Moyale Barracks    3-3
+  Sun Jan 31
+           Blackpool FC      v Moyale Barracks    2-3
+           Dwangwa United    v Nkhata Bay United  4-1
+           EPAC United       v Mighty Tigers      1-0
+           Red Lions         v Mighty Wanderers   1-3
+  Sat Feb 6
+           Silver Strikers   v ESCOM United       0-0
+           Mighty Wanderers  v Blackpool FC       2-2
+           Moyale Barracks   v Nyasa Big Bullets  2-2
+           EPAC United       v Eagle Strikers     3-0
+  Sun Feb 7
+           CIVO United       v Eagle Strikers     1-0
+           Blue Eagles       v Dwangwa United     1-1
+           Mighty Tigers     v Red Lions          1-0
+  Sat Feb 13
+           Nyasa Big Bullets v ESCOM United       0-2
+           EPAC United       v CIVO United        0-2
+           Zomba United      v Mighty Tigers      3-1
+  Sun Feb 14
+           Blackpool FC      v Blue Eagles        1-2
+           Mighty Wanderers  v Moyale Barracks    0-0
+  Sat Feb 20
+           Nyasa Big Bullets v Red Lions          1-0
+  Sun Feb 21
+           ESCOM United      v Mighty Tigers      1-1
+  Sat Feb 27
+           Nyasa Big Bullets v CIVO United        2-2
+           Moyale Barracks   v ESCOM United       0-1
+           Silver Strikers   v Mighty Wanderers   2-2
