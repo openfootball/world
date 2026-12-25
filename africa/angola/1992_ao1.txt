@@ -1,0 +1,394 @@
+= Angola | Girabola 1992
+
+# Date       Sat Mar 07 1992 - Sun Sep 20 1992 (197d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesa/ango92.html
+
+
+▪ Matchday 1
+  Sat Mar 7 1992
+           Clube Desportivo 1º de Agosto v Petro de Luanda                2-1
+           Desportivo da EKA             v Ferroviário da Huíla           2-1
+           Sagrada Esperança             v Petro do Huambo                0-7
+  Sun Mar 8
+           FC Cabinda                    v Estrela Clube 1º de Maio       1-0
+           Inter da Huíla                v Nacional de Benguela           2-3
+           Desportivo da Nocal           v ASA                            1-0
+           Grupo Desportivo Interclube   v Sporting de Benguela           0-0
+           Benfica do Huambo             v Benfica de Cabinda             5-0
+
+▪ Matchday 2
+  Wed Mar 11
+           Petro de Luanda               v Grupo Desportivo Interclube    0-0
+  Thu Mar 12
+           Sporting de Benguela          v Desportivo da Nocal            1-0
+  Sat Mar 14
+           Desportivo da EKA             v Sagrada Esperança              2-2
+           Estrela Clube 1º de Maio      v Clube Desportivo 1º de Agosto  0-0
+           Inter da Huíla                v Benfica do Huambo              2-2
+  Sun Mar 15
+           Benfica de Cabinda            v FC Cabinda                     0-1
+           Nacional de Benguela          v Petro do Huambo                0-0
+           ASA                           v Ferroviário da Huíla           1-0
+
+▪ Matchday 3
+  Wed Mar 18
+           Clube Desportivo 1º de Agosto v Benfica de Cabinda             1-0
+  Thu Mar 19
+           Grupo Desportivo Interclube   v Desportivo da Nocal            0-0
+  Sat Mar 21
+           Petro de Luanda               v Estrela Clube 1º de Maio       3-1
+           ASA                           v Sagrada Esperança              4-1
+           FC Cabinda                    v Inter da Huíla                 1-0
+           Ferroviário da Huíla          v Sporting de Benguela           4-1
+  Sun Mar 22
+           Petro do Huambo               v Benfica do Huambo              1-0
+           Nacional de Benguela          v Desportivo da EKA              3-2
+
+▪ Matchday 4
+  Thu Mar 26
+           Clube Desportivo 1º de Agosto v Inter da Huíla                 2-0
+  Sat Mar 28
+           Desportivo da Nocal           v Ferroviário da Huíla           1-1
+           Petro do Huambo               v FC Cabinda                     2-0
+  Sun Mar 29
+           ASA                           v Nacional de Benguela           1-0
+           Benfica de Cabinda            v Petro de Luanda                1-0
+           Benfica do Huambo             v Desportivo da EKA              1-1
+           Estrela Clube 1º de Maio      v Grupo Desportivo Interclube    5-0
+           Sagrada Esperança             v Sporting de Benguela           3-0 [awarded]
+
+▪ Matchday 5
+  Sat Apr 4
+           Benfica do Huambo             v ASA                            0-0
+           Benfica de Cabinda            v Estrela Clube 1º de Maio       1-0
+           Desportivo da EKA             v FC Cabinda                     0-2
+           Ferroviário da Huíla          v Grupo Desportivo Interclube    2-1
+  Sun Apr 5
+           Desportivo da Nocal           v Sagrada Esperança              2-2
+           Inter da Huíla                v Petro de Luanda                0-3
+           Sporting de Benguela          v Nacional de Benguela           1-0
+  Thu Apr 9
+           Petro do Huambo               v Clube Desportivo 1º de Agosto  1-2
+
+▪ Matchday 6
+  Sat Apr 11
+           FC Cabinda                    v ASA                            0-0
+           Grupo Desportivo Interclube   v Benfica de Cabinda             2-1
+           Sporting de Benguela          v Benfica do Huambo              0-1
+           Sagrada Esperança             v Ferroviário da Huíla           2-0
+           Petro de Luanda               v Petro do Huambo                1-1
+  Sun Apr 12
+           Clube Desportivo 1º de Agosto v Desportivo da EKA              1-0
+           Desportivo da Nocal           v Nacional de Benguela           2-1
+           Estrela Clube 1º de Maio      v Inter da Huíla                 2-0
+
+▪ Matchday 7
+  Thu Apr 16
+           Petro de Luanda               v Desportivo da EKA              4-1
+  Sat Apr 18
+           FC Cabinda                    v Sporting de Benguela           1-1
+           Sagrada Esperança             v Grupo Desportivo Interclube    3-0 [awarded]
+           Estrela Clube 1º de Maio      v Petro do Huambo                0-0
+  Sun Apr 19
+           Clube Desportivo 1º de Agosto v ASA                            0-0
+           Inter da Huíla                v Benfica de Cabinda             1-0
+           Benfica do Huambo             v Desportivo da Nocal            0-0
+           Nacional de Benguela          v Ferroviário da Huíla           3-0
+
+▪ Matchday 8
+  Sat Apr 25
+           ASA                           v Petro de Luanda                2-0
+           Benfica de Cabinda            v Petro do Huambo                1-1
+           Desportivo da EKA             v Estrela Clube 1º de Maio       0-1
+           Grupo Desportivo Interclube   v Inter da Huíla                 1-1
+           Nacional de Benguela          v Sagrada Esperança              0-2
+  Sun Apr 26
+           Ferroviário da Huíla          v Benfica do Huambo              1-1
+           Desportivo da Nocal           v FC Cabinda                     2-0
+           Sporting de Benguela          v Clube Desportivo 1º de Agosto  1-2
+
+▪ Matchday 9
+  Sat May 2
+           Benfica de Cabinda            v Desportivo da EKA              2-0
+           Estrela Clube 1º de Maio      v ASA                            0-0
+           Grupo Desportivo Interclube   v Nacional de Benguela           1-4
+           Sagrada Esperança             v Benfica do Huambo              2-1
+  Sun May 3
+           Desportivo da Nocal           v Clube Desportivo 1º de Agosto  0-2
+           Petro do Huambo               v Inter da Huíla                 4-0
+           Sporting de Benguela          v Petro de Luanda                2-2
+           Ferroviário da Huíla          v FC Cabinda                     3-3
+
+▪ Matchday 10
+  Thu May 7
+           Petro de Luanda               v Desportivo da Nocal            1-0
+  Sat May 9
+           ASA                           v Benfica de Cabinda             1-0
+           Inter da Huíla                v Desportivo da EKA              3-1
+           FC Cabinda                    v Sagrada Esperança              2-1
+           Petro do Huambo               v Grupo Desportivo Interclube    4-1
+  Sun May 10
+           Benfica do Huambo             v Nacional de Benguela           1-1
+           Clube Desportivo 1º de Agosto v Ferroviário da Huíla           2-0
+           Estrela Clube 1º de Maio      v Sporting de Benguela           1-0
+
+▪ Matchday 11
+  Wed May 6
+           Clube Desportivo 1º de Agosto v Sagrada Esperança              4-0
+  Wed May 13
+           Petro de Luanda               v Ferroviário da Huíla           1-0
+  Sat May 16
+           Inter da Huíla                v ASA                            0-0
+           Grupo Desportivo Interclube   v Benfica do Huambo              0-0
+           Desportivo da EKA             v Petro do Huambo                1-0
+           Desportivo da Nocal           v Estrela Clube 1º de Maio       0-1
+  Sun May 17
+           Sporting de Benguela          v Benfica de Cabinda             1-0
+  Wed May 20
+           Nacional de Benguela          v FC Cabinda                     2-0
+
+▪ Matchday 12
+  Sun May 17
+           Sagrada Esperança             v Petro de Luanda                0-2
+  Sat May 23
+           Benfica de Cabinda            v Desportivo da Nocal            2-2
+           Grupo Desportivo Interclube   v Desportivo da EKA              2-2
+           Sporting de Benguela          v Inter da Huíla                 1-1
+  Sun May 24
+           ASA                           v Petro do Huambo                0-1
+           Benfica do Huambo             v FC Cabinda                     4-0
+           Ferroviário da Huíla          v Estrela Clube 1º de Maio       0-0
+           Nacional de Benguela          v Clube Desportivo 1º de Agosto  0-0
+
+▪ Matchday 13
+  Wed May 20
+           Clube Desportivo 1º de Agosto v Benfica do Huambo              2-2
+  Sat May 30
+           Desportivo da EKA             v ASA                            0-0
+           Ferroviário da Huíla          v Benfica de Cabinda             2-0
+           FC Cabinda                    v Grupo Desportivo Interclube    1-1
+  Sun May 31
+           Inter da Huíla                v Desportivo da Nocal            1-1
+           Petro do Huambo               v Sporting de Benguela           0-0
+           Estrela Clube 1º de Maio      v Sagrada Esperança              2-0
+  Tue Jun 2
+           Petro de Luanda               v Nacional de Benguela           1-2
+
+▪ Matchday 14
+  Wed Jun 3
+           ASA                           v Grupo Desportivo Interclube    0-0
+  Sat Jun 6
+           Sporting de Benguela          v Desportivo da EKA              0-3 [awarded]
+           FC Cabinda                    v Clube Desportivo 1º de Agosto  0-1
+           Ferroviário da Huíla          v Inter da Huíla                 1-2
+  Sun Jun 7
+           Benfica do Huambo             v Petro de Luanda                1-1
+           Desportivo da Nocal           v Petro do Huambo                3-3
+           Nacional de Benguela          v Estrela Clube 1º de Maio       1-0
+  Wed Jun 10
+           Sagrada Esperança             v Benfica de Cabinda             0-0
+
+▪ Matchday 15
+  Wed Jun 10
+           Grupo Desportivo Interclube   v Clube Desportivo 1º de Agosto  2-2
+  Sat Jun 13
+           Desportivo da EKA             v Desportivo da Nocal            2-1
+           Inter da Huíla                v Sagrada Esperança              0-1
+           Petro de Luanda               v FC Cabinda                     3-1
+  Sun Jun 14
+           ASA                           v Sporting de Benguela           3-0 [awarded]
+           Benfica de Cabinda            v Nacional de Benguela           1-2
+           Estrela Clube 1º de Maio      v Benfica do Huambo              1-0
+           Petro do Huambo               v Ferroviário da Huíla           4-1
+
+▪ Matchday 16
+  Sat Jun 20
+           Petro do Huambo               v Sagrada Esperança              2-0
+           Nacional de Benguela          v Inter da Huíla                 1-0
+           ASA                           v Desportivo da Nocal            2-1
+           Sporting de Benguela          v Grupo Desportivo Interclube    0-0
+           Benfica de Cabinda            v Benfica do Huambo              1-2
+  Sun Jun 21
+           Petro de Luanda               v Clube Desportivo 1º de Agosto  0-1
+           Ferroviário da Huíla          v Desportivo da EKA              2-0
+           Estrela Clube 1º de Maio      v FC Cabinda                     7-0
+
+▪ Matchday 17
+  Sat Jun 27
+           Grupo Desportivo Interclube   v Petro de Luanda                0-2
+           Desportivo da Nocal           v Sporting de Benguela           0-0
+           Benfica do Huambo             v Inter da Huíla                 4-1
+  Sun Jun 28
+           Clube Desportivo 1º de Agosto v Estrela Clube 1º de Maio       1-0
+           Petro do Huambo               v Nacional de Benguela           1-1
+           Ferroviário da Huíla          v ASA                            2-2
+  Tue Jun 30
+           FC Cabinda                    v Benfica de Cabinda             3-0 [awarded]
+  Sun Aug 30
+           Sagrada Esperança             v Desportivo da EKA              2-1
+
+▪ Matchday 18
+  Sun Jul 5
+           Benfica de Cabinda            v Clube Desportivo 1º de Agosto  0-0
+           Desportivo da Nocal           v Grupo Desportivo Interclube    2-2
+           Estrela Clube 1º de Maio      v Petro de Luanda                0-0
+           Inter da Huíla                v FC Cabinda                     4-0
+           Benfica do Huambo             v Petro do Huambo                0-2
+  Mon Jul 6
+           Sagrada Esperança             v ASA                            1-1
+           Sporting de Benguela          v Ferroviário da Huíla           4-0
+           Desportivo da EKA             v Nacional de Benguela           3-1
+
+▪ Matchday 19
+  Sat Jul 11
+           Inter da Huíla                v Clube Desportivo 1º de Agosto  2-1
+           Desportivo da EKA             v Benfica do Huambo              3-0
+           Grupo Desportivo Interclube   v Estrela Clube 1º de Maio       0-4
+           Sporting de Benguela          v Sagrada Esperança              0-0
+  Sun Jul 12
+           Ferroviário da Huíla          v Desportivo da Nocal            1-1
+           FC Cabinda                    v Petro do Huambo                2-1
+           Nacional de Benguela          v ASA                            0-0
+           Petro de Luanda               v Benfica de Cabinda             3-0
+
+▪ Matchday 20
+  Sat Jul 18
+           Estrela Clube 1º de Maio      v Benfica de Cabinda             8-0
+           Grupo Desportivo Interclube   v Ferroviário da Huíla           1-0
+           Sagrada Esperança             v Desportivo da Nocal            0-1
+           Petro de Luanda               v Inter da Huíla                 4-1
+  Sun Jul 19
+           ASA                           v Benfica do Huambo              0-0
+           Nacional de Benguela          v Sporting de Benguela           1-2
+           Clube Desportivo 1º de Agosto v Petro do Huambo                2-1
+  Wed Jul 29
+           FC Cabinda                    v Desportivo da EKA              0-1
+
+▪ Matchday 21
+  Sat Jul 25
+           Benfica do Huambo             v Sporting de Benguela           2-0
+           Ferroviário da Huíla          v Sagrada Esperança              3-1
+           Desportivo da EKA             v Clube Desportivo 1º de Agosto  1-1
+  Sun Jul 26
+           ASA                           v FC Cabinda                     4-0
+           Petro do Huambo               v Petro de Luanda                1-2
+           Nacional de Benguela          v Desportivo da Nocal            0-1
+           Inter da Huíla                v Estrela Clube 1º de Maio       1-4
+  Thu Jul 30
+           Benfica de Cabinda            v Grupo Desportivo Interclube    1-1
+
+▪ Matchday 22
+  Sat Aug 1
+           Benfica de Cabinda            v Inter da Huíla                 2-1
+           Desportivo da Nocal           v Benfica do Huambo              1-1
+  Sun Aug 2
+           ASA                           v Clube Desportivo 1º de Agosto  2-2
+           Desportivo da EKA             v Petro de Luanda                2-2
+           Sporting de Benguela          v FC Cabinda                     0-0
+           Grupo Desportivo Interclube   v Sagrada Esperança              0-1
+           Petro do Huambo               v Estrela Clube 1º de Maio       1-1
+           Ferroviário da Huíla          v Nacional de Benguela           0-0
+
+▪ Matchday 23
+  Sat Aug 8
+           Petro do Huambo               v Benfica de Cabinda             3-0 [awarded]
+           Sagrada Esperança             v Nacional de Benguela           3-0
+           Clube Desportivo 1º de Agosto v Sporting de Benguela           2-1
+  Sun Aug 9
+           Petro de Luanda               v ASA                            1-1
+           Estrela Clube 1º de Maio      v Desportivo da EKA              1-0
+           Inter da Huíla                v Grupo Desportivo Interclube    3-1
+           Benfica do Huambo             v Ferroviário da Huíla           3-1
+           FC Cabinda                    v Desportivo da Nocal            1-0
+
+▪ Matchday 24
+  Tue Aug 11
+           Clube Desportivo 1º de Agosto v Desportivo da Nocal            2-1
+           Petro de Luanda               v Sporting de Benguela           1-0
+  Wed Aug 12
+           ASA                           v Estrela Clube 1º de Maio       1-0
+           Nacional de Benguela          v Grupo Desportivo Interclube    0-0
+           Benfica do Huambo             v Sagrada Esperança              1-0
+           Inter da Huíla                v Petro do Huambo                0-0
+  Fri Aug 14
+           Desportivo da EKA             v Benfica de Cabinda             2-1
+  Sun Aug 30
+           FC Cabinda                    v Ferroviário da Huíla           2-1
+
+▪ Matchday 25
+  Sat Aug 15
+           Grupo Desportivo Interclube   v Petro do Huambo                1-0
+           Nacional de Benguela          v Benfica do Huambo              2-0
+  Sun Aug 16
+           Desportivo da Nocal           v Petro de Luanda                0-1
+           Benfica de Cabinda            v ASA                            0-1
+           Desportivo da EKA             v Inter da Huíla                 0-0
+           Sagrada Esperança             v FC Cabinda                     1-0
+           Ferroviário da Huíla          v Clube Desportivo 1º de Agosto  0-0
+           Sporting de Benguela          v Estrela Clube 1º de Maio       0-1
+
+▪ Matchday 26
+  Tue Aug 18
+           Benfica do Huambo             v Grupo Desportivo Interclube    0-0
+  Wed Aug 19
+           Sagrada Esperança             v Clube Desportivo 1º de Agosto  1-1
+           Ferroviário da Huíla          v Petro de Luanda                1-1
+           ASA                           v Inter da Huíla                 0-0
+           Petro do Huambo               v Desportivo da EKA              0-1
+           Estrela Clube 1º de Maio      v Desportivo da Nocal            2-2
+           Benfica de Cabinda            v Sporting de Benguela           1-0
+  Wed Sep 2
+           FC Cabinda                    v Nacional de Benguela           2-1
+
+▪ Matchday 27
+  Sat Aug 22
+           Desportivo da Nocal           v Benfica de Cabinda             2-1
+           Estrela Clube 1º de Maio      v Ferroviário da Huíla           3-1
+           Clube Desportivo 1º de Agosto v Nacional de Benguela           2-0
+  Sun Aug 23
+           Petro de Luanda               v Sagrada Esperança              2-1
+           Desportivo da EKA             v Grupo Desportivo Interclube    2-1
+           Inter da Huíla                v Sporting de Benguela           0-0
+           Petro do Huambo               v ASA                            1-1
+  Mon Aug 31
+           FC Cabinda                    v Benfica do Huambo              4-3
+
+▪ Matchday 28
+  Sat Aug 29
+           Benfica de Cabinda            v Ferroviário da Huíla           0-0
+  Thu Sep 10
+           Grupo Desportivo Interclube   v FC Cabinda                     0-2
+  Sat Sep 12
+           ASA                           v Desportivo da EKA              3-1
+           Sporting de Benguela          v Petro do Huambo                1-0
+           Desportivo da Nocal           v Inter da Huíla                 1-0
+           Sagrada Esperança             v Estrela Clube 1º de Maio       1-1
+           Nacional de Benguela          v Petro de Luanda                0-1
+  Sun Sep 13
+           Benfica do Huambo             v Clube Desportivo 1º de Agosto  0-1
+
+▪ Matchday 29
+  Sat Sep 5
+           Grupo Desportivo Interclube   v ASA                            1-1
+           Desportivo da EKA             v Sporting de Benguela           0-0
+           Inter da Huíla                v Ferroviário da Huíla           0-1
+           Petro do Huambo               v Desportivo da Nocal            2-0
+           Benfica de Cabinda            v Sagrada Esperança              3-4
+  Sun Sep 6
+           Clube Desportivo 1º de Agosto v FC Cabinda                     4-1
+           Petro de Luanda               v Benfica do Huambo              2-0
+           Estrela Clube 1º de Maio      v Nacional de Benguela           4-1
+
+▪ Matchday 30
+  Sat Sep 19
+           Sporting de Benguela          v ASA                            1-2
+           Desportivo da Nocal           v Desportivo da EKA              1-1
+           Nacional de Benguela          v Benfica de Cabinda             6-0
+           Benfica do Huambo             v Estrela Clube 1º de Maio       0-2
+           FC Cabinda                    v Petro de Luanda                2-1
+  Sun Sep 20
+           Clube Desportivo 1º de Agosto v Grupo Desportivo Interclube    3-2
+           Sagrada Esperança             v Inter da Huíla                 1-1
+           Ferroviário da Huíla          v Petro do Huambo                0-1
