@@ -1,0 +1,398 @@
+= Morocco | Botola Pro 2022/2023
+
+# Date       Thu Sep 01 2022 - Fri Jun 23 2023 (295d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesm/maro2023.html
+
+
+▪ Matchday 1
+  Thu Sep 1 2022
+           RS Berkane                          v Hassania Union Sport Agadir          0-1
+  Fri Sep 2
+           FUS Rabat                           v WAC Casablanca                       1-1
+           Mouloudia Club Oujda                v FAR Rabat                            0-1
+           Difaâ Hassani El Jadidi             v Union Touarga Sport                  1-0
+  Sat Sep 3
+           Ittihad Tanger                      v JS Soualem                           0-1
+           Maghreb Association Sportive de Fès v Moghreb Athlétic de Tétouan          0-0
+  Sun Sep 4
+           Olympique Club de Khouribga         v Sporting Club Chabab Mohammedia      0-1
+           Raja de Casablanca                  v Olympique Club de Safi               2-2
+
+▪ Matchday 2
+  Mon Sep 5
+           WAC Casablanca                      v Difaâ Hassani El Jadidi              3-1
+           FAR Rabat                           v RS Berkane                           1-1
+  Wed Sep 7
+           Sporting Club Chabab Mohammedia     v Mouloudia Club Oujda                 1-0
+           JS Soualem                          v FUS Rabat                            0-1
+  Fri Sep 9
+           Moghreb Athlétic de Tétouan         v Ittihad Tanger                       1-0
+           Union Touarga Sport                 v Raja de Casablanca                   1-0
+  Sun Sep 11
+           Hassania Union Sport Agadir         v Olympique Club de Khouribga          0-0
+           Olympique Club de Safi              v Maghreb Association Sportive de Fès  2-1
+
+▪ Matchday 3
+  Wed Sep 14
+           Union Touarga Sport                 v FAR Rabat                            0-1
+           Difaâ Hassani El Jadidi             v Sporting Club Chabab Mohammedia      1-0
+  Sat Sep 17
+           Maghreb Association Sportive de Fès v JS Soualem                           0-1
+           Ittihad Tanger                      v Hassania Union Sport Agadir          0-2
+           Mouloudia Club Oujda                v FUS Rabat                            0-0
+  Sun Sep 18
+           Raja de Casablanca                  v Moghreb Athlétic de Tétouan          1-1
+           RS Berkane                          v Olympique Club de Safi               1-2
+           Olympique Club de Khouribga         v WAC Casablanca                       1-2
+
+▪ Matchday 4
+  Fri Sep 30
+           FAR Rabat                           v Difaâ Hassani El Jadidi              4-1
+           Sporting Club Chabab Mohammedia     v Raja de Casablanca                   0-0
+  Sat Oct 1
+           Olympique Club de Safi              v Ittihad Tanger                       1-0
+           JS Soualem                          v Olympique Club de Khouribga          0-0
+  Sun Oct 2
+           FUS Rabat                           v Maghreb Association Sportive de Fès  0-0
+           Moghreb Athlétic de Tétouan         v Union Touarga Sport                  1-1
+           Hassania Union Sport Agadir         v Mouloudia Club Oujda                 1-1
+           WAC Casablanca                      v RS Berkane                           2-0
+
+▪ Matchday 5
+  Fri Oct 7
+           Union Touarga Sport                 v Sporting Club Chabab Mohammedia      1-0
+  Sat Oct 8
+           Mouloudia Club Oujda                v JS Soualem                           3-4
+           Difaâ Hassani El Jadidi             v Maghreb Association Sportive de Fès  2-2
+  Sun Oct 9
+           Olympique Club de Khouribga         v FUS Rabat                            2-3
+  Tue Oct 18
+           RS Berkane                          v Moghreb Athlétic de Tétouan          2-2
+           FAR Rabat                           v Olympique Club de Safi               1-1
+  Wed Oct 19
+           Ittihad Tanger                      v WAC Casablanca                       0-0
+           Raja de Casablanca                  v Hassania Union Sport Agadir          1-0
+
+▪ Matchday 6
+  Fri Oct 14
+           Olympique Club de Safi              v Mouloudia Club Oujda                 1-2
+           Maghreb Association Sportive de Fès v Olympique Club de Khouribga          2-0
+  Sat Oct 15
+           Moghreb Athlétic de Tétouan         v Difaâ Hassani El Jadidi              1-1
+           Hassania Union Sport Agadir         v Union Touarga Sport                  1-2
+  Sun Oct 16
+           FUS Rabat                           v Ittihad Tanger                       1-0
+  Fri Oct 21
+           Sporting Club Chabab Mohammedia     v FAR Rabat                            1-1
+  Sat Oct 22
+           JS Soualem                          v RS Berkane                           1-1
+  Sun Oct 23
+           WAC Casablanca                      v Raja de Casablanca                   2-1
+
+▪ Matchday 7
+  Wed Oct 26
+           Union Touarga Sport                 v Olympique Club de Safi               2-0
+  Thu Oct 27
+           FAR Rabat                           v Hassania Union Sport Agadir          2-1
+           RS Berkane                          v Olympique Club de Khouribga          1-0
+  Fri Oct 28
+           Ittihad Tanger                      v Maghreb Association Sportive de Fès  2-3
+  Sat Oct 29
+           Raja de Casablanca                  v FUS Rabat                            1-0
+           Mouloudia Club Oujda                v WAC Casablanca                       0-1
+           Difaâ Hassani El Jadidi             v JS Soualem                           0-0
+  Sun Oct 30
+           Sporting Club Chabab Mohammedia     v Moghreb Athlétic de Tétouan          4-3
+
+▪ Matchday 8
+  Fri Nov 4
+           Hassania Union Sport Agadir         v Sporting Club Chabab Mohammedia      2-1
+           Olympique Club de Safi              v Difaâ Hassani El Jadidi              0-0
+  Sat Nov 5
+           JS Soualem                          v Raja de Casablanca                   1-4
+           Maghreb Association Sportive de Fès v Mouloudia Club Oujda                 2-1
+  Sun Nov 6
+           Olympique Club de Khouribga         v Ittihad Tanger                       1-1
+           WAC Casablanca                      v Union Touarga Sport                  0-0
+  Mon Nov 14
+           Moghreb Athlétic de Tétouan         v FAR Rabat                            0-2
+  Tue Nov 15
+           FUS Rabat                           v RS Berkane                           0-0
+
+▪ Matchday 9
+  Tue Dec 27
+           Raja de Casablanca                  v Maghreb Association Sportive de Fès  0-0
+           RS Berkane                          v Ittihad Tanger                       2-1
+  Wed Dec 28
+           Moghreb Athlétic de Tétouan         v Hassania Union Sport Agadir          2-1
+           Union Touarga Sport                 v JS Soualem                           2-1
+           Mouloudia Club Oujda                v Olympique Club de Khouribga          0-0
+  Thu Dec 29
+           Sporting Club Chabab Mohammedia     v Olympique Club de Safi               1-2
+           FAR Rabat                           v WAC Casablanca                       3-0
+           Difaâ Hassani El Jadidi             v FUS Rabat                            0-3
+
+▪ Matchday 10
+  Tue Jan 3 2023
+           Ittihad Tanger                      v Mouloudia Club Oujda                 0-2
+           Hassania Union Sport Agadir         v Difaâ Hassani El Jadidi              2-2
+           Olympique Club de Khouribga         v Raja de Casablanca                   0-0
+  Wed Jan 4
+           Olympique Club de Safi              v Moghreb Athlétic de Tétouan          1-1
+           Maghreb Association Sportive de Fès v RS Berkane                           0-0
+           FUS Rabat                           v Union Touarga Sport                  3-0
+  Thu Jan 5
+           JS Soualem                          v FAR Rabat                            1-1
+           WAC Casablanca                      v Sporting Club Chabab Mohammedia      1-2
+
+▪ Matchday 11
+  Fri Jan 6
+           Difaâ Hassani El Jadidi             v Olympique Club de Khouribga          2-1
+           Raja de Casablanca                  v Ittihad Tanger                       3-0
+  Sat Jan 7
+           Union Touarga Sport                 v Maghreb Association Sportive de Fès  1-2
+           Hassania Union Sport Agadir         v Olympique Club de Safi               0-1
+           RS Berkane                          v Mouloudia Club Oujda                 2-0
+  Sun Jan 8
+           Moghreb Athlétic de Tétouan         v WAC Casablanca                       0-3
+           FAR Rabat                           v FUS Rabat                            0-1
+           Sporting Club Chabab Mohammedia     v JS Soualem                           0-3
+
+▪ Matchday 12
+  Fri Jan 13
+           WAC Casablanca                      v Hassania Union Sport Agadir          1-0
+           Mouloudia Club Oujda                v Difaâ Hassani El Jadidi              1-2
+  Sat Jan 14
+           RS Berkane                          v Raja de Casablanca                   0-2
+           Olympique Club de Khouribga         v FAR Rabat                            0-2
+           Ittihad Tanger                      v Union Touarga Sport                  0-1
+  Sun Jan 15
+           JS Soualem                          v Moghreb Athlétic de Tétouan          2-1
+           FUS Rabat                           v Olympique Club de Safi               2-1
+           Maghreb Association Sportive de Fès v Sporting Club Chabab Mohammedia      1-0
+
+▪ Matchday 13
+  Tue Jan 17
+           Raja de Casablanca                  v Mouloudia Club Oujda                 2-1
+           Union Touarga Sport                 v RS Berkane                           0-1
+  Wed Jan 18
+           FAR Rabat                           v Maghreb Association Sportive de Fès  2-1
+           Hassania Union Sport Agadir         v JS Soualem                           1-1
+           Difaâ Hassani El Jadidi             v Ittihad Tanger                       2-1
+  Thu Jan 19
+           Olympique Club de Safi              v WAC Casablanca                       0-0
+           Moghreb Athlétic de Tétouan         v Olympique Club de Khouribga          2-2
+           Sporting Club Chabab Mohammedia     v FUS Rabat                            1-1
+
+▪ Matchday 14
+  Fri Jan 20
+           Mouloudia Club Oujda                v Union Touarga Sport                  2-2
+  Sat Jan 21
+           Raja de Casablanca                  v FAR Rabat                            1-0
+           RS Berkane                          v Difaâ Hassani El Jadidi              1-0
+           Maghreb Association Sportive de Fès v Hassania Union Sport Agadir          1-1
+  Sun Jan 22
+           FUS Rabat                           v Moghreb Athlétic de Tétouan          1-2
+           Ittihad Tanger                      v Sporting Club Chabab Mohammedia      0-1
+           JS Soualem                          v WAC Casablanca                       0-1
+           Olympique Club de Khouribga         v Olympique Club de Safi               0-1
+
+▪ Matchday 15
+  Tue Jan 24
+           Difaâ Hassani El Jadidi             v Raja de Casablanca                   0-0
+  Wed Jan 25
+           FAR Rabat                           v Ittihad Tanger                       4-0
+           Moghreb Athlétic de Tétouan         v Mouloudia Club Oujda                 1-2
+           Olympique Club de Safi              v JS Soualem                           1-1
+           WAC Casablanca                      v Maghreb Association Sportive de Fès  1-0
+  Thu Jan 26
+           Hassania Union Sport Agadir         v FUS Rabat                            0-1
+           Sporting Club Chabab Mohammedia     v RS Berkane                           0-1
+           Union Touarga Sport                 v Olympique Club de Khouribga          0-0
+
+▪ Matchday 16
+  Sat Jan 28
+           FAR Rabat                           v Mouloudia Club Oujda                 3-2
+           Moghreb Athlétic de Tétouan         v Maghreb Association Sportive de Fès  1-1
+           Olympique Club de Safi              v Raja de Casablanca                   3-1
+           JS Soualem                          v Ittihad Tanger                       2-0
+  Sun Jan 29
+           Union Touarga Sport                 v Difaâ Hassani El Jadidi              2-1
+           WAC Casablanca                      v FUS Rabat                            0-0
+           Sporting Club Chabab Mohammedia     v Olympique Club de Khouribga          1-1
+           Hassania Union Sport Agadir         v RS Berkane                           0-1
+
+▪ Matchday 17
+  Sat Feb 18
+           Olympique Club de Khouribga         v Hassania Union Sport Agadir          2-0
+           FUS Rabat                           v JS Soualem                           2-0
+  Tue Feb 21
+           Maghreb Association Sportive de Fès v Olympique Club de Safi               1-1
+           Difaâ Hassani El Jadidi             v WAC Casablanca                       0-1
+           Ittihad Tanger                      v Moghreb Athlétic de Tétouan          2-0
+           Mouloudia Club Oujda                v Sporting Club Chabab Mohammedia      0-0
+  Wed Feb 22
+           Raja de Casablanca                  v Union Touarga Sport                  2-1
+           RS Berkane                          v FAR Rabat                            1-4
+
+▪ Matchday 18
+  Sat Feb 25
+           FUS Rabat                           v Mouloudia Club Oujda                 2-1
+           Hassania Union Sport Agadir         v Ittihad Tanger                       1-0
+           Sporting Club Chabab Mohammedia     v Difaâ Hassani El Jadidi              2-1
+  Sun Feb 26
+           JS Soualem                          v Maghreb Association Sportive de Fès  1-1
+           Olympique Club de Safi              v RS Berkane                           1-1
+  Tue Feb 28
+           Moghreb Athlétic de Tétouan         v Raja de Casablanca                   1-0
+           WAC Casablanca                      v Olympique Club de Khouribga          3-2
+  Wed Mar 1
+           FAR Rabat                           v Union Touarga Sport                  3-0
+
+▪ Matchday 19
+  Fri Mar 3
+           Maghreb Association Sportive de Fès v FUS Rabat                            0-0
+  Sat Mar 4
+           Difaâ Hassani El Jadidi             v FAR Rabat                            0-1
+           Ittihad Tanger                      v Olympique Club de Safi               2-1
+           Raja de Casablanca                  v Sporting Club Chabab Mohammedia      1-0
+           Mouloudia Club Oujda                v Hassania Union Sport Agadir          2-0
+  Sun Mar 5
+           Olympique Club de Khouribga         v JS Soualem                           1-0
+           Union Touarga Sport                 v Moghreb Athlétic de Tétouan          1-1
+  Tue Mar 7
+           RS Berkane                          v WAC Casablanca                       3-3
+
+▪ Matchday 20
+  Fri Mar 10
+           JS Soualem                          v Mouloudia Club Oujda                 0-2
+  Sat Mar 11
+           FUS Rabat                           v Olympique Club de Khouribga          1-1
+           Moghreb Athlétic de Tétouan         v RS Berkane                           0-0
+  Sun Mar 12
+           Olympique Club de Safi              v FAR Rabat                            0-0
+           Maghreb Association Sportive de Fès v Difaâ Hassani El Jadidi              3-1
+           Sporting Club Chabab Mohammedia     v Union Touarga Sport                  1-1
+           Hassania Union Sport Agadir         v Raja de Casablanca                   2-1
+  Tue Mar 14
+           WAC Casablanca                      v Ittihad Tanger                       3-0
+  Sun Apr 2
+           Union Touarga Sport                 v Hassania Union Sport Agadir          1-0
+  Mon Apr 3
+           Difaâ Hassani El Jadidi             v Moghreb Athlétic de Tétouan          0-0
+           Ittihad Tanger                      v FUS Rabat                            1-0
+           Mouloudia Club Oujda                v Olympique Club de Safi               0-1
+  Tue Apr 4
+           Olympique Club de Khouribga         v Maghreb Association Sportive de Fès  2-2
+           RS Berkane                          v JS Soualem                           0-1
+  Wed Apr 5
+           Raja de Casablanca                  v WAC Casablanca                       2-2
+  Thu Apr 6
+           FAR Rabat                           v Sporting Club Chabab Mohammedia      1-0
+  Fri Apr 7
+           JS Soualem                          v Difaâ Hassani El Jadidi              2-1
+           Maghreb Association Sportive de Fès v Ittihad Tanger                       0-1
+           Olympique Club de Khouribga         v RS Berkane                           1-1
+           Olympique Club de Safi              v Union Touarga Sport                  3-2
+  Sat Apr 8
+           FUS Rabat                           v Raja de Casablanca                   3-0
+           WAC Casablanca                      v Mouloudia Club Oujda                 1-0
+  Sun Apr 9
+           Hassania Union Sport Agadir         v FAR Rabat                            2-1
+           Moghreb Athlétic de Tétouan         v Sporting Club Chabab Mohammedia      1-0
+  Fri Apr 14
+           Difaâ Hassani El Jadidi             v Olympique Club de Safi               0-1
+           Mouloudia Club Oujda                v Maghreb Association Sportive de Fès  2-1
+  Sat Apr 15
+           Raja de Casablanca                  v JS Soualem                           0-0
+           RS Berkane                          v FUS Rabat                            1-0
+           Union Touarga Sport                 v WAC Casablanca                       1-2
+  Sun Apr 16
+           Sporting Club Chabab Mohammedia     v Hassania Union Sport Agadir          1-2
+           FAR Rabat                           v Moghreb Athlétic de Tétouan          2-1
+           Ittihad Tanger                      v Olympique Club de Khouribga          3-0
+
+▪ Matchday 24
+  Wed Apr 19
+           FUS Rabat                           v Difaâ Hassani El Jadidi              5-0
+           JS Soualem                          v Union Touarga Sport                  2-2
+  Thu Apr 20
+           Hassania Union Sport Agadir         v Moghreb Athlétic de Tétouan          1-0
+           Ittihad Tanger                      v RS Berkane                           2-1
+           Olympique Club de Khouribga         v Mouloudia Club Oujda                 1-1
+           Olympique Club de Safi              v Sporting Club Chabab Mohammedia      0-0
+  Wed May 3
+           WAC Casablanca                      v FAR Rabat                            1-1
+           Maghreb Association Sportive de Fès v Raja de Casablanca                   2-1
+
+▪ Matchday 25
+  Thu May 4
+           Moghreb Athlétic de Tétouan         v Olympique Club de Safi               2-1
+           Difaâ Hassani El Jadidi             v Hassania Union Sport Agadir          2-2
+  Fri May 5
+           Mouloudia Club Oujda                v Ittihad Tanger                       0-0
+           Union Touarga Sport                 v FUS Rabat                            0-1
+  Sat May 6
+           Raja de Casablanca                  v Olympique Club de Khouribga          0-1
+           RS Berkane                          v Maghreb Association Sportive de Fès  1-1
+           Sporting Club Chabab Mohammedia     v WAC Casablanca                       1-3
+           FAR Rabat                           v JS Soualem                           2-1
+
+▪ Matchday 26
+  Sat May 20
+           Olympique Club de Safi              v Hassania Union Sport Agadir          1-1
+           Maghreb Association Sportive de Fès v Union Touarga Sport                  0-0
+  Sun May 21
+           Ittihad Tanger                      v Raja de Casablanca                   0-0
+           JS Soualem                          v Sporting Club Chabab Mohammedia      1-3
+           Mouloudia Club Oujda                v RS Berkane                           1-2
+           Olympique Club de Khouribga         v Difaâ Hassani El Jadidi              1-1
+  Mon May 29
+           FUS Rabat                           v FAR Rabat                            0-2
+           WAC Casablanca                      v Moghreb Athlétic de Tétouan          2-0
+
+▪ Matchday 27
+  Wed Jun 14
+           Sporting Club Chabab Mohammedia     v Maghreb Association Sportive de Fès  3-0
+           Difaâ Hassani El Jadidi             v Mouloudia Club Oujda                 0-1
+           FAR Rabat                           v Olympique Club de Khouribga          1-0
+           Hassania Union Sport Agadir         v WAC Casablanca                       0-0
+           Moghreb Athlétic de Tétouan         v JS Soualem                           1-2
+           Olympique Club de Safi              v FUS Rabat                            0-1
+           Raja de Casablanca                  v RS Berkane                           2-1
+           Union Touarga Sport                 v Ittihad Tanger                       2-2
+
+▪ Matchday 28
+  Sat Jun 17
+           FUS Rabat                           v Sporting Club Chabab Mohammedia      2-1
+           Ittihad Tanger                      v Difaâ Hassani El Jadidi              1-0
+           JS Soualem                          v Hassania Union Sport Agadir          1-3
+           Maghreb Association Sportive de Fès v FAR Rabat                            0-1
+           Mouloudia Club Oujda                v Raja de Casablanca                   0-0
+           Olympique Club de Khouribga         v Moghreb Athlétic de Tétouan          3-0
+           RS Berkane                          v Union Touarga Sport                  2-1
+           WAC Casablanca                      v Olympique Club de Safi               3-1
+
+▪ Matchday 29
+  Tue Jun 20
+           Sporting Club Chabab Mohammedia     v Ittihad Tanger                       1-2
+           Difaâ Hassani El Jadidi             v RS Berkane                           0-0
+           FAR Rabat                           v Raja de Casablanca                   0-0
+           Moghreb Athlétic de Tétouan         v FUS Rabat                            1-1
+           Olympique Club de Safi              v Olympique Club de Khouribga          1-0
+           Union Touarga Sport                 v Mouloudia Club Oujda                 3-1
+           WAC Casablanca                      v JS Soualem                           3-1
+           Hassania Union Sport Agadir         v Maghreb Association Sportive de Fès  3-0
+
+▪ Matchday 30
+  Fri Jun 23
+           FUS Rabat                           v Hassania Union Sport Agadir          0-0
+           Ittihad Tanger                      v FAR Rabat                            2-3
+           JS Soualem                          v Olympique Club de Safi               0-3
+           Maghreb Association Sportive de Fès v WAC Casablanca                       0-2
+           Mouloudia Club Oujda                v Moghreb Athlétic de Tétouan          2-1
+           Olympique Club de Khouribga         v Union Touarga Sport                  6-4
+           Raja de Casablanca                  v Difaâ Hassani El Jadidi              3-2
+           RS Berkane                          v Sporting Club Chabab Mohammedia      3-0
