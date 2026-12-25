@@ -1,0 +1,323 @@
+= Sudan | Premier League 2012
+
+# Date       Wed Feb 29 2012 - Mon Nov 19 2012 (264d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tabless/soed2012.html
+
+
+▪ Matchday 1
+  Wed Feb 29 2012
+           Al-Ahli Shandi       v Al-Hilal Omdurman     0-0
+           Al-Ahli Wad Medani   v Al-Nsor Khartoum      0-2
+           Al-Hilal Karima      v Al-Mawrada Omdurman   1-0
+           Al-Hilal Port Sudan  v Al-Nil Hasahisa       2-2
+           Al-Merreikh Omdurman v Al-Amal Atbara        0-1
+           Al-Rabta Kosti       v Al-Khartoum SC        1-0
+  Thu Mar 1
+           Al-Ahli Khartoum     v Jazeerat Al-Feel      0-1
+
+▪ Matchday 2
+  Mon Mar 5
+           Al-Nsor Khartoum     v Al-Hilal Omdurman     0-1
+           Al-Khartoum SC       v Al-Ahli Shandi        2-1
+  Tue Mar 6
+           Al-Amal Atbara       v Al-Ahli Khartoum      3-1
+           Al-Mawrada Omdurman  v Al-Merreikh Omdurman  2-3
+  Wed Mar 7
+           Al-Ahli Wad Medani   v Jazeerat Al-Feel      1-1
+           Al-Nil Hasahisa      v Al-Hilal Karima       1-0
+           Al-Rabta Kosti       v Al-Hilal Port Sudan   1-1
+
+▪ Matchday 3
+  Sat Mar 10
+           Al-Merreikh Omdurman v Al-Rabta Kosti        6-0
+  Sun Mar 11
+           Al-Amal Atbara       v Al-Ahli Wad Medani    1-1
+           Al-Hilal Omdurman    v Al-Ahli Khartoum      2-1
+           Al-Hilal Karima      v Al-Ahli Shandi        1-1
+           Al-Hilal Port Sudan  v Al-Nsor Khartoum      1-2
+           Al-Nil Hasahisa      v Al-Mawrada Omdurman   3-2
+           Jazeerat Al-Feel     v Al-Khartoum SC        1-2
+
+▪ Matchday 4
+  Thu Mar 15
+           Al-Mawrada Omdurman  v Al-Amal Atbara        3-0
+  Fri Mar 16
+           Al-Ahli Shandi       v Al-Hilal Port Sudan   2-0
+           Al-Hilal Omdurman    v Jazeerat Al-Feel      4-0
+           Al-Nil Hasahisa      v Al-Merreikh Omdurman  0-5
+  Wed Mar 21
+           Al-Ahli Wad Medani   v Al-Ahli Khartoum      1-1
+           Al-Hilal Karima      v Al-Rabta Kosti        3-1
+           Al-Nsor Khartoum     v Al-Khartoum SC        1-2
+
+▪ Matchday 5
+  Wed Mar 28
+           Al-Ahli Wad Medani   v Al-Ahli Shandi        0-1
+           Al-Merreikh Omdurman v Al-Hilal Karima       2-0
+           Al-Rabta Kosti       v Al-Hilal Omdurman     0-3
+           Al-Khartoum SC       v Al-Nil Hasahisa       0-2
+  Thu Mar 29
+           Al-Ahli Khartoum     v Al-Nsor Khartoum      1-0
+           Al-Mawrada Omdurman  v Al-Hilal Port Sudan   2-1
+           Jazeerat Al-Feel     v Al-Amal Atbara        0-0
+
+▪ Matchday 6
+  Sun Apr 1
+           Al-Merreikh Omdurman v Al-Khartoum SC        3-2
+  Mon Apr 2
+           Al-Ahli Shandi       v Jazeerat Al-Feel      1-1
+           Al-Amal Atbara       v Al-Nsor Khartoum      0-1
+           Al-Hilal Omdurman    v Al-Mawrada Omdurman   2-1
+  Wed Apr 4
+           Al-Hilal Karima      v Al-Hilal Port Sudan   3-3
+           Al-Nil Hasahisa      v Al-Ahli Wad Medani    2-0
+           Al-Rabta Kosti       v Al-Ahli Khartoum      2-3
+
+▪ Matchday 7
+  Tue Apr 10
+           Al-Ahli Khartoum     v Al-Nil Hasahisa       1-1
+  Wed Apr 11
+           Al-Hilal Port Sudan  v Al-Amal Atbara        3-0
+           Al-Mawrada Omdurman  v Al-Ahli Wad Medani    0-1
+           Al-Rabta Kosti       v Jazeerat Al-Feel      2-1
+           Al-Khartoum SC       v Al-Hilal Karima       3-0
+  Thu Apr 12
+           Al-Hilal Omdurman    v Al-Merreikh Omdurman  1-0
+           Al-Nsor Khartoum     v Al-Ahli Shandi        1-1
+
+▪ Matchday 8
+  Tue Apr 17
+           Al-Ahli Wad Medani   v Al-Hilal Port Sudan   4-0
+           Al-Mawrada Omdurman  v Al-Nsor Khartoum      1-2
+  Wed Apr 18
+           Al-Ahli Shandi       v Al-Nil Hasahisa       0-0
+           Al-Amal Atbara       v Al-Rabta Kosti        2-0
+           Al-Hilal Karima      v Al-Ahli Khartoum      3-2
+           Jazeerat Al-Feel     v Al-Merreikh Omdurman  0-3
+           Al-Khartoum SC       v Al-Hilal Omdurman     0-4
+
+▪ Matchday 9
+  Mon Apr 23
+           Al-Amal Atbara       v Al-Ahli Shandi        0-0
+           Al-Hilal Karima      v Al-Hilal Omdurman     0-1
+           Al-Merreikh Omdurman v Al-Ahli Wad Medani    2-1
+  Wed Apr 25
+           Al-Hilal Port Sudan  v Al-Khartoum SC        2-1
+           Al-Mawrada Omdurman  v Al-Ahli Khartoum      1-1
+           Al-Rabta Kosti       v Al-Nsor Khartoum      0-0
+           Jazeerat Al-Feel     v Al-Nil Hasahisa       0-1
+
+▪ Matchday 10
+  Wed May 2
+           Al-Nil Hasahisa      v Al-Rabta Kosti        0-0
+           Jazeerat Al-Feel     v Al-Hilal Karima       1-0
+           Al-Khartoum SC       v Al-Ahli Wad Medani    1-0
+  Thu May 3
+           Al-Ahli Khartoum     v Al-Hilal Port Sudan   2-0
+  Fri May 4
+           Al-Ahli Shandi       v Al-Mawrada Omdurman   4-1
+           Al-Hilal Omdurman    v Al-Amal Atbara        3-0
+           Al-Merreikh Omdurman v Al-Nsor Khartoum      5-1
+
+▪ Matchday 11
+  Mon May 7
+           Al-Hilal Omdurman    v Al-Nil Hasahisa       3-0
+  Tue May 8
+           Al-Ahli Khartoum     v Al-Ahli Shandi        1-1
+           Al-Amal Atbara       v Al-Hilal Karima       1-2
+           Al-Hilal Port Sudan  v Al-Merreikh Omdurman  0-3
+           Al-Nsor Khartoum     v Jazeerat Al-Feel      2-1
+  Wed May 9
+           Al-Ahli Wad Medani   v Al-Rabta Kosti        1-0
+           Al-Khartoum SC       v Al-Mawrada Omdurman   0-1
+
+▪ Matchday 12
+  Wed May 16
+           Al-Merreikh Omdurman v Al-Ahli Khartoum      2-0
+           Al-Nsor Khartoum     v Al-Nil Hasahisa       1-1
+           Jazeerat Al-Feel     v Al-Mawrada Omdurman   2-3
+  Thu May 17
+           Al-Ahli Shandi       v Al-Rabta Kosti        1-0
+           Al-Ahli Wad Medani   v Al-Hilal Karima       1-0
+           Al-Amal Atbara       v Al-Khartoum SC        0-1
+           Al-Hilal Omdurman    v Al-Hilal Port Sudan   2-1
+
+▪ Matchday 13
+  Mon May 21
+           Al-Ahli Khartoum     v Al-Khartoum SC        0-0
+           Al-Ahli Wad Medani   v Al-Hilal Omdurman     1-3
+           Al-Hilal Port Sudan  v Jazeerat Al-Feel      2-1
+           Al-Nil Hasahisa      v Al-Amal Atbara        1-0
+           Al-Nsor Khartoum     v Al-Hilal Karima       1-0
+  Tue May 22
+           Al-Ahli Shandi       v Al-Merreikh Omdurman  0-2
+           Al-Mawrada Omdurman  v Al-Rabta Kosti        1-1
+
+▪ Matchday 14
+  Thu Jul 5
+           Al-Amal Atbara       v Al-Merreikh Omdurman  0-3
+  Fri Jul 6
+           Al-Hilal Omdurman    v Al-Ahli Shandi        4-1
+  Sat Jul 7
+           Al-Mawrada Omdurman  v Al-Hilal Karima       1-0
+           Al-Nil Hasahisa      v Al-Hilal Port Sudan   1-1
+           Jazeerat Al-Feel     v Al-Ahli Khartoum      1-2
+  Sun Jul 8
+           Al-Nsor Khartoum     v Al-Ahli Wad Medani    1-1
+  Mon Jul 9
+           Al-Khartoum SC       v Al-Rabta Kosti        1-0
+
+▪ Matchday 15
+  Sat Jul 14
+           Al-Ahli Khartoum     v Al-Amal Atbara        0-0
+           Al-Hilal Karima      v Al-Nil Hasahisa       0-0
+           Al-Hilal Port Sudan  v Al-Rabta Kosti        3-0
+  Sun Jul 15
+           Jazeerat Al-Feel     v Al-Ahli Wad Medani    0-1
+  Wed Jul 18
+           Al-Ahli Shandi       v Al-Khartoum SC        1-0
+  Thu Jul 19
+           Al-Hilal Omdurman    v Al-Nsor Khartoum      2-0
+           Al-Merreikh Omdurman v Al-Mawrada Omdurman   3-0
+
+▪ Matchday 16
+  Thu Jul 19
+           Al-Ahli Wad Medani   v Al-Amal Atbara        1-0
+  Sun Jul 22
+           Al-Ahli Khartoum     v Al-Hilal Omdurman     1-5
+           Al-Ahli Shandi       v Al-Hilal Karima       1-1
+  Mon Jul 23
+           Al-Mawrada Omdurman  v Al-Nil Hasahisa       1-1
+           Al-Rabta Kosti       v Al-Merreikh Omdurman  1-1
+           Al-Khartoum SC       v Jazeerat Al-Feel      4-2
+  Tue Jul 24
+           Al-Nsor Khartoum     v Al-Hilal Port Sudan   3-0
+
+▪ Matchday 17
+  Fri Jul 27
+           Al-Ahli Khartoum     v Al-Ahli Wad Medani    3-1
+           Al-Amal Atbara       v Al-Mawrada Omdurman   2-1
+  Sat Jul 28
+           Al-Merreikh Omdurman v Al-Nil Hasahisa       3-0
+  Sun Jul 29
+           Al-Hilal Port Sudan  v Al-Ahli Shandi        1-0
+           Al-Rabta Kosti       v Al-Hilal Karima       2-1
+           Jazeerat Al-Feel     v Al-Hilal Omdurman     0-3
+           Al-Khartoum SC       v Al-Nsor Khartoum      0-2
+
+▪ Matchday 18
+  Tue Aug 7
+           Al-Amal Atbara       v Jazeerat Al-Feel      3-1
+           Al-Hilal Port Sudan  v Al-Mawrada Omdurman   1-1
+           Al-Nil Hasahisa      v Al-Khartoum SC        1-1
+           Al-Nsor Khartoum     v Al-Ahli Khartoum      1-3
+  Fri Aug 10
+           Al-Ahli Shandi       v Al-Ahli Wad Medani    3-2
+           Al-Hilal Omdurman    v Al-Rabta Kosti        3-1
+  Sun Oct 28
+           Al-Hilal Karima      v Al-Merreikh Omdurman  0-2 [awarded]
+
+▪ Matchday 19
+  Mon Sep 10
+           Al-Hilal Port Sudan  v Al-Hilal Karima       1-3
+           Al-Nsor Khartoum     v Al-Amal Atbara        1-2
+           Jazeerat Al-Feel     v Al-Ahli Shandi        1-0
+  Tue Sep 11
+           Al-Ahli Khartoum     v Al-Rabta Kosti        2-1
+           Al-Ahli Wad Medani   v Al-Nil Hasahisa       2-1
+  Wed Sep 12
+           Al-Khartoum SC       v Al-Merreikh Omdurman  0-7
+  Sun Sep 16
+           Al-Mawrada Omdurman  v Al-Hilal Omdurman     0-2
+
+▪ Matchday 20
+  Mon Sep 17
+           Al-Amal Atbara       v Al-Hilal Port Sudan   2-0
+           Al-Hilal Karima      v Al-Khartoum SC        0-1
+           Al-Nil Hasahisa      v Al-Ahli Khartoum      0-0
+           Jazeerat Al-Feel     v Al-Rabta Kosti        0-0
+  Thu Sep 20
+           Al-Ahli Shandi       v Al-Nsor Khartoum      2-0
+           Al-Ahli Wad Medani   v Al-Mawrada Omdurman   1-1
+           Al-Merreikh Omdurman v Al-Hilal Omdurman     1-1
+
+▪ Matchday 21
+  Sun Sep 23
+           Al-Nsor Khartoum     v Al-Mawrada Omdurman   2-0
+  Mon Sep 24
+           Al-Ahli Khartoum     v Al-Hilal Karima       1-3
+           Al-Hilal Omdurman    v Al-Khartoum SC        2-2
+  Tue Sep 25
+           Al-Hilal Port Sudan  v Al-Ahli Wad Medani    2-0
+           Al-Nil Hasahisa      v Al-Ahli Shandi        1-2
+  Wed Sep 26
+           Al-Merreikh Omdurman v Jazeerat Al-Feel      6-1
+  Tue Oct 30
+           Al-Rabta Kosti       v Al-Amal Atbara        0-1
+
+▪ Matchday 22
+  Fri Sep 28
+           Al-Nsor Khartoum     v Al-Rabta Kosti        0-2
+  Sun Sep 30
+           Al-Ahli Wad Medani   v Al-Merreikh Omdurman  1-2
+           Al-Nil Hasahisa      v Jazeerat Al-Feel      1-1
+           Al-Khartoum SC       v Al-Hilal Port Sudan   2-1
+  Mon Oct 8
+           Al-Ahli Khartoum     v Al-Mawrada Omdurman   2-0
+  Tue Oct 16
+           Al-Ahli Shandi       v Al-Amal Atbara        1-0
+           Al-Hilal Omdurman    v Al-Hilal Karima       3-1
+
+▪ Matchday 23
+  Fri Sep 28
+           Al-Amal Atbara       v Al-Hilal Omdurman     0-0
+  Sat Sep 29
+           Al-Mawrada Omdurman  v Al-Ahli Shandi        1-0
+  Wed Oct 3
+           Al-Ahli Wad Medani   v Al-Khartoum SC        0-2
+  Fri Oct 5
+           Al-Rabta Kosti       v Al-Nil Hasahisa       1-1
+  Sun Oct 7
+           Al-Hilal Karima      v Jazeerat Al-Feel      2-0
+  Tue Oct 16
+           Al-Hilal Port Sudan  v Al-Ahli Khartoum      0-0
+           Al-Nsor Khartoum     v Al-Merreikh Omdurman  1-3
+
+▪ Matchday 24
+  Wed Oct 24
+           Al-Ahli Shandi       v Al-Ahli Khartoum      3-1
+           Al-Mawrada Omdurman  v Al-Khartoum SC        2-1
+           Al-Merreikh Omdurman v Al-Hilal Port Sudan   3-0
+           Al-Nil Hasahisa      v Al-Hilal Omdurman     0-2
+  Thu Oct 25
+           Al-Rabta Kosti       v Al-Ahli Wad Medani    0-0
+           Jazeerat Al-Feel     v Al-Nsor Khartoum      1-2
+  Sat Nov 10
+           Al-Hilal Karima      v Al-Amal Atbara        0-0
+
+▪ Matchday 25
+  Sun Oct 28
+           Al-Hilal Port Sudan  v Al-Hilal Omdurman     0-3
+  Mon Nov 5
+           Al-Khartoum SC       v Al-Amal Atbara        4-1
+           Al-Mawrada Omdurman  v Jazeerat Al-Feel      2-1
+           Al-Nil Hasahisa      v Al-Nsor Khartoum      1-0
+           Al-Rabta Kosti       v Al-Ahli Shandi        2-1
+           Al-Hilal Karima      v Al-Ahli Wad Medani    1-0
+  Tue Nov 13
+           Al-Ahli Khartoum     v Al-Merreikh Omdurman  1-3
+
+▪ Matchday 26
+  Fri Nov 9
+           Al-Khartoum SC       v Al-Ahli Khartoum      1-1
+  Sat Nov 10
+           Jazeerat Al-Feel     v Al-Hilal Port Sudan   0-2
+           Al-Rabta Kosti       v Al-Mawrada Omdurman   1-0
+  Thu Nov 15
+           Al-Amal Atbara       v Al-Nil Hasahisa       1-0
+           Al-Hilal Karima      v Al-Nsor Khartoum      1-0
+  Mon Nov 19
+           Al-Hilal Omdurman    v Al-Ahli Wad Medani    3-1
+           Al-Merreikh Omdurman v Al-Ahli Shandi        0-1
