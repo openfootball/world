@@ -1,0 +1,406 @@
+= Rwanda | Premier League 2018/2019
+
+# Date       Fri Oct 19 2018 - Sat Jun 01 2019 (225d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesr/rwan2019.html
+
+
+▪ Matchday 1
+  Fri Oct 19 2018
+           APR FC                   v Amagaju FC                2-0
+  Sat Oct 20
+           Etincelles FC            v Rayon Sports FC Kigali    0-1
+           Gicumbi FC               v Espoir FC                 0-0
+           Mukura Victory Sports FC v Sunrise FC                1-0
+           Kirehe FC                v SC Kiyovu Sport Kigali    0-2
+  Sun Oct 21
+           AS Muhanga               v Police FC                 2-1
+           Kigali FC                v Musanze FC                1-1
+           Marines FC               v Bugesera FC               1-1
+
+▪ Matchday 2
+  Fri Oct 26
+           Police FC                v Espoir FC                 5-1
+           SC Kiyovu Sport Kigali   v Marines FC                0-0
+  Sat Oct 27
+           Kirehe FC                v Kigali FC                 0-0
+           Amagaju FC               v AS Muhanga                1-1
+           Musanze FC               v APR FC                    0-2
+           Bugesera FC              v Etincelles FC             1-0
+           Sunrise FC               v Gicumbi FC                1-0
+  Sun Oct 28
+           Rayon Sports FC Kigali   v Mukura Victory Sports FC  1-2
+
+▪ Matchday 3
+  Tue Oct 30
+           Espoir FC                v Amagaju FC                2-1
+           AS Muhanga               v Musanze FC                2-0
+           Etincelles FC            v SC Kiyovu Sport Kigali    0-2
+           Gicumbi FC               v Police FC                 0-1
+  Wed Oct 31
+           Mukura Victory Sports FC v Bugesera FC               1-0
+           APR FC                   v Kirehe FC                 2-0
+           Marines FC               v Kigali FC                 1-1
+  Thu Nov 1
+           Sunrise FC               v Rayon Sports FC Kigali    1-2
+
+▪ Matchday 4
+  Fri Nov 2
+           Musanze FC               v Espoir FC                 2-1
+           Amagaju FC               v Police FC                 1-2
+           Kirehe FC                v AS Muhanga                2-2
+  Sat Nov 3
+           Marines FC               v APR FC                    0-2
+           SC Kiyovu Sport Kigali   v Mukura Victory Sports FC  0-1
+           Kigali FC                v Etincelles FC             0-2
+  Sun Nov 4
+           Rayon Sports FC Kigali   v Gicumbi FC                3-0
+           Bugesera FC              v Sunrise FC                1-1
+
+▪ Matchday 5
+  Tue Nov 6
+           Etincelles FC            v APR FC                    0-2
+           Mukura Victory Sports FC v Kigali FC                 0-0
+  Wed Nov 7
+           Gicumbi FC               v Amagaju FC                2-3
+           Sunrise FC               v SC Kiyovu Sport Kigali    2-1
+  Thu Nov 8
+           Espoir FC                v Kirehe FC                 1-0
+           Rayon Sports FC Kigali   v Bugesera FC               3-0
+           AS Muhanga               v Marines FC                0-0
+           Police FC                v Musanze FC                1-0
+
+▪ Matchday 6
+  Thu Nov 29
+           Bugesera FC              v Gicumbi FC                2-1
+           Musanze FC               v Amagaju FC                2-1
+           Kigali FC                v Sunrise FC                0-1
+  Fri Nov 30
+           Kirehe FC                v Police FC                 1-0
+           Marines FC               v Espoir FC                 2-0
+  Sat Dec 1
+           Etincelles FC            v AS Muhanga                2-2
+  Sun Dec 2
+           SC Kiyovu Sport Kigali   v Rayon Sports FC Kigali    2-1
+  Thu Jan 3 2019
+           APR FC                   v Mukura Victory Sports FC  0-1
+
+▪ Matchday 7
+  Fri Dec 7 2018
+           Gicumbi FC               v Musanze FC                1-1
+           Bugesera FC              v SC Kiyovu Sport Kigali    1-0
+  Sat Dec 8
+           Mukura Victory Sports FC v AS Muhanga                1-0
+           Amagaju FC               v Kirehe FC                 0-0
+           Police FC                v Marines FC                3-2
+           Espoir FC                v Etincelles FC             4-1
+  Sun Dec 9
+           Rayon Sports FC Kigali   v Kigali FC                 1-0
+  Wed Jan 23 2019
+           Sunrise FC               v APR FC                    3-2
+
+▪ Matchday 8
+  Tue Dec 11 2018
+           SC Kiyovu Sport Kigali   v Gicumbi FC                1-0
+           Kirehe FC                v Musanze FC                1-0
+           Etincelles FC            v Police FC                 0-0
+           Mukura Victory Sports FC v Espoir FC                 3-1
+  Wed Dec 12
+           Marines FC               v Amagaju FC                3-0
+           AS Muhanga               v Sunrise FC                4-2
+           APR FC                   v Rayon Sports FC Kigali    2-1
+  Thu Dec 13
+           Kigali FC                v Bugesera FC               3-0
+
+▪ Matchday 9
+  Fri Dec 14
+           Gicumbi FC               v Kirehe FC                 1-0
+  Sat Dec 15
+           Musanze FC               v Marines FC                1-0
+           Rayon Sports FC Kigali   v AS Muhanga                1-0
+           Amagaju FC               v Etincelles FC             0-1
+           Sunrise FC               v Espoir FC                 1-2
+  Sun Dec 16
+           Bugesera FC              v APR FC                    1-1
+           SC Kiyovu Sport Kigali   v Kigali FC                 0-1
+  Thu Jan 24 2019
+           Police FC                v Mukura Victory Sports FC  3-2
+  Tue Mar 5
+           Gicumbi FC               v Rayon Sports FC Kigali    0-1
+           Sunrise FC               v Bugesera FC               0-1
+  Wed Mar 6
+           APR FC                   v Marines FC                2-0
+           Mukura Victory Sports FC v SC Kiyovu Sport Kigali    0-0
+           Espoir FC                v Musanze FC                1-0
+  Thu Mar 7
+           Police FC                v Amagaju FC                1-2
+           Etincelles FC            v Kigali FC                 1-0
+           AS Muhanga               v Kirehe FC                 1-0
+
+▪ Matchday 10
+  Tue Dec 18 2018
+           Espoir FC                v Rayon Sports FC Kigali    0-0
+           Marines FC               v Kirehe FC                 1-0
+           Sunrise FC               v Police FC                 1-1
+  Wed Dec 19
+           Kigali FC                v Gicumbi FC                6-0
+           Etincelles FC            v Musanze FC                3-0
+  Thu Dec 20
+           APR FC                   v SC Kiyovu Sport Kigali    1-0
+           AS Muhanga               v Bugesera FC               1-1
+  Sun Jan 27 2019
+           Mukura Victory Sports FC v Amagaju FC                2-1
+
+▪ Matchday 11
+  Fri Dec 21 2018
+           Rayon Sports FC Kigali   v Police FC                 0-1
+  Sat Dec 22
+           Amagaju FC               v Sunrise FC                0-2
+           Gicumbi FC               v Marines FC                1-0
+           Kirehe FC                v Etincelles FC             1-1
+  Sun Dec 23
+           Kigali FC                v APR FC                    0-3
+           SC Kiyovu Sport Kigali   v AS Muhanga                3-3
+  Mon Dec 24
+           Bugesera FC              v Espoir FC                 0-1
+  Wed Jan 30 2019
+           Musanze FC               v Mukura Victory Sports FC  0-0
+
+▪ Matchday 12
+  Fri Dec 28 2018
+           APR FC                   v Gicumbi FC                0-0
+  Sat Dec 29
+           AS Muhanga               v Kigali FC                 0-0
+           Etincelles FC            v Marines FC                2-1
+           Mukura Victory Sports FC v Kirehe FC                 2-0
+           Espoir FC                v SC Kiyovu Sport Kigali    0-2
+           Sunrise FC               v Musanze FC                2-0
+  Sun Dec 30
+           Rayon Sports FC Kigali   v Amagaju FC                2-0
+           Police FC                v Bugesera FC               1-3
+
+▪ Matchday 13
+  Fri Jan 4 2019
+           SC Kiyovu Sport Kigali   v Police FC                 2-0
+  Sat Jan 5
+           Gicumbi FC               v Etincelles FC             1-0
+           Kigali FC                v Espoir FC                 3-2
+           Musanze FC               v Rayon Sports FC Kigali    1-2
+           Kirehe FC                v Sunrise FC                1-1
+  Sun Jan 6
+           Marines FC               v Mukura Victory Sports FC  1-1
+           APR FC                   v AS Muhanga                2-1
+  Mon Jan 7
+           Bugesera FC              v Amagaju FC                0-1
+
+▪ Matchday 14
+  Fri Jan 11
+           Espoir FC                v APR FC                    0-1
+           Police FC                v Kigali FC                 2-2
+  Sat Jan 12
+           Amagaju FC               v SC Kiyovu Sport Kigali    0-3
+           AS Muhanga               v Gicumbi FC                3-0
+           Sunrise FC               v Marines FC                1-1
+  Sun Jan 13
+           Bugesera FC              v Musanze FC                2-2
+           Rayon Sports FC Kigali   v Kirehe FC                 3-0
+  Mon Feb 4
+           Mukura Victory Sports FC v Etincelles FC             2-1
+
+▪ Matchday 15
+  Fri Jan 18
+           SC Kiyovu Sport Kigali   v Musanze FC                2-1
+  Sat Jan 19
+           AS Muhanga               v Espoir FC                 1-2
+           Marines FC               v Rayon Sports FC Kigali    0-2
+           Kigali FC                v Amagaju FC                1-0
+  Sun Jan 20
+           Kirehe FC                v Bugesera FC               1-1
+           APR FC                   v Police FC                 2-0
+           Etincelles FC            v Sunrise FC                0-1
+  Thu Feb 7
+           Gicumbi FC               v Mukura Victory Sports FC  1-1
+
+▪ Matchday 16
+  Mon Feb 18
+           Amagaju FC               v APR FC                    1-2
+           Espoir FC                v Gicumbi FC                5-1
+           Musanze FC               v Kigali FC                 1-0
+  Tue Feb 19
+           Sunrise FC               v Mukura Victory Sports FC  0-1
+           Police FC                v AS Muhanga                3-1
+           Rayon Sports FC Kigali   v Etincelles FC             1-0
+           Bugesera FC              v Marines FC                0-0
+  Wed Feb 20
+           SC Kiyovu Sport Kigali   v Kirehe FC                 1-0
+
+▪ Matchday 17
+  Thu Feb 21
+           Gicumbi FC               v Sunrise FC                1-0
+           APR FC                   v Musanze FC                2-0
+  Fri Feb 22
+           Espoir FC                v Police FC                 0-0
+           Mukura Victory Sports FC v Rayon Sports FC Kigali    0-3
+           AS Muhanga               v Amagaju FC                5-2
+           Etincelles FC            v Bugesera FC               3-2
+  Sat Feb 23
+           Marines FC               v SC Kiyovu Sport Kigali    0-0
+           Kigali FC                v Kirehe FC                 5-0
+
+▪ Matchday 18
+  Thu Feb 28
+           SC Kiyovu Sport Kigali   v Etincelles FC             1-0
+           Police FC                v Gicumbi FC                4-0
+  Fri Mar 1
+           Amagaju FC               v Espoir FC                 1-3
+           Bugesera FC              v Mukura Victory Sports FC  0-3
+           Rayon Sports FC Kigali   v Sunrise FC                1-0
+  Sat Mar 2
+           Kigali FC                v Marines FC                2-1
+           Kirehe FC                v APR FC                    0-0
+           Musanze FC               v AS Muhanga                2-1
+
+▪ Matchday 20
+  Fri Mar 8
+           Bugesera FC              v Rayon Sports FC Kigali    1-1
+  Sat Mar 9
+           APR FC                   v Etincelles FC             1-0
+           SC Kiyovu Sport Kigali   v Sunrise FC                1-1
+  Sun Mar 10
+           Kigali FC                v Mukura Victory Sports FC  1-2
+           Kirehe FC                v Espoir FC                 0-0
+           Marines FC               v AS Muhanga                1-0
+           Musanze FC               v Police FC                 2-0
+           Amagaju FC               v Gicumbi FC                1-0
+
+▪ Matchday 21
+  Sat Mar 16
+           Gicumbi FC               v Bugesera FC               1-1
+           AS Muhanga               v Etincelles FC             2-1
+           Espoir FC                v Marines FC                0-2
+  Sun Mar 17
+           Amagaju FC               v Musanze FC                0-0
+           Police FC                v Kirehe FC                 1-0
+  Wed Mar 27
+           Mukura Victory Sports FC v APR FC                    1-2
+           Sunrise FC               v Kigali FC                 1-1
+  Thu Mar 28
+           Rayon Sports FC Kigali   v SC Kiyovu Sport Kigali    1-0
+
+▪ Matchday 22
+  Fri Mar 22
+           Marines FC               v Police FC                 1-0
+  Sat Mar 23
+           Musanze FC               v Gicumbi FC                1-2
+           Etincelles FC            v Espoir FC                 3-0
+           Kirehe FC                v Amagaju FC                2-1
+  Sat Mar 30
+           APR FC                   v Sunrise FC                2-0
+  Sun Mar 31
+           Kigali FC                v Rayon Sports FC Kigali    1-1
+  Wed Apr 3
+           AS Muhanga               v Mukura Victory Sports FC  0-0
+           SC Kiyovu Sport Kigali   v Bugesera FC               3-1
+
+▪ Matchday 23
+  Sat Apr 20
+           Rayon Sports FC Kigali   v APR FC                    1-0
+           Musanze FC               v Kirehe FC                 2-1
+  Sun Apr 21
+           Police FC                v Etincelles FC             2-0
+           Sunrise FC               v AS Muhanga                2-1
+           Bugesera FC              v Kigali FC                 1-1
+           Gicumbi FC               v SC Kiyovu Sport Kigali    1-0
+           Espoir FC                v Mukura Victory Sports FC  0-1
+  Mon Apr 22
+           Amagaju FC               v Marines FC                0-1
+
+▪ Matchday 24
+  Fri Apr 26
+           Kirehe FC                v Gicumbi FC                1-0
+           Kigali FC                v SC Kiyovu Sport Kigali    1-0
+  Sat Apr 27
+           Marines FC               v Musanze FC                1-0
+           Espoir FC                v Sunrise FC                1-1
+           APR FC                   v Bugesera FC               3-0
+  Sun Apr 28
+           AS Muhanga               v Rayon Sports FC Kigali    1-3
+           Mukura Victory Sports FC v Police FC                 1-2
+           Etincelles FC            v Amagaju FC                1-0
+
+▪ Matchday 25
+  Tue Apr 30
+           Gicumbi FC               v Kigali FC                 1-0
+           SC Kiyovu Sport Kigali   v APR FC                    0-0
+  Wed May 1
+           Police FC                v Sunrise FC                4-0
+           Amagaju FC               v Mukura Victory Sports FC  1-1
+           Kirehe FC                v Marines FC                0-0
+           Bugesera FC              v AS Muhanga                2-0
+  Thu May 2
+           Musanze FC               v Etincelles FC             1-0
+           Rayon Sports FC Kigali   v Espoir FC                 4-0
+
+▪ Matchday 26
+  Fri May 3
+           APR FC                   v Kigali FC                 2-2
+  Sat May 4
+           Marines FC               v Gicumbi FC                0-0
+           AS Muhanga               v SC Kiyovu Sport Kigali    2-1
+  Sun May 5
+           Espoir FC                v Bugesera FC               3-1
+           Mukura Victory Sports FC v Musanze FC                4-1
+           Etincelles FC            v Kirehe FC                 1-0
+           Sunrise FC               v Amagaju FC                1-1
+           Police FC                v Rayon Sports FC Kigali    0-1
+
+▪ Matchday 27
+  Thu May 9
+           Gicumbi FC               v APR FC                    1-3
+  Fri May 10
+           Kigali FC                v AS Muhanga                2-1
+           Kirehe FC                v Mukura Victory Sports FC  2-1
+  Sat May 11
+           SC Kiyovu Sport Kigali   v Espoir FC                 3-0
+           Musanze FC               v Sunrise FC                2-1
+           Bugesera FC              v Police FC                 1-3
+           Amagaju FC               v Rayon Sports FC Kigali    1-2
+  Tue May 14
+           Marines FC               v Etincelles FC             0-1
+
+▪ Matchday 28
+  Fri May 17
+           Rayon Sports FC Kigali   v Musanze FC                3-1
+  Sat May 18
+           AS Muhanga               v APR FC                    2-1
+           Mukura Victory Sports FC v Marines FC                1-0
+           Espoir FC                v Kigali FC                 1-1
+           Sunrise FC               v Kirehe FC                 1-2
+  Sun May 19
+           Amagaju FC               v Bugesera FC               0-1
+           Etincelles FC            v Gicumbi FC                1-0
+           Police FC                v SC Kiyovu Sport Kigali    2-1
+
+▪ Matchday 29
+  Fri May 24
+           Gicumbi FC               v AS Muhanga                3-2
+           Etincelles FC            v Mukura Victory Sports FC  0-1
+           Kigali FC                v Police FC                 2-2
+           Kirehe FC                v Rayon Sports FC Kigali    0-4
+           Musanze FC               v Bugesera FC               1-1
+  Sat May 25
+           APR FC                   v Espoir FC                 1-2
+           SC Kiyovu Sport Kigali   v Amagaju FC                0-0
+           Marines FC               v Sunrise FC                0-0
+
+▪ Matchday 30
+  Sat Jun 1
+           Espoir FC                v AS Muhanga                0-0
+           Mukura Victory Sports FC v Gicumbi FC                1-1
+           Police FC                v APR FC                    0-2
+           Sunrise FC               v Etincelles FC             0-0
+           Amagaju FC               v Kigali FC                 2-1
+           Bugesera FC              v Kirehe FC                 3-2
+           Musanze FC               v SC Kiyovu Sport Kigali    1-0
+           Rayon Sports FC Kigali   v Marines FC                3-0
