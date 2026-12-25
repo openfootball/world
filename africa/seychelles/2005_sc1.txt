@@ -1,0 +1,184 @@
+= Seychelles | Premier League 2005
+
+# Date       Thu Jun 02 2005 - Sun Oct 30 2005 (150d)
+# Teams      10
+# Matches    90
+# Source     https://www.rsssf.org/tabless/sey05.html
+
+
+▪ Matchday 1
+  Thu Jun 2 2005
+           Super Magic Brothers   v Baie Sainte Anne 96ers  6-0
+  Tue Jun 7
+           St Louis FC            v Survivors               5-2
+  Sun Jun 12
+           Sunshine SC            v Lightstars FC           1-0
+
+▪ Matchday 2
+  Fri Jun 24
+           Sunshine SC            v Survivors               2-0
+  Sat Jun 25
+           La Passe FC            v Red Star FC             1-0
+           Saint Michel United FC v Anse Réunion FC         2-3
+  Sun Jun 26
+           St Louis FC            v Baie Sainte Anne 96ers  5-0
+
+▪ Matchday 3
+  Sat Jul 2
+           Anse Réunion FC        v Super Magic Brothers    1-2
+           Sunshine SC            v St Louis FC             1-2
+           Survivors              v La Passe FC             1-3
+           Red Star FC            v Lightstars FC           1-0
+
+▪ Matchday 4
+  Fri Jul 8
+           Super Magic Brothers   v Sunshine SC             3-1
+  Sat Jul 9
+           St Louis FC            v Red Star FC             1-0
+           La Passe FC            v Saint Michel United FC  2-2
+           Baie Sainte Anne 96ers v Anse Réunion FC         2-4
+           Survivors              v Lightstars FC           1-1
+
+▪ Matchday 5
+  Fri Jul 15
+           Saint Michel United FC v Baie Sainte Anne 96ers  2-0
+  Sat Jul 16
+           Anse Réunion FC        v St Louis FC             0-1
+           Sunshine SC            v Red Star FC             2-1
+           Lightstars FC          v La Passe FC             2-3
+
+▪ Matchday 6
+  Fri Jul 22
+           Sunshine SC            v Anse Réunion FC         0-2
+  Sat Jul 23
+           Super Magic Brothers   v St Louis FC             0-1
+           La Passe FC            v Baie Sainte Anne 96ers  9-0
+           Survivors              v Saint Michel United FC  1-3
+
+▪ Matchday 7
+  Fri Jul 29
+           Super Magic Brothers   v La Passe FC             0-1
+  Sat Jul 30
+           Red Star FC            v Saint Michel United FC  1-0
+           Baie Sainte Anne 96ers v Sunshine SC             1-2
+           Lightstars FC          v Anse Réunion FC         3-2
+
+▪ Matchday 8
+  Fri Aug 5
+           Red Star FC            v Anse Réunion FC         0-2
+  Sat Aug 6
+           Lightstars FC          v St Louis FC             0-0
+           La Passe FC            v Sunshine SC             4-0
+           Saint Michel United FC v Super Magic Brothers    2-0
+           Survivors              v Super Magic Brothers    1-0
+
+▪ Matchday 9
+  Sat Aug 13
+           Saint Michel United FC v Sunshine SC             1-0
+           Baie Sainte Anne 96ers v Red Star FC             0-2
+  Sun Aug 14
+           Lightstars FC          v Super Magic Brothers    1-0
+           Survivors              v Baie Sainte Anne 96ers  0-0
+
+▪ Matchday 10
+  Fri Aug 19
+           St Louis FC            v La Passe FC             1-1
+  Sat Aug 20
+           Anse Réunion FC        v Survivors               1-0
+           Lightstars FC          v Saint Michel United FC  0-1
+           Super Magic Brothers   v Red Star FC             0-0
+
+▪ Matchday 11
+  Sat Aug 27
+           La Passe FC            v Anse Réunion FC         3-1
+           Saint Michel United FC v St Louis FC             0-0
+           Survivors              v Red Star FC             1-2
+  Sun Aug 28
+           Baie Sainte Anne 96ers v Lightstars FC           2-1
+
+▪ Matchday 12
+  Fri Sep 2
+           St Louis FC            v Sunshine SC             2-1
+           Anse Réunion FC        v Saint Michel United FC  1-1
+           Baie Sainte Anne 96ers v Super Magic Brothers    1-6
+  Sat Sep 3
+           Red Star FC            v La Passe FC             1-3
+           Lightstars FC          v Survivors               3-1
+
+▪ Matchday 13
+  Fri Sep 9
+           Super Magic Brothers   v Saint Michel United FC  1-0
+  Sat Sep 10
+           La Passe FC            v Survivors               5-1
+           Red Star FC            v St Louis FC             0-1
+           Lightstars FC          v Sunshine SC             2-1
+  Sun Sep 11
+           Anse Réunion FC        v Baie Sainte Anne 96ers  1-0
+
+▪ Matchday 14
+  Fri Sep 16
+           St Louis FC            v Super Magic Brothers    2-1
+  Sat Sep 17
+           Saint Michel United FC v La Passe FC             0-0
+           Lightstars FC          v Red Star FC             1-3
+           Anse Réunion FC        v Sunshine SC             2-1
+  Sun Sep 18
+           Baie Sainte Anne 96ers v Survivors               1-4
+
+▪ Matchday 15
+  Fri Sep 23
+           Sunshine SC            v Baie Sainte Anne 96ers  4-1
+  Sat Sep 24
+           La Passe FC            v Lightstars FC           2-1
+           Survivors              v St Louis FC             1-1
+           Saint Michel United FC v Red Star FC             2-0
+  Sun Sep 25
+           Super Magic Brothers   v Anse Réunion FC         0-1
+
+▪ Matchday 16
+  Fri Sep 30
+           St Louis FC            v Lightstars FC           4-1
+  Sat Oct 1
+           Anse Réunion FC        v La Passe FC             2-2
+           Baie Sainte Anne 96ers v Saint Michel United FC  1-0
+           Red Star FC            v Survivors               0-2
+  Sun Oct 2
+           Sunshine SC            v Super Magic Brothers    2-0
+
+▪ Matchday 17
+  Fri Oct 7
+           Red Star FC            v Sunshine SC             3-2
+  Sat Oct 8
+           La Passe FC            v Super Magic Brothers    3-0
+           Baie Sainte Anne 96ers v St Louis FC             0-2
+           Saint Michel United FC v Survivors               2-0
+           Anse Réunion FC        v Lightstars FC           0-0
+
+▪ Matchday 18
+  Sat Oct 15
+           St Louis FC            v Saint Michel United FC  1-1
+           Anse Réunion FC        v Red Star FC             1-1
+           Survivors              v Sunshine SC             0-3
+           Super Magic Brothers   v Lightstars FC           2-1
+  Sun Oct 16
+           Baie Sainte Anne 96ers v La Passe FC             1-3
+
+▪ Matchday 19
+  Fri Oct 21
+           Sunshine SC            v Saint Michel United FC  1-4
+  Sat Oct 22
+           La Passe FC            v St Louis FC             1-0
+           Red Star FC            v Super Magic Brothers    0-0
+           Survivors              v Anse Réunion FC         1-3
+           Lightstars FC          v Baie Sainte Anne 96ers  5-0
+
+▪ Matchday 20
+  Thu Oct 27
+           Red Star FC            v Baie Sainte Anne 96ers  2-0 [awarded]
+  Fri Oct 28
+           Saint Michel United FC v Lightstars FC           0-3
+  Sat Oct 29
+           St Louis FC            v Anse Réunion FC         2-1
+           Super Magic Brothers   v Survivors               2-1
+  Sun Oct 30
+           Sunshine SC            v La Passe FC             1-1

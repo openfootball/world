@@ -1,0 +1,264 @@
+= Seychelles | Premier League 2000
+
+# Date       Sun Mar 05 2000 - Sat Oct 28 2000 (237d)
+# Teams      8
+# Matches    112
+# Source     https://www.rsssf.org/tabless/sey00.html
+
+
+▪ Matchday 1
+  Sun Mar 5 2000
+           Ascot United FC        v Anse Réunion FC         0-1
+  Fri Mar 10
+           Rovers FC              v Sunshine SC             0-3
+  Sat Mar 11
+           St Louis FC            v Saint Michel United FC  2-1
+  Sun Mar 12
+           Red Star FC            v La Passe FC             2-0
+
+▪ Matchday 2
+  Fri Mar 17
+           Rovers FC              v St Louis FC             2-2
+  Sat Mar 18
+           Sunshine SC            v Red Star FC             0-2
+  Sun Mar 19
+           Ascot United FC        v La Passe FC             0-1
+  Sat Sep 30
+           Anse Réunion FC        v Saint Michel United FC  2-2
+
+▪ Matchday 3
+  Fri Mar 24
+           Saint Michel United FC v Ascot United FC         4-0
+  Sat Mar 25
+           Rovers FC              v Anse Réunion FC         0-1
+           La Passe FC            v Sunshine SC             2-0
+  Sun Mar 26
+           Red Star FC            v St Louis FC             2-1
+
+▪ Matchday 4
+  Sat Apr 1
+           Anse Réunion FC        v Red Star FC             2-4
+           Sunshine SC            v Ascot United FC         2-0
+  Fri Sep 22
+           Saint Michel United FC v Rovers FC               2-3
+  Sun Oct 1
+           St Louis FC            v La Passe FC             2-2
+
+▪ Matchday 5
+  Fri Apr 14
+           Rovers FC              v Red Star FC             0-3
+  Sat Apr 15
+           Anse Réunion FC        v Sunshine SC             2-0
+           Saint Michel United FC v La Passe FC             1-0
+  Sun Apr 16
+           St Louis FC            v Ascot United FC         6-1
+
+▪ Matchday 6
+  Fri Apr 28
+           Saint Michel United FC v Anse Réunion FC         7-1
+  Sat Apr 29
+           St Louis FC            v Rovers FC               6-0
+           La Passe FC            v Ascot United FC         2-1
+  Sun Apr 30
+           Red Star FC            v Sunshine SC             0-0
+
+▪ Matchday 7
+  Fri May 5
+           Sunshine SC            v Rovers FC               1-2
+  Sat May 6
+           La Passe FC            v Red Star FC             1-1
+           Ascot United FC        v Anse Réunion FC         1-1
+  Sun May 7
+           Saint Michel United FC v St Louis FC             3-0
+
+▪ Matchday 8
+  Fri May 12
+           St Louis FC            v Red Star FC             2-1
+  Sat May 13
+           Ascot United FC        v Saint Michel United FC  0-2
+           Anse Réunion FC        v Rovers FC               4-2
+  Sun May 14
+           Sunshine SC            v La Passe FC             1-0
+
+▪ Matchday 9
+  Fri May 19
+           Red Star FC            v Anse Réunion FC         1-0
+  Sat May 20
+           Rovers FC              v Saint Michel United FC  1-9
+           La Passe FC            v St Louis FC             0-0
+  Sun May 21
+           Ascot United FC        v Sunshine SC             0-3
+
+▪ Matchday 10
+  Fri May 26
+           Saint Michel United FC v Red Star FC             2-3
+  Sat May 27
+           Anse Réunion FC        v La Passe FC             0-1
+           St Louis FC            v Sunshine SC             1-2
+  Sun May 28
+           Rovers FC              v Ascot United FC         2-1
+
+▪ Matchday 11
+  Fri Jun 2
+           Ascot United FC        v St Louis FC             2-2
+  Sat Jun 3
+           La Passe FC            v Saint Michel United FC  1-0
+           Red Star FC            v Rovers FC               1-0
+  Sun Jun 4
+           Sunshine SC            v Anse Réunion FC         0-1
+
+▪ Matchday 12
+  Fri Jun 9
+           Ascot United FC        v Red Star FC             1-1
+  Sat Jun 10
+           Sunshine SC            v Saint Michel United FC  0-0
+           Anse Réunion FC        v St Louis FC             1-1
+  Sun Jun 11
+           Rovers FC              v La Passe FC             0-8
+
+▪ Matchday 13
+  Fri Jun 16
+           St Louis FC            v Saint Michel United FC  4-2
+  Sat Jun 17
+           Anse Réunion FC        v Ascot United FC         2-3
+           Red Star FC            v La Passe FC             2-2
+  Sun Jun 18
+           Rovers FC              v Sunshine SC             1-2
+
+▪ Matchday 14
+  Fri Jun 23
+           Rovers FC              v St Louis FC             0-3
+  Sat Jun 24
+           Sunshine SC            v Red Star FC             2-4
+           Anse Réunion FC        v Saint Michel United FC  2-1
+  Sun Jun 25
+           Ascot United FC        v La Passe FC             1-1
+
+▪ Matchday 15
+  Fri Jun 30
+           Rovers FC              v Anse Réunion FC         0-3
+  Sat Jul 1
+           Red Star FC            v St Louis FC             5-1
+  Sat Oct 14
+           La Passe FC            v Sunshine SC             0-3
+  Fri Oct 20
+           Saint Michel United FC v Ascot United FC         2-1
+
+▪ Matchday 16
+  Fri Jul 7
+           Sunshine SC            v Ascot United FC         1-0
+  Sat Jul 8
+           Saint Michel United FC v Rovers FC               2-0
+           Anse Réunion FC        v Red Star FC             0-0
+  Sun Jul 9
+           St Louis FC            v La Passe FC             2-2
+
+▪ Matchday 17
+  Fri Jul 21
+           Saint Michel United FC v La Passe FC             1-1
+  Sat Jul 22
+           St Louis FC            v Ascot United FC         1-0
+           Anse Réunion FC        v Sunshine SC             3-3
+  Sun Jul 23
+           Rovers FC              v Red Star FC             2-1
+
+▪ Matchday 18
+  Fri Jul 28
+           Red Star FC            v Ascot United FC         6-0
+  Sat Jul 29
+           Sunshine SC            v Saint Michel United FC  0-1
+           La Passe FC            v Rovers FC               2-1
+  Sun Jul 30
+           St Louis FC            v Anse Réunion FC         0-0
+
+▪ Matchday 19
+  Fri Aug 4
+           St Louis FC            v Rovers FC               1-0
+  Sat Aug 5
+           Red Star FC            v Sunshine SC             0-1
+           La Passe FC            v Ascot United FC         1-1
+  Sun Aug 6
+           Saint Michel United FC v Anse Réunion FC         2-1
+
+▪ Matchday 20
+  Fri Aug 11
+           Sunshine SC            v La Passe FC             1-0
+  Sat Aug 12
+           Anse Réunion FC        v Rovers FC               2-0
+           Ascot United FC        v Saint Michel United FC  0-3
+  Sun Aug 13
+           St Louis FC            v Red Star FC             0-0
+
+▪ Matchday 21
+  Fri Aug 18
+           Ascot United FC        v Sunshine SC             1-2
+  Sat Aug 19
+           Red Star FC            v Anse Réunion FC         1-2
+  Sun Aug 20
+           Rovers FC              v Saint Michel United FC  0-4
+  Sat Oct 28
+           La Passe FC            v St Louis FC             1-0
+
+▪ Matchday 22
+  Fri Aug 25
+           Rovers FC              v Ascot United FC         1-7
+  Sat Aug 26
+           Saint Michel United FC v Red Star FC             1-0
+  Sun Aug 27
+           St Louis FC            v Sunshine SC             1-1
+           Anse Réunion FC        v La Passe FC             2-1
+
+▪ Matchday 23
+  Fri Sep 1
+           Red Star FC            v Rovers FC               5-0
+  Sat Sep 2
+           La Passe FC            v Saint Michel United FC  0-2
+           Sunshine SC            v Anse Réunion FC         2-0
+  Sun Sep 3
+           Ascot United FC        v St Louis FC             1-1
+
+▪ Matchday 24
+  Fri Sep 8
+           Saint Michel United FC v Sunshine SC             1-2
+  Sat Sep 9
+           Anse Réunion FC        v St Louis FC             1-0
+           Ascot United FC        v Red Star FC             1-3
+  Sun Sep 10
+           Rovers FC              v La Passe FC             0-3
+
+▪ Matchday 25
+  Sat Sep 16
+           Saint Michel United FC v St Louis FC             3-1
+           Anse Réunion FC        v Ascot United FC         0-1
+  Sun Sep 17
+           Sunshine SC            v Rovers FC               3-0
+  Sat Sep 23
+           La Passe FC            v Red Star FC             0-0
+
+▪ Matchday 26
+  Sat Apr 8
+           La Passe FC            v Anse Réunion FC         0-1
+  Sat Sep 23
+           Sunshine SC            v St Louis FC             3-3
+  Sat Sep 30
+           Ascot United FC        v Rovers FC               1-0
+  Sat Oct 28
+           Red Star FC            v Saint Michel United FC  2-2
+
+▪ Matchday 27
+  Fri Oct 6
+           St Louis FC            v Anse Réunion FC         0-1
+  Sat Oct 7
+           La Passe FC            v Rovers FC               2-2
+           Red Star FC            v Ascot United FC         4-1
+  Sun Oct 8
+           Sunshine SC            v Saint Michel United FC  0-6
+
+▪ Matchday 28
+  Fri Oct 13
+           Ascot United FC        v Rovers FC               4-3
+  Sat Oct 14
+           Red Star FC            v Saint Michel United FC  0-0
+  Sat Oct 21
+           La Passe FC            v Anse Réunion FC         3-1
+           Sunshine SC            v St Louis FC             2-2

@@ -1,0 +1,274 @@
+= Seychelles | Premier League 2019/2020
+
+# Date       Wed Aug 28 2019 - Tue Aug 11 2020 (349d)
+# Teams      13
+# Matches    133
+# Stages     Seypearl Premier League (132)  Promotion/Relegation Playoff (1)
+# Source     https://www.rsssf.org/tabless/sey2020.html
+# Left out   Anse Réunion FC v Foresters FC  2019-10-26 (abandoned)
+
+
+▪ Seypearl Premier League, Matchday 1
+  Wed Aug 28 2019
+           Victoria City              v Saint Louis Suns United FC  1-4
+  Thu Aug 29
+           Saint Michel United FC     v Defence Forces FC           1-0
+  Fri Aug 30
+           Northern Dynamo FC         v Lightstars FC               0-2
+  Sat Aug 31
+           Revengers FC               v Au Cap FC                   1-1
+           Anse Réunion FC            v La Passe FC                 2-3
+           Foresters FC               v Côte d'Or FC                1-1
+
+▪ Seypearl Premier League, Matchday 2
+  Wed Sep 18
+           Foresters FC               v Au Cap FC                   7-1
+  Thu Sep 19
+           Northern Dynamo FC         v Defence Forces FC           3-1
+  Fri Sep 20
+           Saint Louis Suns United FC v La Passe FC                 1-3
+  Sat Sep 21
+           Victoria City              v Revengers FC                0-1
+           Anse Réunion FC            v Saint Michel United FC      0-2
+           Côte d'Or FC               v Lightstars FC               2-0
+
+▪ Seypearl Premier League, Matchday 3
+  Thu Sep 26
+           Defence Forces FC          v Foresters FC                3-4
+  Fri Sep 27
+           Northern Dynamo FC         v Victoria City               3-1
+  Sat Sep 28
+           Revengers FC               v Anse Réunion FC             1-2
+           La Passe FC                v Lightstars FC               1-0
+           Saint Michel United FC     v Saint Louis Suns United FC  1-0
+  Tue Oct 8
+           Au Cap FC                  v Côte d'Or FC                1-6
+
+▪ Seypearl Premier League, Matchday 4
+  Thu Oct 17
+           Foresters FC               v Victoria City               8-0
+  Fri Oct 18
+           Lightstars FC              v Au Cap FC                   4-1
+           Saint Louis Suns United FC v Revengers FC                5-2
+  Sat Oct 19
+           Northern Dynamo FC         v Anse Réunion FC             0-0
+           La Passe FC                v Saint Michel United FC      1-2
+           Côte d'Or FC               v Defence Forces FC           9-3
+
+▪ Seypearl Premier League, Matchday 5
+  Wed Oct 23
+           Defence Forces FC          v Lightstars FC               1-4
+  Thu Oct 24
+           Saint Louis Suns United FC v Northern Dynamo FC          2-3
+  Sat Oct 26
+           Revengers FC               v Saint Michel United FC      4-3
+           Au Cap FC                  v La Passe FC                 1-3
+  Wed Dec 18
+           Victoria City              v Côte d'Or FC                0-2 [awarded]
+  Sat Feb 1 2020
+           Anse Réunion FC            v Foresters FC                1-1
+
+▪ Seypearl Premier League, Matchday 6
+  Wed Oct 30 2019
+           Saint Michel United FC     v Northern Dynamo FC          4-1
+  Thu Oct 31
+           Defence Forces FC          v Au Cap FC                   9-1
+  Sat Nov 2
+           Foresters FC               v Saint Louis Suns United FC  1-1
+           La Passe FC                v Revengers FC                6-0
+           Lightstars FC              v Victoria City               4-1
+  Sat Dec 14
+           Côte d'Or FC               v Anse Réunion FC             5-0
+
+▪ Seypearl Premier League, Matchday 7
+  Wed Nov 6
+           Victoria City              v Au Cap FC                   3-1
+  Thu Nov 7
+           Saint Michel United FC     v Foresters FC                1-2
+  Fri Nov 8
+           Northern Dynamo FC         v Revengers FC                0-0
+  Sat Nov 9
+           Anse Réunion FC            v Lightstars FC               2-0
+           Côte d'Or FC               v Saint Louis Suns United FC  1-1
+           Defence Forces FC          v La Passe FC                 0-0
+
+▪ Seypearl Premier League, Matchday 8
+  Thu Nov 14
+           Victoria City              v Defence Forces FC           0-8
+  Fri Nov 15
+           Au Cap FC                  v Anse Réunion FC             0-4
+           Revengers FC               v Foresters FC                1-3
+  Sat Nov 16
+           Lightstars FC              v Saint Louis Suns United FC  0-1
+           La Passe FC                v Northern Dynamo FC          2-1
+           Saint Michel United FC     v Côte d'Or FC                4-1
+
+▪ Seypearl Premier League, Matchday 9
+  Wed Nov 20
+           Saint Louis Suns United FC v Au Cap FC                   5-0
+  Thu Nov 21
+           Saint Michel United FC     v Lightstars FC               1-0
+  Fri Nov 22
+           Victoria City              v La Passe FC                 1-6
+  Sat Nov 23
+           Foresters FC               v Northern Dynamo FC          2-2
+           Côte d'Or FC               v Revengers FC                2-3
+           Anse Réunion FC            v Defence Forces FC           0-3
+
+▪ Seypearl Premier League, Matchday 10
+  Thu Nov 28
+           Northern Dynamo FC         v Côte d'Or FC                1-1
+  Fri Nov 29
+           Victoria City              v Anse Réunion FC             0-5
+  Sat Nov 30
+           Revengers FC               v Lightstars FC               0-3
+           Au Cap FC                  v Saint Michel United FC      1-2
+  Sat Dec 14
+           La Passe FC                v Foresters FC                1-2
+  Fri Feb 14 2020
+           Defence Forces FC          v Saint Louis Suns United FC  0-2 [awarded]
+
+▪ Seypearl Premier League, Matchday 11
+  Wed Dec 4 2019
+           Au Cap FC                  v Northern Dynamo FC          1-9
+  Thu Dec 5
+           Saint Michel United FC     v Victoria City               11-0
+  Fri Dec 6
+           Saint Louis Suns United FC v Anse Réunion FC             0-0
+  Sat Dec 7
+           La Passe FC                v Côte d'Or FC                0-1
+           Lightstars FC              v Foresters FC                2-3
+           Defence Forces FC          v Revengers FC                3-1
+
+▪ Seypearl Premier League, Matchday 12
+  Wed Dec 11
+           Saint Louis Suns United FC v Victoria City               8-0
+  Thu Dec 12
+           Defence Forces FC          v Saint Michel United FC      6-2
+  Fri Dec 13
+           Lightstars FC              v Northern Dynamo FC          0-2
+  Sat Dec 14
+           Au Cap FC                  v Revengers FC                4-6
+  Fri Feb 7 2020
+           Côte d'Or FC               v Foresters FC                1-1
+  Sat Jul 11
+           La Passe FC                v Anse Réunion FC             4-3
+
+▪ Seypearl Premier League, Matchday 13
+  Sat Jan 18
+           Northern Dynamo FC         v Au Cap FC                   5-0
+           Victoria City              v Saint Michel United FC      0-2 [awarded]
+  Fri Jan 31
+           Côte d'Or FC               v La Passe FC                 2-2
+  Sat Feb 15
+           Foresters FC               v Lightstars FC               2-3
+  Tue Jun 30
+           Revengers FC               v Defence Forces FC           2-0 [awarded]
+  Sat Jul 18
+           Anse Réunion FC            v Saint Louis Suns United FC  2-2
+
+▪ Seypearl Premier League, Matchday 14
+  Sat Jan 25
+           Defence Forces FC          v Northern Dynamo FC          4-1
+           Revengers FC               v Victoria City               2-0 [awarded]
+  Sun Feb 16
+           Saint Michel United FC     v Anse Réunion FC             1-0
+  Wed Feb 19
+           Au Cap FC                  v Foresters FC                1-8
+  Fri Feb 21
+           La Passe FC                v Saint Louis Suns United FC  1-2
+  Sat Jul 18
+           Lightstars FC              v Côte d'Or FC                0-0
+
+▪ Seypearl Premier League, Matchday 15
+  Thu Feb 27
+           Au Cap FC                  v Lightstars FC               0-13
+  Fri Feb 28
+           Saint Michel United FC     v La Passe FC                 2-0
+  Sat Feb 29
+           Defence Forces FC          v Côte d'Or FC                1-4
+           Victoria City              v Foresters FC                0-2 [awarded]
+  Tue Jun 30
+           Anse Réunion FC            v Northern Dynamo FC          2-0 [awarded]
+  Sat Aug 8
+           Revengers FC               v Saint Louis Suns United FC  0-7
+
+▪ Seypearl Premier League, Matchday 16
+  Wed Mar 4
+           Saint Michel United FC     v Revengers FC                5-0
+  Thu Mar 5
+           Foresters FC               v Anse Réunion FC             2-2
+           Côte d'Or FC               v Victoria City               2-0 [awarded]
+  Sat Mar 7
+           Northern Dynamo FC         v Saint Louis Suns United FC  1-2
+           La Passe FC                v Au Cap FC                   8-1
+           Lightstars FC              v Defence Forces FC           2-2
+
+▪ Seypearl Premier League, Matchday 17
+  Thu Mar 12
+           Northern Dynamo FC         v Saint Michel United FC      1-0
+  Fri Mar 13
+           Saint Louis Suns United FC v Foresters FC                1-3
+           Victoria City              v Lightstars FC               0-2 [awarded]
+  Sat Mar 14
+           Revengers FC               v La Passe FC                 0-1
+           Anse Réunion FC            v Côte d'Or FC                1-2
+           Au Cap FC                  v Defence Forces FC           0-8
+
+▪ Seypearl Premier League, Matchday 18
+  Tue Jun 30
+           Au Cap FC                  v Victoria City               2-0 [awarded]
+           Foresters FC               v Saint Michel United FC      2-0 [awarded]
+           Revengers FC               v Northern Dynamo FC          2-0 [awarded]
+           La Passe FC                v Defence Forces FC           2-0 [awarded]
+  Wed Jul 15
+           Lightstars FC              v Anse Réunion FC             4-1
+  Wed Jul 22
+           Saint Louis Suns United FC v Côte d'Or FC                3-0
+
+▪ Seypearl Premier League, Matchday 19
+  Tue Jun 30
+           Defence Forces FC          v Victoria City               2-0 [awarded]
+           Anse Réunion FC            v Au Cap FC                   2-0 [awarded]
+           Northern Dynamo FC         v La Passe FC                 0-2 [awarded]
+           Côte d'Or FC               v Saint Michel United FC      2-0 [awarded]
+  Sat Jul 18
+           Foresters FC               v Revengers FC                1-1
+  Fri Jul 31
+           Saint Louis Suns United FC v Lightstars FC               0-2
+
+▪ Seypearl Premier League, Matchday 20
+  Tue Jun 30
+           Au Cap FC                  v Saint Louis Suns United FC  0-2 [awarded]
+           Lightstars FC              v Saint Michel United FC      2-0 [awarded]
+           La Passe FC                v Victoria City               2-0 [awarded]
+           Northern Dynamo FC         v Foresters FC                0-2 [awarded]
+           Defence Forces FC          v Anse Réunion FC             0-2 [awarded]
+  Sat Aug 1
+           Revengers FC               v Côte d'Or FC                0-5
+
+▪ Seypearl Premier League, Matchday 21
+  Tue Jun 30
+           Côte d'Or FC               v Northern Dynamo FC          2-0 [awarded]
+           Anse Réunion FC            v Victoria City               2-0 [awarded]
+           Saint Michel United FC     v Au Cap FC                   0-0 [awarded]
+           Saint Louis Suns United FC v Defence Forces FC           2-0 [awarded]
+  Wed Jul 8
+           Lightstars FC              v Revengers FC                4-0
+  Sat Aug 1
+           Foresters FC               v La Passe FC                 2-4
+
+▪ Seypearl Premier League, Matchday 22
+  Tue Jun 30
+           Foresters FC               v Defence Forces FC           2-0 [awarded]
+           Victoria City              v Northern Dynamo FC          0-2 [awarded]
+           Saint Louis Suns United FC v Saint Michel United FC      2-0 [awarded]
+           Côte d'Or FC               v Au Cap FC                   2-0 [awarded]
+  Wed Aug 5
+           Anse Réunion FC            v Revengers FC                3-0
+  Fri Aug 7
+           Lightstars FC              v La Passe FC                 1-1
+
+▪ Promotion/Relegation Playoff
+  Tue Aug 11
+           Au Cap FC                  v Bosco FC                    0-3
