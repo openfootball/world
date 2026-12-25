@@ -1,0 +1,382 @@
+= Zimbabwe | Premier Soccer League 2016
+
+# Date       Fri Apr 01 2016 - Sat Nov 26 2016 (239d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesz/zimb2016.html
+
+
+▪ Matchday 1
+  Fri Apr 1 2016
+           How Mine           v Bulawayo City       2-2
+  Sat Apr 2
+           Chicken Inn        v Dynamos             3-0
+           FC Platinum        v Tsholotsho Pirates  2-1
+           ZPC Kariba FC      v Border Strikers     2-0
+  Sun Apr 3
+           Hwange             v Highlanders         0-3
+           CAPS United        v Chapungu United     3-0
+           Triangle United FC v Harare City         1-0
+           Mutare City Rovers v Ngezi Platinum      0-3
+
+▪ Matchday 2
+  Fri Apr 8
+           Harare City        v Mutare City Rovers  4-1
+  Sat Apr 9
+           Bulawayo City      v Tsholotsho Pirates  0-1
+           Chapungu United    v Hwange              2-0
+           Dynamos            v Triangle United FC  0-0
+           How Mine           v ZPC Kariba FC       2-0
+  Sun Apr 10
+           Ngezi Platinum     v CAPS United         1-1
+           Border Strikers    v Chicken Inn         0-1
+           Highlanders        v FC Platinum         1-2
+
+▪ Matchday 3
+  Sat Apr 23
+           Chicken Inn        v How Mine            0-0
+           ZPC Kariba FC      v Bulawayo City       1-1
+           FC Platinum        v Chapungu United     1-0
+  Sun Apr 24
+           Mutare City Rovers v Dynamos             1-2
+           Tsholotsho Pirates v Highlanders         1-2
+           CAPS United        v Harare City         2-1
+           Triangle United FC v Border Strikers     1-0
+           Hwange             v Ngezi Platinum      2-0
+
+▪ Matchday 4
+  Sat Apr 30
+           Harare City        v Hwange              4-1
+           Chapungu United    v Tsholotsho Pirates  1-1
+           How Mine           v Triangle United FC  2-0
+           ZPC Kariba FC      v Chicken Inn         1-0
+  Sun May 1
+           Dynamos            v CAPS United         0-1
+           Bulawayo City      v Highlanders         1-1
+  Mon May 2
+           Border Strikers    v Mutare City Rovers  0-1
+           Ngezi Platinum     v FC Platinum         0-1
+
+▪ Matchday 5
+  Sat May 7
+           FC Platinum        v Harare City         0-0
+           Chicken Inn        v Bulawayo City       0-1
+           Tsholotsho Pirates v Ngezi Platinum      0-2
+  Sun May 8
+           Mutare City Rovers v How Mine            1-0
+           CAPS United        v Border Strikers     1-0
+           Hwange             v Dynamos             0-0
+           Triangle United FC v ZPC Kariba FC       2-2
+           Highlanders        v Chapungu United     1-0
+
+▪ Matchday 6
+  Fri May 13
+           Chicken Inn        v Triangle United FC  1-2
+  Sat May 14
+           Harare City        v Tsholotsho Pirates  0-1
+           How Mine           v CAPS United         2-1
+           Ngezi Platinum     v Highlanders         1-4
+           ZPC Kariba FC      v Mutare City Rovers  2-0
+  Sun May 15
+           Border Strikers    v Hwange              0-1
+           Bulawayo City      v Chapungu United     1-1
+           Dynamos            v FC Platinum         0-1
+
+▪ Matchday 7
+  Sat May 21
+           Tsholotsho Pirates v Dynamos             0-1
+           CAPS United        v ZPC Kariba FC       2-2
+           FC Platinum        v Border Strikers     3-0
+           Chapungu United    v Ngezi Platinum      1-1
+  Sun May 22
+           Highlanders        v Harare City         1-1
+           Hwange             v How Mine            2-0
+           Triangle United FC v Bulawayo City       1-1
+           Mutare City Rovers v Chicken Inn         1-3
+
+▪ Matchday 8
+  Wed May 25
+           Chicken Inn        v CAPS United         1-2
+           Triangle United FC v Mutare City Rovers  3-1
+           Border Strikers    v Tsholotsho Pirates  1-0
+           Bulawayo City      v Ngezi Platinum      1-0
+           ZPC Kariba FC      v Hwange              1-0
+  Thu May 26
+           How Mine           v FC Platinum         0-0
+  Fri May 27
+           Harare City        v Chapungu United     0-0
+  Sat May 28
+           Dynamos            v Highlanders         0-2
+
+▪ Matchday 9
+  Sat Jun 11
+           FC Platinum        v ZPC Kariba FC       1-2
+           Chapungu United    v Dynamos             1-2
+           Tsholotsho Pirates v How Mine            1-1
+  Sun Jun 12
+           CAPS United        v Triangle United FC  0-0
+           Mutare City Rovers v Bulawayo City       0-1
+           Ngezi Platinum     v Harare City         1-2
+  Wed Jun 22
+           Highlanders        v Border Strikers     2-0
+  Wed Jun 29
+           Hwange             v Chicken Inn         0-0
+
+▪ Matchday 10
+  Sat Jun 18
+           Bulawayo City      v Harare City         0-2
+           ZPC Kariba FC      v Tsholotsho Pirates  1-0
+  Sun Jun 19
+           Dynamos            v Ngezi Platinum      2-0
+           How Mine           v Highlanders         0-2
+           Mutare City Rovers v CAPS United         0-2
+           Border Strikers    v Chapungu United     1-2
+           Triangle United FC v Hwange              0-1
+  Sat Jul 23
+           Chicken Inn        v FC Platinum         0-1
+
+▪ Matchday 11
+  Fri Jun 24
+           Chapungu United    v How Mine            2-2
+  Sat Jun 25
+           Harare City        v Dynamos             0-2
+           FC Platinum        v Triangle United FC  2-0
+           Tsholotsho Pirates v Chicken Inn         0-1
+           Ngezi Platinum     v Border Strikers     1-0
+  Sun Jun 26
+           Highlanders        v ZPC Kariba FC       1-0
+           CAPS United        v Bulawayo City       2-1
+           Hwange             v Mutare City Rovers  0-1
+
+▪ Matchday 12
+  Sat Jul 2
+           Bulawayo City      v Dynamos             0-1
+           ZPC Kariba FC      v Chapungu United     0-0
+           How Mine           v Ngezi Platinum      1-2
+  Sun Jul 3
+           Chicken Inn        v Highlanders         2-0
+           CAPS United        v Hwange              1-1
+           Mutare City Rovers v FC Platinum         1-2
+           Border Strikers    v Harare City         1-0
+           Triangle United FC v Tsholotsho Pirates  1-0
+
+▪ Matchday 13
+  Sat Jul 9
+           FC Platinum        v CAPS United         0-0
+           Ngezi Platinum     v ZPC Kariba FC       1-0
+           Chapungu United    v Chicken Inn         2-1
+           Harare City        v How Mine            0-0
+  Sun Jul 10
+           Dynamos            v Border Strikers     2-0
+           Hwange             v Bulawayo City       0-1
+  Wed Jul 27
+           Tsholotsho Pirates v Mutare City Rovers  1-1
+           Highlanders        v Triangle United FC  0-0
+
+▪ Matchday 14
+  Wed Jul 13
+           Bulawayo City      v Border Strikers     1-0
+           Chicken Inn        v Ngezi Platinum      0-0
+           Hwange             v FC Platinum         2-1
+           ZPC Kariba FC      v Harare City         0-1
+           CAPS United        v Tsholotsho Pirates  2-0
+           Triangle United FC v Chapungu United     1-0
+  Thu Jul 14
+           How Mine           v Dynamos             0-0
+           Mutare City Rovers v Highlanders         0-0
+
+▪ Matchday 15
+  Sat Jul 16
+           Ngezi Platinum     v Triangle United FC  3-1
+           Tsholotsho Pirates v Hwange              3-0
+           Harare City        v Chicken Inn         1-1
+  Sun Jul 17
+           Highlanders        v CAPS United         1-0
+           Dynamos            v ZPC Kariba FC       0-0
+           Border Strikers    v How Mine            0-2
+           FC Platinum        v Bulawayo City       1-0
+           Chapungu United    v Mutare City Rovers  2-0
+
+▪ Matchday 16
+  Sat Jul 30
+           ZPC Kariba FC      v Dynamos             0-0
+           Bulawayo City      v FC Platinum         0-1
+           Mutare City Rovers v Chapungu United     0-0
+           How Mine           v Border Strikers     1-1
+  Sun Jul 31
+           CAPS United        v Highlanders         1-0
+           Chicken Inn        v Harare City         2-0
+           Triangle United FC v Ngezi Platinum      0-0
+           Hwange             v Tsholotsho Pirates  1-0
+
+▪ Matchday 17
+  Wed Aug 3
+           Border Strikers    v Bulawayo City       0-1
+           Chapungu United    v Triangle United FC  1-0
+           FC Platinum        v Hwange              1-1
+           Harare City        v ZPC Kariba FC       2-0
+           Ngezi Platinum     v Chicken Inn         2-1
+           Tsholotsho Pirates v CAPS United         0-1
+  Thu Aug 4
+           Dynamos            v How Mine            0-0
+           Highlanders        v Mutare City Rovers  1-2
+
+▪ Matchday 18
+  Sat Aug 6
+           Bulawayo City      v Hwange              0-0
+           CAPS United        v FC Platinum         0-0
+           Chicken Inn        v Chapungu United     0-0
+           ZPC Kariba FC      v Ngezi Platinum      0-0
+  Sun Aug 7
+           Border Strikers    v Dynamos             2-1
+           How Mine           v Harare City         1-0
+           Mutare City Rovers v Tsholotsho Pirates  3-3
+           Triangle United FC v Highlanders         2-1
+
+▪ Matchday 19
+  Sat Aug 13
+           FC Platinum        v Mutare City Rovers  1-1
+           Harare City        v Border Strikers     2-0
+           Tsholotsho Pirates v Triangle United FC  0-1
+           Chapungu United    v ZPC Kariba FC       0-1
+           Ngezi Platinum     v How Mine            0-2
+  Sun Aug 14
+           Highlanders        v Chicken Inn         1-1
+           Dynamos            v Bulawayo City       1-1
+           Hwange             v CAPS United         0-0
+
+▪ Matchday 20
+  Sat Aug 20
+           ZPC Kariba FC      v Highlanders         1-0
+           How Mine           v Chapungu United     1-1
+           Mutare City Rovers v Hwange              2-1
+  Sun Aug 21
+           Dynamos            v Harare City         2-1
+           Bulawayo City      v CAPS United         3-1
+           Triangle United FC v FC Platinum         1-2
+           Border Strikers    v Ngezi Platinum      2-0
+           Chicken Inn        v Tsholotsho Pirates  1-0
+
+▪ Matchday 21
+  Fri Aug 26
+           Harare City        v Bulawayo City       2-1
+  Sat Aug 27
+           CAPS United        v Mutare City Rovers  4-1
+           FC Platinum        v Chicken Inn         1-1
+           Chapungu United    v Border Strikers     3-0
+           Tsholotsho Pirates v ZPC Kariba FC       1-2
+  Sun Aug 28
+           Ngezi Platinum     v Dynamos             0-0
+           Highlanders        v How Mine            2-0
+           Hwange             v Triangle United FC  5-3
+
+▪ Matchday 22
+  Sat Sep 3
+           ZPC Kariba FC      v FC Platinum         1-1
+           Bulawayo City      v Mutare City Rovers  1-0
+           How Mine           v Tsholotsho Pirates  1-2
+           Harare City        v Ngezi Platinum      1-0
+  Sun Sep 4
+           Triangle United FC v CAPS United         1-2
+           Dynamos            v Chapungu United     1-0
+           Border Strikers    v Highlanders         1-2
+  Thu Sep 8
+           Chicken Inn        v Hwange              1-0
+
+▪ Matchday 23
+  Fri Sep 9
+           Chapungu United    v Harare City         2-1
+  Sat Sep 10
+           FC Platinum        v How Mine            1-0
+           Tsholotsho Pirates v Border Strikers     1-0
+           Ngezi Platinum     v Bulawayo City       1-0
+  Sun Sep 11
+           Highlanders        v Dynamos             2-1
+           CAPS United        v Chicken Inn         1-0
+           Mutare City Rovers v Triangle United FC  2-0
+           Hwange             v ZPC Kariba FC       1-1
+
+▪ Matchday 24
+  Wed Sep 21
+           Ngezi Platinum     v Chapungu United     2-0
+           ZPC Kariba FC      v CAPS United         0-0
+           Border Strikers    v FC Platinum         0-0
+           Bulawayo City      v Triangle United FC  1-2
+           Dynamos            v Tsholotsho Pirates  2-0
+  Thu Sep 22
+           Chicken Inn        v Mutare City Rovers  2-0
+           Harare City        v Highlanders         0-1
+           How Mine           v Hwange              2-0
+
+▪ Matchday 25
+  Sat Sep 24
+           FC Platinum        v Dynamos             2-0
+           Chapungu United    v Bulawayo City       0-0
+  Sun Sep 25
+           Highlanders        v Ngezi Platinum      2-1
+           CAPS United        v How Mine            3-2
+           Triangle United FC v Chicken Inn         1-1
+           Mutare City Rovers v ZPC Kariba FC       0-0
+           Hwange             v Border Strikers     2-0
+  Mon Sep 26
+           Tsholotsho Pirates v Harare City         0-2
+
+▪ Matchday 26
+  Sat Oct 8
+           Chapungu United    v Highlanders         0-1
+           Harare City        v FC Platinum         2-1
+           How Mine           v Mutare City Rovers  0-0
+           ZPC Kariba FC      v Triangle United FC  1-0
+           Ngezi Platinum     v Tsholotsho Pirates  1-1
+  Sun Oct 9
+           Dynamos            v Hwange              1-1
+           Border Strikers    v CAPS United         1-3
+           Bulawayo City      v Chicken Inn         1-0
+
+▪ Matchday 27
+  Sat Oct 15
+           FC Platinum        v Ngezi Platinum      1-1
+           Mutare City Rovers v Border Strikers     3-0
+           Chicken Inn        v ZPC Kariba FC       2-0
+           Tsholotsho Pirates v Chapungu United     2-1
+  Sun Oct 16
+           CAPS United        v Dynamos             3-3
+           Highlanders        v Bulawayo City       3-1
+           Hwange             v Harare City         2-1
+           Triangle United FC v How Mine            1-2
+
+▪ Matchday 28
+  Sat Oct 29
+           Harare City        v CAPS United         0-1
+           Chapungu United    v FC Platinum         0-2
+           Ngezi Platinum     v Hwange              3-0
+           Highlanders        v Tsholotsho Pirates  1-2
+  Sun Oct 30
+           Dynamos            v Mutare City Rovers  2-0
+           Border Strikers    v Triangle United FC  0-0
+           Bulawayo City      v ZPC Kariba FC       3-1
+           How Mine           v Chicken Inn         0-1
+
+▪ Matchday 29
+  Sat Nov 19
+           Tsholotsho Pirates v Bulawayo City       1-2
+           ZPC Kariba FC      v How Mine            0-0
+           Mutare City Rovers v Harare City         2-2
+  Sun Nov 20
+           FC Platinum        v Highlanders         3-0
+           CAPS United        v Ngezi Platinum      1-0
+           Hwange             v Chapungu United     0-0
+           Chicken Inn        v Border Strikers     1-0
+           Triangle United FC v Dynamos             0-1
+
+▪ Matchday 30
+  Fri Nov 25
+           Bulawayo City      v How Mine            0-1
+           Harare City        v Triangle United FC  0-2
+  Sat Nov 26
+           Dynamos            v Chicken Inn         2-3
+           Highlanders        v Hwange              3-0
+           Chapungu United    v CAPS United         0-1
+           Tsholotsho Pirates v FC Platinum         0-3
+           Ngezi Platinum     v Mutare City Rovers  2-0
+           Border Strikers    v ZPC Kariba FC       0-1

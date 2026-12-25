@@ -1,0 +1,382 @@
+= Zimbabwe | Premier Soccer League 2014
+
+# Date       Sat Apr 05 2014 - Sun Nov 23 2014 (232d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesz/zimb2014.html
+
+
+▪ Matchday 1
+  Sat Apr 5 2014
+           Bantu Rovers       v Black Rhinos        0-1
+           Chapungu United    v Highlanders         0-0
+           Chicken Inn        v Harare City         3-0
+           Chiredzi FC        v FC Platinum         1-1
+  Sun Apr 6
+           CAPS United        v ZPC Kariba FC       1-1
+           Hwange             v Buffaloes           5-1
+           How Mine           v Dynamos             0-1
+           Shabanie Mine      v Triangle United FC  3-1
+
+▪ Matchday 2
+  Sat Apr 12
+           How Mine           v Bantu Rovers        1-3
+           FC Platinum        v Hwange              2-3
+           Harare City        v CAPS United         1-2
+  Sun Apr 13
+           Highlanders        v Shabanie Mine       4-1
+           Buffaloes          v Chicken Inn         2-0
+           Triangle United FC v Chiredzi FC         3-1
+           Dynamos            v ZPC Kariba FC       0-1
+           Black Rhinos       v Chapungu United     0-1
+
+▪ Matchday 3
+  Sun Apr 20
+           Hwange             v Triangle United FC  1-1
+           Shabanie Mine      v Black Rhinos        2-0
+           CAPS United        v Buffaloes           0-0
+           Chapungu United    v How Mine            2-2
+  Mon Apr 21
+           Chiredzi FC        v Highlanders         0-3
+           Bantu Rovers       v Dynamos             1-3
+           ZPC Kariba FC      v Harare City         1-0
+           Chicken Inn        v FC Platinum         2-2
+
+▪ Matchday 4
+  Fri Apr 25
+           How Mine           v Shabanie Mine       2-1
+  Sat Apr 26
+           FC Platinum        v CAPS United         2-1
+           Black Rhinos       v Chiredzi FC         2-1
+           Bantu Rovers       v Chapungu United     2-0
+  Sun Apr 27
+           Highlanders        v Hwange              1-1
+           Triangle United FC v Chicken Inn         1-1
+           Dynamos            v Harare City         3-1
+           Buffaloes          v ZPC Kariba FC       0-0
+
+▪ Matchday 5
+  Wed Apr 30
+           Shabanie Mine      v Bantu Rovers        1-0
+           Chiredzi FC        v How Mine            1-2
+           ZPC Kariba FC      v FC Platinum         0-0
+           Harare City        v Buffaloes           0-1
+  Thu May 1
+           Hwange             v Black Rhinos        1-0
+           CAPS United        v Triangle United FC  2-1
+           Chapungu United    v Dynamos             1-0
+           Chicken Inn        v Highlanders         1-1
+
+▪ Matchday 6
+  Sat May 3
+           Bantu Rovers       v Chiredzi FC         0-2
+           How Mine           v Hwange              2-0
+           FC Platinum        v Harare City         2-1
+  Sun May 4
+           Chapungu United    v Shabanie Mine       1-1
+           Black Rhinos       v Chicken Inn         0-1
+           Dynamos            v Buffaloes           0-1
+           Highlanders        v CAPS United         4-0
+           Triangle United FC v ZPC Kariba FC       1-5
+
+▪ Matchday 7
+  Fri May 9
+           Harare City        v Triangle United FC  2-1
+  Sat May 10
+           CAPS United        v Black Rhinos        2-0
+           Chicken Inn        v How Mine            1-2
+           Chiredzi FC        v Chapungu United     0-0
+  Sun May 11
+           ZPC Kariba FC      v Highlanders         1-1
+           Shabanie Mine      v Dynamos             0-0
+           Buffaloes          v FC Platinum         1-0
+           Hwange             v Bantu Rovers        2-0
+
+▪ Matchday 8
+  Tue May 20
+           Bantu Rovers       v Chicken Inn         2-1
+  Wed May 21
+           How Mine           v CAPS United         2-0
+           Triangle United FC v Buffaloes           5-1
+           Chapungu United    v Hwange              1-1
+           Dynamos            v FC Platinum         1-0
+           Black Rhinos       v ZPC Kariba FC       0-0
+  Thu May 22
+           Shabanie Mine      v Chiredzi FC         3-0
+           Highlanders        v Harare City         1-0
+
+▪ Matchday 9
+  Sat May 24
+           FC Platinum        v Triangle United FC  4-0
+           ZPC Kariba FC      v How Mine            2-2
+           Chicken Inn        v Chapungu United     2-1
+  Sun May 25
+           Buffaloes          v Highlanders         1-3
+           Hwange             v Shabanie Mine       3-0
+           CAPS United        v Bantu Rovers        1-0
+           Chiredzi FC        v Dynamos             0-1
+  Mon May 26
+           Harare City        v Black Rhinos        3-1
+
+▪ Matchday 10
+  Fri Jun 6
+           Bantu Rovers       v ZPC Kariba FC       0-0
+  Sat Jun 7
+           How Mine           v Harare City         0-0
+           Chapungu United    v CAPS United         3-0
+           Black Rhinos       v Buffaloes           1-0
+           Chiredzi FC        v Hwange              1-1
+  Sun Jun 8
+           Highlanders        v FC Platinum         1-1
+           Dynamos            v Triangle United FC  1-0
+           Shabanie Mine      v Chicken Inn         1-1
+
+▪ Matchday 11
+  Thu Jun 12
+           Buffaloes          v How Mine            1-2
+  Sat Jun 14
+           ZPC Kariba FC      v Chapungu United     1-0
+           FC Platinum        v Black Rhinos        1-1
+           Chicken Inn        v Chiredzi FC         1-0
+  Sun Jun 15
+           CAPS United        v Shabanie Mine       3-0
+           Hwange             v Dynamos             1-0
+           Triangle United FC v Highlanders         1-1
+  Mon Jun 16
+           Harare City        v Bantu Rovers        4-1
+
+▪ Matchday 12
+  Fri Jun 20
+           Chapungu United    v Harare City         1-1
+  Sat Jun 21
+           Bantu Rovers       v Buffaloes           3-1
+           Black Rhinos       v Triangle United FC  0-0
+  Sun Jun 22
+           Chiredzi FC        v CAPS United         0-2
+           Dynamos            v Highlanders         1-0
+           Hwange             v Chicken Inn         0-1
+           How Mine           v FC Platinum         0-0
+           Shabanie Mine      v ZPC Kariba FC       1-1
+
+▪ Matchday 13
+  Sat Jun 28
+           FC Platinum        v Bantu Rovers        1-0
+           ZPC Kariba FC      v Chiredzi FC         1-1
+           Harare City        v Shabanie Mine       1-2
+           Chicken Inn        v Dynamos             0-0
+  Sun Jun 29
+           Triangle United FC v How Mine            2-1
+           Highlanders        v Black Rhinos        3-1
+           CAPS United        v Hwange              2-1
+           Buffaloes          v Chapungu United     2-0
+
+▪ Matchday 14
+  Thu Jul 3
+           Hwange             v ZPC Kariba FC       0-2
+  Sat Jul 5
+           Chicken Inn        v CAPS United         1-2
+           Chiredzi FC        v Harare City         1-2
+           Chapungu United    v FC Platinum         0-0
+  Sun Jul 6
+           How Mine           v Highlanders         1-2
+           Shabanie Mine      v Buffaloes           1-2
+           Dynamos            v Black Rhinos        2-1
+  Mon Jul 7
+           Bantu Rovers       v Triangle United FC  1-1
+
+▪ Matchday 15
+  Fri Jul 11
+           ZPC Kariba FC      v Chicken Inn         1-0
+  Sat Jul 12
+           Harare City        v Hwange              1-1
+           FC Platinum        v Shabanie Mine       2-1
+  Sun Jul 13
+           CAPS United        v Dynamos             1-1
+           Black Rhinos       v How Mine            1-0
+           Buffaloes          v Chiredzi FC         1-0
+           Triangle United FC v Chapungu United     1-0
+           Highlanders        v Bantu Rovers        4-2
+
+▪ Matchday 16
+  Fri Jul 25
+           How Mine           v Black Rhinos        0-1
+  Sat Jul 26
+           Chapungu United    v Triangle United FC  3-2
+           Chicken Inn        v ZPC Kariba FC       0-1
+  Sun Jul 27
+           Dynamos            v CAPS United         2-1
+           Chiredzi FC        v Buffaloes           2-1
+           Bantu Rovers       v Highlanders         0-0
+           Shabanie Mine      v FC Platinum         0-0
+           Hwange             v Harare City         2-0
+
+▪ Matchday 17
+  Fri Aug 1
+           Harare City        v Chiredzi FC         2-1
+  Sat Aug 2
+           ZPC Kariba FC      v Hwange              0-0
+           FC Platinum        v Chapungu United     0-0
+  Sun Aug 3
+           CAPS United        v Chicken Inn         1-0
+           Buffaloes          v Shabanie Mine       2-2
+           Highlanders        v How Mine            0-0
+           Black Rhinos       v Dynamos             0-0
+           Triangle United FC v Bantu Rovers        3-2
+
+▪ Matchday 18
+  Wed Aug 6
+           Bantu Rovers       v FC Platinum         1-1
+           Dynamos            v Chicken Inn         1-1
+           Chapungu United    v Buffaloes           2-1
+           How Mine           v Triangle United FC  0-2
+           Chiredzi FC        v ZPC Kariba FC       1-1
+           Shabanie Mine      v Harare City         2-2
+           Black Rhinos       v Highlanders         1-0
+  Thu Aug 7
+           Hwange             v CAPS United         2-1
+
+▪ Matchday 19
+  Sat Aug 9
+           Highlanders        v Dynamos             0-1
+           FC Platinum        v How Mine            2-1
+           Buffaloes          v Bantu Rovers        2-1
+           Harare City        v Chapungu United     1-0
+           Triangle United FC v Black Rhinos        0-0
+           ZPC Kariba FC      v Shabanie Mine       3-0
+  Sun Aug 10
+           CAPS United        v Chiredzi FC         3-0
+           Chicken Inn        v Hwange              1-0
+
+▪ Matchday 20
+  Wed Aug 20
+           Bantu Rovers       v Harare City         2-3
+           Chapungu United    v ZPC Kariba FC       3-0
+           Black Rhinos       v FC Platinum         0-1
+           How Mine           v Buffaloes           1-1
+           Chiredzi FC        v Chicken Inn         0-1
+           Shabanie Mine      v CAPS United         0-0
+  Thu Aug 21
+           Dynamos            v Hwange              1-1
+           Highlanders        v Triangle United FC  1-0
+
+▪ Matchday 21
+  Sat Aug 23
+           Harare City        v How Mine            3-0
+           Chicken Inn        v Shabanie Mine       2-0
+           ZPC Kariba FC      v Bantu Rovers        2-0
+  Sun Aug 24
+           Buffaloes          v Black Rhinos        2-2
+           Triangle United FC v Dynamos             1-2
+           Hwange             v Chiredzi FC         2-0
+           CAPS United        v Chapungu United     1-0
+           FC Platinum        v Highlanders         0-1
+
+▪ Matchday 22
+  Wed Sep 3
+           Dynamos            v Chiredzi FC         2-0
+           Highlanders        v Buffaloes           0-0
+           Triangle United FC v FC Platinum         2-0
+           Chapungu United    v Chicken Inn         3-1
+           Black Rhinos       v Harare City         1-0
+  Thu Sep 4
+           Shabanie Mine      v Hwange              2-0
+           Bantu Rovers       v CAPS United         0-0
+  Fri Sep 5
+           How Mine           v ZPC Kariba FC       3-2
+
+▪ Matchday 23
+  Sat Sep 20
+           Chicken Inn        v Bantu Rovers        2-1
+           FC Platinum        v Dynamos             0-0
+           Harare City        v Highlanders         1-0
+           Chiredzi FC        v Shabanie Mine       1-0
+           ZPC Kariba FC      v Black Rhinos        2-1
+  Sun Sep 21
+           CAPS United        v How Mine            0-0
+           Buffaloes          v Triangle United FC  1-0
+           Hwange             v Chapungu United     4-1
+
+▪ Matchday 24
+  Sat Sep 27
+           FC Platinum        v Buffaloes           2-1
+           How Mine           v Chicken Inn         1-1
+           Black Rhinos       v CAPS United         0-1
+           Chapungu United    v Chiredzi FC         3-0 [awarded]
+  Sun Sep 28
+           Dynamos            v Shabanie Mine       1-0
+           Highlanders        v ZPC Kariba FC       1-3
+           Triangle United FC v Harare City         1-2
+  Mon Sep 29
+           Bantu Rovers       v Hwange              0-0
+
+▪ Matchday 25
+  Sat Oct 11
+           ZPC Kariba FC      v Triangle United FC  1-0
+           Chicken Inn        v Black Rhinos        2-0
+           Chiredzi FC        v Bantu Rovers        0-1
+           Harare City        v FC Platinum         0-2
+  Sun Oct 12
+           Buffaloes          v Dynamos             0-1
+           CAPS United        v Highlanders         4-0
+           Shabanie Mine      v Chapungu United     1-0
+           Hwange             v How Mine            1-2
+
+▪ Matchday 26
+  Fri Oct 24
+           How Mine           v Chiredzi FC         0-0
+  Sat Oct 25
+           Bantu Rovers       v Shabanie Mine       1-4
+           Black Rhinos       v Hwange              1-1
+           FC Platinum        v ZPC Kariba FC       2-0
+  Sun Oct 26
+           Buffaloes          v Harare City         3-2
+           Triangle United FC v CAPS United         2-1
+           Dynamos            v Chapungu United     1-1
+           Highlanders        v Chicken Inn         0-1
+
+▪ Matchday 27
+  Wed Oct 29
+           Harare City        v Dynamos             3-5
+           Hwange             v Highlanders         3-1
+           ZPC Kariba FC      v Buffaloes           3-1
+           CAPS United        v FC Platinum         0-0
+           Shabanie Mine      v How Mine            1-3
+           Chicken Inn        v Triangle United FC  1-1
+           Chapungu United    v Bantu Rovers        2-3
+           Chiredzi FC        v Black Rhinos        1-2
+
+▪ Matchday 28
+  Sat Nov 1
+           Harare City        v ZPC Kariba FC       2-3
+           FC Platinum        v Chicken Inn         2-0
+  Sun Nov 2
+           Buffaloes          v CAPS United         1-2
+           Triangle United FC v Hwange              1-0
+           Dynamos            v Bantu Rovers        0-0
+           Black Rhinos       v Shabanie Mine       1-0
+           How Mine           v Chapungu United     0-0
+  Mon Nov 3
+           Highlanders        v Chiredzi FC         2-1
+
+▪ Matchday 29
+  Sat Nov 8
+           ZPC Kariba FC      v Dynamos             2-1
+           Chicken Inn        v Buffaloes           2-0
+  Sun Nov 9
+           CAPS United        v Harare City         1-1
+           Shabanie Mine      v Highlanders         2-1
+           Bantu Rovers       v How Mine            0-3
+           Hwange             v FC Platinum         0-1
+           Chapungu United    v Black Rhinos        1-0
+           Chiredzi FC        v Triangle United FC  0-1
+
+▪ Matchday 30
+  Sun Nov 23
+           Harare City        v Chicken Inn         1-0
+           Triangle United FC v Shabanie Mine       2-1
+           Black Rhinos       v Bantu Rovers        2-1
+           Buffaloes          v Hwange              2-1
+           FC Platinum        v Chiredzi FC         3-0
+           Highlanders        v Chapungu United     2-0
+           ZPC Kariba FC      v CAPS United         2-3
+           Dynamos            v How Mine            2-0
