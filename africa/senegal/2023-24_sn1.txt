@@ -1,0 +1,301 @@
+= Senegal | Ligue 1 2023/2024
+
+# Date       Sat Oct 28 2023 - Sat Jun 08 2024 (224d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tabless/sene2024.html
+# Left out   Diambars FC v ASC Sonacos  2023-11-05 (cancelled)
+# Left out   Génération Foot v Union Sportive de Gorée  2023-11-06 (cancelled)
+
+
+▪ Matchday 1
+  Sat Oct 28 2023
+           Teungueth FC            v Jamono Fatick            2-1
+           ASC Jaraaf              v Guédiawaye FC            1-1
+  Sun Oct 29
+           Stade de Mbour          v Génération Foot          0-0
+           Union Sportive de Gorée v Diambars FC              1-1
+           AS Pikine               v US Ouakam                1-0
+           Casa Sports             v ASC La Linguère          2-2
+  Mon Oct 30
+           ASC Sonacos             v Dakar Sacré-Cœur         0-2
+
+▪ Matchday 2
+  Sat Nov 4
+           Guédiawaye FC           v Casa Sports              1-0
+           Dakar Sacré-Cœur        v ASC Jaraaf               1-1
+  Sun Nov 5
+           Jamono Fatick           v Stade de Mbour           2-1
+           ASC La Linguère         v AS Pikine                1-0
+  Tue Nov 7
+           US Ouakam               v Teungueth FC             0-0
+  Sat Jan 20 2024
+           Diambars FC             v ASC Sonacos              2-2
+           Génération Foot         v Union Sportive de Gorée  1-2
+
+▪ Matchday 3
+  Sat Nov 11 2023
+           ASC Jaraaf              v Diambars FC              1-1
+           AS Pikine               v Guédiawaye FC            1-1
+  Sun Nov 12
+           Casa Sports             v Dakar Sacré-Cœur         0-1
+           Stade de Mbour          v US Ouakam                0-0
+           ASC Sonacos             v Union Sportive de Gorée  1-1
+           Teungueth FC            v ASC La Linguère          1-0
+  Mon Nov 13
+           Génération Foot         v Jamono Fatick            0-3 [awarded]
+
+▪ Matchday 4
+  Sat Nov 18
+           Guédiawaye FC           v Teungueth FC             1-1
+           US Ouakam               v Jamono Fatick            3-1
+           ASC Sonacos             v Génération Foot          1-2
+  Sun Nov 19
+           Union Sportive de Gorée v ASC Jaraaf               0-1
+           ASC La Linguère         v Stade de Mbour           0-0
+           Diambars FC             v Casa Sports              3-0
+  Mon Nov 20
+           Dakar Sacré-Cœur        v AS Pikine                2-0
+
+▪ Matchday 5
+  Sat Nov 25
+           Teungueth FC            v Dakar Sacré-Cœur         0-0
+  Sun Nov 26
+           AS Pikine               v Diambars FC              1-0
+           Casa Sports             v Union Sportive de Gorée  0-0
+           Stade de Mbour          v Guédiawaye FC            1-1
+           ASC Jaraaf              v ASC Sonacos              1-1
+           Jamono Fatick           v ASC La Linguère          0-0
+           Génération Foot         v US Ouakam                1-0
+
+▪ Matchday 6
+  Sat Dec 2
+           Dakar Sacré-Cœur        v Stade de Mbour           0-0
+           ASC Jaraaf              v Génération Foot          3-0
+           Diambars FC             v Teungueth FC             0-2
+  Sun Dec 3
+           ASC La Linguère         v US Ouakam                1-0
+           Guédiawaye FC           v Jamono Fatick            2-2
+           Union Sportive de Gorée v AS Pikine                1-1
+           ASC Sonacos             v Casa Sports              1-0
+
+▪ Matchday 7
+  Sat Dec 9
+           Jamono Fatick           v Dakar Sacré-Cœur         0-0
+           Teungueth FC            v Union Sportive de Gorée  2-0
+  Sun Dec 10
+           Génération Foot         v ASC La Linguère          0-0
+           AS Pikine               v ASC Sonacos              1-0
+           Casa Sports             v ASC Jaraaf               1-2
+           Stade de Mbour          v Diambars FC              1-1
+           US Ouakam               v Guédiawaye FC            2-0
+
+▪ Matchday 8
+  Sat Dec 16
+           Diambars FC             v Jamono Fatick            1-0
+           ASC Jaraaf              v AS Pikine                0-0
+  Sun Dec 17
+           Dakar Sacré-Cœur        v US Ouakam                1-1
+           Guédiawaye FC           v ASC La Linguère          0-0
+           Union Sportive de Gorée v Stade de Mbour           2-1
+           Casa Sports             v Génération Foot          1-0
+           ASC Sonacos             v Teungueth FC             0-0
+
+▪ Matchday 9
+  Sat Dec 23
+           Teungueth FC            v ASC Jaraaf               0-0
+  Sun Dec 24
+           Jamono Fatick           v Union Sportive de Gorée  0-1
+           ASC La Linguère         v Dakar Sacré-Cœur         0-1
+           Génération Foot         v Guédiawaye FC            0-1
+           Stade de Mbour          v ASC Sonacos              1-0
+  Wed Dec 27
+           AS Pikine               v Casa Sports              3-1
+           US Ouakam               v Diambars FC              2-1
+
+▪ Matchday 10
+  Sat Dec 30
+           Diambars FC             v ASC La Linguère          1-2
+           ASC Jaraaf              v Stade de Mbour           2-2
+           Dakar Sacré-Cœur        v Guédiawaye FC            1-1
+  Sun Dec 31
+           AS Pikine               v Génération Foot          0-0
+           Union Sportive de Gorée v US Ouakam                1-0
+           ASC Sonacos             v Jamono Fatick            1-0
+  Wed Jan 3 2024
+           Casa Sports             v Teungueth FC             3-2
+
+▪ Matchday 11
+  Sun Jan 7
+           Teungueth FC            v AS Pikine                0-0
+           ASC La Linguère         v Union Sportive de Gorée  0-1
+           Génération Foot         v Dakar Sacré-Cœur         2-0
+           Guédiawaye FC           v Diambars FC              2-1
+           Stade de Mbour          v Casa Sports              1-2
+           US Ouakam               v ASC Sonacos              1-2
+  Tue Jan 9
+           Jamono Fatick           v ASC Jaraaf               0-2
+
+▪ Matchday 12
+  Sat Jan 13
+           ASC Jaraaf              v US Ouakam                0-0
+           AS Pikine               v Stade de Mbour           1-0
+           Teungueth FC            v Génération Foot          4-0
+  Sun Jan 14
+           Casa Sports             v Jamono Fatick            1-0
+           ASC Sonacos             v ASC La Linguère          1-1
+           Union Sportive de Gorée v Guédiawaye FC            0-0
+  Tue Jan 16
+           Diambars FC             v Dakar Sacré-Cœur         1-1
+
+▪ Matchday 13
+  Fri Jan 26
+           Jamono Fatick           v AS Pikine                0-0
+           Dakar Sacré-Cœur        v Union Sportive de Gorée  0-0
+           Génération Foot         v Diambars FC              1-1
+           Guédiawaye FC           v ASC Sonacos              0-0
+           Stade de Mbour          v Teungueth FC             0-0
+           US Ouakam               v Casa Sports              3-1
+  Tue Jan 30
+           ASC La Linguère         v ASC Jaraaf               1-2
+
+▪ Matchday 14
+  Sat Feb 24
+           Diambars FC             v Union Sportive de Gorée  1-1
+           Jamono Fatick           v Teungueth FC             1-2
+           Dakar Sacré-Cœur        v ASC Sonacos              0-1
+  Sun Feb 25
+           US Ouakam               v AS Pikine                1-4
+           ASC La Linguère         v Casa Sports              1-0
+           Génération Foot         v Stade de Mbour           1-1
+           Guédiawaye FC           v ASC Jaraaf               0-0
+
+▪ Matchday 15
+  Sat Mar 2
+           Teungueth FC            v US Ouakam                2-1
+           ASC Jaraaf              v Dakar Sacré-Cœur         0-0
+  Sun Mar 3
+           ASC Sonacos             v Diambars FC              3-1
+           Union Sportive de Gorée v Génération Foot          1-1
+           AS Pikine               v ASC La Linguère          0-0
+           Stade de Mbour          v Jamono Fatick            0-3 [awarded]
+           Casa Sports             v Guédiawaye FC            0-1
+
+▪ Matchday 16
+  Sat Mar 9
+           Diambars FC             v ASC Jaraaf               0-3
+           Dakar Sacré-Cœur        v Casa Sports              0-1
+           Jamono Fatick           v Génération Foot          1-0
+  Sun Mar 10
+           US Ouakam               v Stade de Mbour           1-1
+           Union Sportive de Gorée v ASC Sonacos              0-0
+           ASC La Linguère         v Teungueth FC             0-1
+           Guédiawaye FC           v AS Pikine                2-0
+
+▪ Matchday 17
+  Sat Mar 16
+           Teungueth FC            v Guédiawaye FC            3-4
+           Jamono Fatick           v US Ouakam                0-1
+           AS Pikine               v Dakar Sacré-Cœur         0-1
+  Sun Mar 17
+           ASC Jaraaf              v Union Sportive de Gorée  2-0
+           Génération Foot         v ASC Sonacos              0-0
+           Stade de Mbour          v ASC La Linguère          0-0
+           Casa Sports             v Diambars FC              1-0
+
+▪ Matchday 18
+  Wed Mar 27
+           Diambars FC             v AS Pikine                0-0
+  Thu Mar 28
+           Guédiawaye FC           v Stade de Mbour           3-1
+           Dakar Sacré-Cœur        v Teungueth FC             0-2
+           US Ouakam               v Génération Foot          1-1
+           ASC Sonacos             v ASC Jaraaf               0-0
+           Union Sportive de Gorée v Casa Sports              2-0
+           ASC La Linguère         v Jamono Fatick            1-1
+
+▪ Matchday 19
+  Sat Apr 6
+           Jamono Fatick           v Guédiawaye FC            0-0
+           AS Pikine               v Union Sportive de Gorée  1-0
+  Sun Apr 7
+           Teungueth FC            v Diambars FC              2-1
+           US Ouakam               v ASC La Linguère          0-0
+           Génération Foot         v ASC Jaraaf               1-0
+           Stade de Mbour          v Dakar Sacré-Cœur         0-1
+           Casa Sports             v ASC Sonacos              0-1
+
+▪ Matchday 20
+  Sat Apr 13
+           Diambars FC             v Stade de Mbour           0-3
+           Dakar Sacré-Cœur        v Jamono Fatick            1-3
+           Union Sportive de Gorée v Teungueth FC             0-1
+  Sun Apr 14
+           ASC La Linguère         v Génération Foot          0-0
+           ASC Sonacos             v AS Pikine                0-0
+           ASC Jaraaf              v Casa Sports              0-0
+           Guédiawaye FC           v US Ouakam                4-2
+
+▪ Matchday 21
+  Sun Apr 28
+           US Ouakam               v Dakar Sacré-Cœur         0-1
+           ASC La Linguère         v Guédiawaye FC            0-0
+           Stade de Mbour          v Union Sportive de Gorée  1-0
+           Génération Foot         v Casa Sports              1-1
+           Teungueth FC            v ASC Sonacos              1-0
+           Jamono Fatick           v Diambars FC              3-4
+           AS Pikine               v ASC Jaraaf               0-1
+
+▪ Matchday 22
+  Sat May 4
+           Diambars FC             v US Ouakam                0-0
+           Dakar Sacré-Cœur        v ASC La Linguère          4-0
+  Sun May 5
+           Casa Sports             v AS Pikine                0-0
+           Union Sportive de Gorée v Jamono Fatick            1-0
+           ASC Sonacos             v Stade de Mbour           1-0
+           ASC Jaraaf              v Teungueth FC             3-0
+           Guédiawaye FC           v Génération Foot          0-1
+
+▪ Matchday 23
+  Sat May 11
+           Teungueth FC            v Casa Sports              1-0
+           Jamono Fatick           v ASC Sonacos              1-0
+  Sun May 12
+           US Ouakam               v Union Sportive de Gorée  1-0
+           ASC La Linguère         v Diambars FC              1-0
+           Guédiawaye FC           v Dakar Sacré-Cœur         0-4
+  Mon May 13
+           Stade de Mbour          v ASC Jaraaf               3-0 [awarded]
+           Génération Foot         v AS Pikine                0-2
+
+▪ Matchday 24
+  Sat May 18
+           Dakar Sacré-Cœur        v Génération Foot          0-0
+           Diambars FC             v Guédiawaye FC            2-1
+           Union Sportive de Gorée v ASC La Linguère          0-0
+  Sun May 19
+           ASC Sonacos             v US Ouakam                0-0
+           ASC Jaraaf              v Jamono Fatick            0-3 [awarded]
+           AS Pikine               v Teungueth FC             3-1
+           Casa Sports             v Stade de Mbour           2-2
+
+▪ Matchday 25
+  Sun May 26
+           Génération Foot         v Teungueth FC             0-1
+           Jamono Fatick           v Casa Sports              1-0
+           Guédiawaye FC           v Union Sportive de Gorée  1-0
+           US Ouakam               v ASC Jaraaf               2-1
+           ASC La Linguère         v ASC Sonacos              1-0
+           Dakar Sacré-Cœur        v Diambars FC              7-2
+           Stade de Mbour          v AS Pikine                0-0
+
+▪ Matchday 26
+  Sat Jun 8
+           Casa Sports             v US Ouakam                1-0
+           Diambars FC             v Génération Foot          0-2
+           Union Sportive de Gorée v Dakar Sacré-Cœur         0-0
+           ASC Jaraaf              v ASC La Linguère          2-1
+           AS Pikine               v Jamono Fatick            1-2
+           ASC Sonacos             v Guédiawaye FC            0-0
+           Teungueth FC            v Stade de Mbour           0-0

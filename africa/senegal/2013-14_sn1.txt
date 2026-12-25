@@ -1,0 +1,300 @@
+= Senegal | Ligue 1 2013/2014
+
+# Date       Sat Dec 14 2013 - Mon Jun 23 2014 (191d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tabless/sene2014.html
+
+
+▪ Matchday 1
+  Sat Dec 14 2013
+           ASC Yeggo              v Olympique de Ngor       1-0
+           Touré Kounda           v Port Autonome de Dakar  0-2
+           AS Pikine              v Diambars FC             1-0
+           ASC Niary Tally        v ASC La Linguère         2-1
+  Sun Dec 15
+           Casa Sports            v ASC Sonacos             1-0
+  Mon Dec 16
+           US Ouakam              v Stade de Mbour          0-0
+           ASC Jaraaf             v Dakar Université Club   1-1
+
+▪ Matchday 2
+  Sat Dec 28
+           Diambars FC            v Casa Sports             1-1
+           ASC Sonacos            v ASC Yeggo               0-0
+  Sun Dec 29
+           Stade de Mbour         v ASC Jaraaf              1-1
+           Dakar Université Club  v Touré Kounda            0-1
+           Port Autonome de Dakar v AS Pikine               1-1
+           Olympique de Ngor      v ASC Niary Tally         1-0
+           ASC La Linguère        v US Ouakam               0-1
+
+▪ Matchday 3
+  Fri Jan 3 2014
+           ASC Niary Tally        v ASC Sonacos             0-2
+           US Ouakam              v Olympique de Ngor       0-0
+  Sat Jan 4
+           ASC Jaraaf             v Touré Kounda            1-1
+           Stade de Mbour         v ASC La Linguère         1-1
+           AS Pikine              v Dakar Université Club   2-1
+           ASC Yeggo              v Diambars FC             1-2
+  Sun Jan 5
+           Casa Sports            v Port Autonome de Dakar  2-3
+
+▪ Matchday 4
+  Wed Jan 8
+           Port Autonome de Dakar v ASC Yeggo               2-0
+           ASC La Linguère        v ASC Jaraaf              0-2
+           Touré Kounda           v AS Pikine               0-0
+           Diambars FC            v ASC Niary Tally         1-1
+           Olympique de Ngor      v Stade de Mbour          1-0
+           ASC Sonacos            v US Ouakam               0-0
+           Dakar Université Club  v Casa Sports             2-1
+
+▪ Matchday 5
+  Sat Jan 18
+           ASC Jaraaf             v AS Pikine               0-0
+           US Ouakam              v Diambars FC             0-2
+  Sun Jan 19
+           ASC La Linguère        v Olympique de Ngor       1-1
+           Casa Sports            v Touré Kounda            0-0
+           Stade de Mbour         v ASC Sonacos             1-0
+           ASC Yeggo              v Dakar Université Club   0-0
+           ASC Niary Tally        v Port Autonome de Dakar  1-1
+
+▪ Matchday 6
+  Sat Jan 25
+           Olympique de Ngor      v ASC Jaraaf              0-2
+           AS Pikine              v Casa Sports             1-0
+           Dakar Université Club  v ASC Niary Tally         3-0
+           Port Autonome de Dakar v US Ouakam               0-0
+           Diambars FC            v Stade de Mbour          0-1
+           ASC Sonacos            v ASC La Linguère         1-2
+  Sun Jan 26
+           Touré Kounda           v ASC Yeggo               0-0
+
+▪ Matchday 7
+  Sat Feb 1
+           ASC Jaraaf             v Casa Sports             2-0 [awarded]
+           ASC Yeggo              v AS Pikine               0-1
+  Sun Feb 2
+           ASC La Linguère        v Diambars FC             1-0
+           Stade de Mbour         v Port Autonome de Dakar  1-1
+  Mon Feb 3
+           ASC Niary Tally        v Touré Kounda            0-1
+           US Ouakam              v Dakar Université Club   1-0
+           Olympique de Ngor      v ASC Sonacos             1-2
+
+▪ Matchday 8
+  Wed Jan 29
+           ASC Sonacos            v ASC Jaraaf              0-0
+           Diambars FC            v Olympique de Ngor       4-0
+  Sun Feb 9
+           Casa Sports            v ASC Yeggo               4-0
+           AS Pikine              v ASC Niary Tally         1-1
+           Port Autonome de Dakar v ASC La Linguère         2-0
+           Touré Kounda           v US Ouakam               1-0
+           Dakar Université Club  v Stade de Mbour          3-1
+
+▪ Matchday 9
+  Sun Feb 16
+           US Ouakam              v AS Pikine               1-0
+           Stade de Mbour         v Touré Kounda            0-0
+           Olympique de Ngor      v Port Autonome de Dakar  1-0
+           ASC La Linguère        v Dakar Université Club   1-1
+           ASC Niary Tally        v Casa Sports             0-0
+  Thu Feb 20
+           ASC Jaraaf             v ASC Yeggo               2-0
+           ASC Sonacos            v Diambars FC             1-1
+
+▪ Matchday 10
+  Sat Feb 22
+           AS Pikine              v Stade de Mbour          2-1
+           Touré Kounda           v ASC La Linguère         1-1
+           Dakar Université Club  v Olympique de Ngor       1-1
+  Sun Feb 23
+           Casa Sports            v US Ouakam               1-2
+  Mon Feb 24
+           Port Autonome de Dakar v ASC Sonacos             1-0
+           Diambars FC            v ASC Jaraaf              2-1
+           ASC Yeggo              v ASC Niary Tally         2-4
+
+▪ Matchday 11
+  Sat Mar 1
+           Diambars FC            v Port Autonome de Dakar  0-0
+           Olympique de Ngor      v Touré Kounda            1-0
+  Sun Mar 2
+           US Ouakam              v ASC Yeggo               1-0
+           ASC Sonacos            v Dakar Université Club   2-2
+           Stade de Mbour         v Casa Sports             1-0
+           ASC La Linguère        v AS Pikine               1-0
+           ASC Jaraaf             v ASC Niary Tally         2-3
+
+▪ Matchday 12
+  Sat Mar 8
+           Port Autonome de Dakar v ASC Jaraaf              1-3
+           Touré Kounda           v ASC Sonacos             0-0
+           AS Pikine              v Olympique de Ngor       4-0
+           Dakar Université Club  v Diambars FC             0-2
+  Sun Mar 9
+           ASC Yeggo              v Stade de Mbour          0-1
+           Casa Sports            v ASC La Linguère         3-0
+           ASC Niary Tally        v US Ouakam               0-1
+
+▪ Matchday 13
+  Sat Mar 15
+           Port Autonome de Dakar v Dakar Université Club   2-4
+           Diambars FC            v Touré Kounda            0-1
+           ASC Sonacos            v AS Pikine               1-0
+           ASC Jaraaf             v US Ouakam               1-0
+  Sun Mar 16
+           ASC La Linguère        v ASC Yeggo               1-1
+           Olympique de Ngor      v Casa Sports             1-1
+           Stade de Mbour         v ASC Niary Tally         0-0
+
+▪ Matchday 14
+  Sat Mar 22
+           Port Autonome de Dakar v Touré Kounda            0-0
+           Diambars FC            v AS Pikine               0-1
+           Dakar Université Club  v ASC Jaraaf              2-2
+  Sun Mar 23
+           ASC Sonacos            v Casa Sports             1-1
+           Stade de Mbour         v US Ouakam               0-0
+           ASC La Linguère        v ASC Niary Tally         2-1
+           Olympique de Ngor      v ASC Yeggo               1-1
+
+▪ Matchday 15
+  Sat Mar 29
+           US Ouakam              v ASC La Linguère         1-0
+           ASC Jaraaf             v Stade de Mbour          3-0
+  Sun Mar 30
+           ASC Yeggo              v ASC Sonacos             1-1
+           Casa Sports            v Diambars FC             1-0
+           AS Pikine              v Port Autonome de Dakar  0-0
+           Touré Kounda           v Dakar Université Club   2-1
+           ASC Niary Tally        v Olympique de Ngor       1-1
+
+▪ Matchday 16
+  Sun Apr 13
+           Dakar Université Club  v AS Pikine               0-3
+           Olympique de Ngor      v US Ouakam               0-2
+           ASC Sonacos            v ASC Niary Tally         1-1
+           Touré Kounda           v ASC Jaraaf              0-1
+           ASC La Linguère        v Stade de Mbour          2-1
+           Port Autonome de Dakar v Casa Sports             1-0
+           Diambars FC            v ASC Yeggo               2-0
+
+▪ Matchday 17
+  Sat Apr 19
+           ASC Jaraaf             v ASC La Linguère         2-1
+           AS Pikine              v Touré Kounda            1-1
+           Casa Sports            v Dakar Université Club   2-0
+           US Ouakam              v ASC Sonacos             0-0
+  Sun Apr 20
+           Stade de Mbour         v Olympique de Ngor       4-0
+  Tue Apr 22
+           ASC Yeggo              v Port Autonome de Dakar  0-0
+           ASC Niary Tally        v Diambars FC             0-0
+
+▪ Matchday 18
+  Sat Apr 26
+           Dakar Université Club  v ASC Yeggo               2-2
+           AS Pikine              v ASC Jaraaf              3-0
+           Port Autonome de Dakar v ASC Niary Tally         1-3
+  Sun Apr 27
+           Olympique de Ngor      v ASC La Linguère         1-0
+           Touré Kounda           v Casa Sports             1-3
+           ASC Sonacos            v Stade de Mbour          0-2
+           Diambars FC            v US Ouakam               1-0
+
+▪ Matchday 19
+  Sat May 3
+           ASC Yeggo              v Touré Kounda            2-1
+           ASC Jaraaf             v Olympique de Ngor       0-0
+  Sun May 4
+           Casa Sports            v AS Pikine               2-0
+           ASC La Linguère        v ASC Sonacos             1-1
+           Stade de Mbour         v Diambars FC             1-1
+           ASC Niary Tally        v Dakar Université Club   2-0
+           US Ouakam              v Port Autonome de Dakar  0-1
+
+▪ Matchday 20
+  Sat May 10
+           Dakar Université Club  v US Ouakam               2-1
+           Port Autonome de Dakar v Stade de Mbour          1-1
+           ASC Sonacos            v Olympique de Ngor       0-0
+  Sun May 11
+           Casa Sports            v ASC Jaraaf              0-0
+           AS Pikine              v ASC Yeggo               0-0
+           Diambars FC            v ASC La Linguère         2-2
+           Touré Kounda           v ASC Niary Tally         1-2
+
+▪ Matchday 21
+  Sun May 18
+           ASC Yeggo              v Casa Sports             0-1
+           Olympique de Ngor      v Diambars FC             2-1
+           ASC La Linguère        v Port Autonome de Dakar  1-0
+           Stade de Mbour         v Dakar Université Club   2-0
+           ASC Niary Tally        v AS Pikine               1-0
+  Mon May 19
+           ASC Jaraaf             v ASC Sonacos             2-1
+           US Ouakam              v Touré Kounda            1-1
+
+▪ Matchday 22
+  Fri May 23
+           Port Autonome de Dakar v Olympique de Ngor       1-0
+           Dakar Université Club  v ASC La Linguère         0-1
+  Sat May 24
+           AS Pikine              v US Ouakam               2-0
+  Sun May 25
+           Touré Kounda           v Stade de Mbour          1-1
+           Casa Sports            v ASC Niary Tally         1-1
+  Mon May 26
+           ASC Yeggo              v ASC Jaraaf              0-1
+           Diambars FC            v ASC Sonacos             0-1
+
+▪ Matchday 23
+  Sat May 31
+           ASC Jaraaf             v Diambars FC             3-1
+  Sun Jun 1
+           Stade de Mbour         v AS Pikine               0-1
+           Olympique de Ngor      v Dakar Université Club   1-0
+           ASC Sonacos            v Port Autonome de Dakar  1-1
+           ASC La Linguère        v Touré Kounda            2-1
+  Mon Jun 2
+           ASC Niary Tally        v ASC Yeggo               4-0
+           US Ouakam              v Casa Sports             0-1
+
+▪ Matchday 24
+  Mon Jun 9
+           ASC Yeggo              v US Ouakam               1-1
+           Dakar Université Club  v ASC Sonacos             1-1
+           Touré Kounda           v Olympique de Ngor       1-3
+  Tue Jun 10
+           Port Autonome de Dakar v Diambars FC             5-1
+           Casa Sports            v Stade de Mbour          4-0
+           AS Pikine              v ASC La Linguère         1-0
+           ASC Niary Tally        v ASC Jaraaf              0-0
+
+▪ Matchday 25
+  Sun Jun 15
+           Diambars FC            v Dakar Université Club   4-1
+           ASC La Linguère        v Casa Sports             0-0
+           ASC Jaraaf             v Port Autonome de Dakar  1-3
+           ASC Sonacos            v Touré Kounda            0-0
+           Olympique de Ngor      v AS Pikine               1-3
+           Stade de Mbour         v ASC Yeggo               4-0
+  Mon Jun 16
+           US Ouakam              v ASC Niary Tally         2-1
+
+▪ Matchday 26
+  Sat Jun 21
+           Touré Kounda           v Diambars FC             0-0
+  Sun Jun 22
+           US Ouakam              v ASC Jaraaf              2-3
+           AS Pikine              v ASC Sonacos             2-0
+           Casa Sports            v Olympique de Ngor       2-1
+  Mon Jun 23
+           ASC Yeggo              v ASC La Linguère         1-1
+           ASC Niary Tally        v Stade de Mbour          3-0
+           Dakar Université Club  v Port Autonome de Dakar  0-0
