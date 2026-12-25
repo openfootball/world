@@ -1,0 +1,356 @@
+= Togo | Championnat National 2017/2018
+
+# Date       Sat Nov 18 2017 - Sat Jun 30 2018 (224d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablest/togo2018.html
+
+
+▪ Matchday 1
+  Sat Nov 18 2017
+           AC Barracuda                     v Espoir                            0-1
+  Sun Nov 19
+           OC Agaza de Lomé                 v Kotoko                            1-0
+           OTR                              v Maranatha FC de Fiokpo            1-0
+           ASC Kara                         v Anges FC de Notsè                 4-1
+           US Koroki Métété de Tchamba      v Gomido FC de Kpalimé              1-0
+           Gbikinti FC                      v Association Sportive de la Kozah  0-0
+           Foadan FC de Dapaong             v Dynamic Togolais FC               0-1
+           AC Sèmassi FC                    v Unisport                          3-0 [awarded]
+
+▪ Matchday 2
+  Sun Nov 26
+           Maranatha FC de Fiokpo           v AC Barracuda                      1-3
+           Anges FC de Notsè                v OC Agaza de Lomé                  1-0
+           Espoir                           v Gbikinti FC                       0-2
+           Unisport                         v ASC Kara                          1-1
+           Association Sportive de la Kozah v AC Sèmassi FC                     1-2
+           Dynamic Togolais FC              v Gomido FC de Kpalimé              0-0
+           Kotoko                           v US Koroki Métété de Tchamba       0-0
+           Foadan FC de Dapaong             v OTR                               0-0
+
+▪ Matchday 3
+  Wed Nov 29
+           AC Barracuda                     v Foadan FC de Dapaong              2-0
+           Dynamic Togolais FC              v OTR                               1-0
+           OC Agaza de Lomé                 v Unisport                          1-0
+           Gomido FC de Kpalimé             v Kotoko                            3-0
+           AC Sèmassi FC                    v Espoir                            3-0
+           US Koroki Métété de Tchamba      v Anges FC de Notsè                 2-0
+           ASC Kara                         v Association Sportive de la Kozah  0-1
+           Gbikinti FC                      v Maranatha FC de Fiokpo            1-1
+
+▪ Matchday 4
+  Sun Dec 3
+           Foadan FC de Dapaong             v Gbikinti FC                       0-1
+           Unisport                         v US Koroki Métété de Tchamba       0-1
+           Anges FC de Notsè                v Gomido FC de Kpalimé              0-1
+           Kotoko                           v Dynamic Togolais FC               1-2
+           Espoir                           v ASC Kara                          1-2
+           Association Sportive de la Kozah v OC Agaza de Lomé                  1-0
+           AC Barracuda                     v OTR                               2-1
+           Maranatha FC de Fiokpo           v AC Sèmassi FC                     1-1
+
+▪ Matchday 5
+  Sat Dec 9
+           AC Barracuda                     v Dynamic Togolais FC               3-2
+  Sun Dec 10
+           US Koroki Métété de Tchamba      v Association Sportive de la Kozah  1-0
+           Gomido FC de Kpalimé             v Unisport                          1-0
+           Kotoko                           v Anges FC de Notsè                 0-3 [awarded]
+           OC Agaza de Lomé                 v Espoir                            1-0
+           ASC Kara                         v Maranatha FC de Fiokpo            0-0
+           AC Sèmassi FC                    v Foadan FC de Dapaong              1-0
+           Gbikinti FC                      v OTR                               2-1
+
+▪ Matchday 6
+  Wed Dec 13
+           Association Sportive de la Kozah v Gomido FC de Kpalimé              1-0
+           Dynamic Togolais FC              v Anges FC de Notsè                 4-1
+           Espoir                           v US Koroki Métété de Tchamba       2-2
+           Foadan FC de Dapaong             v ASC Kara                          1-0
+           Maranatha FC de Fiokpo           v OC Agaza de Lomé                  1-0
+           OTR                              v AC Sèmassi FC                     1-0
+           AC Barracuda                     v Gbikinti FC                       1-0
+           Unisport                         v Kotoko                            4-1
+
+▪ Matchday 7
+  Sun Dec 17
+           AC Sèmassi FC                    v AC Barracuda                      1-0
+           US Koroki Métété de Tchamba      v Maranatha FC de Fiokpo            2-0
+           Dynamic Togolais FC              v Gbikinti FC                       2-2
+           Gomido FC de Kpalimé             v Espoir                            2-1
+           Kotoko                           v Association Sportive de la Kozah  1-2
+           OC Agaza de Lomé                 v Foadan FC de Dapaong              0-0
+           ASC Kara                         v OTR                               3-2
+           Anges FC de Notsè                v Unisport                          0-0
+
+▪ Matchday 8
+  Sat Dec 23
+           AC Barracuda                     v ASC Kara                          1-1
+           Maranatha FC de Fiokpo           v Gomido FC de Kpalimé              0-1
+           Espoir                           v Kotoko                            2-1
+           Association Sportive de la Kozah v Anges FC de Notsè                 0-2
+           Unisport                         v Dynamic Togolais FC               0-0
+           OTR                              v OC Agaza de Lomé                  2-0
+           Foadan FC de Dapaong             v US Koroki Métété de Tchamba       1-1
+           Gbikinti FC                      v AC Sèmassi FC                     0-0
+
+▪ Matchday 9
+  Fri Dec 29
+           Unisport                         v Association Sportive de la Kozah  1-0
+  Sat Dec 30
+           AC Sèmassi FC                    v Dynamic Togolais FC               2-1
+           US Koroki Métété de Tchamba      v OTR                               0-1
+           ASC Kara                         v Gbikinti FC                       3-1
+           OC Agaza de Lomé                 v AC Barracuda                      1-2
+           Kotoko                           v Maranatha FC de Fiokpo            0-3 [awarded]
+           Gomido FC de Kpalimé             v Foadan FC de Dapaong              1-0
+           Anges FC de Notsè                v Espoir                            1-0
+
+▪ Matchday 10
+  Sat Jan 6 2018
+           Dynamic Togolais FC              v Association Sportive de la Kozah  3-0
+  Sun Jan 7
+           AC Barracuda                     v US Koroki Métété de Tchamba       1-1
+           OTR                              v Gomido FC de Kpalimé              1-1
+           Gbikinti FC                      v OC Agaza de Lomé                  0-1
+           AC Sèmassi FC                    v ASC Kara                          0-2
+           Maranatha FC de Fiokpo           v Anges FC de Notsè                 4-0
+           Foadan FC de Dapaong             v Kotoko                            1-1
+           Espoir                           v Unisport                          1-2
+
+▪ Matchday 11
+  Sat Jan 13
+           Dynamic Togolais FC              v ASC Kara                          3-1
+  Sun Jan 14
+           OC Agaza de Lomé                 v AC Sèmassi FC                     0-1
+           Anges FC de Notsè                v Foadan FC de Dapaong              2-0
+           Association Sportive de la Kozah v Espoir                            1-1
+           Gomido FC de Kpalimé             v AC Barracuda                      1-1
+           US Koroki Métété de Tchamba      v Gbikinti FC                       0-0
+           Kotoko                           v OTR                               0-2
+           Unisport                         v Maranatha FC de Fiokpo            0-0
+
+▪ Matchday 12
+  Wed Jan 17
+           ASC Kara                         v OC Agaza de Lomé                  2-2
+           Espoir                           v Dynamic Togolais FC               1-1
+           Foadan FC de Dapaong             v Unisport                          3-0
+           Gbikinti FC                      v Gomido FC de Kpalimé              1-1
+           Maranatha FC de Fiokpo           v Association Sportive de la Kozah  2-0
+           OTR                              v Anges FC de Notsè                 1-0
+           AC Sèmassi FC                    v US Koroki Métété de Tchamba       0-1
+  Wed Jan 24
+           AC Barracuda                     v Kotoko                            2-0
+
+▪ Matchday 13
+  Sun Jan 21
+           Unisport                         v OTR                               0-2
+           Espoir                           v Maranatha FC de Fiokpo            0-0
+           Association Sportive de la Kozah v Foadan FC de Dapaong              1-0
+           US Koroki Métété de Tchamba      v ASC Kara                          1-0
+           Gomido FC de Kpalimé             v AC Sèmassi FC                     1-0
+           Anges FC de Notsè                v AC Barracuda                      0-2
+           OC Agaza de Lomé                 v Dynamic Togolais FC               1-1
+           Kotoko                           v Gbikinti FC                       1-2
+
+▪ Matchday 14
+  Wed Jan 24
+           Foadan FC de Dapaong             v Espoir                            2-0
+  Sat Jan 27
+           Dynamic Togolais FC              v Maranatha FC de Fiokpo            4-0
+           OTR                              v Association Sportive de la Kozah  2-1
+  Sun Jan 28
+           OC Agaza de Lomé                 v US Koroki Métété de Tchamba       0-1
+           AC Sèmassi FC                    v Kotoko                            3-0
+           ASC Kara                         v Gomido FC de Kpalimé              1-2
+           Gbikinti FC                      v Anges FC de Notsè                 3-0
+           AC Barracuda                     v Unisport                          1-0
+
+▪ Matchday 15
+  Wed Jan 31
+           Anges FC de Notsè                v AC Sèmassi FC                     0-1
+           Association Sportive de la Kozah v AC Barracuda                      2-0
+           Espoir                           v OTR                               1-0
+           Gomido FC de Kpalimé             v OC Agaza de Lomé                  3-0
+           US Koroki Métété de Tchamba      v Dynamic Togolais FC               2-0
+           Kotoko                           v ASC Kara                          0-0
+           Maranatha FC de Fiokpo           v Foadan FC de Dapaong              4-1
+           Unisport                         v Gbikinti FC                       0-0
+
+▪ Matchday 16
+  Wed Feb 14
+           Anges FC de Notsè                v ASC Kara                          1-0
+           Association Sportive de la Kozah v Gbikinti FC                       2-2
+           Dynamic Togolais FC              v Foadan FC de Dapaong              1-0
+           Gomido FC de Kpalimé             v US Koroki Métété de Tchamba       0-1
+           Kotoko                           v OC Agaza de Lomé                  0-0
+           Maranatha FC de Fiokpo           v OTR                               1-3
+           Unisport                         v AC Sèmassi FC                     0-0
+  Wed Mar 28
+           Espoir                           v AC Barracuda                      0-0
+
+▪ Matchday 17
+  Sat Feb 17
+           AC Sèmassi FC                    v Association Sportive de la Kozah  2-1
+           AC Barracuda                     v Maranatha FC de Fiokpo            1-0
+  Sun Feb 18
+           OC Agaza de Lomé                 v Anges FC de Notsè                 0-2
+           ASC Kara                         v Unisport                          0-1
+           Gbikinti FC                      v Espoir                            1-0
+           Gomido FC de Kpalimé             v Dynamic Togolais FC               2-0
+           US Koroki Métété de Tchamba      v Kotoko                            1-0
+           OTR                              v Foadan FC de Dapaong              2-0
+
+▪ Matchday 18
+  Sat Feb 24
+           Espoir                           v AC Sèmassi FC                     2-1
+  Sun Feb 25
+           Anges FC de Notsè                v US Koroki Métété de Tchamba       1-0
+           Kotoko                           v Gomido FC de Kpalimé              0-2
+           Foadan FC de Dapaong             v AC Barracuda                      3-0 [awarded]
+           OTR                              v Dynamic Togolais FC               0-1
+           Maranatha FC de Fiokpo           v Gbikinti FC                       1-0
+           Association Sportive de la Kozah v ASC Kara                          0-1
+           Unisport                         v OC Agaza de Lomé                  0-1
+
+▪ Matchday 19
+  Sat Mar 3
+           OTR                              v AC Barracuda                      3-3
+  Sun Mar 4
+           US Koroki Métété de Tchamba      v Unisport                          1-0
+           Gomido FC de Kpalimé             v Anges FC de Notsè                 2-0
+           Gbikinti FC                      v Foadan FC de Dapaong              0-0
+           Dynamic Togolais FC              v Kotoko                            2-1
+           OC Agaza de Lomé                 v Association Sportive de la Kozah  1-1
+           ASC Kara                         v Espoir                            1-0
+           AC Sèmassi FC                    v Maranatha FC de Fiokpo            1-0
+
+▪ Matchday 20
+  Sun Mar 11
+           OC Agaza de Lomé                 v Maranatha FC de Fiokpo            0-1
+           Kotoko                           v Unisport                          2-1
+           Anges FC de Notsè                v Dynamic Togolais FC               0-1
+           AC Sèmassi FC                    v OTR                               4-0
+           US Koroki Métété de Tchamba      v Espoir                            1-0
+           ASC Kara                         v Foadan FC de Dapaong              2-0
+           Gomido FC de Kpalimé             v Association Sportive de la Kozah  4-0
+  Wed Apr 4
+           Gbikinti FC                      v AC Barracuda                      1-1
+
+▪ Matchday 21
+  Sun Mar 25
+           Espoir                           v OC Agaza de Lomé                  1-1
+           Dynamic Togolais FC              v AC Barracuda                      0-1
+           Foadan FC de Dapaong             v AC Sèmassi FC                     0-0
+           Association Sportive de la Kozah v US Koroki Métété de Tchamba       1-0
+           Unisport                         v Gomido FC de Kpalimé              1-1
+           Anges FC de Notsè                v Kotoko                            0-0
+           Maranatha FC de Fiokpo           v ASC Kara                          3-2
+           OTR                              v Gbikinti FC                       0-0
+
+▪ Matchday 22
+  Sat Mar 31
+           OTR                              v ASC Kara                          0-0
+  Sun Apr 1
+           Association Sportive de la Kozah v Kotoko                            4-0
+           Espoir                           v Gomido FC de Kpalimé              0-0
+           Foadan FC de Dapaong             v OC Agaza de Lomé                  1-0
+           Gbikinti FC                      v Dynamic Togolais FC               1-1
+           Maranatha FC de Fiokpo           v US Koroki Métété de Tchamba       1-0
+           AC Barracuda                     v AC Sèmassi FC                     1-1
+           Unisport                         v Anges FC de Notsè                 0-0
+
+▪ Matchday 23
+  Sat Apr 7
+           Dynamic Togolais FC              v Unisport                          2-3
+  Sun Apr 8
+           OC Agaza de Lomé                 v OTR                               1-2
+           Anges FC de Notsè                v Association Sportive de la Kozah  1-0
+           ASC Kara                         v AC Barracuda                      1-0
+           Gomido FC de Kpalimé             v Maranatha FC de Fiokpo            0-0
+           US Koroki Métété de Tchamba      v Foadan FC de Dapaong              1-1
+           Kotoko                           v Espoir                            2-2
+           AC Sèmassi FC                    v Gbikinti FC                       1-0
+
+▪ Matchday 24
+  Sat Apr 14
+           Dynamic Togolais FC              v AC Sèmassi FC                     1-3
+  Sun Apr 15
+           Gbikinti FC                      v ASC Kara                          1-2
+           Maranatha FC de Fiokpo           v Kotoko                            1-0
+           Espoir                           v Anges FC de Notsè                 0-0
+           AC Barracuda                     v OC Agaza de Lomé                  3-0
+           OTR                              v US Koroki Métété de Tchamba       0-2
+           Foadan FC de Dapaong             v Gomido FC de Kpalimé              0-0
+           Association Sportive de la Kozah v Unisport                          2-1
+
+▪ Matchday 25
+  Sat May 26
+           ASC Kara                         v AC Sèmassi FC                     2-0
+  Sun May 27
+           Association Sportive de la Kozah v Dynamic Togolais FC               0-1
+           Unisport                         v Espoir                            3-0
+           US Koroki Métété de Tchamba      v AC Barracuda                      2-0
+           Anges FC de Notsè                v Maranatha FC de Fiokpo            2-0
+           Gomido FC de Kpalimé             v OTR                               1-1
+           Kotoko                           v Foadan FC de Dapaong              2-0
+           OC Agaza de Lomé                 v Gbikinti FC                       2-2
+
+▪ Matchday 26
+  Sun Jun 3
+           Espoir                           v Association Sportive de la Kozah  0-1
+           Foadan FC de Dapaong             v Anges FC de Notsè                 1-0
+           AC Barracuda                     v Gomido FC de Kpalimé              3-0
+           Gbikinti FC                      v US Koroki Métété de Tchamba       1-0
+           OTR                              v Kotoko                            1-1
+           ASC Kara                         v Dynamic Togolais FC               0-0
+           AC Sèmassi FC                    v OC Agaza de Lomé                  2-0
+           Maranatha FC de Fiokpo           v Unisport                          1-0
+
+▪ Matchday 27
+  Wed Jun 6
+           Association Sportive de la Kozah v Maranatha FC de Fiokpo            1-1
+           OC Agaza de Lomé                 v ASC Kara                          2-1
+           Kotoko                           v AC Barracuda                      1-0
+           Anges FC de Notsè                v OTR                               1-0
+           Gomido FC de Kpalimé             v Gbikinti FC                       1-1
+           Unisport                         v Foadan FC de Dapaong              1-1
+           US Koroki Métété de Tchamba      v AC Sèmassi FC                     1-0
+           Dynamic Togolais FC              v Espoir                            1-2
+
+▪ Matchday 28
+  Wed Jun 13
+           Foadan FC de Dapaong             v Association Sportive de la Kozah  1-0
+           Gbikinti FC                      v Kotoko                            0-0
+           AC Sèmassi FC                    v Gomido FC de Kpalimé              2-2
+           OTR                              v Unisport                          5-2
+           AC Barracuda                     v Anges FC de Notsè                 1-0
+           ASC Kara                         v US Koroki Métété de Tchamba       1-1
+           Maranatha FC de Fiokpo           v Espoir                            2-2
+  Thu Jun 14
+           Dynamic Togolais FC              v OC Agaza de Lomé                  1-1
+
+▪ Matchday 29
+  Sun Jun 24
+           Anges FC de Notsè                v Gbikinti FC                       2-0
+           US Koroki Métété de Tchamba      v OC Agaza de Lomé                  1-0
+           Maranatha FC de Fiokpo           v Dynamic Togolais FC               1-0
+           Kotoko                           v AC Sèmassi FC                     0-0
+           Unisport                         v AC Barracuda                      2-1
+           Espoir                           v Foadan FC de Dapaong              1-0
+           Gomido FC de Kpalimé             v ASC Kara                          4-1
+           Association Sportive de la Kozah v OTR                               0-3 [awarded]
+
+▪ Matchday 30
+  Fri Jun 29
+           AC Barracuda                     v Association Sportive de la Kozah  2-0
+  Sat Jun 30
+           OC Agaza de Lomé                 v Gomido FC de Kpalimé              0-2
+           ASC Kara                         v Kotoko                            1-0
+           Dynamic Togolais FC              v US Koroki Métété de Tchamba       2-0
+           Foadan FC de Dapaong             v Maranatha FC de Fiokpo            3-1
+           OTR                              v Espoir                            0-1
+           AC Sèmassi FC                    v Anges FC de Notsè                 3-2
+           Gbikinti FC                      v Unisport                          1-1

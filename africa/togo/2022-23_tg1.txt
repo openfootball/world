@@ -1,0 +1,386 @@
+= Togo | Championnat National 2022/2023
+
+# Date       Sat Nov 05 2022 - Sun Jun 04 2023 (211d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablest/togo2023.html
+
+
+▪ Matchday 1
+  Sat Nov 5 2022
+           Sara Sport FC Bafilo             v Anges FC de Notsè                 1-3
+           Tambo                            v Espoir                            2-1
+  Sun Nov 6
+           Entente II                       v OTR                               0-1
+           Unisport                         v ASC Kara                          1-1
+           Gomido FC de Kpalimé             v Dynamic Togolais FC               1-1
+           Kakadlé                          v AC Sèmassi FC                     1-1
+           Gbohloé-su des Lacs              v AC Barracuda                      2-0
+  Wed Nov 23
+           Association Sportive de la Kozah v Binah                             1-0
+
+▪ Matchday 2
+  Sat Nov 12
+           AC Barracuda                     v Sara Sport FC Bafilo              1-1
+           ASC Kara                         v Entente II                        3-0
+           Anges FC de Notsè                v Gbohloé-su des Lacs               2-1
+  Sun Nov 13
+           OTR                              v Gomido FC de Kpalimé              1-1
+           AC Sèmassi FC                    v Unisport                          0-0
+           Dynamic Togolais FC              v Tambo                             0-0
+           Binah                            v Kakadlé                           1-0
+  Wed Dec 14
+           Espoir                           v Association Sportive de la Kozah  0-0
+
+▪ Matchday 3
+  Fri Nov 18
+           Sara Sport FC Bafilo             v OTR                               1-3
+  Sat Nov 19
+           Association Sportive de la Kozah v AC Sèmassi FC                     0-0
+           Gomido FC de Kpalimé             v Binah                             0-0
+           Anges FC de Notsè                v AC Barracuda                      0-1
+           Gbohloé-su des Lacs              v ASC Kara                          0-1
+           Entente II                       v Espoir                            1-1
+           Tambo                            v Kakadlé                           0-1
+           Unisport                         v Dynamic Togolais FC               2-1
+
+▪ Matchday 4
+  Fri Nov 25
+           ASC Kara                         v OTR                               1-0
+  Sat Nov 26
+           Espoir                           v Sara Sport FC Bafilo              1-0
+           Binah                            v AC Barracuda                      0-0
+  Sun Nov 27
+           Gomido FC de Kpalimé             v Gbohloé-su des Lacs               1-1
+           AC Sèmassi FC                    v Entente II                        2-1
+           Tambo                            v Unisport                          1-1
+           Dynamic Togolais FC              v Anges FC de Notsè                 2-1
+           Kakadlé                          v Association Sportive de la Kozah  0-3
+
+▪ Matchday 5
+  Fri Dec 2
+           Binah                            v AC Sèmassi FC                     0-0
+  Sat Dec 3
+           Espoir                           v Dynamic Togolais FC               0-0
+           Kakadlé                          v Gomido FC de Kpalimé              0-0
+  Sun Dec 4
+           AC Barracuda                     v Tambo                             2-0
+           Association Sportive de la Kozah v ASC Kara                          2-2
+           OTR                              v Anges FC de Notsè                 1-0
+           Gbohloé-su des Lacs              v Sara Sport FC Bafilo              1-0
+           Unisport                         v Entente II                        2-0
+
+▪ Matchday 6
+  Fri Dec 9
+           Tambo                            v Binah                             0-2
+  Sat Dec 10
+           ASC Kara                         v Espoir                            2-2
+           Anges FC de Notsè                v Association Sportive de la Kozah  2-3
+           AC Sèmassi FC                    v Gomido FC de Kpalimé              2-1
+           Entente II                       v Gbohloé-su des Lacs               2-2
+  Sun Dec 11
+           OTR                              v AC Barracuda                      0-0
+           Sara Sport FC Bafilo             v Unisport                          2-0
+           Dynamic Togolais FC              v Kakadlé                           0-0
+
+▪ Matchday 7
+  Fri Dec 16
+           Dynamic Togolais FC              v Sara Sport FC Bafilo              3-1
+           Binah                            v Gbohloé-su des Lacs               1-2
+  Sat Dec 17
+           AC Barracuda                     v ASC Kara                          0-2
+           Kakadlé                          v OTR                               1-1
+  Sun Dec 18
+           Association Sportive de la Kozah v Entente II                        2-2
+           Gomido FC de Kpalimé             v Tambo                             1-0
+           Espoir                           v AC Sèmassi FC                     1-0
+           Unisport                         v Anges FC de Notsè                 1-1
+
+▪ Matchday 8
+  Wed Dec 21
+           AC Barracuda                     v Unisport                          3-2
+           Anges FC de Notsè                v ASC Kara                          1-1
+           Sara Sport FC Bafilo             v Kakadlé                           0-0
+  Thu Dec 22
+           Association Sportive de la Kozah v Gomido FC de Kpalimé              2-1
+           OTR                              v Binah                             0-3
+           Gbohloé-su des Lacs              v Espoir                            1-1
+           AC Sèmassi FC                    v Tambo                             3-1
+  Fri Dec 23
+           Entente II                       v Dynamic Togolais FC               1-2
+
+▪ Matchday 9
+  Wed Dec 28
+           Gomido FC de Kpalimé             v Entente II                        1-2
+           ASC Kara                         v Sara Sport FC Bafilo              1-0
+  Thu Dec 29
+           Tambo                            v Association Sportive de la Kozah  1-2
+           Dynamic Togolais FC              v AC Sèmassi FC                     0-0
+           Kakadlé                          v Gbohloé-su des Lacs               0-1
+  Fri Dec 30
+           Espoir                           v AC Barracuda                      1-1
+           Binah                            v Anges FC de Notsè                 0-0
+           Unisport                         v OTR                               0-0
+
+▪ Matchday 10
+  Sat Jan 7 2023
+           ASC Kara                         v Dynamic Togolais FC               1-0
+           Entente II                       v Binah                             0-1
+  Sun Jan 8
+           AC Barracuda                     v Gomido FC de Kpalimé              1-1
+           OTR                              v AC Sèmassi FC                     2-1
+           Anges FC de Notsè                v Kakadlé                           1-1
+           Gbohloé-su des Lacs              v Tambo                             4-2
+           Sara Sport FC Bafilo             v Association Sportive de la Kozah  0-1
+           Unisport                         v Espoir                            3-2
+
+▪ Matchday 11
+  Fri Jan 13
+           Kakadlé                          v Entente II                        1-1
+  Sat Jan 14
+           Binah                            v Sara Sport FC Bafilo              1-0
+           Espoir                           v OTR                               0-2
+  Sun Jan 15
+           Dynamic Togolais FC              v AC Barracuda                      1-0
+           Gomido FC de Kpalimé             v ASC Kara                          1-0
+           Association Sportive de la Kozah v Unisport                          3-0
+           Tambo                            v Anges FC de Notsè                 2-1
+  Wed Feb 8
+           AC Sèmassi FC                    v Gbohloé-su des Lacs               2-0
+
+▪ Matchday 12
+  Wed Jan 18
+           Sara Sport FC Bafilo             v Gomido FC de Kpalimé              2-1
+           Unisport                         v Kakadlé                           1-0
+           Gbohloé-su des Lacs              v Association Sportive de la Kozah  0-1
+           Anges FC de Notsè                v Espoir                            1-3
+           OTR                              v Dynamic Togolais FC               0-4
+           AC Barracuda                     v AC Sèmassi FC                     1-2
+  Thu Jan 19
+           ASC Kara                         v Binah                             0-1
+           Entente II                       v Tambo                             1-1
+
+▪ Matchday 13
+  Sat Jan 21
+           Kakadlé                          v Espoir                            1-1
+           Dynamic Togolais FC              v Gbohloé-su des Lacs               2-1
+  Sun Jan 22
+           Association Sportive de la Kozah v AC Barracuda                      1-0
+           Binah                            v Unisport                          1-1
+           Entente II                       v Sara Sport FC Bafilo              1-0
+           Gomido FC de Kpalimé             v Anges FC de Notsè                 1-0
+           AC Sèmassi FC                    v ASC Kara                          0-1
+           Tambo                            v OTR                               3-3
+
+▪ Matchday 14
+  Wed Jan 25
+           OTR                              v Gbohloé-su des Lacs               0-0
+           ASC Kara                         v Kakadlé                           6-0
+           Anges FC de Notsè                v AC Sèmassi FC                     0-1
+           Espoir                           v Binah                             0-2
+           Dynamic Togolais FC              v Association Sportive de la Kozah  0-1
+           Unisport                         v Gomido FC de Kpalimé              2-0
+  Thu Jan 26
+           AC Barracuda                     v Entente II                        0-0
+           Sara Sport FC Bafilo             v Tambo                             0-1
+
+▪ Matchday 15
+  Sat Jan 28
+           Association Sportive de la Kozah v OTR                               0-0
+           Binah                            v Dynamic Togolais FC               0-0
+  Sun Jan 29
+           Gomido FC de Kpalimé             v Espoir                            1-0
+           Gbohloé-su des Lacs              v Unisport                          2-2
+           AC Sèmassi FC                    v Sara Sport FC Bafilo              2-0
+           Entente II                       v Anges FC de Notsè                 1-0
+           Tambo                            v ASC Kara                          0-2
+           Kakadlé                          v AC Barracuda                      1-0
+
+▪ Matchday 16
+  Wed Feb 1
+           Anges FC de Notsè                v Sara Sport FC Bafilo              3-2
+           Espoir                           v Tambo                             2-1
+           Dynamic Togolais FC              v Gomido FC de Kpalimé              1-1
+           AC Sèmassi FC                    v Kakadlé                           0-1
+           Binah                            v Association Sportive de la Kozah  0-2
+  Thu Feb 2
+           AC Barracuda                     v Gbohloé-su des Lacs               0-0
+           OTR                              v Entente II                        0-0
+           ASC Kara                         v Unisport                          0-1
+
+▪ Matchday 17
+  Sat Feb 4
+           Kakadlé                          v Binah                             0-1
+  Sun Feb 5
+           Association Sportive de la Kozah v Espoir                            3-0
+           Gomido FC de Kpalimé             v OTR                               1-0
+           Gbohloé-su des Lacs              v Anges FC de Notsè                 1-0
+           Entente II                       v ASC Kara                          2-2
+           Tambo                            v Dynamic Togolais FC               0-1
+           Unisport                         v AC Sèmassi FC                     0-0
+  Wed Feb 8
+           Sara Sport FC Bafilo             v AC Barracuda                      1-0
+
+▪ Matchday 18
+  Sat Feb 25
+           OTR                              v Sara Sport FC Bafilo              3-1
+           Espoir                           v Entente II                        2-2
+           Kakadlé                          v Tambo                             0-2
+  Sun Feb 26
+           AC Barracuda                     v Anges FC de Notsè                 0-0
+           Dynamic Togolais FC              v Unisport                          2-0
+           Binah                            v Gomido FC de Kpalimé              1-2
+  Mon Feb 27
+           ASC Kara                         v Gbohloé-su des Lacs               2-1
+  Wed Apr 12
+           AC Sèmassi FC                    v Association Sportive de la Kozah  0-2
+
+▪ Matchday 19
+  Sat Mar 4
+           Association Sportive de la Kozah v Kakadlé                           2-1
+           OTR                              v ASC Kara                          2-0
+  Sun Mar 5
+           AC Barracuda                     v Binah                             1-1
+           Anges FC de Notsè                v Dynamic Togolais FC               0-2
+           Gbohloé-su des Lacs              v Gomido FC de Kpalimé              1-0
+           Sara Sport FC Bafilo             v Espoir                            2-1
+           Entente II                       v AC Sèmassi FC                     1-1
+           Unisport                         v Tambo                             0-2
+
+▪ Matchday 20
+  Sat Mar 11
+           Anges FC de Notsè                v OTR                               0-3
+           Sara Sport FC Bafilo             v Gbohloé-su des Lacs               0-2
+  Sun Mar 12
+           Gomido FC de Kpalimé             v Kakadlé                           0-1
+           ASC Kara                         v Association Sportive de la Kozah  1-1
+           AC Sèmassi FC                    v Binah                             0-0
+           Entente II                       v Unisport                          2-0
+           Tambo                            v AC Barracuda                      1-0
+           Dynamic Togolais FC              v Espoir                            0-1
+
+▪ Matchday 21
+  Sat Mar 18
+           Espoir                           v ASC Kara                          1-2
+           Binah                            v Tambo                             2-2
+  Sun Mar 19
+           AC Barracuda                     v OTR                               1-1
+           Gomido FC de Kpalimé             v AC Sèmassi FC                     0-1
+           Gbohloé-su des Lacs              v Entente II                        0-2
+           Kakadlé                          v Dynamic Togolais FC               0-2
+           Unisport                         v Sara Sport FC Bafilo              3-0
+  Wed May 3
+           Association Sportive de la Kozah v Anges FC de Notsè                 1-0
+
+▪ Matchday 22
+  Fri Mar 31
+           Sara Sport FC Bafilo             v Dynamic Togolais FC               0-0
+  Sat Apr 1
+           Gbohloé-su des Lacs              v Binah                             1-0
+           ASC Kara                         v AC Barracuda                      1-0
+           OTR                              v Kakadlé                           1-0
+           Anges FC de Notsè                v Unisport                          4-0
+           Tambo                            v Gomido FC de Kpalimé              2-1
+           AC Sèmassi FC                    v Espoir                            0-0
+  Wed May 17
+           Entente II                       v Association Sportive de la Kozah  0-4
+
+▪ Matchday 23
+  Thu Apr 6
+           Kakadlé                          v Sara Sport FC Bafilo              2-0
+  Fri Apr 7
+           ASC Kara                         v Anges FC de Notsè                 5-0
+  Sat Apr 8
+           Gomido FC de Kpalimé             v Association Sportive de la Kozah  0-0
+           Espoir                           v Gbohloé-su des Lacs               1-1
+           Tambo                            v AC Sèmassi FC                     1-2
+           Dynamic Togolais FC              v Entente II                        1-0
+           Binah                            v OTR                               1-1
+           Unisport                         v AC Barracuda                      3-0
+
+▪ Matchday 24
+  Sat Apr 29
+           Anges FC de Notsè                v Binah                             0-0
+  Sun Apr 30
+           AC Barracuda                     v Espoir                            0-1
+           Association Sportive de la Kozah v Tambo                             1-0
+           OTR                              v Unisport                          3-0
+           Gbohloé-su des Lacs              v Kakadlé                           4-1
+           AC Sèmassi FC                    v Dynamic Togolais FC               0-1
+           Entente II                       v Gomido FC de Kpalimé              2-1
+  Tue May 2
+           Sara Sport FC Bafilo             v ASC Kara                          1-2
+
+▪ Matchday 25
+  Fri May 5
+           Binah                            v Entente II                        0-0
+  Sat May 6
+           Kakadlé                          v Anges FC de Notsè                 2-0
+  Sun May 7
+           Association Sportive de la Kozah v Sara Sport FC Bafilo              1-1
+           Gomido FC de Kpalimé             v AC Barracuda                      2-2
+           AC Sèmassi FC                    v OTR                               2-2
+           Espoir                           v Unisport                          1-0
+           Tambo                            v Gbohloé-su des Lacs               1-0
+           Dynamic Togolais FC              v ASC Kara                          0-1
+
+▪ Matchday 26
+  Sat May 13
+           ASC Kara                         v Gomido FC de Kpalimé              0-0
+           AC Barracuda                     v Dynamic Togolais FC               1-1
+           Entente II                       v Kakadlé                           0-0
+  Sun May 14
+           Sara Sport FC Bafilo             v Binah                             0-0
+           Unisport                         v Association Sportive de la Kozah  0-1
+           Gbohloé-su des Lacs              v AC Sèmassi FC                     1-1
+           Anges FC de Notsè                v Tambo                             2-2
+           OTR                              v Espoir                            0-0
+
+▪ Matchday 27
+  Fri May 19
+           Kakadlé                          v Unisport                          2-0
+  Sat May 20
+           Binah                            v ASC Kara                          1-2
+  Sun May 21
+           Association Sportive de la Kozah v Gbohloé-su des Lacs               1-1
+           Gomido FC de Kpalimé             v Sara Sport FC Bafilo              1-1
+           AC Sèmassi FC                    v AC Barracuda                      1-2
+           Espoir                           v Anges FC de Notsè                 0-1
+           Tambo                            v Entente II                        4-1
+           Dynamic Togolais FC              v OTR                               1-0
+
+▪ Matchday 28
+  Wed May 24
+           OTR                              v Tambo                             0-2
+           ASC Kara                         v AC Sèmassi FC                     1-0
+           Anges FC de Notsè                v Gomido FC de Kpalimé              0-1
+           Espoir                           v Kakadlé                           0-0
+           Unisport                         v Binah                             1-0
+  Thu May 25
+           AC Barracuda                     v Association Sportive de la Kozah  1-1
+           Gbohloé-su des Lacs              v Dynamic Togolais FC               1-1
+           Sara Sport FC Bafilo             v Entente II                        1-1
+
+▪ Matchday 29
+  Tue May 30
+           AC Sèmassi FC                    v Anges FC de Notsè                 2-0
+           Entente II                       v AC Barracuda                      1-2
+           Binah                            v Espoir                            1-1
+  Wed May 31
+           Gbohloé-su des Lacs              v OTR                               1-0
+           Kakadlé                          v ASC Kara                          0-1
+           Association Sportive de la Kozah v Dynamic Togolais FC               2-1
+           Gomido FC de Kpalimé             v Unisport                          0-0
+           Tambo                            v Sara Sport FC Bafilo              1-1
+
+▪ Matchday 30
+  Sat Jun 3
+           AC Barracuda                     v Kakadlé                           1-0
+           Sara Sport FC Bafilo             v AC Sèmassi FC                     1-0
+  Sun Jun 4
+           OTR                              v Association Sportive de la Kozah  0-0
+           Dynamic Togolais FC              v Binah                             0-0
+           Espoir                           v Gomido FC de Kpalimé              3-0
+           Unisport                         v Gbohloé-su des Lacs               0-1
+           Anges FC de Notsè                v Entente II                        2-0
+           ASC Kara                         v Tambo                             0-0
