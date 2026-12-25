@@ -1,0 +1,151 @@
+= Ethiopia | Ethiopian Premier League 1998/1999
+
+# Date       Sun Oct 25 1998 - Sun Apr 25 1999 (182d)
+# Teams      10
+# Matches    90
+# Source     https://www.rsssf.org/tablese/ethi99.html
+
+
+▪ Matchday 1
+  Sun Oct 25 1998
+           Saint George       v Ethiopian Coffee    4-1
+           EELPA              v Dire Dawa Railway   2-3
+           Muger Cement       v Insurance           2-1
+           Kombolcha Textiles v Awassa City         0-1
+           Dire Dawa Textiles v Guna Trading        1-0
+
+▪ Matchday 2
+  Sun Nov 1
+           Insurance          v Kombolcha Textiles  3-0
+           Ethiopian Coffee   v Guna Trading        0-0
+           Muger Cement       v EELPA               0-1
+           Awassa City        v Dire Dawa Textiles  4-1
+           Dire Dawa Railway  v Saint George        0-1
+
+▪ Matchday 3
+  Sun Nov 8
+           Insurance          v Dire Dawa Textiles  0-0
+           Muger Cement       v Kombolcha Textiles  5-0
+           Saint George       v EELPA               0-1
+           Awassa City        v Ethiopian Coffee    1-1
+           Guna Trading       v Dire Dawa Railway   4-1
+
+▪ Matchday 4
+  Sun Nov 15
+           EELPA              v Kombolcha Textiles  1-1
+           Insurance          v Ethiopian Coffee    1-1
+           Dire Dawa Textiles v Muger Cement        1-3
+           Dire Dawa Railway  v Awassa City         1-2
+           Guna Trading       v Saint George        0-3
+
+▪ Matchday 5
+  Sun Nov 22
+           EELPA              v Guna Trading        1-0
+           Ethiopian Coffee   v Muger Cement        4-1
+           Dire Dawa Textiles v Kombolcha Textiles  2-1
+           Dire Dawa Railway  v Insurance           0-2
+           Awassa City        v Saint George        1-1
+
+▪ Matchday 6
+  Sun Nov 29
+           Ethiopian Coffee   v Kombolcha Textiles  1-0
+           Saint George       v Insurance           3-2
+           Dire Dawa Textiles v EELPA               2-1
+           Awassa City        v Guna Trading        1-0
+           Muger Cement       v Dire Dawa Railway   1-2
+
+▪ Matchday 7
+  Sun Dec 6
+           EELPA              v Awassa City         1-0
+           Ethiopian Coffee   v Dire Dawa Textiles  3-2
+           Muger Cement       v Saint George        0-1
+           Guna Trading       v Insurance           0-1
+           Kombolcha Textiles v Dire Dawa Railway   1-1
+
+▪ Matchday 8
+  Sun Dec 13
+           EELPA              v Ethiopian Coffee    0-3
+           Insurance          v Awassa City         1-2
+           Dire Dawa Textiles v Dire Dawa Railway   1-2
+           Guna Trading       v Muger Cement        2-0
+           Kombolcha Textiles v Saint George        1-1
+
+▪ Matchday 9
+  Sun Dec 20
+           Insurance          v EELPA               0-1
+           Saint George       v Dire Dawa Textiles  4-0
+           Dire Dawa Railway  v Ethiopian Coffee    0-1
+           Muger Cement       v Awassa City         1-0
+           Kombolcha Textiles v Guna Trading        0-1
+
+▪ Matchday 10
+  Sun Dec 27
+           Insurance          v Muger Cement        2-0
+           Saint George       v Ethiopian Coffee    2-0
+           Dire Dawa Railway  v EELPA               3-1
+           Guna Trading       v Dire Dawa Textiles  1-1
+           Awassa City        v Kombolcha Textiles  5-1
+
+▪ Matchday 11
+  Sun Jan 17 1999
+           EELPA              v Muger Cement        3-1
+           Saint George       v Dire Dawa Railway   1-0
+           Kombolcha Textiles v Insurance           0-1
+           Guna Trading       v Ethiopian Coffee    1-2
+           Dire Dawa Textiles v Awassa City         3-4
+
+▪ Matchday 12
+  Sun Jan 24
+           EELPA              v Saint George        0-1
+           Ethiopian Coffee   v Awassa City         0-2
+           Dire Dawa Railway  v Guna Trading        3-2
+           Dire Dawa Textiles v Insurance           3-0
+           Kombolcha Textiles v Muger Cement        3-3
+
+▪ Matchday 13
+  Sun Jan 31
+           Saint George       v Guna Trading        1-0
+           Ethiopian Coffee   v Insurance           1-1
+           Kombolcha Textiles v EELPA               1-3
+           Awassa City        v Dire Dawa Railway   1-0
+           Muger Cement       v Dire Dawa Textiles  2-3
+
+▪ Matchday 14
+  Sun Feb 7
+           Kombolcha Textiles v Dire Dawa Textiles  2-3
+           Saint George       v Awassa City         2-1
+           Insurance          v Dire Dawa Railway   3-2
+           Muger Cement       v Ethiopian Coffee    2-2
+           Guna Trading       v EELPA               1-1
+
+▪ Matchday 15
+  Sun Apr 4
+           Guna Trading       v Awassa City         0-0
+           Kombolcha Textiles v Ethiopian Coffee    2-2
+           Saint George       v Insurance           1-0
+           Dire Dawa Railway  v Muger Cement        0-1
+           Dire Dawa Textiles v EELPA               2-2
+
+▪ Matchday 16
+  Sun Apr 11
+           Insurance          v Guna Trading        4-3
+           Dire Dawa Railway  v Kombolcha Textiles  4-1
+           Saint George       v Muger Cement        2-1
+           Dire Dawa Textiles v Ethiopian Coffee    0-1
+           Awassa City        v EELPA               2-1
+
+▪ Matchday 17
+  Sun Apr 18
+           Awassa City        v Insurance           1-0
+           Dire Dawa Railway  v Dire Dawa Textiles  2-3
+           Saint George       v Kombolcha Textiles  4-0
+           Muger Cement       v Guna Trading        1-0
+           Ethiopian Coffee   v EELPA               2-1
+
+▪ Matchday 18
+  Sun Apr 25
+           Awassa City        v Muger Cement        2-1
+           Ethiopian Coffee   v Dire Dawa Railway   2-1
+           Guna Trading       v Kombolcha Textiles  0-1
+           Dire Dawa Textiles v Saint George        2-3
+           Insurance          v EELPA               1-2

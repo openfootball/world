@@ -1,0 +1,588 @@
+= Ethiopia | Ethiopian Premier League 2025/2026
+
+# Date       Sat Oct 18 2025 - Sun Jul 05 2026 (260d)
+# Teams      20
+# Matches    380
+# Stages     Ethiopia Premier League (90)  Inter-Group Stage (290)
+# Source     https://www.rsssf.org/tablese/ethi2026.html
+# Left out   Commercial Bank of Ethiopia v EEPCO  2026-05-29 (abandoned)
+# Left out   Midre Genet Shire v Saint George  2026-06-21 (abandoned)
+
+
+▪ Ethiopia Premier League, Matchday 1
+  Sat Oct 18 2025
+           EEPCO                       v Sheger City                  1-0
+           Welwalo Adigrat University  v Sidama Coffee                1-4
+           Negele Arsii                v Arba Minch City              1-1
+           Dire Dawa City              v Awassa City                  0-2
+  Sun Oct 19
+           Fasil City                  v Commercial Bank of Ethiopia  1-1
+           Ethiopian Coffee            v Saint George                 0-1
+           Defence                     v Welayta Dicha                1-0
+  Mon Oct 20
+           Adama City                  v Ethiopia Medhin              0-0
+           Bahir Dar City              v Hadiya Hossana               3-1
+           Midre Genet Shire           v Mekelle 70 Enderta           1-0
+
+▪ Ethiopia Premier League, Matchday 2
+  Thu Oct 23
+           Ethiopian Coffee            v Negele Arsii                 2-1
+           Welwalo Adigrat University  v Fasil City                   0-2
+           Sheger City                 v Adama City                   0-0
+           Welayta Dicha               v Dire Dawa City               0-1
+  Fri Oct 24
+           Arba Minch City             v Bahir Dar City               1-1
+           Mekelle 70 Enderta          v Defence                      0-3 [awarded]
+           Hadiya Hossana              v EEPCO                        0-0
+           Commercial Bank of Ethiopia v Midre Genet Shire            0-0
+  Sat Oct 25
+           Sidama Coffee               v Awassa City                  1-0
+  Sun Nov 16
+           Saint George                v Ethiopia Medhin              1-0
+
+▪ Ethiopia Premier League, Matchday 3
+  Tue Oct 28
+           EEPCO                       v Arba Minch City              3-1
+           Midre Genet Shire           v Welwalo Adigrat University   0-0
+           Bahir Dar City              v Ethiopian Coffee             0-0
+           Defence                     v Commercial Bank of Ethiopia  3-1
+  Wed Oct 29
+           Awassa City                 v Welayta Dicha                2-1
+           Negele Arsii                v Saint George                 0-1
+           Fasil City                  v Sidama Coffee                1-0
+  Thu Oct 30
+           Adama City                  v Hadiya Hossana               0-0
+           Dire Dawa City              v Mekelle 70 Enderta           3-0 [awarded]
+  Wed Dec 10
+           Ethiopia Medhin             v Sheger City                  1-0
+
+▪ Ethiopia Premier League, Matchday 4
+  Sun Nov 2
+           Ethiopian Coffee            v EEPCO                        0-1
+           Sidama Coffee               v Welayta Dicha                2-0
+           Negele Arsii                v Bahir Dar City               0-0
+           Fasil City                  v Midre Genet Shire            1-0
+  Mon Nov 3
+           Hadiya Hossana              v Ethiopia Medhin              1-2
+           Mekelle 70 Enderta          v Awassa City                  0-3 [awarded]
+           Saint George                v Sheger City                  0-1
+  Tue Nov 4
+           Commercial Bank of Ethiopia v Dire Dawa City               2-0
+           Arba Minch City             v Adama City                   0-1
+           Welwalo Adigrat University  v Defence                      0-2
+
+▪ Ethiopia Premier League, Matchday 5
+  Fri Nov 7
+           EEPCO                       v Negele Arsii                 0-0
+           Welayta Dicha               v Mekelle 70 Enderta           2-2
+  Sat Nov 8
+           Bahir Dar City              v Saint George                 1-3
+           Midre Genet Shire           v Sidama Coffee                1-2
+           Ethiopia Medhin             v Arba Minch City              0-0
+           Dire Dawa City              v Welwalo Adigrat University   2-1
+  Sun Nov 9
+           Adama City                  v Ethiopian Coffee             1-0
+           Awassa City                 v Commercial Bank of Ethiopia  1-1
+           Sheger City                 v Hadiya Hossana               1-1
+           Defence                     v Fasil City                   0-0
+
+▪ Ethiopia Premier League, Matchday 6
+  Thu Nov 20
+           Sidama Coffee               v Mekelle 70 Enderta           0-0
+           Negele Arsii                v Adama City                   2-1
+  Fri Nov 21
+           Welwalo Adigrat University  v Awassa City                  0-1
+           Ethiopian Coffee            v Ethiopia Medhin              2-3
+           Commercial Bank of Ethiopia v Welayta Dicha                1-1
+           Saint George                v Hadiya Hossana               0-1
+  Sat Nov 22
+           Midre Genet Shire           v Defence                      2-2
+           Arba Minch City             v Sheger City                  0-1
+           Fasil City                  v Dire Dawa City               0-0
+           Bahir Dar City              v EEPCO                        2-0
+
+▪ Ethiopia Premier League, Matchday 7
+  Tue Nov 25
+           Welayta Dicha               v Welwalo Adigrat University   2-1
+           Adama City                  v Bahir Dar City               1-0
+           Ethiopia Medhin             v Negele Arsii                 0-1
+  Wed Nov 26
+           Defence                     v Sidama Coffee                1-2
+           EEPCO                       v Saint George                 1-0
+           Awassa City                 v Fasil City                   0-1
+           Sheger City                 v Ethiopian Coffee             1-2
+  Thu Nov 27
+           Dire Dawa City              v Midre Genet Shire            0-2
+           Hadiya Hossana              v Arba Minch City              1-1
+           Mekelle 70 Enderta          v Commercial Bank of Ethiopia  2-2
+
+▪ Ethiopia Premier League, Matchday 8
+  Sun Nov 30
+           Fasil City                  v Welayta Dicha                1-1
+           Bahir Dar City              v Ethiopia Medhin              1-0
+           Welwalo Adigrat University  v Mekelle 70 Enderta           1-0
+           EEPCO                       v Adama City                   0-0
+  Mon Dec 1
+           Midre Genet Shire           v Awassa City                  1-0
+           Ethiopian Coffee            v Hadiya Hossana               1-0
+           Sidama Coffee               v Commercial Bank of Ethiopia  1-0
+  Tue Dec 2
+           Defence                     v Dire Dawa City               1-1
+           Saint George                v Arba Minch City              1-0
+           Negele Arsii                v Sheger City                  2-2
+
+▪ Ethiopia Premier League, Matchday 9
+  Fri Dec 5
+           Welayta Dicha               v Midre Genet Shire            1-1
+           Ethiopia Medhin             v EEPCO                        1-1
+  Sat Dec 6
+           Commercial Bank of Ethiopia v Welwalo Adigrat University   1-2
+           Adama City                  v Saint George                 1-0
+           Dire Dawa City              v Sidama Coffee                0-0
+           Sheger City                 v Bahir Dar City               3-1
+  Sun Dec 7
+           Awassa City                 v Defence                      1-1
+           Hadiya Hossana              v Negele Arsii                 1-2
+           Mekelle 70 Enderta          v Fasil City                   1-1
+           Arba Minch City             v Ethiopian Coffee             0-0
+
+▪ Inter-Group Stage, Matchday 10
+  Fri Dec 19
+           Commercial Bank of Ethiopia v Arba Minch City              3-1
+           Midre Genet Shire           v Bahir Dar City               0-0
+           Mekelle 70 Enderta          v Hadiya Hossana               1-2
+  Sat Dec 20
+           Welwalo Adigrat University  v Ethiopian Coffee             1-1
+           Welayta Dicha               v Sheger City                  3-1
+           Fasil City                  v Negele Arsii                 1-0
+           Awassa City                 v Ethiopia Medhin              2-1
+  Sun Dec 21
+           Dire Dawa City              v Adama City                   1-1
+           Sidama Coffee               v Saint George                 1-1
+           Defence                     v EEPCO                        0-0
+
+▪ Inter-Group Stage, Matchday 11
+  Wed Dec 24
+           Negele Arsii                v Welwalo Adigrat University   1-0
+           Arba Minch City             v Mekelle 70 Enderta           0-2
+           Bahir Dar City              v Fasil City                   0-0
+           Hadiya Hossana              v Welayta Dicha                2-1
+  Thu Dec 25
+           EEPCO                       v Midre Genet Shire            1-0
+           Sheger City                 v Awassa City                  1-2
+           Ethiopian Coffee            v Dire Dawa City               1-2
+           Saint George                v Commercial Bank of Ethiopia  1-1
+  Fri Dec 26
+           Adama City                  v Defence                      1-3
+           Ethiopia Medhin             v Sidama Coffee                1-1
+
+▪ Inter-Group Stage, Matchday 12
+  Mon Dec 29
+           Fasil City                  v EEPCO                        1-0
+           Welayta Dicha               v Arba Minch City              0-0
+           Welwalo Adigrat University  v Bahir Dar City               0-0
+           Mekelle 70 Enderta          v Saint George                 1-1
+  Tue Dec 30
+           Dire Dawa City              v Negele Arsii                 0-3
+           Awassa City                 v Hadiya Hossana               0-1
+           Midre Genet Shire           v Adama City                   0-1
+           Sidama Coffee               v Sheger City                  2-0
+  Wed Dec 31
+           Defence                     v Ethiopian Coffee             0-1
+           Commercial Bank of Ethiopia v Ethiopia Medhin              2-1
+
+▪ Inter-Group Stage, Matchday 13
+  Sat Jan 3 2026
+           Adama City                  v Fasil City                   0-0
+           Saint George                v Welayta Dicha                1-1
+           EEPCO                       v Welwalo Adigrat University   0-0
+           Arba Minch City             v Awassa City                  0-0
+  Sun Jan 4
+           Defence                     v Negele Arsii                 0-2
+           Sheger City                 v Commercial Bank of Ethiopia  1-1
+           Ethiopian Coffee            v Midre Genet Shire            1-3
+           Hadiya Hossana              v Sidama Coffee                0-2
+  Mon Jan 5
+           Bahir Dar City              v Dire Dawa City               0-0
+           Ethiopia Medhin             v Mekelle 70 Enderta           0-1
+
+▪ Inter-Group Stage, Matchday 14
+  Thu Jan 8
+           Midre Genet Shire           v Negele Arsii                 0-1
+           Sidama Coffee               v Arba Minch City              0-0
+           Welwalo Adigrat University  v Adama City                   1-1
+  Fri Jan 9
+           Awassa City                 v Saint George                 1-0
+           Dire Dawa City              v EEPCO                        0-0
+           Mekelle 70 Enderta          v Sheger City                  0-0
+  Sat Jan 10
+           Defence                     v Bahir Dar City               1-2
+           Commercial Bank of Ethiopia v Hadiya Hossana               0-0
+           Fasil City                  v Ethiopian Coffee             0-2
+           Welayta Dicha               v Ethiopia Medhin              1-2
+
+▪ Inter-Group Stage, Matchday 15
+  Thu Jan 15
+           Ethiopia Medhin             v Welwalo Adigrat University   0-0
+           Bahir Dar City              v Mekelle 70 Enderta           0-0
+  Fri Jan 16
+           Sheger City                 v Fasil City                   0-0
+           Negele Arsii                v Welayta Dicha                1-1
+           Hadiya Hossana              v Midre Genet Shire            3-1
+           EEPCO                       v Commercial Bank of Ethiopia  2-1
+  Sat Jan 17
+           Arba Minch City             v Defence                      0-2
+           Ethiopian Coffee            v Awassa City                  1-1
+           Saint George                v Dire Dawa City               4-0
+           Adama City                  v Sidama Coffee                2-2
+
+▪ Inter-Group Stage, Matchday 16
+  Tue Jan 20
+           Welayta Dicha               v Bahir Dar City               0-0
+           Mekelle 70 Enderta          v EEPCO                        2-1
+  Wed Jan 21
+           Welwalo Adigrat University  v Sheger City                  1-1
+           Commercial Bank of Ethiopia v Adama City                   2-3
+           Midre Genet Shire           v Arba Minch City              1-0
+           Awassa City                 v Negele Arsii                 2-0
+  Thu Jan 22
+           Dire Dawa City              v Ethiopia Medhin              0-0
+           Sidama Coffee               v Ethiopian Coffee             3-0
+           Defence                     v Saint George                 2-0
+  Mon Feb 9
+           Fasil City                  v Hadiya Hossana               0-1
+
+▪ Inter-Group Stage, Matchday 17
+  Sun Jan 25
+           Hadiya Hossana              v Welwalo Adigrat University   1-2
+           Adama City                  v Mekelle 70 Enderta           0-0
+           Arba Minch City             v Fasil City                   2-3
+           Bahir Dar City              v Awassa City                  0-0
+  Mon Jan 26
+           Saint George                v Midre Genet Shire            0-0
+           Ethiopia Medhin             v Defence                      0-1
+           EEPCO                       v Welayta Dicha                0-0
+  Tue Jan 27
+           Negele Arsii                v Sidama Coffee                1-0
+           Sheger City                 v Dire Dawa City               0-0
+           Ethiopian Coffee            v Commercial Bank of Ethiopia  0-1
+
+▪ Inter-Group Stage, Matchday 18
+  Fri Jan 30
+           Midre Genet Shire           v Ethiopia Medhin              0-0
+           Awassa City                 v EEPCO                        2-0
+           Welayta Dicha               v Adama City                   1-1
+  Sat Jan 31
+           Dire Dawa City              v Hadiya Hossana               2-0
+           Sidama Coffee               v Bahir Dar City               1-1
+           Defence                     v Sheger City                  0-1
+  Sun Feb 1
+           Welwalo Adigrat University  v Arba Minch City              1-2
+           Mekelle 70 Enderta          v Ethiopian Coffee             1-1
+           Fasil City                  v Saint George                 1-0
+           Commercial Bank of Ethiopia v Negele Arsii                 0-2
+
+▪ Inter-Group Stage, Matchday 19
+  Wed Feb 4
+           Sheger City                 v Midre Genet Shire            0-0
+           EEPCO                       v Sidama Coffee                0-0
+           Hadiya Hossana              v Defence                      1-1
+           Adama City                  v Awassa City                  0-2
+  Thu Feb 5
+           Ethiopia Medhin             v Fasil City                   0-0
+           Bahir Dar City              v Commercial Bank of Ethiopia  2-2
+           Saint George                v Welwalo Adigrat University   1-1
+           Negele Arsii                v Mekelle 70 Enderta           1-0
+  Fri Feb 6
+           Arba Minch City             v Dire Dawa City               1-1
+           Ethiopian Coffee            v Welayta Dicha                1-0
+
+▪ Inter-Group Stage, Matchday 20
+  Sat Feb 21
+           Hadiya Hossana              v Bahir Dar City               0-1
+           Welayta Dicha               v Defence                      4-3
+           Commercial Bank of Ethiopia v Fasil City                   3-1
+           Ethiopia Medhin             v Adama City                   0-1
+  Sun Feb 22
+           Arba Minch City             v Negele Arsii                 1-1
+           Awassa City                 v Dire Dawa City               1-1
+           Sheger City                 v EEPCO                        0-0
+           Sidama Coffee               v Welwalo Adigrat University   0-0
+  Mon Feb 23
+           Mekelle 70 Enderta          v Midre Genet Shire            1-0
+  Sun Apr 26
+           Saint George                v Ethiopian Coffee             1-3
+
+▪ Inter-Group Stage, Matchday 21
+  Wed Feb 25
+           Ethiopia Medhin             v Saint George                 3-0
+  Thu Feb 26
+           Dire Dawa City              v Welayta Dicha                0-2
+           Adama City                  v Sheger City                  3-3
+           Defence                     v Mekelle 70 Enderta           0-0
+           Negele Arsii                v Ethiopian Coffee             0-1
+  Fri Feb 27
+           Midre Genet Shire           v Commercial Bank of Ethiopia  2-1
+           EEPCO                       v Hadiya Hossana               0-1
+           Fasil City                  v Welwalo Adigrat University   1-2
+           Bahir Dar City              v Arba Minch City              0-2
+  Sat Feb 28
+           Awassa City                 v Sidama Coffee                1-2
+
+▪ Inter-Group Stage, Matchday 22
+  Tue Mar 3
+           Saint George                v Negele Arsii                 0-0
+           Commercial Bank of Ethiopia v Defence                      0-2
+           Sheger City                 v Ethiopia Medhin              1-1
+           Welwalo Adigrat University  v Midre Genet Shire            1-0
+  Wed Mar 4
+           Ethiopian Coffee            v Bahir Dar City               2-0
+           Sidama Coffee               v Fasil City                   1-0
+           Arba Minch City             v EEPCO                        1-4
+           Welayta Dicha               v Awassa City                  1-1
+  Thu Mar 5
+           Hadiya Hossana              v Adama City                   1-1
+           Mekelle 70 Enderta          v Dire Dawa City               1-2
+
+▪ Inter-Group Stage, Matchday 23
+  Sun Mar 8
+           Sheger City                 v Saint George                 1-0
+           Defence                     v Welwalo Adigrat University   0-0
+           EEPCO                       v Ethiopian Coffee             2-1
+           Welayta Dicha               v Sidama Coffee                3-1
+  Mon Mar 9
+           Bahir Dar City              v Negele Arsii                 0-0
+           Midre Genet Shire           v Fasil City                   1-1
+           Ethiopia Medhin             v Hadiya Hossana               1-1
+           Dire Dawa City              v Commercial Bank of Ethiopia  1-2
+  Tue Mar 10
+           Adama City                  v Arba Minch City              0-2
+           Awassa City                 v Mekelle 70 Enderta           1-0
+
+▪ Inter-Group Stage, Matchday 24
+  Fri Mar 13
+           Hadiya Hossana              v Sheger City                  0-2
+           Fasil City                  v Defence                      0-0
+           Saint George                v Bahir Dar City               0-2
+           Sidama Coffee               v Midre Genet Shire            2-0
+  Sat Mar 14
+           Arba Minch City             v Ethiopia Medhin              0-2
+           Welwalo Adigrat University  v Dire Dawa City               1-0
+           Ethiopian Coffee            v Adama City                   3-2
+           Commercial Bank of Ethiopia v Awassa City                  4-2
+  Sun Mar 15
+           Negele Arsii                v EEPCO                        0-2
+           Mekelle 70 Enderta          v Welayta Dicha                0-0
+
+▪ Inter-Group Stage, Matchday 25
+  Fri Apr 3
+           EEPCO                       v Bahir Dar City               0-0
+           Dire Dawa City              v Fasil City                   0-0
+           Sheger City                 v Arba Minch City              1-2
+           Defence                     v Midre Genet Shire            1-1
+  Sat Apr 4
+           Hadiya Hossana              v Saint George                 1-2
+           Welayta Dicha               v Commercial Bank of Ethiopia  0-0
+           Ethiopia Medhin             v Ethiopian Coffee             0-1
+           Mekelle 70 Enderta          v Sidama Coffee                0-1
+  Sun Apr 5
+           Adama City                  v Negele Arsii                 1-2
+           Awassa City                 v Welwalo Adigrat University   2-2
+
+▪ Inter-Group Stage, Matchday 26
+  Wed Apr 8
+           Ethiopian Coffee            v Sheger City                  1-1
+           Commercial Bank of Ethiopia v Mekelle 70 Enderta           3-0
+           Saint George                v EEPCO                        2-1
+           Midre Genet Shire           v Dire Dawa City               0-1
+  Thu Apr 9
+           Negele Arsii                v Ethiopia Medhin              1-1
+           Fasil City                  v Awassa City                  1-0
+           Arba Minch City             v Hadiya Hossana               0-1
+           Welwalo Adigrat University  v Welayta Dicha                0-1
+  Fri Apr 10
+           Bahir Dar City              v Adama City                   2-1
+           Sidama Coffee               v Defence                      1-3
+
+▪ Inter-Group Stage, Matchday 27
+  Mon Apr 13
+           Sheger City                 v Negele Arsii                 1-1
+           Mekelle 70 Enderta          v Welwalo Adigrat University   2-1
+           Arba Minch City             v Saint George                 2-2
+  Tue Apr 14
+           Adama City                  v EEPCO                        0-1
+           Commercial Bank of Ethiopia v Sidama Coffee                0-1
+           Hadiya Hossana              v Ethiopian Coffee             2-2
+           Welayta Dicha               v Fasil City                   0-1
+  Wed Apr 15
+           Ethiopia Medhin             v Bahir Dar City               1-1
+           Awassa City                 v Midre Genet Shire            0-0
+           Dire Dawa City              v Defence                      1-2
+
+▪ Inter-Group Stage, Matchday 28
+  Sat Apr 18
+           Fasil City                  v Mekelle 70 Enderta           0-3
+           Welwalo Adigrat University  v Commercial Bank of Ethiopia  2-0
+  Sun Apr 19
+           Ethiopian Coffee            v Arba Minch City              1-1
+           Sidama Coffee               v Dire Dawa City               2-0
+           Negele Arsii                v Hadiya Hossana               1-1
+           Defence                     v Awassa City                  0-0
+  Mon Apr 20
+           Bahir Dar City              v Sheger City                  0-2
+           EEPCO                       v Ethiopia Medhin              1-1
+           Midre Genet Shire           v Welayta Dicha                0-1
+  Tue Apr 21
+           Saint George                v Adama City                   1-0
+
+▪ Inter-Group Stage, Matchday 29
+  Wed Apr 29
+           Ethiopia Medhin             v Awassa City                  2-1
+           EEPCO                       v Defence                      0-1
+           Sheger City                 v Welayta Dicha                0-0
+           Adama City                  v Dire Dawa City               1-1
+  Thu Apr 30
+           Hadiya Hossana              v Mekelle 70 Enderta           1-1
+           Negele Arsii                v Fasil City                   0-0
+           Arba Minch City             v Commercial Bank of Ethiopia  0-0
+           Ethiopian Coffee            v Welwalo Adigrat University   2-4
+  Fri May 1
+           Saint George                v Sidama Coffee                0-0
+           Bahir Dar City              v Midre Genet Shire            1-1
+
+▪ Inter-Group Stage, Matchday 30
+  Mon May 4
+           Welayta Dicha               v Hadiya Hossana               1-0
+           Defence                     v Adama City                   0-0
+           Awassa City                 v Sheger City                  1-1
+  Tue May 5
+           Commercial Bank of Ethiopia v Saint George                 2-0
+           Dire Dawa City              v Ethiopian Coffee             0-0
+           Mekelle 70 Enderta          v Arba Minch City              0-2
+           Midre Genet Shire           v EEPCO                        1-0
+  Wed May 6
+           Fasil City                  v Bahir Dar City               0-2
+           Sidama Coffee               v Ethiopia Medhin              0-1
+           Welwalo Adigrat University  v Negele Arsii                 1-2
+
+▪ Inter-Group Stage, Matchday 31
+  Sat May 9
+           Saint George                v Mekelle 70 Enderta           1-0
+           Adama City                  v Midre Genet Shire            4-0
+           Hadiya Hossana              v Awassa City                  1-0
+           Ethiopian Coffee            v Defence                      1-1
+  Sun May 10
+           Sheger City                 v Sidama Coffee                1-0
+           Bahir Dar City              v Welwalo Adigrat University   0-0
+           Arba Minch City             v Welayta Dicha                2-3
+           EEPCO                       v Fasil City                   3-1
+  Mon May 11
+           Ethiopia Medhin             v Commercial Bank of Ethiopia  2-1
+           Negele Arsii                v Dire Dawa City               3-0
+
+▪ Inter-Group Stage, Matchday 32
+  Thu May 14
+           Sidama Coffee               v Hadiya Hossana               0-1
+           Midre Genet Shire           v Ethiopian Coffee             1-0
+           Welayta Dicha               v Saint George                 0-0
+           Negele Arsii                v Defence                      0-4
+  Fri May 15
+           Mekelle 70 Enderta          v Ethiopia Medhin              1-1
+           Dire Dawa City              v Bahir Dar City               0-2
+           Commercial Bank of Ethiopia v Sheger City                  2-1
+  Sat May 16
+           Welwalo Adigrat University  v EEPCO                        2-1
+           Awassa City                 v Arba Minch City              0-0
+           Fasil City                  v Adama City                   3-1
+
+▪ Inter-Group Stage, Matchday 33
+  Tue May 19
+           Ethiopia Medhin             v Welayta Dicha                0-0
+           Bahir Dar City              v Defence                      1-1
+           Hadiya Hossana              v Commercial Bank of Ethiopia  0-0
+  Wed May 20
+           Sheger City                 v Mekelle 70 Enderta           0-1
+           Ethiopian Coffee            v Fasil City                   2-1
+           Saint George                v Awassa City                  1-0
+           EEPCO                       v Dire Dawa City               1-1
+  Thu May 21
+           Adama City                  v Welwalo Adigrat University   0-0
+           Arba Minch City             v Sidama Coffee                0-3
+           Negele Arsii                v Midre Genet Shire            0-0
+
+▪ Inter-Group Stage, Matchday 34
+  Thu May 28
+           Awassa City                 v Ethiopian Coffee             1-0
+           Dire Dawa City              v Saint George                 1-2
+           Defence                     v Arba Minch City              1-2
+  Fri May 29
+           Midre Genet Shire           v Hadiya Hossana               1-1
+           Fasil City                  v Sheger City                  0-1
+  Sat May 30
+           Commercial Bank of Ethiopia v EEPCO                        2-1
+           Sidama Coffee               v Adama City                   1-0
+           Mekelle 70 Enderta          v Bahir Dar City               0-0
+           Welwalo Adigrat University  v Ethiopia Medhin              1-1
+  Thu Jun 4
+           Welayta Dicha               v Negele Arsii                 0-0
+
+▪ Inter-Group Stage, Matchday 35
+  Sun Jun 14
+           Saint George                v Defence                      3-0
+           Ethiopian Coffee            v Sidama Coffee                1-2
+           Ethiopia Medhin             v Dire Dawa City               1-0
+  Mon Jun 15
+           Negele Arsii                v Awassa City                  2-1
+           Arba Minch City             v Midre Genet Shire            2-0
+           Adama City                  v Commercial Bank of Ethiopia  2-1
+           Hadiya Hossana              v Fasil City                   0-1
+  Tue Jun 16
+           EEPCO                       v Mekelle 70 Enderta           0-0
+           Bahir Dar City              v Welayta Dicha                0-2
+           Sheger City                 v Welwalo Adigrat University   0-0
+
+▪ Inter-Group Stage, Matchday 36
+  Sat Jun 20
+           Commercial Bank of Ethiopia v Ethiopian Coffee             0-0
+           Dire Dawa City              v Sheger City                  2-0
+           Sidama Coffee               v Negele Arsii                 1-1
+  Sun Jun 21
+           Awassa City                 v Bahir Dar City               0-0
+           Defence                     v Ethiopia Medhin              1-0
+           Mekelle 70 Enderta          v Adama City                   0-0
+  Mon Jun 22
+           Midre Genet Shire           v Saint George                 0-0
+           Fasil City                  v Arba Minch City              2-0
+           Welayta Dicha               v EEPCO                        1-2
+           Welwalo Adigrat University  v Hadiya Hossana               0-1
+
+▪ Inter-Group Stage, Matchday 37
+  Fri Jun 26
+           Negele Arsii                v Commercial Bank of Ethiopia  2-0
+           Saint George                v Fasil City                   1-0
+           Ethiopian Coffee            v Mekelle 70 Enderta           3-0
+           Arba Minch City             v Welwalo Adigrat University   0-1
+  Sat Jun 27
+           Hadiya Hossana              v Dire Dawa City               1-1
+           Ethiopia Medhin             v Midre Genet Shire            0-3
+  Sun Jun 28
+           Adama City                  v Welayta Dicha                0-2
+           Bahir Dar City              v Sidama Coffee                0-1
+           EEPCO                       v Awassa City                  1-1
+           Sheger City                 v Defence                      2-0
+
+▪ Inter-Group Stage, Matchday 38
+  Wed Jul 1
+           Dire Dawa City              v Arba Minch City              2-1
+           Mekelle 70 Enderta          v Negele Arsii                 3-0
+           Fasil City                  v Ethiopia Medhin              1-0
+  Thu Jul 2
+           Awassa City                 v Adama City                   2-3
+           Midre Genet Shire           v Sheger City                  0-2
+           Welwalo Adigrat University  v Saint George                 1-1
+  Fri Jul 3
+           Commercial Bank of Ethiopia v Bahir Dar City               2-2
+           Welayta Dicha               v Ethiopian Coffee             0-0
+           Defence                     v Hadiya Hossana               0-0
+  Sun Jul 5
+           Sidama Coffee               v EEPCO                        0-1

@@ -1,0 +1,410 @@
+= Ethiopia | Ethiopian Premier League 2017/2018
+
+# Date       Sat Nov 04 2017 - Mon Jul 16 2018 (254d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablese/ethi2018.html
+# Left out   Welwalo Adigrat University v Mekelle 70 Enderta  2018-03-29 (abandoned)
+# Left out   Welwalo Adigrat University v Dire Dawa City  2018-07-14 (abandoned)
+
+
+▪ Matchday 1
+  Sat Nov 4 2017
+           Arba Minch City            v Mekelle 70 Enderta          0-0
+           Jimma Aba Jifar            v Awassa City                 2-0
+           Woldia SC                  v Adama City                  2-0
+  Sun Nov 5
+           Welwalo Adigrat University v Fasil City                  2-2
+  Mon Nov 6
+           Dedebit                    v Welayta Dicha               0-0
+  Tue Nov 7
+           EEPCO                      v Defence                     1-1
+  Thu Nov 23
+           Ethiopian Coffee           v Sidama Coffee               1-1
+  Thu Feb 1 2018
+           Saint George               v Dire Dawa City              1-1
+
+▪ Matchday 2
+  Sat Nov 11 2017
+           Defence                    v Welayta Dicha               0-1
+  Sun Nov 12
+           Adama City                 v Dedebit                     0-0
+           Awassa City                v Woldia SC                   4-1
+           Dire Dawa City             v Jimma Aba Jifar             1-0
+           Mekelle 70 Enderta         v Welwalo Adigrat University  0-0
+           Sidama Coffee              v Arba Minch City             1-1
+  Wed Dec 27
+           EEPCO                      v Ethiopian Coffee            2-1
+  Wed Jan 17 2018
+           Fasil City                 v Saint George                0-2
+
+▪ Matchday 3
+  Sat Nov 18 2017
+           Ethiopian Coffee           v Defence                     1-0
+           Welwalo Adigrat University v Sidama Coffee               0-0
+           Woldia SC                  v Dire Dawa City              0-0
+  Sun Nov 19
+           Arba Minch City            v EEPCO                       1-2
+           Dedebit                    v Awassa City                 2-1
+           Jimma Aba Jifar            v Fasil City                  0-1
+           Saint George               v Mekelle 70 Enderta          1-1
+           Welayta Dicha              v Adama City                  1-2
+
+▪ Matchday 4
+  Sat Nov 25
+           Defence                    v Adama City                  0-0
+           Dire Dawa City             v Dedebit                     0-0
+  Sun Nov 26
+           Awassa City                v Welayta Dicha               1-0
+           EEPCO                      v Welwalo Adigrat University  1-3
+           Fasil City                 v Woldia SC                   0-0
+           Mekelle 70 Enderta         v Jimma Aba Jifar             1-0
+  Mon Nov 27
+           Ethiopian Coffee           v Arba Minch City             2-0
+  Tue Nov 28
+           Sidama Coffee              v Saint George                0-1
+
+▪ Matchday 5
+  Sun Dec 3
+           Adama City                 v Awassa City                 1-0
+           Arba Minch City            v Defence                     2-0
+           Welwalo Adigrat University v Ethiopian Coffee            1-0
+           Welayta Dicha              v Dire Dawa City              1-1
+  Mon Dec 4
+           Jimma Aba Jifar            v Sidama Coffee               0-0
+           Saint George               v EEPCO                       3-1
+           Dedebit                    v Fasil City                  0-0
+  Wed Jan 17 2018
+           Woldia SC                  v Mekelle 70 Enderta          0-1
+
+▪ Matchday 6
+  Sun Dec 10 2017
+           Sidama Coffee              v Woldia SC                   1-1
+           Arba Minch City            v Welwalo Adigrat University  1-1
+           Fasil City                 v Welayta Dicha               1-0
+           Mekelle 70 Enderta         v Dedebit                     0-2
+           Dire Dawa City             v Adama City                  0-0
+  Mon Dec 11
+           Defence                    v Awassa City                 1-1
+           EEPCO                      v Jimma Aba Jifar             0-0
+  Tue Dec 12
+           Ethiopian Coffee           v Saint George                0-0
+
+▪ Matchday 7
+  Sat Dec 16
+           Awassa City                v Dire Dawa City              1-0
+           Dedebit                    v Sidama Coffee               5-2
+  Sun Dec 17
+           Adama City                 v Fasil City                  0-0
+           Saint George               v Arba Minch City             3-0
+           Welayta Dicha              v Mekelle 70 Enderta          0-1
+           Welwalo Adigrat University v Defence                     0-1
+  Mon Dec 18
+           Jimma Aba Jifar            v Ethiopian Coffee            2-0
+  Sat Feb 24 2018
+           Woldia SC                  v EEPCO                       1-1
+
+▪ Matchday 8
+  Sat Dec 23 2017
+           Ethiopian Coffee           v Woldia SC                   2-0
+           Fasil City                 v Awassa City                 2-2
+           EEPCO                      v Dedebit                     1-3
+  Sun Dec 24
+           Defence                    v Dire Dawa City              1-0
+           Mekelle 70 Enderta         v Adama City                  1-1
+           Sidama Coffee              v Welayta Dicha               3-1
+           Welwalo Adigrat University v Saint George                0-0
+  Tue Dec 26
+           Arba Minch City            v Jimma Aba Jifar             1-3
+
+▪ Matchday 9
+  Sat Dec 30
+           Dire Dawa City             v Fasil City                  1-1
+           Saint George               v Defence                     0-0
+           Jimma Aba Jifar            v Welwalo Adigrat University  3-0
+  Sun Dec 31
+           Adama City                 v Sidama Coffee               1-1
+           Awassa City                v Mekelle 70 Enderta          0-0
+           Dedebit                    v Ethiopian Coffee            1-0
+  Mon Jan 1 2018
+           Welayta Dicha              v EEPCO                       2-0
+           Woldia SC                  v Arba Minch City             2-0
+
+▪ Matchday 10
+  Thu Jan 4
+           Saint George               v Jimma Aba Jifar             3-0
+  Sat Jan 6
+           EEPCO                      v Adama City                  2-3
+  Sun Jan 7
+           Defence                    v Fasil City                  0-1
+           Mekelle 70 Enderta         v Dire Dawa City              2-0
+           Sidama Coffee              v Awassa City                 1-0
+           Arba Minch City            v Dedebit                     1-2
+           Ethiopian Coffee           v Welayta Dicha               1-1
+  Mon Jan 8
+           Welwalo Adigrat University v Woldia SC                   0-0
+
+▪ Matchday 11
+  Fri Jan 12
+           Woldia SC                  v Saint George                0-0
+  Sat Jan 13
+           Fasil City                 v Mekelle 70 Enderta          0-0
+  Sun Jan 14
+           Adama City                 v Ethiopian Coffee            2-1
+           Awassa City                v EEPCO                       0-0
+           Jimma Aba Jifar            v Defence                     1-1
+           Welayta Dicha              v Arba Minch City             1-0
+           Dire Dawa City             v Sidama Coffee               1-1
+           Dedebit                    v Welwalo Adigrat University  4-1
+
+▪ Matchday 12
+  Sun Jan 21
+           Arba Minch City            v Adama City                  1-0
+           Welwalo Adigrat University v Welayta Dicha               1-1
+           Jimma Aba Jifar            v Woldia SC                   1-0
+  Mon Jan 22
+           Sidama Coffee              v Fasil City                  3-0
+  Sat Feb 17
+           Ethiopian Coffee           v Awassa City                 1-1
+  Sun Feb 18
+           Defence                    v Mekelle 70 Enderta          1-0
+  Mon Feb 19
+           EEPCO                      v Dire Dawa City              1-0
+  Sun Feb 25
+           Saint George               v Dedebit                     0-0
+
+▪ Matchday 13
+  Sat Jan 27
+           Awassa City                v Arba Minch City             1-1
+           Welayta Dicha              v Saint George                2-1
+           Dire Dawa City             v Ethiopian Coffee            0-2
+  Sun Jan 28
+           Adama City                 v Welwalo Adigrat University  3-0
+           Fasil City                 v EEPCO                       1-0
+           Mekelle 70 Enderta         v Sidama Coffee               1-0
+  Wed Jan 31
+           Dedebit                    v Jimma Aba Jifar             1-2
+  Thu Mar 1
+           Woldia SC                  v Defence                     2-0
+
+▪ Matchday 14
+  Sat Feb 3
+           Ethiopian Coffee           v Fasil City                  3-2
+  Sun Feb 4
+           Defence                    v Sidama Coffee               0-0
+           Welwalo Adigrat University v Awassa City                 1-0
+  Tue Feb 6
+           Arba Minch City            v Dire Dawa City              1-0
+           EEPCO                      v Mekelle 70 Enderta          1-2
+  Thu Feb 15
+           Saint George               v Adama City                  1-1
+  Tue Feb 27
+           Jimma Aba Jifar            v Welayta Dicha               2-1
+  Mon Mar 5
+           Woldia SC                  v Dedebit                     1-0
+
+▪ Matchday 15
+  Sat Feb 10
+           Mekelle 70 Enderta         v Ethiopian Coffee            0-0
+  Sun Feb 11
+           Fasil City                 v Arba Minch City             1-0
+           Sidama Coffee              v EEPCO                       1-1
+           Adama City                 v Jimma Aba Jifar             1-1
+           Dire Dawa City             v Welwalo Adigrat University  2-0
+  Mon Feb 12
+           Dedebit                    v Defence                     4-0
+  Thu Mar 1
+           Awassa City                v Saint George                4-1
+  Sun Mar 11
+           Welayta Dicha              v Woldia SC                   2-0
+
+▪ Matchday 16
+  Sat Mar 24
+           Fasil City                 v Welwalo Adigrat University  1-0
+           Awassa City                v Jimma Aba Jifar             1-0
+           Sidama Coffee              v Ethiopian Coffee            0-1
+           Adama City                 v Woldia SC                   3-1
+           Mekelle 70 Enderta         v Arba Minch City             4-0
+           Dire Dawa City             v Saint George                0-0
+           Defence                    v EEPCO                       3-1
+  Sun Mar 25
+           Welayta Dicha              v Dedebit                     1-0
+
+▪ Matchday 17
+  Thu Mar 29
+           Arba Minch City            v Sidama Coffee               1-0
+           Woldia SC                  v Awassa City                 1-1
+           Jimma Aba Jifar            v Dire Dawa City              1-0
+           Saint George               v Fasil City                  3-1
+  Fri Mar 30
+           Ethiopian Coffee           v EEPCO                       3-0 [awarded]
+           Welayta Dicha              v Defence                     0-0
+           Dedebit                    v Adama City                  1-0
+  Fri May 25
+           Welwalo Adigrat University v Mekelle 70 Enderta          1-0
+
+▪ Matchday 18
+  Wed Apr 4
+           Awassa City                v Dedebit                     1-0
+           Defence                    v Ethiopian Coffee            0-2
+           Dire Dawa City             v Woldia SC                   2-0
+           EEPCO                      v Arba Minch City             1-0
+           Fasil City                 v Jimma Aba Jifar             0-0
+           Sidama Coffee              v Welwalo Adigrat University  2-1
+  Mon May 14
+           Adama City                 v Welayta Dicha               1-0
+  Fri May 18
+           Mekelle 70 Enderta         v Saint George                1-1
+
+▪ Matchday 19
+  Wed Apr 11
+           Adama City                 v Defence                     1-0
+           Arba Minch City            v Ethiopian Coffee            2-0
+           Dedebit                    v Dire Dawa City              0-0
+           Jimma Aba Jifar            v Mekelle 70 Enderta          1-0
+           Welwalo Adigrat University v EEPCO                       1-1
+           Saint George               v Sidama Coffee               1-0
+           Woldia SC                  v Fasil City                  0-3 [awarded]
+  Thu Apr 12
+           Welayta Dicha              v Awassa City                 1-1
+
+▪ Matchday 20
+  Mon Apr 16
+           Defence                    v Arba Minch City             1-0
+           Ethiopian Coffee           v Welwalo Adigrat University  2-1
+  Tue Apr 17
+           Mekelle 70 Enderta         v Woldia SC                   0-0
+           Sidama Coffee              v Jimma Aba Jifar             1-3
+           Awassa City                v Adama City                  2-1
+           Fasil City                 v Dedebit                     1-0
+  Mon May 14
+           EEPCO                      v Saint George                1-2
+  Fri May 18
+           Dire Dawa City             v Welayta Dicha               1-0
+
+▪ Matchday 21
+  Sat Apr 21
+           Dedebit                    v Mekelle 70 Enderta          1-2
+  Sun Apr 22
+           Woldia SC                  v Sidama Coffee               1-2
+           Awassa City                v Defence                     0-4
+           Adama City                 v Dire Dawa City              1-0
+           Jimma Aba Jifar            v EEPCO                       4-0
+           Welayta Dicha              v Fasil City                  3-0
+  Mon Apr 23
+           Saint George               v Ethiopian Coffee            1-0
+  Wed Apr 25
+           Welwalo Adigrat University v Arba Minch City             3-0
+
+▪ Matchday 22
+  Fri Apr 27
+           Fasil City                 v Adama City                  0-0
+  Sat Apr 28
+           Sidama Coffee              v Dedebit                     1-0
+           Dire Dawa City             v Awassa City                 1-1
+           EEPCO                      v Woldia SC                   1-0
+  Sun Apr 29
+           Mekelle 70 Enderta         v Welayta Dicha               2-0
+           Ethiopian Coffee           v Jimma Aba Jifar             0-0
+  Mon Apr 30
+           Defence                    v Welwalo Adigrat University  3-0 [awarded]
+           Arba Minch City            v Saint George                3-0
+
+▪ Matchday 23
+  Wed May 23
+           Saint George               v Welwalo Adigrat University  1-0
+           Dire Dawa City             v Defence                     1-0
+           Awassa City                v Fasil City                  2-0
+           Adama City                 v Mekelle 70 Enderta          0-2
+           Welayta Dicha              v Sidama Coffee               2-2
+           Woldia SC                  v Ethiopian Coffee            0-3
+           Jimma Aba Jifar            v Arba Minch City             0-0
+           Dedebit                    v EEPCO                       3-4
+
+▪ Matchday 24
+  Mon May 28
+           Sidama Coffee              v Adama City                  0-3 [awarded]
+           Arba Minch City            v Woldia SC                   5-0
+           Mekelle 70 Enderta         v Awassa City                 1-0
+           Welwalo Adigrat University v Jimma Aba Jifar             1-1
+           EEPCO                      v Welayta Dicha               0-0
+           Defence                    v Saint George                1-1
+  Tue May 29
+           Fasil City                 v Dire Dawa City              0-0
+           Ethiopian Coffee           v Dedebit                     2-2
+
+▪ Matchday 25
+  Tue Jun 5
+           Adama City                 v EEPCO                       6-1
+           Welayta Dicha              v Ethiopian Coffee            0-1
+           Awassa City                v Sidama Coffee               1-1
+           Woldia SC                  v Welwalo Adigrat University  0-1
+           Fasil City                 v Defence                     0-1
+           Jimma Aba Jifar            v Saint George                1-1
+           Dire Dawa City             v Mekelle 70 Enderta          1-0
+  Mon Jun 25
+           Dedebit                    v Arba Minch City             2-1
+
+▪ Matchday 26
+  Mon Jun 11
+           Mekelle 70 Enderta         v Fasil City                  0-0
+           EEPCO                      v Awassa City                 2-0
+           Welwalo Adigrat University v Dedebit                     1-0
+           Arba Minch City            v Welayta Dicha               0-0
+           Sidama Coffee              v Dire Dawa City              1-0
+           Saint George               v Woldia SC                   3-1
+  Tue Jun 12
+           Defence                    v Jimma Aba Jifar             0-1
+           Ethiopian Coffee           v Adama City                  1-0
+
+▪ Matchday 27
+  Sat Jun 16
+           Woldia SC                  v Jimma Aba Jifar             0-2
+           Fasil City                 v Sidama Coffee               2-1
+           Dire Dawa City             v EEPCO                       0-0
+           Dedebit                    v Saint George                0-3
+  Sun Jun 17
+           Mekelle 70 Enderta         v Defence                     1-0
+           Adama City                 v Arba Minch City             1-1
+  Wed Jun 27
+           Awassa City                v Ethiopian Coffee            1-5
+           Welayta Dicha              v Welwalo Adigrat University  1-1
+
+▪ Matchday 28
+  Sat Jun 30
+           Defence                    v Woldia SC                   2-0
+  Sun Jul 1
+           EEPCO                      v Fasil City                  4-1
+           Jimma Aba Jifar            v Dedebit                     3-0
+           Sidama Coffee              v Mekelle 70 Enderta          2-1
+           Welwalo Adigrat University v Adama City                  1-0
+           Arba Minch City            v Awassa City                 0-0
+           Saint George               v Welayta Dicha               4-0
+  Mon Jul 2
+           Ethiopian Coffee           v Dire Dawa City              0-0
+
+▪ Matchday 29
+  Thu Jul 5
+           Dedebit                    v Woldia SC                   0-0
+           Sidama Coffee              v Defence                     1-0
+  Sat Jul 7
+           Adama City                 v Saint George                0-0
+           Awassa City                v Welwalo Adigrat University  0-0
+           Dire Dawa City             v Arba Minch City             1-1
+           Fasil City                 v Ethiopian Coffee            1-0
+           Mekelle 70 Enderta         v EEPCO                       1-0
+           Welayta Dicha              v Jimma Aba Jifar             0-0
+
+▪ Matchday 30
+  Fri Jul 13
+           Defence                    v Dedebit                     2-3
+           Ethiopian Coffee           v Mekelle 70 Enderta          3-1
+  Sat Jul 14
+           Arba Minch City            v Fasil City                  1-0
+           EEPCO                      v Sidama Coffee               2-1
+           Woldia SC                  v Welayta Dicha               0-3
+  Sun Jul 15
+           Welwalo Adigrat University v Dire Dawa City              0-2
+  Mon Jul 16
+           Jimma Aba Jifar            v Adama City                  5-0
+           Saint George               v Awassa City                 2-0
