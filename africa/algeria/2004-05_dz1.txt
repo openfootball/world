@@ -1,0 +1,360 @@
+= Algeria | Algerian Ligue Professionnelle 1 2004/2005
+
+# Date       Fri Aug 20 2004 - Mon Jun 13 2005 (297d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesa/alg05.html
+# Left out   CS Constantine v MC Oran  2005-02-17 (abandoned)
+
+
+▪ Matchday 1
+  Fri Aug 20 2004
+           OMR El Annasser       v MC Oran                1-1
+           USM Alger             v US Chaouia             3-0
+           NA Hussein Dey        v CS Constantine         0-1
+           USM Blida             v CA Bordj Bou Arréridj  1-1
+           ASO Chlef             v JS Kabylie             1-1
+           ES Sétif              v USM Annaba             1-2
+           GC Mascara            v MC Alger               1-2
+           WA Tlemcen            v CR Belouizdad          1-0
+
+▪ Matchday 2
+  Thu Aug 26
+           US Chaouia            v OMR El Annasser        0-1
+           CS Constantine        v USM Alger              1-3
+           CA Bordj Bou Arréridj v NA Hussein Dey         0-0
+           JS Kabylie            v USM Blida              1-0
+           USM Annaba            v ASO Chlef              1-1
+           MC Alger              v ES Sétif               3-0
+           CR Belouizdad         v GC Mascara             2-1
+           MC Oran               v WA Tlemcen             0-0
+
+▪ Matchday 3
+  Thu Sep 9
+           OMR El Annasser       v CS Constantine         3-0
+           USM Blida             v USM Annaba             1-1
+           ASO Chlef             v MC Alger               0-0
+           ES Sétif              v CR Belouizdad          2-0
+           GC Mascara            v WA Tlemcen             1-1
+           MC Oran               v US Chaouia             4-0
+  Fri Sep 10
+           NA Hussein Dey        v JS Kabylie             1-0
+  Mon Nov 8
+           USM Alger             v CA Bordj Bou Arréridj  2-0
+
+▪ Matchday 4
+  Thu Sep 16
+           CA Bordj Bou Arréridj v OMR El Annasser        0-0
+           JS Kabylie            v USM Alger              2-1
+           USM Annaba            v NA Hussein Dey         2-2
+           MC Alger              v USM Blida              1-0
+           CR Belouizdad         v ASO Chlef              2-1
+           WA Tlemcen            v ES Sétif               1-1
+           GC Mascara            v MC Oran                1-1
+           CS Constantine        v US Chaouia             1-1
+
+▪ Matchday 5
+  Mon Sep 20
+           OMR El Annasser       v JS Kabylie             1-1
+           USM Alger             v USM Annaba             2-2
+           USM Blida             v CR Belouizdad          1-0
+           ASO Chlef             v WA Tlemcen             0-0
+           MC Oran               v CS Constantine         3-0
+           US Chaouia            v CA Bordj Bou Arréridj  0-0
+  Mon Oct 4
+           NA Hussein Dey        v MC Alger               0-1
+           ES Sétif              v GC Mascara             5-3
+
+▪ Matchday 6
+  Thu Sep 30
+           CR Belouizdad         v OMR El Annasser        1-1
+           WA Tlemcen            v USM Alger              0-1
+           GC Mascara            v NA Hussein Dey         1-0
+           ES Sétif              v USM Blida              2-1
+           ASO Chlef             v MC Oran                2-1
+           MC Alger              v US Chaouia             2-0
+           USM Annaba            v CS Constantine         2-1
+           JS Kabylie            v CA Bordj Bou Arréridj  2-0
+
+▪ Matchday 7
+  Wed Oct 13
+           NA Hussein Dey        v WA Tlemcen             2-0
+  Thu Oct 14
+           USM Blida             v GC Mascara             2-0
+           ASO Chlef             v ES Sétif               1-0
+           US Chaouia            v USM Annaba             1-0
+           CS Constantine        v JS Kabylie             1-1
+           MC Oran               v CA Bordj Bou Arréridj  2-2
+  Mon Oct 18
+           OMR El Annasser       v MC Alger               1-2
+  Mon Dec 6
+           USM Alger             v CR Belouizdad          0-1
+
+▪ Matchday 8
+  Wed Oct 20
+           CR Belouizdad         v NA Hussein Dey         0-3
+  Thu Oct 21
+           WA Tlemcen            v USM Blida              0-0
+           GC Mascara            v ASO Chlef              1-3
+           ES Sétif              v MC Oran                3-1
+           JS Kabylie            v US Chaouia             3-0
+           CA Bordj Bou Arréridj v CS Constantine         1-1
+  Fri Oct 22
+           USM Annaba            v OMR El Annasser        2-2
+           MC Alger              v USM Alger              1-2
+
+▪ Matchday 9
+  Thu Oct 28
+           OMR El Annasser       v WA Tlemcen             0-1
+           USM Alger             v GC Mascara             1-0
+           USM Blida             v ASO Chlef              2-2
+           MC Oran               v JS Kabylie             2-1
+           US Chaouia            v CR Belouizdad          1-0
+           CA Bordj Bou Arréridj v USM Annaba             3-0
+  Mon Nov 8
+           NA Hussein Dey        v ES Sétif               0-1
+           CS Constantine        v MC Alger               2-4
+
+▪ Matchday 10
+  Thu Nov 4
+           GC Mascara            v OMR El Annasser        1-0
+           ES Sétif              v USM Alger              1-2
+           ASO Chlef             v NA Hussein Dey         1-1
+           USM Blida             v MC Oran                1-1
+           WA Tlemcen            v US Chaouia             1-0
+           CR Belouizdad         v CS Constantine         2-0
+           MC Alger              v CA Bordj Bou Arréridj  0-1
+           USM Annaba            v JS Kabylie             0-2
+
+▪ Matchday 11
+  Thu Nov 11
+           USM Alger             v ASO Chlef              1-0
+           MC Oran               v USM Annaba             3-0
+           US Chaouia            v GC Mascara             2-1
+  Fri Nov 12
+           OMR El Annasser       v ES Sétif               0-1
+           NA Hussein Dey        v USM Blida              1-1
+           CS Constantine        v WA Tlemcen             1-0
+           CA Bordj Bou Arréridj v CR Belouizdad          0-1
+           JS Kabylie            v MC Alger               6-1
+
+▪ Matchday 12
+  Thu Nov 18
+           MC Alger              v USM Annaba             0-0
+  Thu Nov 25
+           ASO Chlef             v OMR El Annasser        1-1
+           USM Blida             v USM Alger              0-2
+           GC Mascara            v CS Constantine         1-1
+           WA Tlemcen            v CA Bordj Bou Arréridj  2-1
+           CR Belouizdad         v JS Kabylie             0-1
+           ES Sétif              v US Chaouia             3-1
+  Fri Nov 26
+           NA Hussein Dey        v MC Oran                1-0
+
+▪ Matchday 13
+  Thu Dec 2
+           OMR El Annasser       v USM Blida              0-1
+           USM Alger             v NA Hussein Dey         1-0
+           MC Oran               v MC Alger               2-2
+           US Chaouia            v ASO Chlef              0-0
+           CS Constantine        v ES Sétif               2-0
+           CA Bordj Bou Arréridj v GC Mascara             1-0
+           JS Kabylie            v WA Tlemcen             2-0
+           USM Annaba            v CR Belouizdad          1-0
+
+▪ Matchday 14
+  Thu Dec 9
+           NA Hussein Dey        v OMR El Annasser        1-0
+           USM Blida             v US Chaouia             3-0
+           ASO Chlef             v CS Constantine         1-0
+           ES Sétif              v CA Bordj Bou Arréridj  2-2
+           GC Mascara            v JS Kabylie             1-0
+           WA Tlemcen            v USM Annaba             1-1
+  Fri Dec 10
+           USM Alger             v MC Oran                2-1
+           CR Belouizdad         v MC Alger               0-0
+
+▪ Matchday 15
+  Thu Dec 16
+           OMR El Annasser       v USM Alger              1-3
+           US Chaouia            v NA Hussein Dey         2-1
+           CS Constantine        v USM Blida              0-1
+           CA Bordj Bou Arréridj v ASO Chlef              0-0
+           JS Kabylie            v ES Sétif               1-0
+           USM Annaba            v GC Mascara             0-1
+           MC Alger              v WA Tlemcen             1-1
+           MC Oran               v CR Belouizdad          1-1
+
+▪ Matchday 16
+  Thu Jan 13 2005
+           MC Oran               v OMR El Annasser        0-3
+           US Chaouia            v USM Alger              0-0
+           CA Bordj Bou Arréridj v USM Blida              2-0
+           JS Kabylie            v ASO Chlef              3-0
+           CR Belouizdad         v WA Tlemcen             1-1
+  Mon Mar 7
+           CS Constantine        v NA Hussein Dey         0-0
+           USM Annaba            v ES Sétif               1-0
+           MC Alger              v GC Mascara             1-0
+
+▪ Matchday 17
+  Mon Jan 17
+           OMR El Annasser       v US Chaouia             0-0
+           USM Alger             v CS Constantine         3-0
+           NA Hussein Dey        v CA Bordj Bou Arréridj  1-1
+           USM Blida             v JS Kabylie             2-1
+           ASO Chlef             v USM Annaba             1-0
+           GC Mascara            v CR Belouizdad          1-0
+           WA Tlemcen            v MC Oran                2-0
+  Tue Jan 18
+           ES Sétif              v MC Alger               0-2
+
+▪ Matchday 18
+  Mon Jan 31
+           CS Constantine        v OMR El Annasser        3-2
+           USM Annaba            v USM Blida              2-2
+           WA Tlemcen            v GC Mascara             5-1
+           US Chaouia            v MC Oran                3-0
+           CA Bordj Bou Arréridj v USM Alger              3-0
+           MC Alger              v ASO Chlef              2-1
+           CR Belouizdad         v ES Sétif               1-1
+           JS Kabylie            v NA Hussein Dey         0-0
+
+▪ Matchday 19
+  Thu Feb 10
+           OMR El Annasser       v CA Bordj Bou Arréridj  0-0
+           NA Hussein Dey        v USM Annaba             1-0
+           ASO Chlef             v CR Belouizdad          1-0
+           US Chaouia            v CS Constantine         1-1
+  Mon Feb 28
+           USM Alger             v JS Kabylie             2-1
+  Mon Mar 21
+           ES Sétif              v WA Tlemcen             1-1
+  Fri Apr 29
+           MC Oran               v GC Mascara             2-1
+           USM Blida             v MC Alger               3-1
+
+▪ Matchday 20
+  Thu Feb 17
+           JS Kabylie            v OMR El Annasser        1-0
+           USM Annaba            v USM Alger              1-1
+           CR Belouizdad         v USM Blida              2-1
+           WA Tlemcen            v ASO Chlef              1-2
+           CA Bordj Bou Arréridj v US Chaouia             1-0
+           GC Mascara            v ES Sétif               0-0
+           MC Alger              v NA Hussein Dey         0-0
+  Thu May 12
+           CS Constantine        v MC Oran                0-1
+
+▪ Matchday 21
+  Thu Feb 24
+           OMR El Annasser       v CR Belouizdad          0-0
+           USM Alger             v WA Tlemcen             2-1
+           USM Blida             v ES Sétif               3-0
+           MC Oran               v ASO Chlef              3-2
+           CS Constantine        v USM Annaba             1-0
+           CA Bordj Bou Arréridj v JS Kabylie             0-0
+  Mon Mar 28
+           NA Hussein Dey        v GC Mascara             1-2
+           US Chaouia            v MC Alger               0-0
+
+▪ Matchday 22
+  Thu Mar 10
+           WA Tlemcen            v NA Hussein Dey         0-0
+           GC Mascara            v USM Blida              1-0
+           ES Sétif              v ASO Chlef              2-0
+           USM Annaba            v US Chaouia             2-1
+           JS Kabylie            v CS Constantine         4-1
+           CA Bordj Bou Arréridj v MC Oran                2-0
+           MC Alger              v OMR El Annasser        2-3
+           CR Belouizdad         v USM Alger              0-3
+
+▪ Matchday 23
+  Thu Mar 31
+           NA Hussein Dey        v CR Belouizdad          2-1
+           USM Blida             v WA Tlemcen             2-0
+           ASO Chlef             v GC Mascara             1-0
+           CS Constantine        v CA Bordj Bou Arréridj  1-0
+           OMR El Annasser       v USM Annaba             2-1
+           US Chaouia            v JS Kabylie             0-1
+           MC Oran               v ES Sétif               1-0
+  Thu May 12
+           USM Alger             v MC Alger               1-2
+
+▪ Matchday 24
+  Thu Apr 14
+           WA Tlemcen            v OMR El Annasser        1-1
+           GC Mascara            v USM Alger              1-1
+           ASO Chlef             v USM Blida              1-0
+           JS Kabylie            v MC Oran                1-0
+           CR Belouizdad         v US Chaouia             1-0
+           USM Annaba            v CA Bordj Bou Arréridj  2-0
+           ES Sétif              v NA Hussein Dey         1-2
+           MC Alger              v CS Constantine         1-4
+
+▪ Matchday 25
+  Mon Apr 18
+           OMR El Annasser       v GC Mascara             4-2
+           NA Hussein Dey        v ASO Chlef              2-0
+           US Chaouia            v WA Tlemcen             0-3 [awarded]
+           MC Oran               v USM Blida              0-0
+           CS Constantine        v CR Belouizdad          3-0
+           CA Bordj Bou Arréridj v MC Alger               3-1
+           JS Kabylie            v USM Annaba             0-0
+  Fri Apr 29
+           USM Alger             v ES Sétif               3-2
+
+▪ Matchday 26
+  Mon May 16
+           ASO Chlef             v USM Alger              1-2
+           USM Annaba            v MC Oran                0-1
+           GC Mascara            v US Chaouia             4-1
+           ES Sétif              v OMR El Annasser        3-0
+           USM Blida             v NA Hussein Dey         0-1
+           WA Tlemcen            v CS Constantine         0-1
+           CR Belouizdad         v CA Bordj Bou Arréridj  2-1
+           MC Alger              v JS Kabylie             2-1
+
+▪ Matchday 27
+  Thu May 26
+           USM Annaba            v MC Alger               3-1
+           OMR El Annasser       v ASO Chlef              2-1
+           USM Alger             v USM Blida              4-1
+           CS Constantine        v GC Mascara             2-1
+           CA Bordj Bou Arréridj v WA Tlemcen             2-1
+           JS Kabylie            v CR Belouizdad          3-0
+           US Chaouia            v ES Sétif               0-3
+           MC Oran               v NA Hussein Dey         0-0
+
+▪ Matchday 28
+  Thu Jun 2
+           USM Blida             v OMR El Annasser        0-0
+           NA Hussein Dey        v USM Alger              1-2
+           MC Alger              v MC Oran                2-1
+           ASO Chlef             v US Chaouia             2-1
+           ES Sétif              v CS Constantine         0-1
+           GC Mascara            v CA Bordj Bou Arréridj  3-3
+           WA Tlemcen            v JS Kabylie             3-1
+           CR Belouizdad         v USM Annaba             4-0
+
+▪ Matchday 29
+  Thu Jun 9
+           OMR El Annasser       v NA Hussein Dey         1-0
+           US Chaouia            v USM Blida              1-3
+           CS Constantine        v ASO Chlef              2-2
+           CA Bordj Bou Arréridj v ES Sétif               1-0
+           JS Kabylie            v GC Mascara             3-1
+           USM Annaba            v WA Tlemcen             1-0
+           MC Oran               v USM Alger              2-1
+           MC Alger              v CR Belouizdad          1-0
+
+▪ Matchday 30
+  Mon Jun 13
+           USM Alger             v OMR El Annasser        4-1
+           NA Hussein Dey        v US Chaouia             5-0
+           USM Blida             v CS Constantine         4-1
+           ASO Chlef             v CA Bordj Bou Arréridj  1-1
+           ES Sétif              v JS Kabylie             2-0
+           GC Mascara            v USM Annaba             1-3
+           WA Tlemcen            v MC Alger               8-1
+           CR Belouizdad         v MC Oran                3-2

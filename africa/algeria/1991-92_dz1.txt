@@ -1,0 +1,339 @@
+= Algeria | Algerian Ligue Professionnelle 1 1991/1992
+
+# Date       Thu Oct 24 1991 - Mon Oct 12 1992 (354d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesa/alg92.html
+
+
+▪ Matchday 1
+  Thu Oct 24 1991
+           USM El Harrach   v JS Kabylie        1-0
+           NA Hussein Dey   v ASM Oran          0-0
+           USM Bel Abbès    v AS Aïn M'lila     2-1
+           JSM Tiaret       v USM Annaba        0-0
+           WA Tlemcen       v ES Guelma         2-1
+           ES Sétif         v MO Constantine    2-0
+           CR Belouizdad    v MC Oran           0-0
+           JS Bordj Menaïel v MC Alger          1-0
+
+▪ Matchday 2
+  Fri Nov 1
+           USM El Harrach   v WA Tlemcen        0-0
+           MC Oran          v MC Alger          1-0
+           MO Constantine   v CR Belouizdad     0-0
+           ES Guelma        v JS Bordj Menaïel  1-1
+           USM Annaba       v ES Sétif          1-1
+           AS Aïn M'lila    v JSM Tiaret        3-1
+           NA Hussein Dey   v USM Bel Abbès     1-0
+           JS Kabylie       v ASM Oran          2-2
+
+▪ Matchday 3
+  Tue Nov 5
+           MC Alger         v MO Constantine    1-0
+           ASM Oran         v USM El Harrach    2-0
+           USM Bel Abbès    v JS Kabylie        1-1
+           JSM Tiaret       v NA Hussein Dey    0-0
+           WA Tlemcen       v USM Annaba        2-1
+           ES Sétif         v AS Aïn M'lila     2-1
+           CR Belouizdad    v ES Guelma         3-1
+           JS Bordj Menaïel v MC Oran           1-2
+
+▪ Matchday 4
+  Fri Nov 8
+           USM El Harrach   v USM Bel Abbès     1-0
+           ASM Oran         v WA Tlemcen        2-1
+           MO Constantine   v MC Oran           2-0
+           ES Guelma        v MC Alger          0-0
+           USM Annaba       v CR Belouizdad     0-0
+           AS Aïn M'lila    v JS Bordj Menaïel  2-0
+           NA Hussein Dey   v ES Sétif          1-1
+           JS Kabylie       v JSM Tiaret        2-0
+
+▪ Matchday 5
+  Mon Nov 11
+           MC Alger         v USM Annaba        1-0
+           MC Oran          v ES Guelma         3-0
+           USM Bel Abbès    v ASM Oran          1-1
+           JSM Tiaret       v USM El Harrach    1-1
+           WA Tlemcen       v NA Hussein Dey    3-0 [awarded]
+           ES Sétif         v JS Kabylie        0-0
+           CR Belouizdad    v AS Aïn M'lila     0-0
+           JS Bordj Menaïel v MO Constantine    1-1
+
+▪ Matchday 6
+  Thu Nov 21
+           USM El Harrach   v ES Sétif          1-0
+           ASM Oran         v JSM Tiaret        1-0
+           USM Bel Abbès    v CR Belouizdad     1-0
+           ES Guelma        v MO Constantine    1-1
+           USM Annaba       v MC Oran           2-3
+           AS Aïn M'lila    v MC Alger          1-0
+           NA Hussein Dey   v JS Bordj Menaïel  2-1
+           JS Kabylie       v WA Tlemcen        0-3 [awarded]
+
+▪ Matchday 7
+  Thu Nov 28
+           MC Alger         v USM El Harrach    4-2
+           MC Oran          v ASM Oran          1-1
+           MO Constantine   v USM Annaba        2-0
+           JSM Tiaret       v USM Bel Abbès     2-1
+           WA Tlemcen       v AS Aïn M'lila     3-1
+           ES Sétif         v ES Guelma         4-1
+           CR Belouizdad    v NA Hussein Dey    1-1
+           JS Bordj Menaïel v JS Kabylie        1-0
+
+▪ Matchday 8
+  Mon Dec 2
+           USM El Harrach   v JS Bordj Menaïel  0-0
+           ASM Oran         v ES Sétif          1-0
+           USM Bel Abbès    v WA Tlemcen        0-0
+           JSM Tiaret       v CR Belouizdad     1-0
+           USM Annaba       v ES Guelma         2-0
+           AS Aïn M'lila    v MO Constantine    1-0
+           NA Hussein Dey   v MC Oran           2-2
+           JS Kabylie       v MC Alger          1-0
+
+▪ Matchday 9
+  Mon Dec 9
+           MC Alger         v NA Hussein Dey    0-0
+           MC Oran          v JS Kabylie        2-2
+           MO Constantine   v USM El Harrach    2-1
+           ES Guelma        v AS Aïn M'lila     1-2
+           WA Tlemcen       v JSM Tiaret        1-0
+           ES Sétif         v USM Bel Abbès     0-1
+           CR Belouizdad    v ASM Oran          1-0
+           JS Bordj Menaïel v USM Annaba        1-0
+
+▪ Matchday 10
+  Thu Dec 12
+           USM El Harrach   v MC Oran           0-0
+           ASM Oran         v MC Alger          4-2
+           USM Bel Abbès    v JS Bordj Menaïel  1-2
+           JSM Tiaret       v ES Sétif          1-0
+           WA Tlemcen       v CR Belouizdad     2-1
+           AS Aïn M'lila    v USM Annaba        0-1
+           NA Hussein Dey   v ES Guelma         2-0
+           JS Kabylie       v MO Constantine    3-1
+
+▪ Matchday 11
+  Thu Dec 19
+           MC Alger         v USM Bel Abbès     3-0
+           MC Oran          v AS Aïn M'lila     1-3
+           MO Constantine   v NA Hussein Dey    1-0
+           ES Guelma        v JSM Tiaret        1-1
+           USM Annaba       v USM El Harrach    3-0
+           ES Sétif         v WA Tlemcen        2-1
+           CR Belouizdad    v JS Kabylie        1-0
+           JS Bordj Menaïel v ASM Oran          1-0
+
+▪ Matchday 12
+  Thu Feb 6 1992
+           USM El Harrach   v ES Guelma         1-0
+           ASM Oran         v MO Constantine    0-0
+           USM Bel Abbès    v MC Oran           1-0
+           JSM Tiaret       v MC Alger          0-0
+           WA Tlemcen       v JS Bordj Menaïel  2-1
+           ES Sétif         v CR Belouizdad     1-0
+           NA Hussein Dey   v AS Aïn M'lila     1-0
+           JS Kabylie       v USM Annaba        3-2
+
+▪ Matchday 13
+  Wed Feb 26
+           MC Alger         v WA Tlemcen        1-0
+           MC Oran          v JSM Tiaret        3-1
+           MO Constantine   v USM Bel Abbès     6-2
+           ES Guelma        v ASM Oran          1-0
+           USM Annaba       v NA Hussein Dey    0-0
+           AS Aïn M'lila    v JS Kabylie        0-0
+           CR Belouizdad    v USM El Harrach    0-0
+           JS Bordj Menaïel v ES Sétif          4-2
+
+▪ Matchday 14
+  Mon Mar 2
+           USM El Harrach   v AS Aïn M'lila     4-0
+           ASM Oran         v USM Annaba        4-1
+           USM Bel Abbès    v ES Guelma         1-0
+           JSM Tiaret       v MO Constantine    1-1
+           WA Tlemcen       v MC Oran           1-0
+           ES Sétif         v MC Alger          1-0
+           CR Belouizdad    v JS Bordj Menaïel  5-0
+           JS Kabylie       v NA Hussein Dey    0-0
+
+▪ Matchday 15
+  Thu Mar 5
+           MC Alger         v CR Belouizdad     3-1
+           MC Oran          v ES Sétif          3-0
+           MO Constantine   v WA Tlemcen        0-1
+           ES Guelma        v JS Kabylie        3-1
+           USM Annaba       v USM Bel Abbès     3-2
+           AS Aïn M'lila    v ASM Oran          2-0
+           NA Hussein Dey   v USM El Harrach    0-0
+           JS Bordj Menaïel v JSM Tiaret        3-0
+
+▪ Matchday 16
+  Thu Mar 12
+           JS Kabylie       v USM El Harrach    1-0
+           ASM Oran         v NA Hussein Dey    0-0
+           AS Aïn M'lila    v USM Bel Abbès     2-0
+           USM Annaba       v JSM Tiaret        3-0
+           ES Guelma        v WA Tlemcen        2-1
+           MO Constantine   v ES Sétif          2-0
+           MC Oran          v CR Belouizdad     4-2
+           MC Alger         v JS Bordj Menaïel  1-0
+
+▪ Matchday 17
+  Thu Mar 19
+           WA Tlemcen       v USM El Harrach    0-0
+           MC Alger         v MC Oran           1-1
+           CR Belouizdad    v MO Constantine    2-0
+           JS Bordj Menaïel v ES Guelma         1-1
+           ES Sétif         v USM Annaba        0-0
+           JSM Tiaret       v AS Aïn M'lila     3-1
+           USM Bel Abbès    v NA Hussein Dey    0-0
+           ASM Oran         v JS Kabylie        1-0
+
+▪ Matchday 18
+  Wed Mar 18
+           MO Constantine   v MC Alger          1-1
+           USM El Harrach   v ASM Oran          1-0
+           JS Kabylie       v USM Bel Abbès     2-0
+           NA Hussein Dey   v JSM Tiaret        1-0
+           USM Annaba       v WA Tlemcen        4-1
+           AS Aïn M'lila    v ES Sétif          2-1
+           ES Guelma        v CR Belouizdad     1-0
+           MC Oran          v JS Bordj Menaïel  2-1
+
+▪ Matchday 19
+  Thu Apr 2
+           USM Bel Abbès    v USM El Harrach    0-0
+           WA Tlemcen       v ASM Oran          2-0
+           MC Oran          v MO Constantine    5-1
+           MC Alger         v ES Guelma         2-0
+           CR Belouizdad    v USM Annaba        1-1
+           JS Bordj Menaïel v AS Aïn M'lila     3-0
+           ES Sétif         v NA Hussein Dey    3-0
+           JSM Tiaret       v JS Kabylie        0-1
+
+▪ Matchday 20
+  Thu Apr 9
+           USM Annaba       v MC Alger          2-1
+           ES Guelma        v MC Oran           1-0
+           ASM Oran         v USM Bel Abbès     0-1
+           USM El Harrach   v JSM Tiaret        4-0
+           NA Hussein Dey   v WA Tlemcen        1-0
+           JS Kabylie       v ES Sétif          3-0
+           AS Aïn M'lila    v CR Belouizdad     0-0
+           MO Constantine   v JS Bordj Menaïel  0-0
+
+▪ Matchday 21
+  Mon May 4
+           ES Sétif         v USM El Harrach    0-0
+           JSM Tiaret       v ASM Oran          1-0
+           CR Belouizdad    v USM Bel Abbès     2-0
+           MO Constantine   v ES Guelma         2-0
+           MC Oran          v USM Annaba        3-1
+           MC Alger         v AS Aïn M'lila     2-0
+           JS Bordj Menaïel v NA Hussein Dey    1-0
+           WA Tlemcen       v JS Kabylie        3-1
+
+▪ Matchday 22
+  Thu May 7
+           USM El Harrach   v MC Alger          2-0
+           ASM Oran         v MC Oran           2-2
+           USM Annaba       v MO Constantine    1-0
+           USM Bel Abbès    v JSM Tiaret        2-0
+           AS Aïn M'lila    v WA Tlemcen        2-0
+           ES Guelma        v ES Sétif          2-1
+           NA Hussein Dey   v CR Belouizdad     1-0
+           JS Kabylie       v JS Bordj Menaïel  0-0
+
+▪ Matchday 23
+  Thu May 14
+           JS Bordj Menaïel v USM El Harrach    0-0
+           ES Sétif         v ASM Oran          2-1
+           WA Tlemcen       v USM Bel Abbès     3-0
+           CR Belouizdad    v JSM Tiaret        5-2
+           ES Guelma        v USM Annaba        2-3
+           MO Constantine   v AS Aïn M'lila     2-0
+           MC Oran          v NA Hussein Dey    2-1
+           MC Alger         v JS Kabylie        1-1
+
+▪ Matchday 24
+  Thu May 28
+           NA Hussein Dey   v MC Alger          1-1
+           JS Kabylie       v MC Oran           1-2
+           USM El Harrach   v MO Constantine    1-0
+           AS Aïn M'lila    v ES Guelma         1-0
+           JSM Tiaret       v WA Tlemcen        1-1
+           USM Bel Abbès    v ES Sétif          1-0
+           ASM Oran         v CR Belouizdad     2-2
+           USM Annaba       v JS Bordj Menaïel  3-3
+
+▪ Matchday 25
+  Thu Jun 18
+           MC Oran          v USM El Harrach    3-0
+           JS Bordj Menaïel v USM Bel Abbès     2-0
+           ES Sétif         v JSM Tiaret        3-0 [awarded]
+           CR Belouizdad    v WA Tlemcen        2-1
+           USM Annaba       v AS Aïn M'lila     1-2
+           ES Guelma        v NA Hussein Dey    0-2
+           MO Constantine   v JS Kabylie        3-0
+  Sat Sep 5
+           MC Alger         v ASM Oran          1-1
+
+▪ Matchday 26
+  Thu Sep 3
+           USM Bel Abbès    v MC Alger          1-0
+           AS Aïn M'lila    v MC Oran           2-0
+           NA Hussein Dey   v MO Constantine    2-0
+           JSM Tiaret       v ES Guelma         1-0
+           USM El Harrach   v USM Annaba        1-0
+           WA Tlemcen       v ES Sétif          0-2
+           JS Kabylie       v CR Belouizdad     0-1
+           ASM Oran         v JS Bordj Menaïel  1-0
+
+▪ Matchday 27
+  Mon Sep 14
+           ES Guelma        v USM El Harrach    1-0
+           MO Constantine   v ASM Oran          1-3
+           MC Oran          v USM Bel Abbès     4-3
+           MC Alger         v JSM Tiaret        1-0
+           JS Bordj Menaïel v WA Tlemcen        0-0
+           CR Belouizdad    v ES Sétif          3-1
+           AS Aïn M'lila    v NA Hussein Dey    1-0
+           USM Annaba       v JS Kabylie        1-0
+
+▪ Matchday 28
+  Thu Sep 17
+           WA Tlemcen       v MC Alger          0-0
+           JSM Tiaret       v MC Oran           0-4
+           USM Bel Abbès    v MO Constantine    2-2
+           ASM Oran         v ES Guelma         4-2
+           NA Hussein Dey   v USM Annaba        4-0
+           JS Kabylie       v AS Aïn M'lila     0-0
+           USM El Harrach   v CR Belouizdad     2-1
+           ES Sétif         v JS Bordj Menaïel  2-0
+
+▪ Matchday 29
+  Mon Sep 21
+           USM Annaba       v ASM Oran          1-1
+  Sat Sep 26
+           AS Aïn M'lila    v USM El Harrach    1-1
+           ES Guelma        v USM Bel Abbès     2-1
+           MO Constantine   v JSM Tiaret        1-0
+           MC Oran          v WA Tlemcen        1-0
+           MC Alger         v ES Sétif          2-1
+           JS Bordj Menaïel v CR Belouizdad     4-1
+           NA Hussein Dey   v JS Kabylie        1-0
+
+▪ Matchday 30
+  Mon Oct 12
+           CR Belouizdad    v MC Alger          1-1
+           ES Sétif         v MC Oran           2-1
+           WA Tlemcen       v MO Constantine    2-0
+           JS Kabylie       v ES Guelma         1-1
+           USM Bel Abbès    v USM Annaba        2-2
+           ASM Oran         v AS Aïn M'lila     0-1
+           USM El Harrach   v NA Hussein Dey    2-0
+           JSM Tiaret       v JS Bordj Menaïel  2-0
