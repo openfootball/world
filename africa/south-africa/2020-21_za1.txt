@@ -1,0 +1,410 @@
+= South Africa | South African Premiership 2020/2021
+
+# Date       Sat Oct 24 2020 - Sat Jun 26 2021 (245d)
+# Teams      17
+# Matches    242
+# Stages     ABSA Premiership (240)  Promotion/Relegation Playoff (2)
+# Source     https://www.rsssf.org/tablesz/zaf2021.html
+
+
+▪ ABSA Premiership, Matchday 1
+  Sat Oct 24 2020
+           Royal AM                  v Lamontville Golden Arrows  1-1
+           Kaizer Chiefs             v Mamelodi Sundowns          0-3
+           Baroka FC                 v Durban City                2-1
+           Cape Town City            v Chippa United              1-1
+           Siwelele FC               v Black Leopards             2-0
+           AmaZulu                   v Orlando Pirates            1-1
+  Sun Oct 25
+           Stellenbosch FC           v Moroka Swallows            1-1
+           Marumo Gallants           v TS Galaxy FC               1-1
+
+▪ ABSA Premiership, Matchday 2
+  Tue Oct 27
+           Chippa United             v Kaizer Chiefs              0-1
+           Black Leopards            v Baroka FC                  1-3
+  Wed Oct 28
+           Lamontville Golden Arrows v Siwelele FC                3-1
+           Mamelodi Sundowns         v Marumo Gallants            0-0
+           Durban City               v Cape Town City             0-1
+           Moroka Swallows           v Royal AM                   1-0
+           Orlando Pirates           v Stellenbosch FC            1-1
+           TS Galaxy FC              v AmaZulu                    1-0
+
+▪ ABSA Premiership, Matchday 3
+  Tue Nov 3
+           Chippa United             v Durban City                3-1
+  Wed Nov 4
+           AmaZulu                   v Black Leopards             2-0
+           Baroka FC                 v Lamontville Golden Arrows  1-1
+           Royal AM                  v Orlando Pirates            0-1
+           Cape Town City            v Mamelodi Sundowns          0-2
+           Kaizer Chiefs             v TS Galaxy FC               0-0
+           Siwelele FC               v Stellenbosch FC            1-0
+           Marumo Gallants           v Moroka Swallows            0-2
+
+▪ ABSA Premiership, Matchday 4
+  Sat Nov 21
+           Black Leopards            v Durban City                1-0
+           Lamontville Golden Arrows v Kaizer Chiefs              2-2
+           Stellenbosch FC           v Chippa United              2-0
+           Orlando Pirates           v Siwelele FC                2-1
+           Moroka Swallows           v TS Galaxy FC               0-0
+  Sun Nov 22
+           Cape Town City            v Royal AM                   4-2
+           Mamelodi Sundowns         v AmaZulu                    4-3
+           Marumo Gallants           v Baroka FC                  1-0
+
+▪ ABSA Premiership, Matchday 5
+  Tue Nov 24
+           Moroka Swallows           v Kaizer Chiefs              1-0
+  Wed Nov 25
+           Royal AM                  v Black Leopards             1-0
+  Fri Nov 27
+           Durban City               v Siwelele FC                1-2
+  Sat Nov 28
+           Orlando Pirates           v Baroka FC                  1-1
+           TS Galaxy FC              v Lamontville Golden Arrows  1-1
+           Mamelodi Sundowns         v Stellenbosch FC            3-0
+           AmaZulu                   v Cape Town City             1-1
+  Sun Nov 29
+           Chippa United             v Marumo Gallants            1-1
+
+▪ ABSA Premiership, Matchday 6
+  Sat Dec 5
+           Cape Town City            v Orlando Pirates            2-2
+           Lamontville Golden Arrows v Moroka Swallows            1-1
+           Marumo Gallants           v AmaZulu                    1-1
+           Durban City               v Mamelodi Sundowns          1-1
+  Sun Dec 6
+           TS Galaxy FC              v Stellenbosch FC            0-1
+           Baroka FC                 v Chippa United              2-1
+  Wed Dec 9
+           Kaizer Chiefs             v Black Leopards             2-2
+  Wed Jan 13 2021
+           Siwelele FC               v Royal AM                   2-1
+
+▪ ABSA Premiership, Matchday 7
+  Tue Dec 15 2020
+           Mamelodi Sundowns         v TS Galaxy FC               2-0
+           Stellenbosch FC           v Cape Town City             1-2
+           Siwelele FC               v Kaizer Chiefs              2-1
+           Moroka Swallows           v Durban City                2-0
+  Wed Dec 16
+           Black Leopards            v Marumo Gallants            1-1
+           AmaZulu                   v Lamontville Golden Arrows  0-2
+           Orlando Pirates           v Chippa United              1-0
+           Royal AM                  v Baroka FC                  2-0
+
+▪ ABSA Premiership, Matchday 8
+  Fri Dec 18
+           Durban City               v Stellenbosch FC            2-2
+  Sat Dec 19
+           Lamontville Golden Arrows v Mamelodi Sundowns          1-1
+           Baroka FC                 v Siwelele FC                1-3
+           Kaizer Chiefs             v Royal AM                   1-1
+           Cape Town City            v TS Galaxy FC               3-2
+  Sun Dec 20
+           Black Leopards            v Moroka Swallows            1-2
+           AmaZulu                   v Chippa United              3-1
+  Wed Jan 13 2021
+           Marumo Gallants           v Orlando Pirates            0-3
+
+▪ ABSA Premiership, Matchday 9
+  Sat Jan 2
+           Mamelodi Sundowns         v Orlando Pirates            1-0
+           Durban City               v Royal AM                   2-1
+  Tue Jan 5
+           Moroka Swallows           v Cape Town City             3-2
+           Stellenbosch FC           v Marumo Gallants            2-0
+           TS Galaxy FC              v Baroka FC                  2-2
+  Wed Jan 6
+           Siwelele FC               v Chippa United              2-2
+  Wed Jan 13
+           AmaZulu                   v Kaizer Chiefs              0-1
+  Tue Feb 23
+           Lamontville Golden Arrows v Black Leopards             1-2
+
+▪ ABSA Premiership, Matchday 10
+  Fri Jan 8
+           Stellenbosch FC           v Black Leopards             1-1
+  Sat Jan 9
+           Baroka FC                 v Mamelodi Sundowns          0-2
+           TS Galaxy FC              v Siwelele FC                0-3
+           Lamontville Golden Arrows v Chippa United              1-0
+           Kaizer Chiefs             v Durban City                0-2
+           Marumo Gallants           v Cape Town City             2-2
+  Sun Jan 10
+           Royal AM                  v AmaZulu                    1-1
+           Orlando Pirates           v Moroka Swallows            1-1
+
+▪ ABSA Premiership, Matchday 11
+  Sat Jan 16
+           Siwelele FC               v Mamelodi Sundowns          0-0
+           Lamontville Golden Arrows v Marumo Gallants            1-0
+           Royal AM                  v Stellenbosch FC            1-1
+           TS Galaxy FC              v Chippa United              0-1
+           Baroka FC                 v Moroka Swallows            0-1
+           Cape Town City            v Kaizer Chiefs              1-2
+  Sun Jan 17
+           Black Leopards            v Orlando Pirates            2-0
+           AmaZulu                   v Durban City                0-0
+
+▪ ABSA Premiership, Matchday 12
+  Tue Jan 19
+           Mamelodi Sundowns         v Royal AM                   0-0
+           Kaizer Chiefs             v Marumo Gallants            3-0
+  Wed Jan 20
+           Black Leopards            v Cape Town City             0-2
+           Durban City               v TS Galaxy FC               0-3
+           Moroka Swallows           v Chippa United              1-1
+           Orlando Pirates           v Lamontville Golden Arrows  0-0
+           Stellenbosch FC           v Baroka FC                  2-3
+           Siwelele FC               v AmaZulu                    1-1
+
+▪ ABSA Premiership, Matchday 13
+  Sat Jan 23
+           Mamelodi Sundowns         v Moroka Swallows            1-1
+           Black Leopards            v Chippa United              0-3
+           Stellenbosch FC           v Kaizer Chiefs              0-0
+           Baroka FC                 v AmaZulu                    0-2
+           Durban City               v Orlando Pirates            0-1
+  Sun Jan 24
+           Cape Town City            v Lamontville Golden Arrows  4-2
+           Marumo Gallants           v Siwelele FC                0-2
+  Wed Feb 24
+           TS Galaxy FC              v Royal AM                   1-0
+
+▪ ABSA Premiership, Matchday 14
+  Tue Jan 26
+           Kaizer Chiefs             v Baroka FC                  1-1
+           Orlando Pirates           v TS Galaxy FC               1-1
+  Wed Jan 27
+           Black Leopards            v Mamelodi Sundowns          1-2
+  Fri Feb 12
+           Durban City               v Marumo Gallants            0-1
+           Stellenbosch FC           v Lamontville Golden Arrows  1-3
+  Sat Feb 13
+           Royal AM                  v Chippa United              1-1
+           Siwelele FC               v Cape Town City             2-1
+  Sun Feb 14
+           Moroka Swallows           v AmaZulu                    0-0
+
+▪ ABSA Premiership, Matchday 15
+  Fri Jan 29
+           AmaZulu                   v Stellenbosch FC            2-1
+  Sat Jan 30
+           Orlando Pirates           v Kaizer Chiefs              2-1
+           Black Leopards            v TS Galaxy FC               0-3
+           Royal AM                  v Marumo Gallants            1-0
+           Lamontville Golden Arrows v Durban City                2-1
+           Siwelele FC               v Moroka Swallows            1-1
+  Sun Jan 31
+           Baroka FC                 v Cape Town City             1-1
+           Mamelodi Sundowns         v Chippa United              2-0
+
+▪ ABSA Premiership, Matchday 16
+  Tue Feb 2
+           AmaZulu                   v Royal AM                   4-3
+           Lamontville Golden Arrows v Orlando Pirates            2-0
+  Sat Feb 20
+           Kaizer Chiefs             v Siwelele FC                1-1
+           Chippa United             v TS Galaxy FC               1-1
+           Baroka FC                 v Black Leopards             2-1
+  Sun Feb 21
+           Cape Town City            v Moroka Swallows            1-1
+           Marumo Gallants           v Stellenbosch FC            1-0
+  Wed May 5
+           Mamelodi Sundowns         v Durban City                2-0
+
+▪ ABSA Premiership, Matchday 17
+  Tue Mar 2
+           AmaZulu                   v Siwelele FC                1-0
+           Durban City               v Black Leopards             1-0
+           Orlando Pirates           v Royal AM                   1-0
+           TS Galaxy FC              v Moroka Swallows            2-1
+  Wed Mar 3
+           Chippa United             v Cape Town City             0-0
+           Lamontville Golden Arrows v Baroka FC                  0-0
+  Sat Mar 13
+           Stellenbosch FC           v Mamelodi Sundowns          1-2
+  Tue May 4
+           Marumo Gallants           v Kaizer Chiefs              2-1
+
+▪ ABSA Premiership, Matchday 18
+  Wed Feb 17
+           Kaizer Chiefs             v AmaZulu                    1-2
+           Mamelodi Sundowns         v Baroka FC                  2-0
+  Fri Mar 5
+           Siwelele FC               v TS Galaxy FC               0-0
+  Sat Mar 6
+           Cape Town City            v Stellenbosch FC            1-2
+           Royal AM                  v Durban City                1-1
+           Chippa United             v Orlando Pirates            0-3
+  Sun Mar 7
+           Black Leopards            v Lamontville Golden Arrows  1-3
+           Moroka Swallows           v Marumo Gallants            1-1
+
+▪ ABSA Premiership, Matchday 19
+  Tue Feb 9
+           Royal AM                  v Siwelele FC                2-1
+           Orlando Pirates           v Cape Town City             2-0
+  Wed Mar 10
+           Baroka FC                 v Stellenbosch FC            1-3
+           Chippa United             v AmaZulu                    0-1
+           TS Galaxy FC              v Black Leopards             3-1
+           Marumo Gallants           v Lamontville Golden Arrows  1-2
+           Durban City               v Kaizer Chiefs              1-1
+  Sat May 29
+           Moroka Swallows           v Mamelodi Sundowns          0-0
+
+▪ ABSA Premiership, Matchday 20
+  Fri Mar 19
+           Stellenbosch FC           v Siwelele FC                1-1
+  Sat Mar 20
+           Lamontville Golden Arrows v Cape Town City             1-1
+           Baroka FC                 v Royal AM                   1-1
+           Chippa United             v Moroka Swallows            2-2
+  Sun Mar 21
+           TS Galaxy FC              v Durban City                0-2
+           Kaizer Chiefs             v Orlando Pirates            1-0
+           AmaZulu                   v Marumo Gallants            2-0
+           Mamelodi Sundowns         v Black Leopards             1-1
+
+▪ ABSA Premiership, Matchday 21
+  Wed Feb 24
+           Siwelele FC               v Orlando Pirates            1-1
+  Sat Apr 3
+           Moroka Swallows           v Lamontville Golden Arrows  1-1
+           Cape Town City            v Baroka FC                  0-0
+           Durban City               v Chippa United              5-1
+  Sun Apr 4
+           Royal AM                  v TS Galaxy FC               2-1
+           Black Leopards            v AmaZulu                    0-1
+  Tue Apr 6
+           Marumo Gallants           v Mamelodi Sundowns          1-3
+           Kaizer Chiefs             v Stellenbosch FC            2-2
+
+▪ ABSA Premiership, Matchday 22
+  Fri Apr 9
+           Stellenbosch FC           v AmaZulu                    0-1
+  Sat Apr 10
+           Cape Town City            v Siwelele FC                3-0
+           TS Galaxy FC              v Marumo Gallants            0-2
+  Sun Apr 11
+           Lamontville Golden Arrows v Royal AM                   1-1
+           Moroka Swallows           v Black Leopards             1-0
+  Mon Apr 12
+           Chippa United             v Mamelodi Sundowns          1-2
+  Fri Apr 16
+           Baroka FC                 v Kaizer Chiefs              1-1
+  Sun Apr 18
+           Orlando Pirates           v Durban City                2-0
+
+▪ ABSA Premiership, Matchday 23
+  Tue Apr 20
+           Chippa United             v Baroka FC                  0-1
+           Royal AM                  v Moroka Swallows            1-1
+  Wed Apr 21
+           AmaZulu                   v Mamelodi Sundowns          0-0
+           Black Leopards            v Stellenbosch FC            0-0
+           Kaizer Chiefs             v Cape Town City             1-2
+           Siwelele FC               v Lamontville Golden Arrows  0-1
+  Sat May 15
+           Marumo Gallants           v Durban City                1-0
+  Sun May 30
+           TS Galaxy FC              v Orlando Pirates            1-0
+
+▪ ABSA Premiership, Matchday 24
+  Fri Apr 23
+           Durban City               v Baroka FC                  1-1
+  Sat Apr 24
+           Black Leopards            v Siwelele FC                1-1
+           Stellenbosch FC           v Royal AM                   1-1
+           Cape Town City            v Marumo Gallants            3-0
+           AmaZulu                   v TS Galaxy FC               2-1
+           Moroka Swallows           v Orlando Pirates            1-1
+  Sun Apr 25
+           Chippa United             v Lamontville Golden Arrows  0-0
+           Mamelodi Sundowns         v Kaizer Chiefs              1-2
+
+▪ ABSA Premiership, Matchday 25
+  Tue Apr 27
+           Stellenbosch FC           v Durban City                0-1
+           Moroka Swallows           v Siwelele FC                1-1
+  Wed Apr 28
+           Kaizer Chiefs             v Chippa United              0-1
+           Marumo Gallants           v Royal AM                   1-0
+           Baroka FC                 v TS Galaxy FC               0-1
+           Cape Town City            v AmaZulu                    1-5
+           Mamelodi Sundowns         v Lamontville Golden Arrows  0-0
+  Thu May 6
+           Orlando Pirates           v Black Leopards             3-0
+
+▪ ABSA Premiership, Matchday 26
+  Fri Apr 30
+           Durban City               v Moroka Swallows            1-1
+  Sat May 1
+           Lamontville Golden Arrows v AmaZulu                    0-1
+           Chippa United             v Stellenbosch FC            1-0
+           TS Galaxy FC              v Cape Town City             1-0
+           Royal AM                  v Kaizer Chiefs              2-2
+           Siwelele FC               v Baroka FC                  1-1
+           Marumo Gallants           v Black Leopards             1-2
+  Sun May 2
+           Orlando Pirates           v Mamelodi Sundowns          0-3
+
+▪ ABSA Premiership, Matchday 27
+  Sun May 9
+           TS Galaxy FC              v Mamelodi Sundowns          0-1
+  Tue May 11
+           AmaZulu                   v Baroka FC                  0-1
+           Stellenbosch FC           v Orlando Pirates            0-0
+  Wed May 12
+           Chippa United             v Black Leopards             0-0
+           Durban City               v Lamontville Golden Arrows  3-2
+           Kaizer Chiefs             v Moroka Swallows            1-1
+           Royal AM                  v Cape Town City             0-0
+           Siwelele FC               v Marumo Gallants            1-0
+
+▪ ABSA Premiership, Matchday 28
+  Tue May 18
+           Baroka FC                 v Marumo Gallants            0-0
+           Moroka Swallows           v Stellenbosch FC            0-0
+           Chippa United             v Royal AM                   1-2
+  Wed May 19
+           Lamontville Golden Arrows v TS Galaxy FC               3-0
+           Cape Town City            v Durban City                0-0
+  Wed May 26
+           Black Leopards            v Kaizer Chiefs              2-1
+           Mamelodi Sundowns         v Siwelele FC                3-1
+  Thu May 27
+           Orlando Pirates           v AmaZulu                    1-0
+
+▪ ABSA Premiership, Matchday 29
+  Wed Jun 2
+           AmaZulu                   v Moroka Swallows            1-0
+           Baroka FC                 v Orlando Pirates            1-2
+           Royal AM                  v Mamelodi Sundowns          0-2
+           Cape Town City            v Black Leopards             3-1
+           Kaizer Chiefs             v Lamontville Golden Arrows  3-2
+           Stellenbosch FC           v TS Galaxy FC               0-0
+           Siwelele FC               v Durban City                2-0
+           Marumo Gallants           v Chippa United              0-0
+
+▪ ABSA Premiership, Matchday 30
+  Sat Jun 5
+           Black Leopards            v Royal AM                   1-1
+           Chippa United             v Siwelele FC                1-1
+           Lamontville Golden Arrows v Stellenbosch FC            0-0
+           Mamelodi Sundowns         v Cape Town City             3-0
+           Durban City               v AmaZulu                    0-0
+           Moroka Swallows           v Baroka FC                  1-1
+           Orlando Pirates           v Marumo Gallants            0-0
+           TS Galaxy FC              v Kaizer Chiefs              0-1
+
+▪ Promotion/Relegation Playoff
+  Sat Jun 19
+           Chippa United             v Richard's Bay FC           2-1
+  Sat Jun 26
+           Richard's Bay FC          v Chippa United              1-1
