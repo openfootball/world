@@ -1,0 +1,372 @@
+= Lesotho | Premier League 2022/2023
+
+# Date       Sat Sep 17 2022 - Sat May 20 2023 (245d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesl/leso2023.html
+# Left out   Lifofane FC v Lioli FC  2022-11-26 (abandoned)
+# Left out   Machokha v Swallows FC  2022-12-10 (abandoned)
+# Left out   Lifofane FC v CCX FC  2022-12-11 (abandoned)
+
+
+▪ Matchday 1
+  Sat Sep 17 2022
+           CCX FC          v LCS FC           0-3
+           Manonyane FC    v LMPS FC          0-0
+           Lifofane FC     v Bantu FC         1-1
+  Sun Sep 18
+           Galaxy FC       v Liphakoe FC      2-2
+           Lioli FC        v Swallows FC      1-0
+           LDF FC          v Linare FC        2-2
+  Wed Sep 28
+           Matlama FC      v Machokha         2-1
+           Naughty Boys FC v Lijabatho        1-4
+
+▪ Matchday 2
+  Sat Sep 24
+           Machokha        v Galaxy FC        2-1
+           Swallows FC     v Naughty Boys FC  1-0
+           LDF FC          v Lioli FC         0-0
+  Sun Sep 25
+           Linare FC       v Matlama FC       0-1
+           Lijabatho       v Lifofane FC      0-0
+           Bantu FC        v LCS FC           2-0
+           Liphakoe FC     v Manonyane FC     2-1
+           LMPS FC         v CCX FC           1-0
+
+▪ Matchday 3
+  Sat Oct 1
+           CCX FC          v Bantu FC         0-3
+           LMPS FC         v Liphakoe FC      0-0
+           LCS FC          v Lijabatho        1-0
+           Manonyane FC    v Machokha         0-1
+           Lifofane FC     v Swallows FC      0-0
+           Galaxy FC       v Linare FC        0-1
+           Naughty Boys FC v LDF FC           0-3
+           Matlama FC      v Lioli FC         1-0
+
+▪ Matchday 4
+  Tue Oct 4
+           Linare FC       v Manonyane FC     1-0
+           LDF FC          v Lifofane FC      1-0
+           Lioli FC        v Galaxy FC        1-0
+           Liphakoe FC     v CCX FC           0-0
+           Matlama FC      v Naughty Boys FC  6-0
+           Bantu FC        v Lijabatho        0-1
+           Machokha        v LMPS FC          0-0
+           Swallows FC     v LCS FC           0-4
+
+▪ Matchday 5
+  Sun Oct 9
+           Liphakoe FC     v Machokha         2-3
+           LCS FC          v LDF FC           0-0
+           Lijabatho       v CCX FC           4-0
+           Bantu FC        v Swallows FC      5-0
+           LMPS FC         v Linare FC        0-0
+           Manonyane FC    v Lioli FC         0-1
+           Lifofane FC     v Matlama FC       0-0
+           Galaxy FC       v Naughty Boys FC  0-2
+
+▪ Matchday 6
+  Sat Oct 15
+           Machokha        v CCX FC           1-1
+           LCS FC          v Matlama FC       1-0
+           Naughty Boys FC v Manonyane FC     2-0
+           Galaxy FC       v Lifofane FC      2-0
+  Sun Oct 16
+           Lioli FC        v LMPS FC          0-1
+           Swallows FC     v Lijabatho        1-1
+           Linare FC       v Liphakoe FC      1-0
+           LDF FC          v Bantu FC         0-0
+
+▪ Matchday 7
+  Sat Oct 22
+           CCX FC          v Linare FC        0-0
+           LDF FC          v Swallows FC      1-0
+           Lioli FC        v Machokha         0-0
+           Lijabatho       v Matlama FC       1-0
+  Sun Oct 23
+           Naughty Boys FC v Liphakoe FC      0-1
+           Galaxy FC       v Bantu FC         0-3
+           Lifofane FC     v LMPS FC          0-0
+           Manonyane FC    v LCS FC           0-0
+
+▪ Matchday 8
+  Sat Oct 29
+           CCX FC          v Swallows FC      1-3
+           Lijabatho       v LDF FC           0-1
+           Machokha        v Linare FC        1-1
+           Liphakoe FC     v Lioli FC         1-0
+  Sun Oct 30
+           Matlama FC      v Bantu FC         1-2
+           LMPS FC         v Naughty Boys FC  4-0
+           LCS FC          v Galaxy FC        4-1
+           Manonyane FC    v Lifofane FC      0-0
+
+▪ Matchday 9
+  Sat Nov 5
+           Machokha        v Naughty Boys FC  2-0
+           Linare FC       v Lioli FC         2-0
+           Swallows FC     v Matlama FC       2-2
+           CCX FC          v LDF FC           0-2
+  Sun Nov 6
+           Lijabatho       v Galaxy FC        0-0
+           Liphakoe FC     v Lifofane FC      1-1
+           Bantu FC        v Manonyane FC     1-0
+           LMPS FC         v LCS FC           1-1
+
+▪ Matchday 10
+  Tue Nov 15
+           Lioli FC        v CCX FC           3-0
+           Matlama FC      v LDF FC           2-1
+           LCS FC          v Liphakoe FC      3-1
+           LMPS FC         v Bantu FC         0-1
+  Wed Nov 16
+           Lifofane FC     v Machokha         0-1
+           Galaxy FC       v Swallows FC      0-0
+  Wed Nov 23
+           Manonyane FC    v Lijabatho        2-1
+           Naughty Boys FC v Linare FC        0-3
+
+▪ Matchday 11
+  Sat Nov 19
+           Liphakoe FC     v Bantu FC         0-2
+           Lioli FC        v Naughty Boys FC  1-1
+           LDF FC          v Galaxy FC        2-1
+           Linare FC       v Lifofane FC      2-0
+  Sun Nov 20
+           Swallows FC     v Manonyane FC     0-3
+           Machokha        v LCS FC           1-6
+           Lijabatho       v LMPS FC          1-0
+           CCX FC          v Matlama FC       1-1
+
+▪ Matchday 12
+  Sat Nov 26
+           Naughty Boys FC v CCX FC           3-2
+           Galaxy FC       v Matlama FC       0-1
+           Manonyane FC    v LDF FC           3-1
+  Sun Nov 27
+           Liphakoe FC     v Lijabatho        1-3
+           Bantu FC        v Machokha         2-0
+           LCS FC          v Linare FC        0-1
+           LMPS FC         v Swallows FC      3-0
+  Wed Nov 30
+           Lifofane FC     v Lioli FC         1-2
+
+▪ Matchday 13
+  Sun Dec 4
+           CCX FC          v Galaxy FC        0-2
+           Naughty Boys FC v Lifofane FC      1-2
+           Matlama FC      v Manonyane FC     1-1
+           Lioli FC        v LCS FC           1-1
+           LDF FC          v LMPS FC          2-0
+           Linare FC       v Bantu FC         0-2
+           Swallows FC     v Liphakoe FC      0-3
+           Machokha        v Lijabatho        0-1
+
+▪ Matchday 14
+  Sat Dec 10
+           Bantu FC        v Lioli FC         0-0
+  Sun Dec 11
+           Manonyane FC    v Galaxy FC        2-2
+  Wed Dec 14
+           LCS FC          v Naughty Boys FC  9-1
+           LMPS FC         v Matlama FC       1-1
+  Wed Jan 11 2023
+           Lijabatho       v Linare FC        0-0
+           Lifofane FC     v CCX FC           1-0
+           Liphakoe FC     v LDF FC           0-4
+           Machokha        v Swallows FC      1-0
+
+▪ Matchday 15
+  Sat Dec 17 2022
+           Galaxy FC       v LMPS FC          0-3
+           Naughty Boys FC v Bantu FC         1-4
+           Matlama FC      v Liphakoe FC      1-2
+           Lioli FC        v Lijabatho        0-0
+           CCX FC          v Manonyane FC     0-1
+           Linare FC       v Swallows FC      2-0
+           Lifofane FC     v LCS FC           1-1
+  Wed Jan 18 2023
+           LDF FC          v Machokha         3-1
+
+▪ Matchday 16
+  Sat Jan 14
+           Galaxy FC       v Lijabatho        0-1
+           Lifofane FC     v Liphakoe FC      2-1
+           Manonyane FC    v Bantu FC         1-2
+           LCS FC          v LMPS FC          0-1
+  Sun Jan 15
+           Naughty Boys FC v Machokha         0-1
+           Lioli FC        v Linare FC        0-1
+           Matlama FC      v Swallows FC      2-0
+           LDF FC          v CCX FC           5-0
+
+▪ Matchday 17
+  Sat Jan 21
+           Matlama FC      v LMPS FC          2-0
+           Naughty Boys FC v LCS FC           0-0
+           Galaxy FC       v Manonyane FC     0-0
+  Sun Jan 22
+           LDF FC          v Liphakoe FC      1-0
+           Linare FC       v Lijabatho        2-2
+           Swallows FC     v Machokha         1-2
+           Lioli FC        v Bantu FC         0-0
+  Wed Feb 1
+           CCX FC          v Lifofane FC      1-0
+
+▪ Matchday 18
+  Sat Jan 28
+           Liphakoe FC     v Naughty Boys FC  1-0
+           Bantu FC        v Galaxy FC        1-0
+           LMPS FC         v Lifofane FC      3-1
+           LCS FC          v Manonyane FC     2-0
+  Sun Jan 29
+           Linare FC       v CCX FC           2-1
+           Swallows FC     v LDF FC           1-2
+           Machokha        v Lioli FC         1-1
+           Matlama FC      v Lijabatho        1-0
+
+▪ Matchday 19
+  Sat Feb 4
+           Lijabatho       v Liphakoe FC      0-0
+           Linare FC       v LCS FC           0-1
+           Machokha        v Bantu FC         1-4
+           Swallows FC     v LMPS FC          1-2
+  Sun Feb 5
+           CCX FC          v Naughty Boys FC  2-1
+           LDF FC          v Manonyane FC     1-1
+           Lioli FC        v Lifofane FC      0-3
+           Matlama FC      v Galaxy FC        2-0
+
+▪ Matchday 20
+  Sat Feb 18
+           Manonyane FC    v Swallows FC      2-1
+           LCS FC          v Machokha         3-1
+           Matlama FC      v CCX FC           3-2
+           LMPS FC         v Lijabatho        1-0
+  Sun Feb 19
+           Bantu FC        v Liphakoe FC      4-2
+           Naughty Boys FC v Lioli FC         2-1
+           Galaxy FC       v LDF FC           0-1
+  Wed Mar 8
+           Lifofane FC     v Linare FC        2-4
+
+▪ Matchday 21
+  Sat Feb 25
+           Swallows FC     v Galaxy FC        2-1
+           Lijabatho       v Manonyane FC     3-0
+           Machokha        v Lifofane FC      2-2
+  Sun Feb 26
+           Bantu FC        v LMPS FC          0-1
+           CCX FC          v Lioli FC         2-1
+  Wed Mar 1
+           LDF FC          v Matlama FC       1-2
+           Liphakoe FC     v LCS FC           1-1
+           Linare FC       v Naughty Boys FC  6-0
+
+▪ Matchday 22
+  Sat Mar 4
+           Swallows FC     v Linare FC        0-1
+           Liphakoe FC     v Matlama FC       2-0
+           Manonyane FC    v CCX FC           1-1
+           Lijabatho       v Lioli FC         0-3 [awarded]
+  Sun Mar 5
+           Machokha        v LDF FC           1-2
+           LCS FC          v Lifofane FC      3-0
+           LMPS FC         v Galaxy FC        2-0
+           Bantu FC        v Naughty Boys FC  5-0
+
+▪ Matchday 23
+  Sat Mar 11
+           Bantu FC        v Matlama FC       1-2
+           Naughty Boys FC v LMPS FC          0-2
+           Galaxy FC       v LCS FC           0-1
+           Lifofane FC     v Manonyane FC     1-0
+  Sun Mar 12
+           Swallows FC     v CCX FC           1-1
+           Linare FC       v Machokha         2-0
+           LDF FC          v Lijabatho        2-1
+           Lioli FC        v Liphakoe FC      1-0
+
+▪ Matchday 24
+  Sun Mar 19
+           Galaxy FC       v CCX FC           0-2
+           Lifofane FC     v Naughty Boys FC  4-0
+           Manonyane FC    v Matlama FC       1-3
+  Tue Mar 21
+           Liphakoe FC     v Swallows FC      2-1
+           Lijabatho       v Machokha         3-1
+  Wed Apr 12
+           LCS FC          v Lioli FC         1-2
+           LMPS FC         v LDF FC           1-0
+           Bantu FC        v Linare FC        2-0
+
+▪ Matchday 25
+  Sun Apr 2
+           LMPS FC         v Lioli FC         3-2
+           Liphakoe FC     v Linare FC        0-2
+           Lijabatho       v Swallows FC      0-0
+           Lifofane FC     v Galaxy FC        0-0
+           Manonyane FC    v Naughty Boys FC  2-0
+           Matlama FC      v LCS FC           1-0
+           CCX FC          v Machokha         0-1
+           Bantu FC        v LDF FC           0-1
+
+▪ Matchday 26
+  Sat Apr 8
+           Naughty Boys FC v Galaxy FC        1-0
+           Matlama FC      v Lifofane FC      3-1
+           Lioli FC        v Manonyane FC     1-1
+           LDF FC          v LCS FC           1-4
+  Sun Apr 9
+           CCX FC          v Lijabatho        0-2
+           Linare FC       v LMPS FC          2-0
+           Machokha        v Liphakoe FC      1-4
+           Swallows FC     v Bantu FC         1-3
+
+▪ Matchday 27
+  Sat Apr 15
+           Lifofane FC     v LDF FC           0-1
+           Galaxy FC       v Lioli FC         2-3
+           CCX FC          v Liphakoe FC      0-1
+  Sun Apr 16
+           Naughty Boys FC v Matlama FC       1-0
+           Lijabatho       v Bantu FC         0-0
+           LMPS FC         v Machokha         3-1
+           LCS FC          v Swallows FC      2-0
+           Manonyane FC    v Linare FC        1-0
+
+▪ Matchday 28
+  Sun May 7
+           Linare FC       v Galaxy FC        5-0
+           Bantu FC        v CCX FC           2-0
+  Wed May 10
+           Liphakoe FC     v LMPS FC          0-3
+           Machokha        v Manonyane FC     1-2
+           Swallows FC     v Lifofane FC      0-1
+           Lijabatho       v LCS FC           0-0
+           Lioli FC        v Matlama FC       2-1
+           LDF FC          v Naughty Boys FC  5-1
+
+▪ Matchday 29
+  Sat May 13
+           CCX FC          v LMPS FC          2-1
+           Manonyane FC    v Liphakoe FC      1-1
+           LCS FC          v Bantu FC         0-2
+           Lifofane FC     v Lijabatho        0-1
+           Lioli FC        v LDF FC           0-1
+           Matlama FC      v Linare FC        1-3
+           Galaxy FC       v Machokha         0-1
+           Naughty Boys FC v Swallows FC      1-1
+
+▪ Matchday 30
+  Sat May 20
+           Machokha        v Matlama FC       0-5
+           Lijabatho       v Naughty Boys FC  2-0
+           Linare FC       v LDF FC           2-0
+           Swallows FC     v Lioli FC         2-4
+           Liphakoe FC     v Galaxy FC        2-1
+           Bantu FC        v Lifofane FC      3-0
+           LMPS FC         v Manonyane FC     3-0
+           LCS FC          v CCX FC           4-0

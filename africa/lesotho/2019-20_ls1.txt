@@ -1,0 +1,185 @@
+= Lesotho | Premier League 2019/2020
+
+# Date       Sat Sep 14 2019 - Wed Mar 11 2020 (179d)
+# Teams      14
+# Matches    129
+# Source     https://ng.soccerway.com/lesotho/premier-league-2019-2020/results/
+
+
+  Sat Sep 14 2019
+           Mazenod       v Matlama FC     0-6
+           Bantu FC      v Sefotha-Fotha  2-0
+  Sun Sep 15
+           Defence Force v LMPS FC        0-0
+           LCS FC        v Lioli FC       1-0
+           Lifofane FC   v Linare FC      0-1
+           Lijabatho     v Likhopo FC     2-2
+           Kick4Life     v Liphakoe FC    2-1
+  Sat Sep 21
+           Likhopo FC    v Lifofane FC    0-0
+           Linare FC     v Defence Force  2-2
+           Sefotha-Fotha v Lijabatho      1-0
+  Sun Sep 22
+           Lioli FC      v Kick4Life      0-0
+           Liphakoe FC   v Mazenod        0-0
+  Sat Sep 28
+           Bantu FC      v Liphakoe FC    3-1
+           Kick4Life     v LMPS FC        0-1
+           Mazenod       v Lioli FC       0-4
+  Sun Sep 29
+           Defence Force v Likhopo FC     1-1
+           LCS FC        v Linare FC      0-0
+           Lifofane FC   v Lijabatho      1-0
+           Matlama FC    v Sefotha-Fotha  3-0
+  Sat Oct 5
+           Lijabatho     v Defence Force  1-1
+           Likhopo FC    v LCS FC         0-1
+           Liphakoe FC   v Matlama FC     0-1
+           Sefotha-Fotha v Lifofane FC    0-1
+  Sun Oct 6
+           Linare FC     v Kick4Life      1-2
+           Lioli FC      v Bantu FC       0-2
+           LMPS FC       v Mazenod        0-1
+  Sat Oct 12
+           Defence Force v Lifofane FC    0-1
+           LCS FC        v Lijabatho      0-0
+           Liphakoe FC   v Sefotha-Fotha  0-0
+           Mazenod       v Linare FC      0-2
+           Kick4Life     v Likhopo FC     1-1
+  Sat Oct 19
+           Kick4Life     v LCS FC         0-1
+           Lioli FC      v Linare FC      2-0
+           Mazenod       v Defence Force  0-2
+           Liphakoe FC   v Likhopo FC     1-4
+  Wed Oct 23
+           Bantu FC      v Lifofane FC    4-0
+           LMPS FC       v LCS FC         1-0
+  Thu Oct 24
+           Matlama FC    v Lijabatho      1-1
+  Sat Oct 26
+           Likhopo FC    v Mazenod        3-1
+           Linare FC     v Bantu FC       0-1
+           Lioli FC      v Liphakoe FC    0-0
+  Sun Oct 27
+           Lifofane FC   v LCS FC         3-1
+           Lijabatho     v Kick4Life      1-2
+           LMPS FC       v Matlama FC     1-0
+           Sefotha-Fotha v Defence Force  0-0
+  Tue Oct 29
+           Bantu FC      v Likhopo FC     2-1
+  Wed Oct 30
+           Matlama FC    v Linare FC      1-0
+  Sat Nov 2
+           LCS FC        v Defence Force  2-1
+           Mazenod       v Lijabatho      0-2
+           Kick4Life     v Lifofane FC    0-0
+  Sun Nov 3
+           Liphakoe FC   v LMPS FC        0-0
+           Matlama FC    v Bantu FC       1-1
+           Lioli FC      v Sefotha-Fotha  2-1
+  Wed Nov 20
+           LMPS FC       v Sefotha-Fotha  2-1
+  Sat Nov 23
+           Lijabatho     v Bantu FC       0-1
+           Likhopo FC    v Matlama FC     1-4
+           Linare FC     v Liphakoe FC    1-1
+           LMPS FC       v Lioli FC       1-2
+  Sun Nov 24
+           Lifofane FC   v Mazenod        1-1
+           Sefotha-Fotha v LCS FC         0-0
+  Wed Nov 27
+           Bantu FC      v LMPS FC        3-0
+  Sat Nov 30
+           Lijabatho     v Liphakoe FC    0-0
+           Likhopo FC    v Lioli FC       1-1
+           Linare FC     v LMPS FC        1-0
+  Sun Dec 1
+           LCS FC        v Mazenod        2-0
+           Lifofane FC   v Matlama FC     2-1
+           Sefotha-Fotha v Kick4Life      1-0
+  Sat Dec 7
+           Linare FC     v Sefotha-Fotha  1-0
+           Matlama FC    v Defence Force  2-0
+  Sun Dec 8
+           Bantu FC      v LCS FC         2-0
+           Liphakoe FC   v Lifofane FC    1-0
+           LMPS FC       v Likhopo FC     0-1
+  Wed Dec 18
+           Matlama FC    v Kick4Life      1-1
+  Sat Dec 21
+           Bantu FC      v Mazenod        6-0
+           Likhopo FC    v Sefotha-Fotha  1-0
+           Liphakoe FC   v LCS FC         0-0
+  Sun Dec 22
+           Linare FC     v Lijabatho      4-2
+           Matlama FC    v Lioli FC       2-1
+  Sat Jan 11 2020
+           Lifofane FC   v Lioli FC       2-0
+           Lijabatho     v LMPS FC        0-1
+           Likhopo FC    v Linare FC      1-2
+  Sun Jan 12
+           LCS FC        v Matlama FC     0-0
+           Sefotha-Fotha v Mazenod        1-1
+           Kick4Life     v Bantu FC       0-5
+  Wed Jan 15
+           Defence Force v Kick4Life      3-1
+  Sat Jan 18
+           Defence Force v Bantu FC       0-1
+           Mazenod       v Kick4Life      1-2
+  Sun Jan 19
+           Lioli FC      v Lijabatho      2-1
+           LMPS FC       v Lifofane FC    2-0
+  Wed Jan 22
+           Lioli FC      v Defence Force  1-4
+  Sat Jan 25
+           Defence Force v Lioli FC       1-4
+           Lifofane FC   v LMPS FC        1-1
+           Lijabatho     v Linare FC      0-0
+           Mazenod       v Bantu FC       0-3
+  Sun Jan 26
+           LCS FC        v Liphakoe FC    4-1
+           Kick4Life     v Matlama FC     0-2
+  Thu Jan 30
+           Sefotha-Fotha v Likhopo FC     0-0
+  Sat Feb 8
+           Bantu FC      v Kick4Life      3-1
+           Linare FC     v Likhopo FC     4-0
+           Liphakoe FC   v Defence Force  2-3
+           Mazenod       v Sefotha-Fotha  0-3
+  Sun Feb 9
+           Lioli FC      v Lifofane FC    1-2
+           LMPS FC       v Lijabatho      5-0
+           Matlama FC    v LCS FC         3-1
+  Sat Feb 15
+           Kick4Life     v Lioli FC       0-0
+           Lifofane FC   v Likhopo FC     1-1
+           Lijabatho     v Sefotha-Fotha  2-0
+           Mazenod       v Liphakoe FC    0-3
+  Sun Feb 16
+           Bantu FC      v Matlama FC     1-1
+           Defence Force v Linare FC      1-0
+           LCS FC        v LMPS FC        1-0
+  Wed Feb 19
+           Defence Force v Liphakoe FC    2-1
+  Sat Feb 22
+           Lioli FC      v Likhopo FC     1-0
+           LMPS FC       v Linare FC      1-1
+           Matlama FC    v Lifofane FC    1-1
+  Sun Feb 23
+           Bantu FC      v Defence Force  4-2
+           Kick4Life     v Sefotha-Fotha  2-1
+           Mazenod       v LCS FC         0-1
+           Liphakoe FC   v Lijabatho      1-0
+  Sat Mar 7
+           Lijabatho     v Matlama FC     1-1
+           Likhopo FC    v Liphakoe FC    0-0
+           Linare FC     v Lioli FC       0-1
+           Sefotha-Fotha v LMPS FC        0-1
+  Sun Mar 8
+           Defence Force v Mazenod        3-2
+           LCS FC        v Kick4Life      1-0
+           Lifofane FC   v Bantu FC       0-1
+  Wed Mar 11
+           LCS FC        v Sefotha-Fotha  2-2
+           Lioli FC      v LMPS FC        1-2
+           Kick4Life     v Defence Force  2-0

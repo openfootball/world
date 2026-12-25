@@ -1,0 +1,325 @@
+= Lesotho | Premier League 2010/2011
+
+# Date       Sat Sep 11 2010 - Sun May 29 2011 (260d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesl/leso2011.html
+# Left out   LCS FC v Linare FC  2010-10-23 (abandoned)
+# Left out   Mphatlalatsane FC v Joy FC  2010-10-23 (abandoned)
+# Left out   Maduma FC v LDF FC  2010-10-23 (abandoned)
+# Left out   Maduma FC v Joy FC  2011-01-08 (abandoned)
+
+
+▪ Matchday 1
+  Sat Sep 11 2010
+           Likhopo FC               v LCS FC                    0-0
+           Lerotholi Polytechnic FC v Matlama FC                1-0
+  Sun Sep 12
+           Bantu FC                 v Mphatlalatsane FC         3-1
+           Lioli FC                 v Mabeoana FC               2-0
+           LMPS FC                  v Linare FC                 0-2
+           Joy FC                   v LDF FC                    1-1
+           Swallows FC              v Maduma FC                 0-0
+
+▪ Matchday 2
+  Sat Sep 18
+           Linare FC                v Likhopo FC                2-2
+           LDF FC                   v Lioli FC                  2-1
+           Mabeoana FC              v Swallows FC               1-1
+  Sun Sep 19
+           LCS FC                   v Bantu FC                  2-2
+           Joy FC                   v LMPS FC                   1-0
+           Mphatlalatsane FC        v Matlama FC                2-3
+           Maduma FC                v Lerotholi Polytechnic FC  3-1
+
+▪ Matchday 3
+  Sat Sep 25
+           Matlama FC               v Maduma FC                 0-0
+           Mphatlalatsane FC        v LCS FC                    1-1
+           Lerotholi Polytechnic FC v Mabeoana FC               0-1
+  Sun Sep 26
+           LDF FC                   v Swallows FC               1-0
+           LMPS FC                  v Lioli FC                  1-1
+  Sat Jan 29 2011
+           Bantu FC                 v Linare FC                 1-0
+           Likhopo FC               v Joy FC                    2-1
+
+▪ Matchday 4
+  Sat Oct 9 2010
+           Lioli FC                 v Likhopo FC                1-2
+           LMPS FC                  v Swallows FC               1-2
+           Joy FC                   v Bantu FC                  0-1
+           LDF FC                   v Lerotholi Polytechnic FC  2-0
+  Sun Oct 10
+           LCS FC                   v Matlama FC                0-0
+           Linare FC                v Mphatlalatsane FC         3-1
+           Mabeoana FC              v Maduma FC                 1-2
+
+▪ Matchday 5
+  Sat Oct 23
+           Lerotholi Polytechnic FC v LMPS FC                   0-2
+  Wed Jan 19 2011
+           Matlama FC               v Mabeoana FC               2-1
+  Sat Feb 5
+           LCS FC                   v Linare FC                 2-0
+           Mphatlalatsane FC        v Joy FC                    0-0
+  Sun Feb 6
+           Maduma FC                v LDF FC                    1-0
+  Wed Feb 9
+           Swallows FC              v Likhopo FC                0-0
+  Sat Feb 12
+           Bantu FC                 v Lioli FC                  1-0
+
+▪ Matchday 6
+  Sat Nov 13 2010
+           LMPS FC                  v Maduma FC                 2-1
+           Lioli FC                 v Mphatlalatsane FC         3-1
+           Likhopo FC               v Lerotholi Polytechnic FC  1-2
+  Sun Nov 14
+           Joy FC                   v LCS FC                    0-1
+           LDF FC                   v Mabeoana FC               1-0
+           Linare FC                v Matlama FC                1-0
+           Swallows FC              v Bantu FC                  1-3
+
+▪ Matchday 7
+  Sat Nov 20
+           Matlama FC               v LDF FC                    0-0
+           Linare FC                v Joy FC                    0-0
+           Mabeoana FC              v LMPS FC                   0-1
+  Sun Nov 21
+           LCS FC                   v Lioli FC                  1-1
+           Maduma FC                v Likhopo FC                1-2
+           Mphatlalatsane FC        v Swallows FC               2-0
+           Lerotholi Polytechnic FC v Bantu FC                  1-2
+
+▪ Matchday 8
+  Sat Nov 27
+           Swallows FC              v LCS FC                    0-0
+           Bantu FC                 v Maduma FC                 2-0
+           Lerotholi Polytechnic FC v Mphatlalatsane FC         2-2
+  Sun Nov 28
+           Likhopo FC               v Mabeoana FC               3-0 [awarded]
+           Joy FC                   v Matlama FC                0-0
+           LMPS FC                  v LDF FC                    0-0
+           Lioli FC                 v Linare FC                 0-1
+
+▪ Matchday 9
+  Sun Dec 5
+           Linare FC                v Swallows FC               2-1
+           Mabeoana FC              v Bantu FC                  1-1
+           LCS FC                   v Lerotholi Polytechnic FC  2-1
+           Maduma FC                v Mphatlalatsane FC         3-3
+  Thu Jan 13 2011
+           LDF FC                   v Likhopo FC                1-0
+  Sat Feb 5
+           Matlama FC               v LMPS FC                   1-1
+  Wed Feb 16
+           Joy FC                   v Lioli FC                  3-1
+
+▪ Matchday 10
+  Sat Dec 11 2010
+           Lerotholi Polytechnic FC v Linare FC                 1-1
+  Wed Jan 26 2011
+           Likhopo FC               v LMPS FC                   0-1
+  Sat Jan 29
+           Mphatlalatsane FC        v Mabeoana FC               0-0
+           Maduma FC                v LCS FC                    2-3
+  Sat Feb 12
+           Swallows FC              v Joy FC                    2-2
+  Sat Feb 19
+           Bantu FC                 v LDF FC                    0-0
+  Fri Mar 11
+           Lioli FC                 v Matlama FC                0-0
+
+▪ Matchday 11
+  Sat Dec 18 2010
+           LMPS FC                  v Bantu FC                  3-0
+           Joy FC                   v Lerotholi Polytechnic FC  0-0
+  Sun Dec 19
+           LDF FC                   v Mphatlalatsane FC         2-2
+           Linare FC                v Maduma FC                 0-1
+           LCS FC                   v Mabeoana FC               1-0
+  Sat Jan 29 2011
+           Lioli FC                 v Swallows FC               1-0
+  Fri Feb 25
+           Likhopo FC               v Matlama FC                1-1
+
+▪ Matchday 12
+  Sat Jan 8
+           Mphatlalatsane FC        v LMPS FC                   1-3
+           LCS FC                   v LDF FC                    1-2
+           Mabeoana FC              v Linare FC                 0-2
+  Sun Jan 9
+           Lerotholi Polytechnic FC v Lioli FC                  0-0
+           Swallows FC              v Matlama FC                0-1
+  Sun Feb 20
+           Maduma FC                v Joy FC                    3-1
+  Fri Mar 11
+           Bantu FC                 v Likhopo FC                1-2
+
+▪ Matchday 13
+  Sat Jan 15
+           Matlama FC               v Bantu FC                  1-0
+           Swallows FC              v Lerotholi Polytechnic FC  0-2
+           Lioli FC                 v Maduma FC                 4-2
+  Sun Jan 16
+           Likhopo FC               v Mphatlalatsane FC         2-1
+           LMPS FC                  v LCS FC                    0-1
+           Mabeoana FC              v Joy FC                    0-3
+           LDF FC                   v Linare FC                 2-2
+
+▪ Matchday 14
+  Sat Feb 26
+           Maduma FC                v Linare FC                 1-1
+           Mabeoana FC              v LCS FC                    1-5
+           Lerotholi Polytechnic FC v Joy FC                    2-1
+           Mphatlalatsane FC        v LDF FC                    1-2
+           Swallows FC              v Lioli FC                  1-0
+           Bantu FC                 v LMPS FC                   1-1
+  Wed Mar 16
+           Matlama FC               v Likhopo FC                0-1
+
+▪ Matchday 15
+  Sat Mar 5
+           Linare FC                v Lerotholi Polytechnic FC  3-1
+           Mabeoana FC              v Mphatlalatsane FC         0-0
+  Sun Mar 6
+           LCS FC                   v Maduma FC                 5-1
+           Joy FC                   v Swallows FC               1-0
+           LDF FC                   v Bantu FC                  2-1
+  Sun Mar 27
+           Matlama FC               v Lioli FC                  0-0
+  Wed May 4
+           LMPS FC                  v Likhopo FC                0-0
+
+▪ Matchday 16
+  Sat Mar 5
+           LMPS FC                  v Matlama FC                0-2
+  Sat Mar 12
+           Swallows FC              v Linare FC                 1-2
+  Sun Mar 13
+           Bantu FC                 v Mabeoana FC               1-0
+           Lerotholi Polytechnic FC v LCS FC                    0-3
+           Lioli FC                 v Joy FC                    1-0
+           Mphatlalatsane FC        v Maduma FC                 0-0
+  Wed May 11
+           Likhopo FC               v LDF FC                    1-0
+
+▪ Matchday 17
+  Sat Mar 19
+           Mphatlalatsane FC        v Bantu FC                  1-1
+           Mabeoana FC              v Lioli FC                  1-3
+           Matlama FC               v Lerotholi Polytechnic FC  1-0
+  Sun Mar 20
+           Linare FC                v LMPS FC                   1-1
+           LDF FC                   v Joy FC                    0-1
+           Maduma FC                v Swallows FC               2-1
+           LCS FC                   v Likhopo FC                4-2
+
+▪ Matchday 18
+  Sat Mar 5
+           Likhopo FC               v Lioli FC                  0-0
+  Sat Mar 26
+           Bantu FC                 v Joy FC                    2-0
+           Swallows FC              v LMPS FC                   1-3
+           Lerotholi Polytechnic FC v LDF FC                    0-2
+  Sun Mar 27
+           Mphatlalatsane FC        v Linare FC                 0-1
+           Maduma FC                v Mabeoana FC               1-0
+  Wed May 25
+           Matlama FC               v LCS FC                    0-1
+
+▪ Matchday 19
+  Sat Apr 2
+           Joy FC                   v Linare FC                 0-1
+           LMPS FC                  v Mabeoana FC               3-1
+           LDF FC                   v Matlama FC                3-2
+  Sun Apr 3
+           Lioli FC                 v LCS FC                    0-0
+           Swallows FC              v Mphatlalatsane FC         1-1
+           Bantu FC                 v Lerotholi Polytechnic FC  1-0
+           Likhopo FC               v Maduma FC                 0-2
+
+▪ Matchday 20
+  Sat Apr 9
+           Lioli FC                 v LDF FC                    0-1
+           Lerotholi Polytechnic FC v Maduma FC                 0-0
+           Swallows FC              v Mabeoana FC               1-1
+           Likhopo FC               v Linare FC                 1-3
+  Sun Apr 10
+           Bantu FC                 v LCS FC                    1-1
+           LMPS FC                  v Joy FC                    2-2
+           Matlama FC               v Mphatlalatsane FC         1-1
+
+▪ Matchday 21
+  Sat Apr 16
+           LCS FC                   v Mphatlalatsane FC         1-0
+           Maduma FC                v Matlama FC                1-0
+  Sun Apr 17
+           Linare FC                v Bantu FC                  1-2
+           Swallows FC              v LDF FC                    0-3
+           Mabeoana FC              v Lerotholi Polytechnic FC  0-1
+  Sat Apr 30
+           Joy FC                   v Likhopo FC                2-1
+  Sun May 22
+           Lioli FC                 v LMPS FC                   1-0
+
+▪ Matchday 22
+  Fri Apr 22
+           LMPS FC                  v Lerotholi Polytechnic FC  2-0
+           Linare FC                v LCS FC                    0-0
+  Sun Apr 24
+           Mabeoana FC              v Matlama FC                0-3
+  Sun May 22
+           LDF FC                   v Maduma FC                 3-1
+  Wed May 25
+           Joy FC                   v Mphatlalatsane FC         1-0
+           Likhopo FC               v Swallows FC               2-0
+           Lioli FC                 v Bantu FC                  2-1
+
+▪ Matchday 23
+  Sat Apr 30
+           Maduma FC                v LMPS FC                   2-2
+           Mabeoana FC              v LDF FC                    1-4
+           Matlama FC               v Linare FC                 2-1
+           Bantu FC                 v Swallows FC               3-0
+  Sat May 21
+           LCS FC                   v Joy FC                    3-2
+           Mphatlalatsane FC        v Lioli FC                  3-1
+  Sun May 22
+           Lerotholi Polytechnic FC v Likhopo FC                0-1
+
+▪ Matchday 24
+  Sat Apr 30
+           Mphatlalatsane FC        v Lerotholi Polytechnic FC  2-0
+  Sat May 7
+           LCS FC                   v Swallows FC               2-0
+           Maduma FC                v Bantu FC                  1-2
+  Sun May 8
+           LDF FC                   v LMPS FC                   3-2
+           Mabeoana FC              v Likhopo FC                1-1
+           Linare FC                v Lioli FC                  1-1
+           Matlama FC               v Joy FC                    1-1
+
+▪ Matchday 25
+  Sat May 14
+           Bantu FC                 v Matlama FC                1-2
+           Lerotholi Polytechnic FC v Swallows FC               2-1
+           Mphatlalatsane FC        v Likhopo FC                1-0
+  Sun May 15
+           Maduma FC                v Lioli FC                  0-0
+           LCS FC                   v LMPS FC                   2-0
+           Joy FC                   v Mabeoana FC               1-0
+  Wed May 25
+           Linare FC                v LDF FC                    0-1
+
+▪ Matchday 26
+  Sat May 28
+           LMPS FC                  v Mphatlalatsane FC         3-2
+           Joy FC                   v Maduma FC                 0-0
+           Linare FC                v Mabeoana FC               6-2
+           Matlama FC               v Swallows FC               4-1
+           Likhopo FC               v Bantu FC                  0-2
+           Lioli FC                 v Lerotholi Polytechnic FC  1-0
+  Sun May 29
+           LDF FC                   v LCS FC                    1-1

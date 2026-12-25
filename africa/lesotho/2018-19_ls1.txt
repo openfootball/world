@@ -1,0 +1,298 @@
+= Lesotho | Premier League 2018/2019
+
+# Date       Sat Sep 15 2018 - Sat May 18 2019 (245d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesl/leso2019.html
+
+
+▪ Matchday 1
+  Sat Sep 15 2018
+           Bantu FC       v Sefothafotha    1-1
+           LDF FC         v Majantja FC     1-0
+           Lioli FC       v FC Kick 4 Life  1-2
+  Sun Sep 16
+           Liphakoe FC    v Likhopo FC      2-1
+           LCS FC         v Swallows FC     1-1
+           LMPS FC        v Galaxy FC       1-0
+           Linare FC      v Matlama FC      0-4
+
+▪ Matchday 2
+  Sat Sep 22
+           Likhopo FC     v Linare FC       2-3
+           Sefothafotha   v Matlama FC      1-1
+           Swallows FC    v Liphakoe FC     1-0
+           Galaxy FC      v LCS FC          1-3
+  Sun Sep 23
+           Bantu FC       v Lioli FC        0-1
+           FC Kick 4 Life v LDF FC          0-0
+           Majantja FC    v LMPS FC         0-1
+
+▪ Matchday 3
+  Sat Sep 29
+           Lioli FC       v Sefothafotha    2-0
+           LDF FC         v Bantu FC        0-3
+           LMPS FC        v FC Kick 4 Life  0-0
+  Sun Sep 30
+           Matlama FC     v Likhopo FC      3-0
+           LCS FC         v Majantja FC     3-0
+           Linare FC      v Swallows FC     3-2
+           Liphakoe FC    v Galaxy FC       1-0
+
+▪ Matchday 4
+  Thu Oct 4
+           Linare FC      v Sefothafotha    0-1
+           Galaxy FC      v LDF FC          0-1
+           FC Kick 4 Life v Bantu FC        0-0
+           Matlama FC     v Liphakoe FC     1-0
+           Swallows FC    v LMPS FC         0-2
+           Likhopo FC     v LCS FC          2-5
+           Majantja FC    v Lioli FC        2-0
+
+▪ Matchday 5
+  Sun Oct 7
+           Likhopo FC     v Swallows FC     0-0
+           LDF FC         v Sefothafotha    1-0
+           LMPS FC        v Lioli FC        0-1
+           Liphakoe FC    v FC Kick 4 Life  1-0
+           LCS FC         v Bantu FC        0-1
+           Linare FC      v Majantja FC     2-0
+           Matlama FC     v Galaxy FC       0-0
+
+▪ Matchday 6
+  Sat Oct 20
+           Majantja FC    v Liphakoe FC     1-1
+           Sefothafotha   v Likhopo FC      0-2
+           Galaxy FC      v Linare FC       0-0
+           Swallows FC    v Matlama FC      0-4
+  Sun Oct 21
+           FC Kick 4 Life v LCS FC          0-4
+           Lioli FC       v LDF FC          1-1
+           Bantu FC       v LMPS FC         2-0
+
+▪ Matchday 7
+  Sat Nov 3
+           Sefothafotha   v Swallows FC     0-0
+           Galaxy FC      v Likhopo FC      3-0
+           Majantja FC    v Matlama FC      1-3
+           FC Kick 4 Life v Linare FC       0-1
+  Sun Nov 4
+           Bantu FC       v Liphakoe FC     1-1
+           Lioli FC       v LCS FC          0-1
+           LDF FC         v LMPS FC         1-0
+
+▪ Matchday 8
+  Sat Nov 10
+           Liphakoe FC    v Lioli FC        2-0
+           LCS FC         v LDF FC          0-0
+           LMPS FC        v Sefothafotha    1-1
+  Sun Nov 11
+           Matlama FC     v FC Kick 4 Life  0-2
+           Swallows FC    v Galaxy FC       0-2
+           Likhopo FC     v Majantja FC     3-1
+           Linare FC      v Bantu FC        0-1
+
+▪ Matchday 9
+  Sat Nov 24
+           FC Kick 4 Life v Likhopo FC      3-1
+           Majantja FC    v Swallows FC     3-1
+  Sun Nov 25
+           LDF FC         v Liphakoe FC     0-0
+           Lioli FC       v Linare FC       3-0
+           LMPS FC        v LCS FC          1-2
+  Wed Dec 5
+           Sefothafotha   v Galaxy FC       2-1
+  Sat May 4 2019
+           Bantu FC       v Matlama FC      2-1
+
+▪ Matchday 10
+  Sat Dec 1 2018
+           LCS FC         v Sefothafotha    1-1
+           Liphakoe FC    v LMPS FC         1-1
+           Linare FC      v LDF FC          0-1
+  Sun Dec 2
+           Galaxy FC      v Majantja FC     1-2
+  Wed Dec 19
+           Swallows FC    v FC Kick 4 Life  2-3
+  Sat Jan 5 2019
+           Matlama FC     v Lioli FC        3-1
+           Likhopo FC     v Bantu FC        0-0
+
+▪ Matchday 11
+  Sat Dec 8 2018
+           Sefothafotha   v Majantja FC     2-1
+           Bantu FC       v Swallows FC     2-0
+           Lioli FC       v Likhopo FC      0-1
+  Sun Dec 9
+           LMPS FC        v Linare FC       0-0
+           LCS FC         v Liphakoe FC     1-0
+  Wed Dec 19
+           LDF FC         v Matlama FC      0-2
+  Sat Jan 5 2019
+           FC Kick 4 Life v Galaxy FC       1-0
+
+▪ Matchday 12
+  Sat Dec 15 2018
+           Liphakoe FC    v Sefothafotha    0-0
+           Linare FC      v LCS FC          0-1
+           Matlama FC     v LMPS FC         2-1
+  Sun Dec 16
+           Likhopo FC     v LDF FC          2-1
+           Swallows FC    v Lioli FC        1-0
+           Majantja FC    v FC Kick 4 Life  1-2
+  Wed Feb 13 2019
+           Galaxy FC      v Bantu FC        0-4
+
+▪ Matchday 13
+  Sat Dec 22 2018
+           Lioli FC       v Galaxy FC       2-1
+           LDF FC         v Swallows FC     4-0
+           Sefothafotha   v FC Kick 4 Life  0-1
+           LMPS FC        v Likhopo FC      0-1
+           LCS FC         v Matlama FC      1-0
+           Liphakoe FC    v Linare FC       1-1
+  Wed Jan 30 2019
+           Bantu FC       v Majantja FC     6-1
+
+▪ Matchday 14
+  Sat Jan 12
+           Lioli FC       v Majantja FC     3-0
+           LDF FC         v Galaxy FC       1-0
+           Sefothafotha   v Linare FC       2-2
+           LMPS FC        v Swallows FC     1-0
+           Liphakoe FC    v Matlama FC      1-3
+           LCS FC         v Likhopo FC      2-0
+  Wed Feb 27
+           Bantu FC       v FC Kick 4 Life  2-0
+
+▪ Matchday 15
+  Sat Jan 19
+           Linare FC      v Liphakoe FC     1-2
+           Matlama FC     v LCS FC          2-1
+           Likhopo FC     v LMPS FC         0-2
+           FC Kick 4 Life v Sefothafotha    1-1
+  Sun Jan 20
+           Swallows FC    v LDF FC          1-1
+           Galaxy FC      v Lioli FC        0-2
+  Fri Apr 19
+           Majantja FC    v Bantu FC        1-6
+
+▪ Matchday 16
+  Sat Jan 26
+           FC Kick 4 Life v Majantja FC     1-0
+           Bantu FC       v Galaxy FC       2-0
+           Lioli FC       v Swallows FC     6-0
+           LDF FC         v Likhopo FC      0-2
+  Sun Jan 27
+           Sefothafotha   v Liphakoe FC     1-1
+           LMPS FC        v Matlama FC      0-1
+           LCS FC         v Linare FC       0-0
+
+▪ Matchday 17
+  Sat Feb 2
+           Liphakoe FC    v LCS FC          0-1
+           Linare FC      v LMPS FC         0-1
+           Matlama FC     v LDF FC          2-0
+           Majantja FC    v Sefothafotha    3-1
+  Sun Feb 3
+           Likhopo FC     v Lioli FC        0-1
+           Swallows FC    v Bantu FC        0-0
+           Galaxy FC      v FC Kick 4 Life  3-2
+
+▪ Matchday 18
+  Sat Feb 9
+           Majantja FC    v Galaxy FC       0-0
+           FC Kick 4 Life v Swallows FC     2-0
+           Bantu FC       v Likhopo FC      7-0
+           Lioli FC       v Matlama FC      0-1
+  Wed Feb 20
+           LDF FC         v Linare FC       1-0
+           LMPS FC        v Liphakoe FC     1-1
+           Sefothafotha   v LCS FC          1-0
+
+▪ Matchday 19
+  Sat Feb 16
+           Swallows FC    v Majantja FC     2-2
+           LCS FC         v LMPS FC         1-0
+           Galaxy FC      v Sefothafotha    0-1
+           Linare FC      v Lioli FC        0-1
+           Liphakoe FC    v LDF FC          0-0
+           Matlama FC     v Bantu FC        0-1
+           Likhopo FC     v FC Kick 4 Life  1-0
+
+▪ Matchday 20
+  Sat Feb 23
+           Galaxy FC      v Swallows FC     1-0
+           Majantja FC    v Likhopo FC      0-1
+           FC Kick 4 Life v Matlama FC      1-3
+           Sefothafotha   v LMPS FC         1-1
+  Sun Feb 24
+           Bantu FC       v Linare FC       1-1
+           Lioli FC       v Liphakoe FC     1-0
+           LDF FC         v LCS FC          1-1
+
+▪ Matchday 21
+  Sat Mar 30
+           LDF FC         v Lioli FC        2-1
+           LMPS FC        v Bantu FC        2-1
+           LCS FC         v FC Kick 4 Life  1-1
+           Liphakoe FC    v Majantja FC     4-0
+  Sun Mar 31
+           Linare FC      v Galaxy FC       1-1
+           Matlama FC     v Swallows FC     3-0
+           Likhopo FC     v Sefothafotha    1-0
+
+▪ Matchday 22
+  Sat Apr 13
+           Likhopo FC     v Matlama FC      0-2
+           Swallows FC    v Linare FC       0-1
+           Galaxy FC      v Liphakoe FC     0-1
+           Majantja FC    v LCS FC          0-1
+  Sun Apr 14
+           FC Kick 4 Life v LMPS FC         0-2
+           Bantu FC       v LDF FC          2-0
+           Sefothafotha   v Lioli FC        0-0
+
+▪ Matchday 23
+  Fri Apr 19
+           LMPS FC        v LDF FC          0-1
+           LCS FC         v Lioli FC        0-0
+           Linare FC      v FC Kick 4 Life  1-2
+  Sat Apr 20
+           Swallows FC    v Sefothafotha    1-3
+           Likhopo FC     v Galaxy FC       0-1
+  Mon Apr 22
+           Liphakoe FC    v Bantu FC        1-3
+           Matlama FC     v Majantja FC     5-0
+
+▪ Matchday 24
+  Sat Apr 27
+           Bantu FC       v LCS FC          1-0
+           Sefothafotha   v LDF FC          0-0
+           FC Kick 4 Life v Liphakoe FC     0-1
+           Majantja FC    v Linare FC       1-1
+  Sun Apr 28
+           Galaxy FC      v Matlama FC      0-3
+           Swallows FC    v Likhopo FC      2-1
+           Lioli FC       v LMPS FC         0-1
+
+▪ Matchday 25
+  Sat May 11
+           Lioli FC       v Bantu FC        0-1
+           LDF FC         v FC Kick 4 Life  3-2
+           LMPS FC        v Majantja FC     1-1
+           Liphakoe FC    v Swallows FC     1-2
+  Sun May 12
+           LCS FC         v Galaxy FC       2-0
+           Linare FC      v Likhopo FC      3-0
+           Matlama FC     v Sefothafotha    2-0
+
+▪ Matchday 26
+  Sat May 18
+           Matlama FC     v Linare FC       2-0
+           Likhopo FC     v Liphakoe FC     0-2
+           Swallows FC    v LCS FC          1-0
+           Galaxy FC      v LMPS FC         1-2
+           FC Kick 4 Life v Lioli FC        3-1
+           Majantja FC    v LDF FC          0-2
+           Sefothafotha   v Bantu FC        1-2
