@@ -1,0 +1,501 @@
+= Algeria | Algerian Ligue Professionnelle 1 1985/1986
+
+# Date       Fri Aug 30 1985 - Fri May 09 1986 (252d)
+# Teams      20
+# Matches    380
+# Source     https://www.rsssf.org/tablesa/alg86.html
+
+
+▪ Matchday 1
+  Fri Aug 30 1985
+           MC Oran          v JH Djazaïr        0-0
+           NA Hussein Dey   v AS Aïn M'lila     1-1
+           USM Aïn Beïda    v Entente Collo     1-0
+           USM Bel Abbès    v GC Mascara        3-2
+           USM Annaba       v JS Bordj Menaïel  1-1
+           JS Kabylie       v ES Guelma         4-0
+           ES Sétif         v ASO Chlef         2-0
+           WA Boufarik      v WA Tlemcen        3-0
+           RC Relizane      v CR Belouizdad     2-2
+           USM El Harrach   v ASM Oran          1-0
+
+▪ Matchday 2
+  Fri Sep 6
+           CR Belouizdad    v ASM Oran          2-0
+           ASO Chlef        v WA Boufarik       1-1
+           WA Tlemcen       v RC Relizane       1-0
+           ES Guelma        v ES Sétif          0-0
+           JS Bordj Menaïel v JS Kabylie        1-3
+           GC Mascara       v USM Annaba        2-1
+           Entente Collo    v USM Bel Abbès     2-1
+           AS Aïn M'lila    v USM Aïn Beïda     0-0
+           JH Djazaïr       v NA Hussein Dey    1-2
+           MC Oran          v USM El Harrach    3-0
+
+▪ Matchday 3
+  Mon Sep 9
+           USM Bel Abbès    v AS Aïn M'lila     1-0
+           WA Boufarik      v ES Guelma         2-2
+           RC Relizane      v ASO Chlef         2-1
+           USM El Harrach   v CR Belouizdad     0-1
+           NA Hussein Dey   v MC Oran           2-1
+           ASM Oran         v WA Tlemcen        1-3
+           ES Sétif         v JS Bordj Menaïel  2-2
+           USM Annaba       v Entente Collo     2-0
+           USM Aïn Beïda    v JH Djazaïr        3-0
+           JS Kabylie       v GC Mascara        4-0
+
+▪ Matchday 4
+  Fri Sep 13
+           JS Bordj Menaïel v WA Boufarik       0-0
+           MC Oran          v USM Aïn Beïda     2-0
+           AS Aïn M'lila    v USM Annaba        1-0
+           JH Djazaïr       v USM Bel Abbès     5-0
+           Entente Collo    v JS Kabylie        0-1
+           ES Guelma        v RC Relizane       0-2
+           ASO Chlef        v ASM Oran          2-1
+           WA Tlemcen       v CR Belouizdad     0-0
+           GC Mascara       v ES Sétif          0-2
+           NA Hussein Dey   v USM El Harrach    0-1
+
+▪ Matchday 5
+  Thu Sep 19
+           CR Belouizdad    v ASO Chlef         2-0
+           ASM Oran         v ES Guelma         0-1
+           WA Boufarik      v GC Mascara        2-0
+           USM El Harrach   v WA Tlemcen        3-1
+           USM Aïn Beïda    v NA Hussein Dey    1-0
+           ES Sétif         v Entente Collo     2-0
+           RC Relizane      v JS Bordj Menaïel  3-2
+           USM Bel Abbès    v MC Oran           0-2
+           JS Kabylie       v AS Aïn M'lila     8-0
+           USM Annaba       v JH Djazaïr        1-0
+
+▪ Matchday 6
+  Mon Sep 23
+           AS Aïn M'lila    v ES Sétif          0-3
+           NA Hussein Dey   v USM Bel Abbès     1-2
+           ES Guelma        v CR Belouizdad     0-1
+           JH Djazaïr       v JS Kabylie        0-1
+           USM Aïn Beïda    v USM El Harrach    2-1
+           Entente Collo    v WA Boufarik       1-0
+           MC Oran          v USM Annaba        3-1
+           ASO Chlef        v WA Tlemcen        2-1
+           JS Bordj Menaïel v ASM Oran          1-1
+           GC Mascara       v RC Relizane       4-0
+
+▪ Matchday 7
+  Fri Sep 27
+           JS Kabylie       v MC Oran           2-1
+           WA Tlemcen       v ES Guelma         1-1
+           CR Belouizdad    v JS Bordj Menaïel  2-1
+           USM El Harrach   v ASO Chlef         3-0
+           USM Bel Abbès    v USM Aïn Beïda     2-2
+           RC Relizane      v Entente Collo     0-0
+           USM Annaba       v NA Hussein Dey    0-0
+           ES Sétif         v JH Djazaïr        0-0
+           WA Boufarik      v AS Aïn M'lila     1-0
+           ASM Oran         v GC Mascara        3-0
+
+▪ Matchday 8
+  Mon Sep 30
+           ES Guelma        v ASO Chlef         3-0
+           USM Aïn Beïda    v USM Annaba        1-0
+           JS Bordj Menaïel v WA Tlemcen        2-0
+           AS Aïn M'lila    v RC Relizane       0-0
+           Entente Collo    v ASM Oran          1-0
+           USM Bel Abbès    v USM El Harrach    2-2
+           MC Oran          v ES Sétif          2-0
+           NA Hussein Dey   v JS Kabylie        0-1
+           JH Djazaïr       v WA Boufarik       2-1
+           GC Mascara       v CR Belouizdad     1-0
+
+▪ Matchday 9
+  Fri Oct 4
+           JS Kabylie       v USM Aïn Beïda     3-1
+           RC Relizane      v JH Djazaïr        1-1
+           WA Boufarik      v MC Oran           1-0
+           CR Belouizdad    v Entente Collo     2-0
+           ASM Oran         v AS Aïn M'lila     6-0
+           USM El Harrach   v ES Guelma         0-0
+           ES Sétif         v NA Hussein Dey    1-0
+           ASO Chlef        v JS Bordj Menaïel  1-1
+           USM Annaba       v USM Bel Abbès     2-1
+           WA Tlemcen       v GC Mascara        3-1
+
+▪ Matchday 10
+  Fri Oct 11
+           MC Oran          v RC Relizane       1-2
+           USM Bel Abbès    v JS Kabylie        2-2
+           USM Aïn Beïda    v ES Sétif          1-0
+           USM Annaba       v USM El Harrach    3-2
+           AS Aïn M'lila    v CR Belouizdad     2-0
+           JH Djazaïr       v ASM Oran          0-2
+           NA Hussein Dey   v WA Boufarik       2-1
+           Entente Collo    v WA Tlemcen        2-2
+           JS Bordj Menaïel v ES Guelma         1-0
+           GC Mascara       v ASO Chlef         1-1
+
+▪ Matchday 11
+  Mon Oct 21
+           ASM Oran         v MC Oran           1-1
+           ES Sétif         v USM Bel Abbès     1-0
+           WA Boufarik      v USM Aïn Beïda     2-0
+           WA Tlemcen       v AS Aïn M'lila     1-0
+           JS Kabylie       v USM Annaba        4-0
+           RC Relizane      v NA Hussein Dey    1-1
+           CR Belouizdad    v JH Djazaïr        1-1
+           ASO Chlef        v Entente Collo     1-0
+           ES Guelma        v GC Mascara        2-1
+           USM El Harrach   v JS Bordj Menaïel  4-1
+
+▪ Matchday 12
+  Thu Oct 17
+           JS Kabylie       v USM El Harrach    3-1
+           MC Oran          v CR Belouizdad     1-0
+           USM Bel Abbès    v WA Boufarik       5-0
+           USM Annaba       v ES Sétif          1-0
+           USM Aïn Beïda    v RC Relizane       2-1
+           AS Aïn M'lila    v ASO Chlef         1-1
+           JH Djazaïr       v WA Tlemcen        2-0
+           NA Hussein Dey   v ASM Oran          1-0
+           GC Mascara       v JS Bordj Menaïel  5-4
+           Entente Collo    v ES Guelma         0-0
+
+▪ Matchday 13
+  Fri Oct 25
+           WA Boufarik      v USM Annaba        1-0
+           USM El Harrach   v GC Mascara        2-0
+           ASO Chlef        v JH Djazaïr        1-0
+           CR Belouizdad    v NA Hussein Dey    1-1
+           JS Bordj Menaïel v Entente Collo     1-1
+           ES Guelma        v AS Aïn M'lila     0-0
+           ES Sétif         v JS Kabylie        0-0
+           WA Tlemcen       v MC Oran           0-0
+           RC Relizane      v USM Bel Abbès     3-2
+           ASM Oran         v USM Aïn Beïda     2-2
+
+▪ Matchday 14
+  Thu Oct 31
+           JS Kabylie       v WA Boufarik       3-1
+           ES Sétif         v USM El Harrach    2-0
+           JH Djazaïr       v ES Guelma         1-1
+           NA Hussein Dey   v WA Tlemcen        0-1
+           USM Aïn Beïda    v CR Belouizdad     0-0
+           MC Oran          v ASO Chlef         2-1
+           AS Aïn M'lila    v JS Bordj Menaïel  2-0
+           USM Annaba       v RC Relizane       3-1
+           Entente Collo    v GC Mascara        2-0
+           USM Bel Abbès    v ASM Oran          0-0
+
+▪ Matchday 15
+  Mon Nov 4
+           ES Guelma        v MC Oran           0-0
+           CR Belouizdad    v USM Bel Abbès     2-1
+           ASM Oran         v USM Annaba        1-0
+           ASO Chlef        v NA Hussein Dey    0-0
+           WA Boufarik      v ES Sétif          1-0
+           WA Tlemcen       v USM Aïn Beïda     2-0
+           GC Mascara       v AS Aïn M'lila     0-0
+           JS Bordj Menaïel v JH Djazaïr        2-1
+           USM El Harrach   v Entente Collo     2-1
+           RC Relizane      v JS Kabylie        0-0
+
+▪ Matchday 16
+  Fri Nov 8
+           NA Hussein Dey   v ES Guelma         0-1
+           USM Aïn Beïda    v ASO Chlef         2-1
+           ES Sétif         v RC Relizane       3-0
+           JH Djazaïr       v GC Mascara        5-2
+           USM Annaba       v CR Belouizdad     1-0
+           WA Boufarik      v USM El Harrach    3-1
+           USM Bel Abbès    v WA Tlemcen        1-0
+           MC Oran          v JS Bordj Menaïel  4-1
+           AS Aïn M'lila    v Entente Collo     0-1
+           JS Kabylie       v ASM Oran          3-1
+
+▪ Matchday 17
+  Fri Nov 15
+           ASO Chlef        v USM Bel Abbès     5-0
+           USM El Harrach   v AS Aïn M'lila     1-0
+           ES Guelma        v USM Aïn Beïda     1-0
+           ASM Oran         v ES Sétif          1-0
+           Entente Collo    v JH Djazaïr        1-0
+           JS Bordj Menaïel v NA Hussein Dey    2-0
+           GC Mascara       v MC Oran           1-0
+           CR Belouizdad    v JS Kabylie        1-1
+           RC Relizane      v WA Boufarik       1-1
+           WA Tlemcen       v USM Annaba        3-2
+
+▪ Matchday 18
+  Fri Nov 22
+           MC Oran          v Entente Collo     0-0
+           USM Annaba       v ASO Chlef         1-1
+           JS Kabylie       v WA Tlemcen        6-1
+           RC Relizane      v USM El Harrach    1-1
+           USM Aïn Beïda    v JS Bordj Menaïel  0-0
+           WA Boufarik      v ASM Oran          0-1
+           NA Hussein Dey   v GC Mascara        1-0
+           JH Djazaïr       v AS Aïn M'lila     5-0
+           USM Bel Abbès    v ES Guelma         4-3
+           ES Sétif         v CR Belouizdad     4-0
+
+▪ Matchday 19
+  Fri Nov 29
+           AS Aïn M'lila    v MC Oran           1-0
+           JS Bordj Menaïel v USM Bel Abbès     1-0
+           ES Guelma        v USM Annaba        1-1
+           WA Tlemcen       v ES Sétif          4-0
+           ASO Chlef        v JS Kabylie        1-0
+           ASM Oran         v RC Relizane       1-0
+           GC Mascara       v USM Aïn Beïda     2-1
+           CR Belouizdad    v WA Boufarik       3-3
+           Entente Collo    v NA Hussein Dey    0-0
+           USM El Harrach   v JH Djazaïr        0-0
+
+▪ Matchday 20
+  Fri Dec 6
+           JH Djazaïr       v MC Oran           2-2
+           AS Aïn M'lila    v NA Hussein Dey    0-0
+           Entente Collo    v USM Aïn Beïda     2-1
+           GC Mascara       v USM Bel Abbès     2-1
+           JS Bordj Menaïel v USM Annaba        1-1
+           ES Guelma        v JS Kabylie        0-0
+           ASO Chlef        v ES Sétif          1-0
+           WA Tlemcen       v WA Boufarik       2-0
+           CR Belouizdad    v RC Relizane       3-1
+           ASM Oran         v USM El Harrach    1-0
+
+▪ Matchday 21
+  Fri Dec 13
+           ASM Oran         v CR Belouizdad     1-0
+           WA Boufarik      v ASO Chlef         2-1
+           RC Relizane      v WA Tlemcen        1-0
+           ES Sétif         v ES Guelma         1-0
+           JS Kabylie       v JS Bordj Menaïel  1-0
+           USM Annaba       v GC Mascara        0-0
+           USM Bel Abbès    v Entente Collo     0-0
+           USM Aïn Beïda    v AS Aïn M'lila     0-0
+           NA Hussein Dey   v JH Djazaïr        3-1
+           USM El Harrach   v MC Oran           1-1
+
+▪ Matchday 22
+  Fri Dec 20
+           AS Aïn M'lila    v USM Bel Abbès     1-0
+           ES Guelma        v WA Boufarik       1-1
+           ASO Chlef        v RC Relizane       0-0
+           CR Belouizdad    v USM El Harrach    0-0
+           MC Oran          v NA Hussein Dey    1-0
+           WA Tlemcen       v ASM Oran          0-0
+           JS Bordj Menaïel v ES Sétif          1-0
+           Entente Collo    v USM Annaba        3-1
+           JH Djazaïr       v USM Aïn Beïda     1-0
+           GC Mascara       v JS Kabylie        1-1
+
+▪ Matchday 23
+  Mon Dec 23
+           WA Boufarik      v JS Bordj Menaïel  0-0
+           USM Aïn Beïda    v MC Oran           1-1
+           USM Annaba       v AS Aïn M'lila     2-1
+           USM Bel Abbès    v JH Djazaïr        1-0
+           JS Kabylie       v Entente Collo     3-0
+           RC Relizane      v ES Guelma         2-1
+           ASM Oran         v ASO Chlef         0-0
+           CR Belouizdad    v WA Tlemcen        5-0
+           ES Sétif         v GC Mascara        1-0
+           USM El Harrach   v NA Hussein Dey    1-0
+
+▪ Matchday 24
+  Fri Jan 17 1986
+           ASO Chlef        v CR Belouizdad     1-0
+           ES Guelma        v ASM Oran          1-1
+           GC Mascara       v WA Boufarik       3-1
+           WA Tlemcen       v USM El Harrach    1-0
+           NA Hussein Dey   v USM Aïn Beïda     2-0
+           Entente Collo    v ES Sétif          1-0
+           JS Bordj Menaïel v RC Relizane       2-0
+           MC Oran          v USM Bel Abbès     1-0
+           AS Aïn M'lila    v JS Kabylie        0-2
+           JH Djazaïr       v USM Annaba        0-0
+
+▪ Matchday 25
+  Fri Jan 24
+           ES Sétif         v AS Aïn M'lila     0-1
+           WA Tlemcen       v ASO Chlef         0-1
+           RC Relizane      v GC Mascara        0-0
+           CR Belouizdad    v ES Guelma         1-0
+           USM El Harrach   v USM Aïn Beïda     1-1
+           WA Boufarik      v Entente Collo     1-0
+           ASM Oran         v JS Bordj Menaïel  2-1
+           JS Kabylie       v JH Djazaïr        11-0
+           USM Annaba       v MC Oran           1-0
+           USM Bel Abbès    v NA Hussein Dey    1-0
+
+▪ Matchday 26
+  Fri Feb 14
+           MC Oran          v JS Kabylie        0-2
+           ES Guelma        v WA Tlemcen        1-1
+           JS Bordj Menaïel v CR Belouizdad     1-1
+           ASO Chlef        v USM El Harrach    1-0
+           GC Mascara       v ASM Oran          2-1
+           Entente Collo    v RC Relizane       0-0
+           NA Hussein Dey   v USM Annaba        1-0
+           JH Djazaïr       v ES Sétif          1-0
+           AS Aïn M'lila    v WA Boufarik       3-0
+           USM Aïn Beïda    v USM Bel Abbès     3-0
+
+▪ Matchday 27
+  Mon Feb 17
+           ASO Chlef        v ES Guelma         2-1
+           USM Annaba       v USM Aïn Beïda     2-2
+           WA Tlemcen       v JS Bordj Menaïel  1-0
+           RC Relizane      v AS Aïn M'lila     0-0
+           ASM Oran         v Entente Collo     1-1
+           USM El Harrach   v USM Bel Abbès     2-0
+           ES Sétif         v MC Oran           1-0
+           JS Kabylie       v NA Hussein Dey    1-0
+           WA Boufarik      v JH Djazaïr        0-0
+           CR Belouizdad    v GC Mascara        4-2
+
+▪ Matchday 28
+  Fri Feb 21
+           USM Aïn Beïda    v JS Kabylie        0-1
+           JH Djazaïr       v RC Relizane       1-1
+           MC Oran          v WA Boufarik       1-0
+           Entente Collo    v CR Belouizdad     0-0
+           AS Aïn M'lila    v ASM Oran          1-0
+           ES Guelma        v USM El Harrach    2-0
+           NA Hussein Dey   v ES Sétif          1-1
+           JS Bordj Menaïel v ASO Chlef         1-1
+           USM Bel Abbès    v USM Annaba        0-0
+           GC Mascara       v WA Tlemcen        0-1
+
+▪ Matchday 29
+  Fri Feb 28
+           RC Relizane      v MC Oran           1-0
+           JS Kabylie       v USM Bel Abbès     3-1
+           ES Sétif         v USM Aïn Beïda     2-1
+           USM El Harrach   v USM Annaba        0-0
+           CR Belouizdad    v AS Aïn M'lila     1-1
+           ASM Oran         v JH Djazaïr        1-1
+           WA Boufarik      v NA Hussein Dey    1-0
+           WA Tlemcen       v Entente Collo     1-1
+           ES Guelma        v JS Bordj Menaïel  0-0
+           ASO Chlef        v GC Mascara        1-1
+
+▪ Matchday 30
+  Mon Mar 3
+           MC Oran          v ASM Oran          0-0
+           USM Bel Abbès    v ES Sétif          1-1
+           USM Aïn Beïda    v WA Boufarik       2-0
+           AS Aïn M'lila    v WA Tlemcen        1-0
+           USM Annaba       v JS Kabylie        1-0
+           NA Hussein Dey   v RC Relizane       2-1
+           JH Djazaïr       v CR Belouizdad     1-2
+           Entente Collo    v ASO Chlef         0-0
+           GC Mascara       v ES Guelma         0-0
+           JS Bordj Menaïel v USM El Harrach    2-0
+
+▪ Matchday 31
+  Fri Mar 7
+           USM El Harrach   v JS Kabylie        2-0
+           CR Belouizdad    v MC Oran           1-1
+           WA Boufarik      v USM Bel Abbès     2-1
+           ES Sétif         v USM Annaba        1-0
+           RC Relizane      v USM Aïn Beïda     3-0
+           ASO Chlef        v AS Aïn M'lila     1-0
+           WA Tlemcen       v JH Djazaïr        3-0
+           ASM Oran         v NA Hussein Dey    0-0
+           JS Bordj Menaïel v GC Mascara        1-0
+           ES Guelma        v Entente Collo     2-0
+
+▪ Matchday 32
+  Fri Mar 14
+           USM Annaba       v WA Boufarik       3-0
+           GC Mascara       v USM El Harrach    2-0
+           JH Djazaïr       v ASO Chlef         2-2
+           NA Hussein Dey   v CR Belouizdad     3-1
+           Entente Collo    v JS Bordj Menaïel  0-0
+           AS Aïn M'lila    v ES Guelma         0-0
+           JS Kabylie       v ES Sétif          3-1
+           MC Oran          v WA Tlemcen        1-0
+           USM Bel Abbès    v RC Relizane       3-1
+           USM Aïn Beïda    v ASM Oran          3-0
+
+▪ Matchday 33
+  Fri Mar 21
+           WA Boufarik      v JS Kabylie        1-0
+           USM El Harrach   v ES Sétif          0-0
+           ES Guelma        v JH Djazaïr        0-0
+           WA Tlemcen       v NA Hussein Dey    2-1
+           CR Belouizdad    v USM Aïn Beïda     2-1
+           ASO Chlef        v MC Oran           2-1
+           JS Bordj Menaïel v AS Aïn M'lila     0-0
+           RC Relizane      v USM Annaba        1-0
+           GC Mascara       v Entente Collo     2-1
+           ASM Oran         v USM Bel Abbès     1-0
+
+▪ Matchday 34
+  Fri Apr 4
+           MC Oran          v ES Guelma         2-0
+           USM Bel Abbès    v CR Belouizdad     2-0
+           USM Annaba       v ASM Oran          2-1
+           NA Hussein Dey   v ASO Chlef         1-0
+           ES Sétif         v WA Boufarik       2-1
+           USM Aïn Beïda    v WA Tlemcen        2-0
+           AS Aïn M'lila    v GC Mascara        2-1
+           JH Djazaïr       v JS Bordj Menaïel  0-0
+           Entente Collo    v USM El Harrach    2-1
+           JS Kabylie       v RC Relizane       6-0
+
+▪ Matchday 35
+  Fri Apr 11
+           ES Guelma        v NA Hussein Dey    2-0
+           ASO Chlef        v USM Aïn Beïda     3-1
+           RC Relizane      v ES Sétif          2-0
+           GC Mascara       v JH Djazaïr        1-1
+           CR Belouizdad    v USM Annaba        1-0
+           USM El Harrach   v WA Boufarik       4-0
+           WA Tlemcen       v USM Bel Abbès     1-1
+           JS Bordj Menaïel v MC Oran           5-1
+           Entente Collo    v AS Aïn M'lila     1-0
+           ASM Oran         v JS Kabylie        2-0
+
+▪ Matchday 36
+  Fri Apr 18
+           USM Bel Abbès    v ASO Chlef         1-0
+           AS Aïn M'lila    v USM El Harrach    1-0
+           USM Aïn Beïda    v ES Guelma         1-0
+           ES Sétif         v ASM Oran          0-0
+           JH Djazaïr       v Entente Collo     1-0
+           NA Hussein Dey   v JS Bordj Menaïel  0-0
+           MC Oran          v GC Mascara        0-0
+           JS Kabylie       v CR Belouizdad     2-1
+           WA Boufarik      v RC Relizane       1-2
+           USM Annaba       v WA Tlemcen        2-2
+
+▪ Matchday 37
+  Fri Apr 25
+           Entente Collo    v MC Oran           1-0
+           ASO Chlef        v USM Annaba        1-0
+           WA Tlemcen       v JS Kabylie        0-2
+           USM El Harrach   v RC Relizane       4-1
+           JS Bordj Menaïel v USM Aïn Beïda     1-0
+           ASM Oran         v WA Boufarik       0-0
+           GC Mascara       v NA Hussein Dey    2-0
+           AS Aïn M'lila    v JH Djazaïr        1-0
+           ES Guelma        v USM Bel Abbès     3-0
+           CR Belouizdad    v ES Sétif          1-2
+
+▪ Matchday 38
+  Fri May 9
+           MC Oran          v AS Aïn M'lila     4-0
+           USM Bel Abbès    v JS Bordj Menaïel  3-1
+           USM Annaba       v ES Guelma         3-0
+           ES Sétif         v WA Tlemcen        1-0
+           JS Kabylie       v ASO Chlef         2-1
+           RC Relizane      v ASM Oran          2-1
+           USM Aïn Beïda    v GC Mascara        0-0
+           WA Boufarik      v CR Belouizdad     1-1
+           NA Hussein Dey   v Entente Collo     2-1
+           JH Djazaïr       v USM El Harrach    1-2

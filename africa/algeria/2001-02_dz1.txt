@@ -1,0 +1,365 @@
+= Algeria | Algerian Ligue Professionnelle 1 2001/2002
+
+# Date       Thu Aug 30 2001 - Mon Jul 01 2002 (305d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesa/alg02.html
+
+
+▪ Matchday 1
+  Thu Aug 30 2001
+           RC Kouba              v CA Batna               1-0
+           MC Alger              v CA Bordj Bou Arréridj  0-1
+           WA Tlemcen            v MO Constantine         2-1
+           AS Aïn M'lila         v USM Annaba             1-0
+           JS Kabylie            v ASM Oran               3-1
+           USM Blida             v USM Alger              0-0
+           JSM Béjaïa            v CR Belouizdad          0-0
+  Mon Sep 10
+           MC Oran               v ES Sétif               0-3 [awarded]
+
+▪ Matchday 2
+  Thu Sep 6
+           CA Bordj Bou Arréridj v RC Kouba               1-1
+           MO Constantine        v MC Alger               2-1
+           ASM Oran              v AS Aïn M'lila          4-1
+           ES Sétif              v WA Tlemcen             1-2
+           CA Batna              v JSM Béjaïa             0-0
+  Tue Sep 18
+           USM Alger             v JS Kabylie             2-1
+           CR Belouizdad         v USM Blida              1-0
+           USM Annaba            v MC Oran                2-0
+
+▪ Matchday 3
+  Thu Sep 13
+           RC Kouba              v MO Constantine         3-1
+           MC Alger              v ES Sétif               0-0
+           WA Tlemcen            v USM Annaba             1-1
+           MC Oran               v ASM Oran               2-0
+           AS Aïn M'lila         v USM Alger              1-1
+           USM Blida             v JSM Béjaïa             0-1
+           CA Bordj Bou Arréridj v CA Batna               0-0
+           JS Kabylie            v CR Belouizdad          3-0 [awarded]
+
+▪ Matchday 4
+  Fri Sep 21
+           ES Sétif              v RC Kouba               4-1
+           USM Annaba            v MC Alger               1-1
+           ASM Oran              v WA Tlemcen             1-1
+           USM Alger             v MC Oran                1-0
+           CA Batna              v USM Blida              0-0
+           MO Constantine        v CA Bordj Bou Arréridj  2-1
+  Tue Oct 30
+           JSM Béjaïa            v JS Kabylie             1-1
+           CR Belouizdad         v AS Aïn M'lila          3-0 [awarded]
+
+▪ Matchday 5
+  Fri Sep 28
+           RC Kouba              v USM Annaba             2-0
+           MC Alger              v ASM Oran               1-1
+           MC Oran               v CR Belouizdad          1-0
+           AS Aïn M'lila         v JSM Béjaïa             1-1
+           JS Kabylie            v USM Blida              1-0
+           CA Bordj Bou Arréridj v ES Sétif               1-0
+           MO Constantine        v CA Batna               1-0
+  Mon Oct 22
+           WA Tlemcen            v USM Alger              3-0
+
+▪ Matchday 6
+  Thu Oct 11
+           ASM Oran              v RC Kouba               1-1
+           USM Alger             v MC Alger               2-1
+           JSM Béjaïa            v MC Oran                1-2
+           USM Blida             v AS Aïn M'lila          1-0
+           USM Annaba            v CA Bordj Bou Arréridj  1-0
+           ES Sétif              v MO Constantine         0-0
+  Tue Nov 6
+           CR Belouizdad         v WA Tlemcen             1-0
+  Mon Dec 24
+           CA Batna              v JS Kabylie             1-0
+
+▪ Matchday 7
+  Thu Oct 18
+           RC Kouba              v USM Alger              0-1
+           WA Tlemcen            v JSM Béjaïa             2-1
+           MC Oran               v USM Blida              2-1
+           AS Aïn M'lila         v JS Kabylie             1-1
+           CA Bordj Bou Arréridj v ASM Oran               1-0
+           ES Sétif              v CA Batna               1-0
+           MO Constantine        v USM Annaba             4-1
+  Mon Nov 26
+           MC Alger              v CR Belouizdad          3-2
+
+▪ Matchday 8
+  Wed Oct 24
+           CR Belouizdad         v RC Kouba               1-0
+  Thu Oct 25
+           USM Blida             v WA Tlemcen             0-0
+           CA Batna              v AS Aïn M'lila          3-0
+           USM Alger             v CA Bordj Bou Arréridj  3-2
+           ASM Oran              v MO Constantine         1-0
+           USM Annaba            v ES Sétif               1-0
+  Mon Dec 24
+           JSM Béjaïa            v MC Alger               1-0
+  Mon Jan 7 2002
+           JS Kabylie            v MC Oran                2-0
+
+▪ Matchday 9
+  Thu Nov 1 2001
+           WA Tlemcen            v JS Kabylie             1-0
+  Fri Nov 2
+           RC Kouba              v JSM Béjaïa             0-1
+           MC Oran               v AS Aïn M'lila          1-1
+           CA Bordj Bou Arréridj v CR Belouizdad          2-1
+           MO Constantine        v USM Alger              1-3
+           USM Annaba            v CA Batna               1-0
+           MC Alger              v USM Blida              2-1
+  Tue Nov 6
+           ES Sétif              v ASM Oran               0-1
+
+▪ Matchday 10
+  Thu Nov 22
+           USM Blida             v RC Kouba               3-1
+           AS Aïn M'lila         v WA Tlemcen             0-0
+           JSM Béjaïa            v CA Bordj Bou Arréridj  0-0
+           CR Belouizdad         v MO Constantine         2-1
+           USM Alger             v ES Sétif               2-0
+           ASM Oran              v USM Annaba             3-0
+           CA Batna              v MC Oran                1-0
+  Thu Jan 10 2002
+           JS Kabylie            v MC Alger               0-0
+
+▪ Matchday 11
+  Thu Nov 29 2001
+           RC Kouba              v JS Kabylie             2-0
+           ES Sétif              v CR Belouizdad          1-0
+           USM Annaba            v USM Alger              0-1
+           MC Alger              v AS Aïn M'lila          3-1
+           CA Batna              v ASM Oran               3-3
+           CA Bordj Bou Arréridj v USM Blida              2-4
+           MO Constantine        v JSM Béjaïa             2-0
+  Thu Jan 10 2002
+           MC Oran               v WA Tlemcen             1-3
+
+▪ Matchday 12
+  Thu Dec 13 2001
+           USM Alger             v ASM Oran               5-3
+           CR Belouizdad         v USM Annaba             2-1
+           WA Tlemcen            v CA Batna               1-1
+           JS Kabylie            v CA Bordj Bou Arréridj  3-1
+           AS Aïn M'lila         v RC Kouba               2-5
+           USM Blida             v MO Constantine         2-1
+           JSM Béjaïa            v ES Sétif               3-0
+  Mon Jan 14 2002
+           MC Oran               v MC Alger               1-1
+
+▪ Matchday 13
+  Fri Dec 21 2001
+           CA Bordj Bou Arréridj v AS Aïn M'lila          1-0
+           RC Kouba              v MC Oran                2-0
+           MC Alger              v WA Tlemcen             1-1
+           CA Batna              v USM Alger              0-0
+           USM Annaba            v JSM Béjaïa             3-1
+           ES Sétif              v USM Blida              1-1
+           ASM Oran              v CR Belouizdad          2-0
+           MO Constantine        v JS Kabylie             0-0
+
+▪ Matchday 14
+  Thu Dec 27
+           WA Tlemcen            v RC Kouba               1-0
+           MC Alger              v CA Batna               1-0
+           MC Oran               v CA Bordj Bou Arréridj  2-1
+           AS Aïn M'lila         v MO Constantine         1-0
+           JSM Béjaïa            v ASM Oran               1-1
+  Mon Jan 7 2002
+           USM Blida             v USM Annaba             5-1
+           CR Belouizdad         v USM Alger              1-1
+  Mon Feb 4
+           JS Kabylie            v ES Sétif               3-2
+
+▪ Matchday 15
+  Thu Jan 3
+           RC Kouba              v MC Alger               0-1
+           CA Bordj Bou Arréridj v WA Tlemcen             1-0
+           MO Constantine        v MC Oran                2-0
+           ES Sétif              v AS Aïn M'lila          3-0
+           USM Annaba            v JS Kabylie             1-1
+           ASM Oran              v USM Blida              1-0
+           USM Alger             v JSM Béjaïa             2-1
+           CA Batna              v CR Belouizdad          1-0
+
+▪ Matchday 16
+  Thu Jan 31
+           CA Batna              v RC Kouba               2-1
+           CA Bordj Bou Arréridj v MC Alger               1-0
+           MO Constantine        v WA Tlemcen             1-0
+           USM Annaba            v AS Aïn M'lila          2-0
+           CR Belouizdad         v JSM Béjaïa             5-2
+  Thu Feb 7
+           ES Sétif              v MC Oran                1-0
+           USM Alger             v USM Blida              1-0
+  Fri Feb 8
+           ASM Oran              v JS Kabylie             1-2
+
+▪ Matchday 17
+  Thu Feb 14
+           JSM Béjaïa            v CA Batna               1-0
+           RC Kouba              v CA Bordj Bou Arréridj  1-1
+           MC Alger              v MO Constantine         0-0
+           USM Blida             v CR Belouizdad          2-4
+           WA Tlemcen            v ES Sétif               3-2
+           MC Oran               v USM Annaba             1-0
+           AS Aïn M'lila         v ASM Oran               1-0
+           JS Kabylie            v USM Alger              2-1
+
+▪ Matchday 18
+  Mon Feb 18
+           MO Constantine        v RC Kouba               1-0
+           ES Sétif              v MC Alger               1-0
+           USM Annaba            v WA Tlemcen             1-0
+           ASM Oran              v MC Oran                0-1
+           CR Belouizdad         v JS Kabylie             2-1
+           JSM Béjaïa            v USM Blida              0-0
+           CA Batna              v CA Bordj Bou Arréridj  2-1
+           USM Alger             v AS Aïn M'lila          2-0
+
+▪ Matchday 19
+  Mon Feb 25
+           RC Kouba              v ES Sétif               1-0
+           MC Alger              v USM Annaba             2-2
+           WA Tlemcen            v ASM Oran               2-1
+           MC Oran               v USM Alger              2-0
+           AS Aïn M'lila         v CR Belouizdad          0-1
+           JS Kabylie            v JSM Béjaïa             3-0
+           USM Blida             v CA Batna               4-0
+           CA Bordj Bou Arréridj v MO Constantine         0-1
+
+▪ Matchday 20
+  Thu Mar 7
+           USM Annaba            v RC Kouba               0-0
+           ASM Oran              v MC Alger               2-0
+           JSM Béjaïa            v AS Aïn M'lila          0-0
+           USM Blida             v JS Kabylie             0-0
+           ES Sétif              v CA Bordj Bou Arréridj  0-1
+           CA Batna              v MO Constantine         0-1
+  Tue Mar 19
+           USM Alger             v WA Tlemcen             0-1
+  Mon Apr 1
+           CR Belouizdad         v MC Oran                2-3
+
+▪ Matchday 21
+  Fri Mar 22
+           RC Kouba              v ASM Oran               1-0
+           MC Oran               v JSM Béjaïa             0-1
+           AS Aïn M'lila         v USM Blida              1-0
+           CA Bordj Bou Arréridj v USM Annaba             4-3
+           MO Constantine        v ES Sétif               1-0
+           JS Kabylie            v CA Batna               3-0
+  Mon Apr 8
+           WA Tlemcen            v CR Belouizdad          3-1
+  Thu Apr 18
+           MC Alger              v USM Alger              0-0
+
+▪ Matchday 22
+  Mon Apr 8
+           JS Kabylie            v AS Aïn M'lila          3-1
+  Thu Apr 11
+           CA Batna              v ES Sétif               1-1
+           JSM Béjaïa            v WA Tlemcen             1-0
+           USM Blida             v MC Oran                2-1
+           ASM Oran              v CA Bordj Bou Arréridj  0-1
+           USM Annaba            v MO Constantine         1-0
+           CR Belouizdad         v MC Alger               1-1
+  Mon Apr 22
+           USM Alger             v RC Kouba               2-0
+
+▪ Matchday 23
+  Thu Apr 25
+           WA Tlemcen            v USM Blida              0-0
+           AS Aïn M'lila         v CA Batna               1-0
+           MO Constantine        v ASM Oran               0-0
+           ES Sétif              v USM Annaba             2-1
+           MC Alger              v JSM Béjaïa             0-0
+  Fri Apr 26
+           RC Kouba              v CR Belouizdad          1-1
+  Mon May 6
+           MC Oran               v JS Kabylie             0-0
+           CA Bordj Bou Arréridj v USM Alger              0-2
+
+▪ Matchday 24
+  Thu May 2
+           JSM Béjaïa            v RC Kouba               1-0
+           USM Blida             v MC Alger               3-0
+           AS Aïn M'lila         v MC Oran                0-0
+           CR Belouizdad         v CA Bordj Bou Arréridj  5-1
+           USM Alger             v MO Constantine         0-0
+           ASM Oran              v ES Sétif               1-0
+           CA Batna              v USM Annaba             4-1
+           JS Kabylie            v WA Tlemcen             2-0
+
+▪ Matchday 25
+  Mon May 20
+           RC Kouba              v USM Blida              1-1
+           MC Alger              v JS Kabylie             1-0
+           WA Tlemcen            v AS Aïn M'lila          1-0
+           MC Oran               v CA Batna               2-0
+           CA Bordj Bou Arréridj v JSM Béjaïa             0-0
+           MO Constantine        v CR Belouizdad          0-2
+           ES Sétif              v USM Alger              2-1
+           USM Annaba            v ASM Oran               2-1
+
+▪ Matchday 26
+  Mon Jun 3
+           JS Kabylie            v RC Kouba               2-1
+           AS Aïn M'lila         v MC Alger               0-0
+           WA Tlemcen            v MC Oran                0-0
+           USM Blida             v CA Bordj Bou Arréridj  3-0
+           JSM Béjaïa            v MO Constantine         2-0
+           CR Belouizdad         v ES Sétif               3-1
+           USM Alger             v USM Annaba             2-1
+           ASM Oran              v CA Batna               0-1
+
+▪ Matchday 27
+  Thu Jun 13
+           RC Kouba              v AS Aïn M'lila          4-0
+           MC Alger              v MC Oran                2-2
+           CA Batna              v WA Tlemcen             2-0
+           ASM Oran              v USM Alger              1-0
+           CA Bordj Bou Arréridj v JS Kabylie             1-0
+           MO Constantine        v USM Blida              2-1
+           ES Sétif              v JSM Béjaïa             1-0
+           USM Annaba            v CR Belouizdad          1-0
+
+▪ Matchday 28
+  Mon Jun 17
+           USM Alger             v CA Batna               1-0
+           WA Tlemcen            v MC Alger               2-1
+           JS Kabylie            v MO Constantine         5-1
+           CR Belouizdad         v ASM Oran               2-1
+           MC Oran               v RC Kouba               2-0
+           AS Aïn M'lila         v CA Bordj Bou Arréridj  0-2
+           USM Blida             v ES Sétif               2-0
+           JSM Béjaïa            v USM Annaba             0-0
+
+▪ Matchday 29
+  Mon Jun 24
+           RC Kouba              v WA Tlemcen             1-1
+           CA Batna              v MC Alger               3-0 [awarded]
+           CA Bordj Bou Arréridj v MC Oran                2-4
+           MO Constantine        v AS Aïn M'lila          2-1
+           ES Sétif              v JS Kabylie             1-0
+           USM Annaba            v USM Blida              1-0
+           ASM Oran              v JSM Béjaïa             3-0
+           USM Alger             v CR Belouizdad          0-1
+
+▪ Matchday 30
+  Fri Jun 28
+           MC Alger              v RC Kouba               4-2
+  Mon Jul 1
+           WA Tlemcen            v CA Bordj Bou Arréridj  8-1
+           CR Belouizdad         v CA Batna               3-0
+           MC Oran               v MO Constantine         1-0
+           AS Aïn M'lila         v ES Sétif               0-2
+           JS Kabylie            v USM Annaba             5-1
+           USM Blida             v ASM Oran               1-3
+           JSM Béjaïa            v USM Alger              0-1
