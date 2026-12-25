@@ -1,0 +1,347 @@
+= Zambia | Super League 2008
+
+# Date       Sat Mar 15 2008 - Wed Dec 17 2008 (277d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesz/zamb08.html
+
+
+▪ Matchday 1
+  Sat Mar 15 2008
+           ZESCO United    v Roan United      1-1
+           Konkola Blades  v Green Buffaloes  1-2
+           Chambishi       v Nchanga Rangers  0-3
+           Nkwazi          v Kabwe Warriors   0-0
+           Choma Eagles    v City of Lusaka   1-2
+           Zanaco          v Power Dynamos    0-5
+           Nkana           v Lusaka Dynamos   0-0
+           Red Arrows      v Young Arrows     0-1
+
+▪ Matchday 2
+  Fri Mar 21
+           Lusaka Dynamos  v Red Arrows       0-1
+  Sat Mar 22
+           Roan United     v Chambishi        0-0
+           Kabwe Warriors  v Konkola Blades   1-0
+           Nchanga Rangers v Choma Eagles     1-0
+           Power Dynamos   v Nkwazi           0-1
+  Sun Mar 23
+           City of Lusaka  v Nkana            0-1
+  Wed Apr 16
+           Green Buffaloes v ZESCO United     0-2
+  Wed Apr 23
+           Young Arrows    v Zanaco           1-0
+
+▪ Matchday 4
+  Sat Apr 5
+           Young Arrows    v Konkola Blades   0-0
+           Lusaka Dynamos  v Nkwazi           0-1
+           City of Lusaka  v Zanaco           0-1
+  Sun Apr 6
+           Chambishi       v Choma Eagles     1-1
+           Roan United     v Nkana            1-0
+           Nchanga Rangers v Red Arrows       0-0
+  Wed Apr 23
+           Kabwe Warriors  v ZESCO United     0-0
+           Power Dynamos   v Green Buffaloes  0-3
+
+▪ Matchday 5
+  Sun Apr 13
+           Kabwe Warriors  v Power Dynamos    3-1
+           Zanaco          v Nchanga Rangers  1-0
+           ZESCO United    v Choma Eagles     4-1
+           Green Buffaloes v Young Arrows     0-1
+           Konkola Blades  v Lusaka Dynamos   0-0
+           Nkana           v Chambishi        1-0
+           Red Arrows      v Roan United      2-0
+           Nkwazi          v City of Lusaka   0-1
+
+▪ Matchday 6
+  Sat Apr 19
+           Young Arrows    v Kabwe Warriors   3-0
+           Lusaka Dynamos  v Green Buffaloes  1-0
+           Power Dynamos   v ZESCO United     1-0
+           Chambishi       v Red Arrows       1-0
+           Nchanga Rangers v Nkwazi           1-1
+           Choma Eagles    v Nkana            1-1
+           Roan United     v Zanaco           1-0
+           City of Lusaka  v Konkola Blades   1-1
+
+▪ Matchday 7
+  Sat Apr 26
+           Zanaco          v Chambishi        3-1
+           Green Buffaloes v City of Lusaka   2-1
+           Nkwazi          v Roan United      0-0
+           Red Arrows      v Choma Eagles     1-2
+           Power Dynamos   v Young Arrows     0-0
+           ZESCO United    v Nkana            2-0
+           Kabwe Warriors  v Lusaka Dynamos   0-0
+  Sun May 18
+           Konkola Blades  v Nchanga Rangers  1-1
+           ZESCO United    v Chambishi        2-0
+           Green Buffaloes v Kabwe Warriors   2-1
+           Choma Eagles    v Roan United      5-1
+           Nkana           v Nchanga Rangers  1-2
+           Nkwazi          v Young Arrows     1-1
+           Red Arrows      v City of Lusaka   2-1
+           Zanaco          v Lusaka Dynamos   0-1
+           Power Dynamos   v Konkola Blades   1-2
+
+▪ Matchday 8
+  Sat May 3
+           Chambishi       v Nkwazi           3-2
+  Sun May 4
+           Young Arrows    v ZESCO United     1-1
+           Nkana           v Red Arrows       0-0
+           Lusaka Dynamos  v Power Dynamos    0-0
+           Choma Eagles    v Zanaco           1-2
+           City of Lusaka  v Kabwe Warriors   1-0
+           Roan United     v Konkola Blades   1-1
+           Nchanga Rangers v Green Buffaloes  0-2
+
+▪ Matchday 9
+  Sat May 10
+           ZESCO United    v Red Arrows       1-1
+           Young Arrows    v Lusaka Dynamos   1-2
+           Zanaco          v Nkana            3-1
+           Power Dynamos   v City of Lusaka   0-0
+           Nkwazi          v Choma Eagles     0-1
+           Kabwe Warriors  v Nchanga Rangers  1-0
+           Konkola Blades  v Chambishi        3-0
+           Green Buffaloes v Roan United      1-1
+
+▪ Matchday 10
+  Sat May 24
+           Lusaka Dynamos  v ZESCO United     0-0
+           Red Arrows      v Zanaco           2-0
+           City of Lusaka  v Young Arrows     0-0
+           Nkana           v Nkwazi           4-1
+           Nchanga Rangers v Power Dynamos    1-4
+           Choma Eagles    v Konkola Blades   0-1
+           Roan United     v Kabwe Warriors   1-2
+           Chambishi       v Green Buffaloes  1-0
+
+▪ Matchday 11
+  Sat May 31
+           ZESCO United    v Zanaco           1-1
+           Lusaka Dynamos  v City of Lusaka   0-0
+           Nkwazi          v Red Arrows       0-0
+           Young Arrows    v Nchanga Rangers  2-1
+           Konkola Blades  v Nkana            1-1
+           Power Dynamos   v Roan United      1-0
+           Green Buffaloes v Choma Eagles     2-1
+           Kabwe Warriors  v Chambishi        2-1
+
+▪ Matchday 12
+  Sat Jun 7
+           City of Lusaka  v ZESCO United     1-0
+           Zanaco          v Nkwazi           2-0
+           Nchanga Rangers v Lusaka Dynamos   2-1
+           Red Arrows      v Konkola Blades   2-0
+           Roan United     v Young Arrows     2-1
+           Nkana           v Green Buffaloes  0-2
+           Chambishi       v Power Dynamos    0-2
+           Choma Eagles    v Kabwe Warriors   0-1
+
+▪ Matchday 13
+  Sun Jun 22
+           ZESCO United    v Nkwazi           3-0
+           City of Lusaka  v Nchanga Rangers  0-1
+           Konkola Blades  v Zanaco           1-1
+           Lusaka Dynamos  v Roan United      2-1
+           Green Buffaloes v Red Arrows       1-1
+           Young Arrows    v Chambishi        3-0
+           Kabwe Warriors  v Nkana            2-2
+           Power Dynamos   v Choma Eagles     1-1
+
+▪ Matchday 14
+  Sat Jun 14
+           Nchanga Rangers v ZESCO United     0-0
+           Nkwazi          v Konkola Blades   1-0
+           Roan United     v City of Lusaka   1-1
+           Zanaco          v Green Buffaloes  0-0
+           Chambishi       v Lusaka Dynamos   0-0
+           Red Arrows      v Kabwe Warriors   1-0
+           Choma Eagles    v Young Arrows     0-0
+           Nkana           v Power Dynamos    0-1
+
+▪ Matchday 15
+  Sat Jun 28
+           ZESCO United    v Konkola Blades   1-0
+           Nchanga Rangers v Roan United      1-0
+           Green Buffaloes v Nkwazi           1-0
+           City of Lusaka  v Chambishi        1-0
+           Kabwe Warriors  v Zanaco           0-0
+           Lusaka Dynamos  v Choma Eagles     0-0
+           Power Dynamos   v Red Arrows       0-0
+           Young Arrows    v Nkana            2-0
+
+▪ Matchday 16
+  Sat Aug 2
+           Roan United     v ZESCO United     0-1
+           Green Buffaloes v Konkola Blades   1-1
+           Nchanga Rangers v Chambishi        0-0
+           Kabwe Warriors  v Nkwazi           1-1
+           Power Dynamos   v Zanaco           1-1
+           Lusaka Dynamos  v Nkana            0-0
+           Young Arrows    v Red Arrows       0-2
+  Sun Aug 3
+           City of Lusaka  v Choma Eagles     2-0
+
+▪ Matchday 17
+  Sat Aug 16
+           ZESCO United    v Green Buffaloes  0-0
+           Chambishi       v Roan United      1-1
+           Konkola Blades  v Kabwe Warriors   1-2
+           Choma Eagles    v Nchanga Rangers  0-1
+           Nkwazi          v Power Dynamos    0-1
+           Nkana           v City of Lusaka   1-0
+           Zanaco          v Young Arrows     0-3
+           Red Arrows      v Lusaka Dynamos   1-0
+
+▪ Matchday 19
+  Sat Jul 19
+           ZESCO United    v Kabwe Warriors   3-1
+           Choma Eagles    v Chambishi        1-1
+           Green Buffaloes v Power Dynamos    0-1
+           Nkana           v Roan United      3-0
+           Konkola Blades  v Young Arrows     1-0
+           Red Arrows      v Nchanga Rangers  1-1
+           Nkwazi          v Lusaka Dynamos   1-1
+           Zanaco          v City of Lusaka   3-1
+
+▪ Matchday 20
+  Sat Jul 26
+           Choma Eagles    v ZESCO United     1-0
+           Power Dynamos   v Kabwe Warriors   0-0
+           Chambishi       v Nkana            1-0
+           Young Arrows    v Green Buffaloes  1-1
+           Roan United     v Red Arrows       0-0
+           Lusaka Dynamos  v Konkola Blades   0-0
+           Nchanga Rangers v Zanaco           0-0
+           City of Lusaka  v Nkwazi           1-1
+
+▪ Matchday 21
+  Wed Oct 15
+           ZESCO United    v Power Dynamos    0-2
+           Nkana           v Choma Eagles     0-1
+           Kabwe Warriors  v Young Arrows     3-1
+           Red Arrows      v Chambishi        2-3
+           Green Buffaloes v Lusaka Dynamos   0-1
+           Zanaco          v Roan United      2-2
+           Konkola Blades  v City of Lusaka   1-2
+           Nkwazi          v Nchanga Rangers  1-0
+           Chambishi       v ZESCO United     0-3
+           Kabwe Warriors  v Green Buffaloes  0-1
+           Roan United     v Choma Eagles     4-3
+           Power Dynamos   v Konkola Blades   0-1
+           Nchanga Rangers v Nkana            1-1
+           Young Arrows    v Nkwazi           0-0
+           City of Lusaka  v Red Arrows       0-0
+           Lusaka Dynamos  v Zanaco           0-1
+
+▪ Matchday 22
+  Sat Sep 13
+           Nkana           v ZESCO United     0-2
+           Young Arrows    v Power Dynamos    1-1
+           Choma Eagles    v Red Arrows       1-1
+           Chambishi       v Zanaco           1-1
+           City of Lusaka  v Green Buffaloes  1-1
+           Roan United     v Nkwazi           2-0
+           Nchanga Rangers v Konkola Blades   2-2
+  Sun Sep 14
+           Lusaka Dynamos  v Kabwe Warriors   0-1
+
+▪ Matchday 23
+  Sat Sep 27
+           ZESCO United    v Young Arrows     2-0
+           Red Arrows      v Nkana            1-2
+           Power Dynamos   v Lusaka Dynamos   0-1
+           Zanaco          v Choma Eagles     2-1
+           Kabwe Warriors  v City of Lusaka   2-1
+           Nkwazi          v Chambishi        1-1
+           Green Buffaloes v Nchanga Rangers  3-0
+           Konkola Blades  v Roan United      0-1
+
+▪ Matchday 24
+  Wed Nov 19
+           Red Arrows      v ZESCO United     0-0
+           Lusaka Dynamos  v Young Arrows     2-3
+           Nkana           v Zanaco           1-3
+           City of Lusaka  v Power Dynamos    0-1
+           Choma Eagles    v Nkwazi           1-0
+           Nchanga Rangers v Kabwe Warriors   0-1
+           Chambishi       v Konkola Blades   1-0
+           Roan United     v Green Buffaloes  3-1
+
+▪ Matchday 25
+  Sat Nov 29
+           Konkola Blades  v Choma Eagles     1-0
+           Green Buffaloes v Chambishi        1-0
+           Kabwe Warriors  v Roan United      1-2
+           Power Dynamos   v Nchanga Rangers  0-0
+           Nkwazi          v Nkana            2-0 [awarded]
+           Young Arrows    v City of Lusaka   0-1
+           Zanaco          v Red Arrows       0-3
+  Sun Dec 14
+           ZESCO United    v Lusaka Dynamos   0-0
+
+▪ Matchday 26
+  Wed Nov 5
+           Zanaco          v ZESCO United     1-2
+           City of Lusaka  v Lusaka Dynamos   1-0
+  Sun Nov 9
+           Choma Eagles    v Green Buffaloes  0-3
+           Red Arrows      v Nkwazi           0-1
+  Mon Nov 10
+           Nchanga Rangers v Young Arrows     0-0
+           Nkana           v Konkola Blades   1-1
+           Roan United     v Power Dynamos    2-2
+           Chambishi       v Kabwe Warriors   1-0
+
+▪ Matchday 27
+  Wed Nov 12
+           Lusaka Dynamos  v Nchanga Rangers  2-0
+           ZESCO United    v City of Lusaka   0-0
+           Nkwazi          v Zanaco           2-1
+           Green Buffaloes v Nkana            0-0
+           Young Arrows    v Roan United      1-0
+           Power Dynamos   v Chambishi        0-1
+           Konkola Blades  v Red Arrows       0-0
+           Kabwe Warriors  v Choma Eagles     4-1
+
+▪ Matchday 28
+  Sat Nov 15
+           Nkwazi          v ZESCO United     1-1
+           Nchanga Rangers v City of Lusaka   0-2
+           Zanaco          v Konkola Blades   1-1
+           Roan United     v Lusaka Dynamos   1-1
+           Red Arrows      v Green Buffaloes  2-1
+           Chambishi       v Young Arrows     0-0
+           Nkana           v Kabwe Warriors   2-0
+           Choma Eagles    v Power Dynamos    2-2
+
+▪ Matchday 29
+  Sat Nov 22
+           City of Lusaka  v Roan United      1-1
+           Kabwe Warriors  v Red Arrows       0-1
+           Young Arrows    v Choma Eagles     1-1
+  Sun Nov 23
+           Konkola Blades  v Nkwazi           1-0
+  Wed Nov 26
+           Power Dynamos   v Nkana            3-0
+           Green Buffaloes v Zanaco           0-1
+  Wed Dec 3
+           ZESCO United    v Nchanga Rangers  1-0
+           Lusaka Dynamos  v Chambishi        1-1
+
+▪ Matchday 30
+  Wed Dec 17
+           Konkola Blades  v ZESCO United     1-0
+           Roan United     v Nchanga Rangers  1-2
+           Nkwazi          v Green Buffaloes  1-2
+           Chambishi       v City of Lusaka   2-1
+           Zanaco          v Kabwe Warriors   1-0
+           Choma Eagles    v Lusaka Dynamos   3-1
+           Red Arrows      v Power Dynamos    3-0
+           Nkana           v Young Arrows     2-1

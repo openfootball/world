@@ -1,0 +1,372 @@
+= Zambia | Super League 2009
+
+# Date       Sat Mar 14 2009 - Wed Dec 02 2009 (263d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesz/zamb09.html
+# Left out   Roan United v Nakambala Leopards  2009-05-09 (abandoned)
+# Left out   Roan United v Zanaco  2009-09-26 (abandoned)
+
+
+▪ Matchday 1
+  Sat Mar 14 2009
+           Choma Eagles       v Forest Rangers      1-0
+           Konkola Blades     v Green Buffaloes     2-0
+           Kabwe Warriors     v Nakambala Leopards  0-0
+           Power Dynamos      v Zanaco              2-1
+  Tue Apr 7
+           Lusaka Dynamos     v Roan United         0-1
+           Zamtel FC          v ZESCO United        0-0
+  Wed May 13
+           Young Arrows       v Red Arrows          1-5
+  Mon May 25
+           City of Lusaka     v Chambishi           0-1
+
+▪ Matchday 2
+  Sat Mar 21
+           Green Buffaloes    v Zamtel FC           3-0
+           Forest Rangers     v Konkola Blades      2-0
+           Roan United        v Choma Eagles        3-2
+           Nakambala Leopards v Power Dynamos       1-3
+           Zanaco             v Young Arrows        3-1
+  Sun Mar 22
+           ZESCO United       v City of Lusaka      2-1
+  Sun May 3
+           Chambishi          v Kabwe Warriors      1-1
+  Mon May 25
+           Red Arrows         v Lusaka Dynamos      1-1
+
+▪ Matchday 3
+  Sat Mar 28
+           Green Buffaloes    v Forest Rangers      0-1
+           Zamtel FC          v City of Lusaka      1-2
+           Kabwe Warriors     v ZESCO United        0-1
+           Konkola Blades     v Roan United         1-0
+           Power Dynamos      v Chambishi           1-1
+           Young Arrows       v Nakambala Leopards  2-1
+           Lusaka Dynamos     v Zanaco              0-5
+  Wed Jun 3
+           Choma Eagles       v Red Arrows          0-0
+
+▪ Matchday 4
+  Sat Apr 4
+           Zanaco             v Choma Eagles        1-0
+           Nakambala Leopards v Lusaka Dynamos      0-0
+           City of Lusaka     v Kabwe Warriors      1-0
+  Sun Apr 5
+           Forest Rangers     v Zamtel FC           0-0
+           Roan United        v Green Buffaloes     0-2
+           Chambishi          v Young Arrows        0-1
+  Mon May 25
+           ZESCO United       v Power Dynamos       1-0
+  Wed Jul 1
+           Red Arrows         v Konkola Blades      0-1
+
+▪ Matchday 5
+  Sat Apr 11
+           Choma Eagles       v Nakambala Leopards  1-1
+           Forest Rangers     v Roan United         1-0
+           Green Buffaloes    v Red Arrows          2-1
+           Konkola Blades     v Zanaco              1-1
+           Lusaka Dynamos     v Chambishi           3-0
+           Power Dynamos      v City of Lusaka      1-1
+           Young Arrows       v ZESCO United        0-1
+           Zamtel FC          v Kabwe Warriors      0-1
+
+▪ Matchday 6
+  Sat Jul 4
+           Roan United        v Zamtel FC           2-1
+           Kabwe Warriors     v Power Dynamos       0-0
+           Red Arrows         v Forest Rangers      1-1
+           City of Lusaka     v Young Arrows        2-0
+           Zanaco             v Green Buffaloes     1-0
+           Nakambala Leopards v Konkola Blades      3-1
+           Chambishi          v Choma Eagles        2-1
+  Sun Jul 5
+           ZESCO United       v Lusaka Dynamos      0-0
+
+▪ Matchday 7
+  Sat Apr 25
+           Zamtel FC          v Power Dynamos       2-0
+           Roan United        v Red Arrows          1-0
+           Young Arrows       v Kabwe Warriors      1-2
+           Forest Rangers     v Zanaco              0-4
+           Lusaka Dynamos     v City of Lusaka      0-1
+           Green Buffaloes    v Nakambala Leopards  2-1
+           Konkola Blades     v Chambishi           1-1
+  Wed Jun 24
+           Choma Eagles       v ZESCO United        1-2
+
+▪ Matchday 8
+  Fri May 1
+           Power Dynamos      v Young Arrows        1-1
+           Zanaco             v Roan United         1-2
+           Kabwe Warriors     v Lusaka Dynamos      1-1
+           Nakambala Leopards v Forest Rangers      2-4
+           City of Lusaka     v Choma Eagles        0-1
+           Chambishi          v Green Buffaloes     1-1
+  Wed Jun 3
+           ZESCO United       v Konkola Blades      1-1
+  Wed Jun 24
+           Red Arrows         v Zamtel FC           1-0
+
+▪ Matchday 9
+  Sat May 9
+           Zamtel FC          v Young Arrows        1-0
+           Red Arrows         v Zanaco              0-2
+           Choma Eagles       v Kabwe Warriors      4-1
+           Forest Rangers     v Chambishi           1-0
+           Konkola Blades     v City of Lusaka      1-1
+           Green Buffaloes    v ZESCO United        1-2
+  Sun May 10
+           Lusaka Dynamos     v Power Dynamos       2-0
+  Mon May 25
+           Roan United        v Nakambala Leopards  2-1
+
+▪ Matchday 10
+  Sat May 16
+           Zanaco             v Zamtel FC           1-0
+           Young Arrows       v Lusaka Dynamos      0-1
+           Nakambala Leopards v Red Arrows          0-2
+           Power Dynamos      v Choma Eagles        0-0
+           Chambishi          v Roan United         1-0
+           Kabwe Warriors     v Konkola Blades      2-0
+           ZESCO United       v Forest Rangers      2-0
+           City of Lusaka     v Green Buffaloes     1-3
+
+▪ Matchday 11
+  Sat May 23
+           Zamtel FC          v Lusaka Dynamos      0-2 [awarded]
+           Zanaco             v Nakambala Leopards  3-1
+           Choma Eagles       v Young Arrows        1-0
+           Red Arrows         v Chambishi           1-0
+           Konkola Blades     v Power Dynamos       1-2
+           Roan United        v ZESCO United        1-1
+           Green Buffaloes    v Kabwe Warriors      1-0
+           Forest Rangers     v City of Lusaka      1-1
+
+▪ Matchday 12
+  Sat May 30
+           Nakambala Leopards v Zamtel FC           0-1
+           Lusaka Dynamos     v Choma Eagles        0-0
+           Chambishi          v Zanaco              0-3
+           Power Dynamos      v Green Buffaloes     1-0
+           City of Lusaka     v Roan United         2-1
+           Kabwe Warriors     v Forest Rangers      0-0
+           Young Arrows       v Konkola Blades      0-0
+  Sun May 31
+           ZESCO United       v Red Arrows          1-1
+
+▪ Matchday 13
+  Sun Jun 7
+           Zamtel FC          v Choma Eagles        0-1
+           Nakambala Leopards v Chambishi           0-0
+           Konkola Blades     v Lusaka Dynamos      2-1
+           Green Buffaloes    v Young Arrows        1-0
+           Red Arrows         v City of Lusaka      0-0
+           Forest Rangers     v Power Dynamos       0-2
+           Roan United        v Kabwe Warriors      0-1
+  Sun Jun 21
+           Zanaco             v ZESCO United        0-1
+
+▪ Matchday 14
+  Sat Jun 13
+           Chambishi          v Zamtel FC           0-0
+           Choma Eagles       v Konkola Blades      2-1
+           ZESCO United       v Nakambala Leopards  0-0
+           Lusaka Dynamos     v Green Buffaloes     1-2
+           City of Lusaka     v Zanaco              1-2
+           Young Arrows       v Forest Rangers      1-1
+           Kabwe Warriors     v Red Arrows          0-2
+           Power Dynamos      v Roan United         1-1
+
+▪ Matchday 15
+  Sat Jun 27
+           Zamtel FC          v Konkola Blades      2-1
+           Green Buffaloes    v Choma Eagles        2-0
+           Nakambala Leopards v City of Lusaka      0-1
+           Forest Rangers     v Lusaka Dynamos      1-1
+           Roan United        v Young Arrows        3-1
+           Red Arrows         v Power Dynamos       1-1
+  Sun Jun 28
+           Chambishi          v ZESCO United        0-1
+           Zanaco             v Kabwe Warriors      1-0
+
+▪ Matchday 16
+  Sat Jul 25
+           ZESCO United       v Zamtel FC           2-0
+           Chambishi          v City of Lusaka      1-1
+           Forest Rangers     v Choma Eagles        1-1
+           Nakambala Leopards v Kabwe Warriors      0-0
+           Roan United        v Lusaka Dynamos      0-1
+           Zanaco             v Power Dynamos       3-0
+           Red Arrows         v Young Arrows        0-2
+  Sun Jul 26
+           Green Buffaloes    v Konkola Blades      1-0
+
+▪ Matchday 17
+  Wed Aug 5
+           Zamtel FC          v Green Buffaloes     1-0
+           Konkola Blades     v Forest Rangers      0-0
+           Kabwe Warriors     v Chambishi           1-1
+           Choma Eagles       v Roan United         1-1
+           Power Dynamos      v Nakambala Leopards  2-0
+           Lusaka Dynamos     v Red Arrows          1-2
+           Young Arrows       v Zanaco              1-4
+  Sat Sep 5
+           City of Lusaka     v ZESCO United        0-0
+
+▪ Matchday 18
+  Sat Aug 8
+           City of Lusaka     v Zamtel FC           1-0
+           Forest Rangers     v Green Buffaloes     3-0
+           ZESCO United       v Kabwe Warriors      1-1
+           Chambishi          v Power Dynamos       0-0
+           Red Arrows         v Choma Eagles        1-1
+           Nakambala Leopards v Young Arrows        0-0
+           Zanaco             v Lusaka Dynamos      1-0
+  Sun Aug 9
+           Roan United        v Konkola Blades      1-0
+
+▪ Matchday 19
+  Sat Aug 15
+           Zamtel FC          v Forest Rangers      1-0
+           Kabwe Warriors     v City of Lusaka      2-0
+           Konkola Blades     v Red Arrows          1-0
+           Young Arrows       v Chambishi           0-1
+           Choma Eagles       v Zanaco              0-1
+           Lusaka Dynamos     v Nakambala Leopards  0-1
+  Sun Aug 16
+           Green Buffaloes    v Roan United         1-1
+  Wed Sep 30
+           Power Dynamos      v ZESCO United        4-1
+
+▪ Matchday 20
+  Sat Aug 22
+           Kabwe Warriors     v Zamtel FC           1-0
+           Roan United        v Forest Rangers      3-3
+           City of Lusaka     v Power Dynamos       1-2
+           Red Arrows         v Green Buffaloes     3-0
+           ZESCO United       v Young Arrows        3-0
+           Zanaco             v Konkola Blades      1-1
+           Chambishi          v Lusaka Dynamos      0-0
+           Nakambala Leopards v Choma Eagles        0-1
+
+▪ Matchday 21
+  Sat Aug 29
+           Zamtel FC          v Roan United         1-0
+           Power Dynamos      v Kabwe Warriors      1-0
+           Forest Rangers     v Red Arrows          1-0
+           Green Buffaloes    v Zanaco              1-1
+           Konkola Blades     v Nakambala Leopards  1-0
+           Choma Eagles       v Chambishi           2-1
+  Wed Sep 2
+           Young Arrows       v City of Lusaka      0-1
+  Wed Oct 14
+           Lusaka Dynamos     v ZESCO United        0-1
+
+▪ Matchday 22
+  Sat Sep 12
+           Power Dynamos      v Zamtel FC           0-0
+           Red Arrows         v Roan United         1-0
+           Kabwe Warriors     v Young Arrows        0-0
+           Zanaco             v Forest Rangers      0-1
+           City of Lusaka     v Lusaka Dynamos      2-1
+           Nakambala Leopards v Green Buffaloes     1-0
+  Wed Sep 23
+           Chambishi          v Konkola Blades      1-1
+  Wed Nov 11
+           ZESCO United       v Choma Eagles        0-1
+
+▪ Matchday 23
+  Sat Sep 26
+           Zamtel FC          v Red Arrows          0-1
+           Young Arrows       v Power Dynamos       1-3
+           Lusaka Dynamos     v Kabwe Warriors      2-0
+           Forest Rangers     v Nakambala Leopards  2-0
+           Choma Eagles       v City of Lusaka      0-1
+           Green Buffaloes    v Chambishi           3-2
+           Konkola Blades     v ZESCO United        1-2
+  Wed Nov 11
+           Roan United        v Zanaco              1-2
+
+▪ Matchday 24
+  Sat Oct 3
+           Young Arrows       v Zamtel FC           1-1
+           Zanaco             v Red Arrows          0-0
+           Power Dynamos      v Lusaka Dynamos      1-0
+           Nakambala Leopards v Roan United         1-1
+           Kabwe Warriors     v Choma Eagles        3-2
+           Chambishi          v Forest Rangers      3-0
+           City of Lusaka     v Konkola Blades      0-0
+           ZESCO United       v Green Buffaloes     1-0
+
+▪ Matchday 25
+  Sun Oct 11
+           Zamtel FC          v Zanaco              1-1
+           Lusaka Dynamos     v Young Arrows        2-1
+           Red Arrows         v Nakambala Leopards  6-1
+           Choma Eagles       v Power Dynamos       0-1
+           Roan United        v Chambishi           2-0
+           Konkola Blades     v Kabwe Warriors      1-0
+           Forest Rangers     v ZESCO United        0-0
+           Green Buffaloes    v City of Lusaka      1-2
+
+▪ Matchday 26
+  Sat Oct 17
+           Lusaka Dynamos     v Zamtel FC           3-0
+           Nakambala Leopards v Zanaco              1-1
+           Young Arrows       v Choma Eagles        0-1
+           Chambishi          v Red Arrows          1-1
+           Power Dynamos      v Konkola Blades      0-0
+           ZESCO United       v Roan United         2-1
+           Kabwe Warriors     v Green Buffaloes     0-1
+           City of Lusaka     v Forest Rangers      3-3
+
+▪ Matchday 27
+  Sat Oct 31
+           Zamtel FC          v Nakambala Leopards  0-1
+           Choma Eagles       v Lusaka Dynamos      1-0
+           Konkola Blades     v Young Arrows        2-1
+           Red Arrows         v ZESCO United        1-2
+           Green Buffaloes    v Power Dynamos       0-0
+           Roan United        v City of Lusaka      0-1
+           Forest Rangers     v Kabwe Warriors      0-1
+  Wed Nov 18
+           Zanaco             v Chambishi           4-1
+
+▪ Matchday 28
+  Sat Nov 14
+           Lusaka Dynamos     v Konkola Blades      2-2
+           Chambishi          v Nakambala Leopards  1-0
+           ZESCO United       v Zanaco              0-1
+           City of Lusaka     v Red Arrows          0-1
+           Young Arrows       v Green Buffaloes     0-2
+  Sun Nov 15
+           Choma Eagles       v Zamtel FC           2-0 [awarded]
+           Power Dynamos      v Forest Rangers      2-1
+           Kabwe Warriors     v Roan United         2-0
+
+▪ Matchday 29
+  Sun Nov 22
+           Zamtel FC          v Chambishi           0-2
+           Konkola Blades     v Choma Eagles        1-1
+           Nakambala Leopards v ZESCO United        0-2
+           Green Buffaloes    v Lusaka Dynamos      0-0
+           Forest Rangers     v Young Arrows        1-0
+           Red Arrows         v Kabwe Warriors      0-0
+           Roan United        v Power Dynamos       2-2
+  Wed Nov 25
+           Zanaco             v City of Lusaka      0-1
+
+▪ Matchday 30
+  Sun Nov 29
+           Konkola Blades     v Zamtel FC           2-0 [awarded]
+           ZESCO United       v Chambishi           3-0
+           City of Lusaka     v Nakambala Leopards  0-0
+           Lusaka Dynamos     v Forest Rangers      1-0
+           Kabwe Warriors     v Zanaco              0-1
+           Young Arrows       v Roan United         2-3
+  Wed Dec 2
+           Choma Eagles       v Green Buffaloes     1-1
+           Power Dynamos      v Red Arrows          1-0

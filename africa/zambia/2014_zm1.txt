@@ -1,0 +1,375 @@
+= Zambia | Super League 2014
+
+# Date       Sat Mar 15 2014 - Sun Nov 23 2014 (253d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesz/zamb2014.html
+
+
+▪ Matchday 1
+  Sat Mar 15 2014
+           Roan United         v Nchanga Rangers      0-2
+           Konkola Blades      v NAPSA Stars          0-1
+           Green Buffaloes     v Konkola Mine Police  1-2
+           Choma Eagles        v Nkana                0-0
+           ZESCO United        v Indeni               2-1
+           National Assembly   v Zanaco               2-2
+           Power Dynamos       v Kabwe Warriors       3-1
+  Sun Mar 16
+           Red Arrows          v Nakambala Leopards   4-0
+
+▪ Matchday 2
+  Wed Mar 19
+           NAPSA Stars         v Roan United          1-0
+           Zanaco              v Choma Eagles         4-0
+           Indeni              v Power Dynamos        1-3
+           Nakambala Leopards  v National Assembly    0-0
+           Kabwe Warriors      v Red Arrows           0-0
+  Sun Mar 23
+           Nchanga Rangers     v Green Buffaloes      2-1
+  Wed May 7
+           Nkana               v Konkola Blades       2-1
+           Konkola Mine Police v ZESCO United         1-1
+
+▪ Matchday 3
+  Sat Apr 5
+           National Assembly   v Kabwe Warriors       3-0
+           Roan United         v Green Buffaloes      3-4
+           NAPSA Stars         v Nkana                0-0
+           ZESCO United        v Nchanga Rangers      3-1
+           Konkola Blades      v Zanaco               1-2
+           Power Dynamos       v Konkola Mine Police  6-0
+           Nakambala Leopards  v Choma Eagles         1-0
+  Sun Apr 6
+           Red Arrows          v Indeni               2-2
+
+▪ Matchday 4
+  Sat Apr 12
+           Indeni              v National Assembly    1-2
+           Nkana               v Roan United          0-0
+           Green Buffaloes     v ZESCO United         0-1
+           Zanaco              v NAPSA Stars          1-1
+           Nakambala Leopards  v Konkola Blades       2-1
+           Kabwe Warriors      v Choma Eagles         0-3 [awarded]
+  Sun Apr 13
+           Nchanga Rangers     v Power Dynamos        0-1
+           Konkola Mine Police v Red Arrows           2-2
+
+▪ Matchday 5
+  Sun Apr 20
+           Roan United         v ZESCO United         1-2
+           Power Dynamos       v Green Buffaloes      3-1
+           Red Arrows          v Nchanga Rangers      1-0
+           NAPSA Stars         v Nakambala Leopards   2-0
+           National Assembly   v Konkola Mine Police  1-0
+           Choma Eagles        v Indeni               0-0
+  Mon Apr 21
+           Konkola Blades      v Kabwe Warriors       1-0
+  Wed Jun 18
+           Nkana               v Zanaco               2-0
+
+▪ Matchday 6
+  Sat Apr 26
+           Green Buffaloes     v Red Arrows           2-0
+           Zanaco              v Roan United          3-0
+           ZESCO United        v Power Dynamos        0-0
+           Nchanga Rangers     v National Assembly    0-0
+           Indeni              v Konkola Blades       1-2
+           Konkola Mine Police v Choma Eagles         1-1
+  Sun Apr 27
+           Kabwe Warriors      v NAPSA Stars          0-0
+  Wed Jun 25
+           Nakambala Leopards  v Nkana                1-0
+
+▪ Matchday 7
+  Sat May 3
+           National Assembly   v Green Buffaloes      0-0
+           Red Arrows          v ZESCO United         1-1
+           Roan United         v Power Dynamos        1-1
+           Nkana               v Kabwe Warriors       5-0
+           Choma Eagles        v Nchanga Rangers      1-1
+           Konkola Blades      v Konkola Mine Police  1-0
+  Sun May 4
+           Zanaco              v Nakambala Leopards   4-0
+           NAPSA Stars         v Indeni               0-1
+
+▪ Matchday 8
+  Sat May 10
+           Nakambala Leopards  v Roan United          0-1
+           Power Dynamos       v Red Arrows           1-1
+           Kabwe Warriors      v Zanaco               0-3
+           Green Buffaloes     v Choma Eagles         1-0
+           Konkola Mine Police v NAPSA Stars          0-2
+           Nchanga Rangers     v Konkola Blades       1-3
+  Sun May 11
+           Indeni              v Nkana                0-0
+           ZESCO United        v National Assembly    2-1
+
+▪ Matchday 9
+  Sat May 17
+           Roan United         v Red Arrows           0-2 [awarded]
+           Nakambala Leopards  v Kabwe Warriors       0-1
+           Choma Eagles        v ZESCO United         3-1
+           Konkola Blades      v Green Buffaloes      2-1
+           National Assembly   v Power Dynamos        0-0
+           NAPSA Stars         v Nchanga Rangers      2-0
+  Sun May 18
+           Zanaco              v Indeni               4-0
+  Sat Jul 5
+           Nkana               v Konkola Mine Police  3-1
+
+▪ Matchday 10
+  Sat May 24
+           Green Buffaloes     v NAPSA Stars          2-2
+           Red Arrows          v National Assembly    1-0
+  Sun May 25
+           Indeni              v Nakambala Leopards   1-1
+           Power Dynamos       v Choma Eagles         1-0
+           Konkola Mine Police v Zanaco               0-3
+           ZESCO United        v Konkola Blades       3-0
+           Kabwe Warriors      v Roan United          1-4
+  Sat Jul 12
+           Nchanga Rangers     v Nkana                1-3
+
+▪ Matchday 11
+  Sat May 31
+           Roan United         v National Assembly    0-1
+           Kabwe Warriors      v Indeni               1-1
+           Choma Eagles        v Red Arrows           1-0
+           Nakambala Leopards  v Konkola Mine Police  2-0
+           Konkola Blades      v Power Dynamos        1-0
+           Zanaco              v Nchanga Rangers      3-2
+           NAPSA Stars         v ZESCO United         0-1
+           Nkana               v Green Buffaloes      5-1
+
+▪ Matchday 12
+  Sat Jun 7
+           Indeni              v Roan United          3-1
+           Power Dynamos       v NAPSA Stars          2-0
+           National Assembly   v Choma Eagles         1-0
+           Red Arrows          v Konkola Blades       1-2
+           Green Buffaloes     v Zanaco               2-3
+  Sun Jun 8
+           Nchanga Rangers     v Nakambala Leopards   2-1
+           Konkola Mine Police v Kabwe Warriors       1-0
+  Wed Jul 9
+           Nkana               v ZESCO United         0-1
+
+▪ Matchday 13
+  Sat Jun 14
+           Roan United         v Choma Eagles         0-3
+           Nkana               v Power Dynamos        1-1
+           Indeni              v Konkola Mine Police  1-1
+           Kabwe Warriors      v Nchanga Rangers      2-0
+           NAPSA Stars         v Red Arrows           1-0
+           Nakambala Leopards  v Green Buffaloes      0-1
+           Zanaco              v ZESCO United         0-1
+  Sun Jun 15
+           Konkola Blades      v National Assembly    1-1
+
+▪ Matchday 14
+  Sat Jun 21
+           Green Buffaloes     v Kabwe Warriors       1-1
+           National Assembly   v NAPSA Stars          1-4
+           Konkola Mine Police v Roan United          0-0
+           Choma Eagles        v Konkola Blades       0-0
+           Nchanga Rangers     v Indeni               2-1
+           ZESCO United        v Nakambala Leopards   3-1
+           Power Dynamos       v Zanaco               2-2
+  Sun Jun 22
+           Red Arrows          v Nkana                0-3
+
+▪ Matchday 15
+  Sat Jun 28
+           NAPSA Stars         v Choma Eagles         1-0
+           Zanaco              v Red Arrows           2-0
+           Roan United         v Konkola Blades       1-0
+           Konkola Mine Police v Nchanga Rangers      1-2
+           Indeni              v Green Buffaloes      2-1
+           Nkana               v National Assembly    3-2
+           Nakambala Leopards  v Power Dynamos        1-1
+  Sun Jun 29
+           Kabwe Warriors      v ZESCO United         1-0
+
+▪ Matchday 16
+  Sat Jul 19
+           NAPSA Stars         v Konkola Blades       2-0
+           Zanaco              v National Assembly    4-3
+           Nchanga Rangers     v Roan United          2-0
+           Konkola Mine Police v Green Buffaloes      0-1
+           Nkana               v Choma Eagles         2-3
+           Indeni              v ZESCO United         1-1
+           Nakambala Leopards  v Red Arrows           1-0
+  Sun Jul 20
+           Kabwe Warriors      v Power Dynamos        2-3
+
+▪ Matchday 17
+  Sat Jul 26
+           Green Buffaloes     v Nchanga Rangers      0-0
+           National Assembly   v Nakambala Leopards   1-1
+           Choma Eagles        v Zanaco               0-2
+  Sun Jul 27
+           Roan United         v NAPSA Stars          0-0
+           ZESCO United        v Konkola Mine Police  2-2
+           Power Dynamos       v Indeni               5-1
+           Red Arrows          v Kabwe Warriors       1-3
+  Wed Sep 3
+           Konkola Blades      v Nkana                1-0
+
+▪ Matchday 18
+  Sat Aug 2
+           Zanaco              v Konkola Blades       2-0
+           Nchanga Rangers     v ZESCO United         1-2
+           Green Buffaloes     v Roan United          0-0
+           Nkana               v NAPSA Stars          0-2
+           Indeni              v Red Arrows           3-1
+           Konkola Mine Police v Power Dynamos        1-1
+           Kabwe Warriors      v National Assembly    2-1
+           Choma Eagles        v Nakambala Leopards   0-0
+
+▪ Matchday 19
+  Wed Aug 6
+           ZESCO United        v Green Buffaloes      2-2
+  Sat Aug 9
+           Red Arrows          v Konkola Mine Police  0-0
+           National Assembly   v Indeni               2-0
+           NAPSA Stars         v Zanaco               0-0
+           Choma Eagles        v Kabwe Warriors       1-2
+  Sun Aug 10
+           Konkola Blades      v Nakambala Leopards   0-1
+           Power Dynamos       v Nchanga Rangers      1-1
+  Wed Sep 10
+           Roan United         v Nkana                1-2
+
+▪ Matchday 20
+  Sat Aug 16
+           Indeni              v Choma Eagles         0-1
+           ZESCO United        v Roan United          2-0
+           Green Buffaloes     v Power Dynamos        1-1
+           Zanaco              v Nkana                1-2
+           Nakambala Leopards  v NAPSA Stars          0-0
+           Kabwe Warriors      v Konkola Blades       2-0
+  Sun Aug 17
+           Nchanga Rangers     v Red Arrows           0-0
+           Konkola Mine Police v National Assembly    2-1
+
+▪ Matchday 21
+  Sat Aug 23
+           National Assembly   v Nchanga Rangers      0-1
+           NAPSA Stars         v Kabwe Warriors       1-1
+           Roan United         v Zanaco               1-1
+           Power Dynamos       v ZESCO United         2-1
+           Choma Eagles        v Konkola Mine Police  2-0
+           Konkola Blades      v Indeni               1-0
+           Red Arrows          v Green Buffaloes      0-0
+  Wed Oct 1
+           Nkana               v Nakambala Leopards   0-0
+
+▪ Matchday 22
+  Sat Aug 30
+           Indeni              v NAPSA Stars          1-0
+           Power Dynamos       v Roan United          3-1
+           Kabwe Warriors      v Nkana                0-2 [awarded]
+           Nakambala Leopards  v Zanaco               1-0
+  Sun Aug 31
+           Konkola Mine Police v Konkola Blades       1-0
+           Nchanga Rangers     v Choma Eagles         0-0
+  Wed Sep 3
+           Green Buffaloes     v National Assembly    2-2
+  Wed Oct 1
+           ZESCO United        v Red Arrows           0-1
+
+▪ Matchday 23
+  Sun Sep 7
+           Roan United         v Nakambala Leopards   1-1
+           Nkana               v Indeni               1-1
+           NAPSA Stars         v Konkola Mine Police  2-1
+           National Assembly   v ZESCO United         1-1
+           Zanaco              v Kabwe Warriors       2-0 [awarded]
+           Choma Eagles        v Green Buffaloes      1-1
+           Red Arrows          v Power Dynamos        1-2
+           Konkola Blades      v Nchanga Rangers      1-0
+
+▪ Matchday 24
+  Sat Sep 20
+           Indeni              v Zanaco               1-2
+           ZESCO United        v Choma Eagles         2-1
+           Power Dynamos       v National Assembly    7-1
+           Red Arrows          v Roan United          3-2
+           Kabwe Warriors      v Nakambala Leopards   1-0
+           Green Buffaloes     v Konkola Blades       1-0
+  Sun Sep 21
+           Nchanga Rangers     v NAPSA Stars          4-1
+           Konkola Mine Police v Nkana                2-3
+
+▪ Matchday 25
+  Sat Sep 27
+           NAPSA Stars         v Green Buffaloes      2-1
+           National Assembly   v Red Arrows           0-1
+           Nakambala Leopards  v Indeni               2-0
+           Choma Eagles        v Power Dynamos        0-0
+           Zanaco              v Konkola Mine Police  0-0
+           Konkola Blades      v ZESCO United         0-1
+           Roan United         v Kabwe Warriors       0-0
+           Nkana               v Nchanga Rangers      1-2
+
+▪ Matchday 26
+  Sat Oct 4
+           National Assembly   v Roan United          1-0
+           Green Buffaloes     v Nkana                1-2
+           Indeni              v Kabwe Warriors       1-1
+           Konkola Mine Police v Nakambala Leopards   3-1
+           Power Dynamos       v Konkola Blades       3-0
+           Nchanga Rangers     v Zanaco               2-2
+           ZESCO United        v NAPSA Stars          2-0
+  Sun Oct 5
+           Red Arrows          v Choma Eagles         1-2
+
+▪ Matchday 27
+  Sat Oct 11
+           Zanaco              v Green Buffaloes      1-1
+           ZESCO United        v Nkana                3-0
+  Sun Oct 12
+           NAPSA Stars         v Power Dynamos        0-0
+           Choma Eagles        v National Assembly    1-2
+           Konkola Blades      v Red Arrows           1-0
+           Nakambala Leopards  v Nchanga Rangers      0-0
+           Kabwe Warriors      v Konkola Mine Police  1-1
+  Sun Oct 19
+           Roan United         v Indeni               0-1
+
+▪ Matchday 28
+  Sat Oct 25
+           Konkola Mine Police v Indeni               2-0
+           Nchanga Rangers     v Kabwe Warriors       0-0
+  Sun Oct 26
+           Power Dynamos       v Nkana                1-2
+           ZESCO United        v Zanaco               0-0
+           National Assembly   v Konkola Blades       2-0
+           Green Buffaloes     v Nakambala Leopards   5-1
+           Red Arrows          v NAPSA Stars          1-0
+           Choma Eagles        v Roan United          2-0
+
+▪ Matchday 29
+  Sat Nov 15
+           Zanaco              v Power Dynamos        1-0
+           Roan United         v Konkola Mine Police  1-1
+           Konkola Blades      v Choma Eagles         0-0
+           Indeni              v Nchanga Rangers      0-1
+           Nkana               v Red Arrows           0-2
+           NAPSA Stars         v National Assembly    1-1
+  Sun Nov 16
+           Kabwe Warriors      v Green Buffaloes      0-0
+           Nakambala Leopards  v ZESCO United         2-0
+
+▪ Matchday 30
+  Sat Nov 22
+           Choma Eagles        v NAPSA Stars          1-1
+           Red Arrows          v Zanaco               4-0
+           Konkola Blades      v Roan United          0-2
+           Nchanga Rangers     v Konkola Mine Police  3-1
+           Power Dynamos       v Nakambala Leopards   1-0
+           Green Buffaloes     v Indeni               3-0
+           ZESCO United        v Kabwe Warriors       3-1
+  Sun Nov 23
+           National Assembly   v Nkana                0-6
