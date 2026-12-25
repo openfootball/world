@@ -1,0 +1,306 @@
+= Morocco | Botola Pro 1995/1996
+
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesm/maro96.html
+
+
+▪ Matchday 1
+           COD Meknès                      v Sporting de Salé                 5-2
+           Difaâ Hassani El Jadidi         v Mouloudia Club Oujda             0-0
+           FAR Rabat                       v Jeunesse Sportive El Massira     2-0
+           Ittihad Tanger                  v IS Casablanca                    0-1
+           Kawkab Athletic Club Marrakech  v Union Sidi Kacem                 1-0
+           Olympique Club de Khouribga     v Raja de Casablanca               0-1
+           Sporting Club Chabab Mohammedia v Moghreb Athlétic de Tétouan      2-0
+           WAC Casablanca                  v Renaissance Sportive de Settat   2-0
+
+▪ Matchday 2
+           IS Casablanca                   v Difaâ Hassani El Jadidi          4-1
+           Jeunesse Sportive El Massira    v COD Meknès                       1-0
+           Mouloudia Club Oujda            v Sporting Club Chabab Mohammedia  0-0
+           Moghreb Athlétic de Tétouan     v Olympique Club de Khouribga      0-1
+           Raja de Casablanca              v FAR Rabat                        1-1
+           Renaissance Sportive de Settat  v Ittihad Tanger                   2-1
+           Sporting de Salé                v Kawkab Athletic Club Marrakech   3-2
+           Union Sidi Kacem                v WAC Casablanca                   1-1
+
+▪ Matchday 3
+           COD Meknès                      v Kawkab Athletic Club Marrakech   3-1
+           Difaâ Hassani El Jadidi         v Renaissance Sportive de Settat   1-0
+           FAR Rabat                       v Moghreb Athlétic de Tétouan      1-1
+           Ittihad Tanger                  v Union Sidi Kacem                 0-2
+           Jeunesse Sportive El Massira    v Raja de Casablanca               1-0
+           Olympique Club de Khouribga     v Mouloudia Club Oujda             1-0
+           Sporting Club Chabab Mohammedia v IS Casablanca                    0-0
+           WAC Casablanca                  v Sporting de Salé                 2-3
+
+▪ Matchday 4
+           IS Casablanca                   v Olympique Club de Khouribga      1-2
+           Kawkab Athletic Club Marrakech  v WAC Casablanca                   0-0
+           Mouloudia Club Oujda            v FAR Rabat                        0-0
+           Moghreb Athlétic de Tétouan     v Jeunesse Sportive El Massira     0-0
+           Raja de Casablanca              v COD Meknès                       1-1
+           Renaissance Sportive de Settat  v Sporting Club Chabab Mohammedia  2-1
+           Sporting de Salé                v Ittihad Tanger                   3-1
+           Union Sidi Kacem                v Difaâ Hassani El Jadidi          3-2
+
+▪ Matchday 5
+           COD Meknès                      v WAC Casablanca                   1-1
+           Difaâ Hassani El Jadidi         v Sporting de Salé                 2-1
+           FAR Rabat                       v IS Casablanca                    3-0
+           Ittihad Tanger                  v Kawkab Athletic Club Marrakech   0-0
+           Jeunesse Sportive El Massira    v Mouloudia Club Oujda             1-1
+           Olympique Club de Khouribga     v Renaissance Sportive de Settat   1-0
+           Raja de Casablanca              v Moghreb Athlétic de Tétouan      5-1
+           Sporting Club Chabab Mohammedia v Union Sidi Kacem                 1-0
+
+▪ Matchday 6
+           IS Casablanca                   v Jeunesse Sportive El Massira     1-0
+           Kawkab Athletic Club Marrakech  v Difaâ Hassani El Jadidi          2-1
+           Mouloudia Club Oujda            v Raja de Casablanca               0-3
+           Moghreb Athlétic de Tétouan     v COD Meknès                       0-1
+           Renaissance Sportive de Settat  v FAR Rabat                        2-0
+           Sporting de Salé                v Sporting Club Chabab Mohammedia  1-1
+           Union Sidi Kacem                v Olympique Club de Khouribga      2-0
+           WAC Casablanca                  v Ittihad Tanger                   0-0
+
+▪ Matchday 7
+           COD Meknès                      v Ittihad Tanger                   0-2
+           Difaâ Hassani El Jadidi         v WAC Casablanca                   0-1
+           FAR Rabat                       v Union Sidi Kacem                 0-1
+           Jeunesse Sportive El Massira    v Renaissance Sportive de Settat   1-1
+           Moghreb Athlétic de Tétouan     v Mouloudia Club Oujda             1-1
+           Olympique Club de Khouribga     v Sporting de Salé                 2-0
+           Raja de Casablanca              v IS Casablanca                    1-1
+           Sporting Club Chabab Mohammedia v Kawkab Athletic Club Marrakech   1-0
+
+▪ Matchday 8
+           IS Casablanca                   v Moghreb Athlétic de Tétouan      2-2
+           Ittihad Tanger                  v Difaâ Hassani El Jadidi          0-1
+           Kawkab Athletic Club Marrakech  v Olympique Club de Khouribga      1-1
+           Mouloudia Club Oujda            v COD Meknès                       0-2
+           Renaissance Sportive de Settat  v Raja de Casablanca               0-3
+           Sporting de Salé                v FAR Rabat                        0-0
+           Union Sidi Kacem                v Jeunesse Sportive El Massira     0-0
+           WAC Casablanca                  v Sporting Club Chabab Mohammedia  0-1
+
+▪ Matchday 9
+           COD Meknès                      v Difaâ Hassani El Jadidi          0-0
+           FAR Rabat                       v Kawkab Athletic Club Marrakech   1-0
+           Jeunesse Sportive El Massira    v Sporting de Salé                 1-0
+           Mouloudia Club Oujda            v IS Casablanca                    2-2
+           Moghreb Athlétic de Tétouan     v Renaissance Sportive de Settat   3-1
+           Olympique Club de Khouribga     v WAC Casablanca                   1-0
+           Raja de Casablanca              v Union Sidi Kacem                 1-0
+           Sporting Club Chabab Mohammedia v Ittihad Tanger                   1-0
+
+▪ Matchday 10
+           Difaâ Hassani El Jadidi         v Sporting Club Chabab Mohammedia  0-0
+           IS Casablanca                   v COD Meknès                       0-0
+           Ittihad Tanger                  v Olympique Club de Khouribga      0-0
+           Kawkab Athletic Club Marrakech  v Jeunesse Sportive El Massira     0-1
+           Renaissance Sportive de Settat  v Mouloudia Club Oujda             0-0
+           Sporting de Salé                v Raja de Casablanca               0-3
+           Union Sidi Kacem                v Moghreb Athlétic de Tétouan      0-0
+           WAC Casablanca                  v FAR Rabat                        0-0
+
+▪ Matchday 11
+           COD Meknès                      v Sporting Club Chabab Mohammedia  0-1
+           FAR Rabat                       v Ittihad Tanger                   2-0
+           IS Casablanca                   v Renaissance Sportive de Settat   4-1
+           Jeunesse Sportive El Massira    v WAC Casablanca                   2-0
+           Mouloudia Club Oujda            v Union Sidi Kacem                 0-5
+           Moghreb Athlétic de Tétouan     v Sporting de Salé                 1-1
+           Olympique Club de Khouribga     v Difaâ Hassani El Jadidi          2-1
+           Raja de Casablanca              v Kawkab Athletic Club Marrakech   2-0
+
+▪ Matchday 12
+           Difaâ Hassani El Jadidi         v FAR Rabat                        1-1
+           Ittihad Tanger                  v Jeunesse Sportive El Massira     3-2
+           Kawkab Athletic Club Marrakech  v Moghreb Athlétic de Tétouan      2-1
+           Renaissance Sportive de Settat  v COD Meknès                       2-1
+           Sporting de Salé                v Mouloudia Club Oujda             1-1
+           Sporting Club Chabab Mohammedia v Olympique Club de Khouribga      2-2
+           Union Sidi Kacem                v IS Casablanca                    2-0
+           WAC Casablanca                  v Raja de Casablanca               0-3
+
+▪ Matchday 13
+           COD Meknès                      v Olympique Club de Khouribga      1-0
+           FAR Rabat                       v Sporting Club Chabab Mohammedia  1-1
+           IS Casablanca                   v Sporting de Salé                 0-2
+           Jeunesse Sportive El Massira    v Difaâ Hassani El Jadidi          2-3
+           Mouloudia Club Oujda            v Kawkab Athletic Club Marrakech   0-0
+           Moghreb Athlétic de Tétouan     v WAC Casablanca                   1-0
+           Raja de Casablanca              v Ittihad Tanger                   2-0
+           Renaissance Sportive de Settat  v Union Sidi Kacem                 1-0
+
+▪ Matchday 14
+           COD Meknès                      v Union Sidi Kacem                 0-3
+           Difaâ Hassani El Jadidi         v Raja de Casablanca               0-1
+           Ittihad Tanger                  v Moghreb Athlétic de Tétouan      0-1
+           Kawkab Athletic Club Marrakech  v IS Casablanca                    3-1
+           Olympique Club de Khouribga     v FAR Rabat                        0-1
+           Sporting de Salé                v Renaissance Sportive de Settat   0-1
+           Sporting Club Chabab Mohammedia v Jeunesse Sportive El Massira     1-1
+           WAC Casablanca                  v Mouloudia Club Oujda             0-0
+
+▪ Matchday 15
+           FAR Rabat                       v COD Meknès                       0-0
+           IS Casablanca                   v WAC Casablanca                   1-3
+           Jeunesse Sportive El Massira    v Olympique Club de Khouribga      1-1
+           Mouloudia Club Oujda            v Ittihad Tanger                   1-0
+           Moghreb Athlétic de Tétouan     v Difaâ Hassani El Jadidi          1-0
+           Raja de Casablanca              v Sporting Club Chabab Mohammedia  1-0
+           Renaissance Sportive de Settat  v Kawkab Athletic Club Marrakech   1-0
+           Union Sidi Kacem                v Sporting de Salé                 1-1
+
+▪ Matchday 16
+           IS Casablanca                   v Ittihad Tanger                   1-0
+           Mouloudia Club Oujda            v Difaâ Hassani El Jadidi          1-0
+           Moghreb Athlétic de Tétouan     v Sporting Club Chabab Mohammedia  1-1
+           Raja de Casablanca              v Olympique Club de Khouribga      2-3
+           Renaissance Sportive de Settat  v WAC Casablanca                   1-2
+           Sporting de Salé                v COD Meknès                       1-2
+           Union Sidi Kacem                v Kawkab Athletic Club Marrakech   2-3
+           Jeunesse Sportive El Massira    v FAR Rabat                        0-0
+
+▪ Matchday 17
+           COD Meknès                      v Jeunesse Sportive El Massira     1-1
+           Difaâ Hassani El Jadidi         v IS Casablanca                    0-2
+           Ittihad Tanger                  v Renaissance Sportive de Settat   0-0
+           Kawkab Athletic Club Marrakech  v Sporting de Salé                 1-0
+           Olympique Club de Khouribga     v Moghreb Athlétic de Tétouan      2-2
+           Sporting Club Chabab Mohammedia v Mouloudia Club Oujda             2-1
+           WAC Casablanca                  v Union Sidi Kacem                 4-2
+           FAR Rabat                       v Raja de Casablanca               1-0
+
+▪ Matchday 18
+           IS Casablanca                   v Sporting Club Chabab Mohammedia  1-0
+           Kawkab Athletic Club Marrakech  v COD Meknès                       3-0
+           Mouloudia Club Oujda            v Olympique Club de Khouribga      1-0
+           Moghreb Athlétic de Tétouan     v FAR Rabat                        0-0
+           Raja de Casablanca              v Jeunesse Sportive El Massira     1-1
+           Renaissance Sportive de Settat  v Difaâ Hassani El Jadidi          1-0
+           Sporting de Salé                v WAC Casablanca                   2-1
+           Union Sidi Kacem                v Ittihad Tanger                   1-0
+
+▪ Matchday 19
+           COD Meknès                      v Raja de Casablanca               0-0
+           Difaâ Hassani El Jadidi         v Union Sidi Kacem                 4-0
+           FAR Rabat                       v Mouloudia Club Oujda             0-0
+           Ittihad Tanger                  v Sporting de Salé                 0-1
+           Jeunesse Sportive El Massira    v Moghreb Athlétic de Tétouan      0-0
+           Olympique Club de Khouribga     v IS Casablanca                    2-1
+           Sporting Club Chabab Mohammedia v Renaissance Sportive de Settat   1-0
+           WAC Casablanca                  v Kawkab Athletic Club Marrakech   2-1
+
+▪ Matchday 20
+           IS Casablanca                   v FAR Rabat                        0-1
+           Kawkab Athletic Club Marrakech  v Ittihad Tanger                   0-0
+           Mouloudia Club Oujda            v Jeunesse Sportive El Massira     1-1
+           Moghreb Athlétic de Tétouan     v Raja de Casablanca               0-1
+           Renaissance Sportive de Settat  v Olympique Club de Khouribga      0-1
+           Sporting de Salé                v Difaâ Hassani El Jadidi          1-1
+           Union Sidi Kacem                v Sporting Club Chabab Mohammedia  1-0
+           WAC Casablanca                  v COD Meknès                       1-1
+
+▪ Matchday 21
+           COD Meknès                      v Moghreb Athlétic de Tétouan      4-0
+           Difaâ Hassani El Jadidi         v Kawkab Athletic Club Marrakech   1-1
+           FAR Rabat                       v Renaissance Sportive de Settat   2-1
+           Ittihad Tanger                  v WAC Casablanca                   0-2
+           Jeunesse Sportive El Massira    v IS Casablanca                    1-0
+           Olympique Club de Khouribga     v Union Sidi Kacem                 2-3
+           Raja de Casablanca              v Mouloudia Club Oujda             1-0
+           Sporting Club Chabab Mohammedia v Sporting de Salé                 1-0
+
+▪ Matchday 22
+           IS Casablanca                   v Raja de Casablanca               0-0
+           Ittihad Tanger                  v COD Meknès                       1-0
+           Kawkab Athletic Club Marrakech  v Sporting Club Chabab Mohammedia  0-1
+           Mouloudia Club Oujda            v Moghreb Athlétic de Tétouan      1-1
+           Renaissance Sportive de Settat  v Jeunesse Sportive El Massira     1-0
+           Sporting de Salé                v Olympique Club de Khouribga      1-0
+           Union Sidi Kacem                v FAR Rabat                        2-0
+           WAC Casablanca                  v Difaâ Hassani El Jadidi          1-2
+
+▪ Matchday 23
+           COD Meknès                      v Mouloudia Club Oujda             0-0
+           Difaâ Hassani El Jadidi         v Ittihad Tanger                   2-0
+           FAR Rabat                       v Sporting de Salé                 0-3
+           Jeunesse Sportive El Massira    v Union Sidi Kacem                 4-3
+           Moghreb Athlétic de Tétouan     v IS Casablanca                    2-0
+           Olympique Club de Khouribga     v Kawkab Athletic Club Marrakech   1-0
+           Raja de Casablanca              v Renaissance Sportive de Settat   2-1
+           Sporting Club Chabab Mohammedia v WAC Casablanca                   1-1
+
+▪ Matchday 24
+           Difaâ Hassani El Jadidi         v COD Meknès                       0-0
+           IS Casablanca                   v Mouloudia Club Oujda             2-0
+           Ittihad Tanger                  v Sporting Club Chabab Mohammedia  1-3
+           Kawkab Athletic Club Marrakech  v FAR Rabat                        4-0
+           Renaissance Sportive de Settat  v Moghreb Athlétic de Tétouan      1-1
+           Sporting de Salé                v Jeunesse Sportive El Massira     0-0
+           Union Sidi Kacem                v Raja de Casablanca               0-0
+           WAC Casablanca                  v Olympique Club de Khouribga      3-0
+
+▪ Matchday 25
+           COD Meknès                      v IS Casablanca                    3-0
+           FAR Rabat                       v WAC Casablanca                   0-3
+           Jeunesse Sportive El Massira    v Kawkab Athletic Club Marrakech   3-2
+           Mouloudia Club Oujda            v Renaissance Sportive de Settat   1-0
+           Moghreb Athlétic de Tétouan     v Union Sidi Kacem                 0-0
+           Olympique Club de Khouribga     v Ittihad Tanger                   1-0
+           Raja de Casablanca              v Sporting de Salé                 1-1
+           Sporting Club Chabab Mohammedia v Difaâ Hassani El Jadidi          1-1
+
+▪ Matchday 26
+           Difaâ Hassani El Jadidi         v Olympique Club de Khouribga      1-0
+           Ittihad Tanger                  v FAR Rabat                        0-0
+           Kawkab Athletic Club Marrakech  v Raja de Casablanca               1-1
+           Renaissance Sportive de Settat  v IS Casablanca                    1-0
+           Sporting de Salé                v Moghreb Athlétic de Tétouan      1-0
+           Sporting Club Chabab Mohammedia v COD Meknès                       0-0
+           Union Sidi Kacem                v Mouloudia Club Oujda             0-0
+           WAC Casablanca                  v Jeunesse Sportive El Massira     3-2
+
+▪ Matchday 27
+           COD Meknès                      v Renaissance Sportive de Settat   1-1
+           FAR Rabat                       v Difaâ Hassani El Jadidi          4-3
+           IS Casablanca                   v Union Sidi Kacem                 2-2
+           Jeunesse Sportive El Massira    v Ittihad Tanger                   1-2
+           Mouloudia Club Oujda            v Sporting de Salé                 2-0
+           Moghreb Athlétic de Tétouan     v Kawkab Athletic Club Marrakech   0-0
+           Raja de Casablanca              v WAC Casablanca                   0-1
+           Olympique Club de Khouribga     v Sporting Club Chabab Mohammedia  1-0
+
+▪ Matchday 28
+           Difaâ Hassani El Jadidi         v Jeunesse Sportive El Massira     0-0
+           Ittihad Tanger                  v Raja de Casablanca               0-1
+           Kawkab Athletic Club Marrakech  v Mouloudia Club Oujda             1-0
+           Olympique Club de Khouribga     v COD Meknès                       1-1
+           Sporting de Salé                v IS Casablanca                    2-0
+           Sporting Club Chabab Mohammedia v FAR Rabat                        0-1
+           Union Sidi Kacem                v Renaissance Sportive de Settat   1-1
+           WAC Casablanca                  v Moghreb Athlétic de Tétouan      0-1
+
+▪ Matchday 29
+           FAR Rabat                       v Olympique Club de Khouribga      1-0
+           IS Casablanca                   v Kawkab Athletic Club Marrakech   1-1
+           Jeunesse Sportive El Massira    v Sporting Club Chabab Mohammedia  2-1
+           Mouloudia Club Oujda            v WAC Casablanca                   0-1
+           Moghreb Athlétic de Tétouan     v Ittihad Tanger                   3-1
+           Raja de Casablanca              v Difaâ Hassani El Jadidi          5-1
+           Renaissance Sportive de Settat  v Sporting de Salé                 3-1
+           Union Sidi Kacem                v COD Meknès                       1-0
+
+▪ Matchday 30
+           COD Meknès                      v FAR Rabat                        3-1
+           Difaâ Hassani El Jadidi         v Moghreb Athlétic de Tétouan      2-0
+           Ittihad Tanger                  v Mouloudia Club Oujda             1-2
+           Kawkab Athletic Club Marrakech  v Renaissance Sportive de Settat   0-1
+           Olympique Club de Khouribga     v Jeunesse Sportive El Massira     2-1
+           Sporting de Salé                v Union Sidi Kacem                 2-1
+           Sporting Club Chabab Mohammedia v Raja de Casablanca               1-0
+           WAC Casablanca                  v IS Casablanca                    1-0
