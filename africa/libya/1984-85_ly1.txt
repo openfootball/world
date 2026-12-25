@@ -1,0 +1,134 @@
+= Libya | Libyan Premier League 1984/1985
+
+# Date       Fri Nov 30 1984 - Sun Jun 23 1985 (205d)
+# Teams      8
+# Matches    56
+# Source     https://www.rsssf.org/tablesl/lib85.html
+
+
+▪ Matchday 1
+  Fri Nov 30 1984
+           Al-Africy Derna        v Al-Hilal SC Benghazi    0-3
+           Al-Madina SC Tripoli   v Al-Tahaddi SC Benghazi  0-0
+           That Al-Remal          v Al-Ahli Tripoli         0-2
+  Fri Dec 14
+           Al-Wahda SC Tripoli    v Al-Mahala SC Tripoli    4-2
+
+▪ Matchday 2
+  Fri Dec 7
+           Al-Africy Derna        v That Al-Remal           2-0
+           Al-Hilal SC Benghazi   v Al-Tahaddi SC Benghazi  0-0
+  Sat Dec 8
+           Al-Madina SC Tripoli   v Al-Mahala SC Tripoli    2-0
+  Sun Dec 9
+           Al-Ahli Tripoli        v Al-Wahda SC Tripoli     1-0
+
+▪ Matchday 3
+  Fri Dec 14
+           That Al-Remal          v Al-Hilal SC Benghazi    0-0
+  Sat Dec 15
+           Al-Tahaddi SC Benghazi v Al-Mahala SC Tripoli    1-1
+           Al-Wahda SC Tripoli    v Al-Africy Derna         2-0
+  Sun Dec 16
+           Al-Madina SC Tripoli   v Al-Ahli Tripoli         0-1
+
+▪ Matchday 4
+  Fri Dec 21
+           Al-Africy Derna        v Al-Madina SC Tripoli    1-0
+           That Al-Remal          v Al-Wahda SC Tripoli     1-1
+           Al-Tahaddi SC Benghazi v Al-Ahli Tripoli         2-0
+  Sun Dec 23
+           Al-Mahala SC Tripoli   v Al-Hilal SC Benghazi    3-2
+
+▪ Matchday 5
+  Fri Dec 28
+           Al-Hilal SC Benghazi   v Al-Wahda SC Tripoli     0-0
+  Sun Dec 30
+           Al-Madina SC Tripoli   v That Al-Remal           0-0
+           Al-Tahaddi SC Benghazi v Al-Africy Derna         0-0
+  Sat Feb 2 1985
+           Al-Mahala SC Tripoli   v Al-Ahli Tripoli         0-3
+
+▪ Matchday 6
+  Fri Jan 4
+           Al-Africy Derna        v Al-Mahala SC Tripoli    1-0
+           Al-Ahli Tripoli        v Al-Hilal SC Benghazi    2-1
+  Fri Jan 11
+           Al-Wahda SC Tripoli    v Al-Madina SC Tripoli    0-0
+  Fri Feb 1
+           That Al-Remal          v Al-Tahaddi SC Benghazi  1-0
+
+▪ Matchday 7
+  Fri Feb 1
+           Al-Hilal SC Benghazi   v Al-Madina SC Tripoli    1-2
+  Tue Feb 5
+           Al-Wahda SC Tripoli    v Al-Tahaddi SC Benghazi  0-0
+  Wed Feb 6
+           Al-Mahala SC Tripoli   v That Al-Remal           2-1
+  Fri Feb 15
+           Al-Ahli Tripoli        v Al-Africy Derna         3-1
+
+▪ Matchday 8
+  Sun Mar 10
+           Al-Hilal SC Benghazi   v Al-Africy Derna         0-1
+  Mon Mar 11
+           Al-Ahli Tripoli        v That Al-Remal           5-0
+  Tue Mar 12
+           Al-Tahaddi SC Benghazi v Al-Madina SC Tripoli    1-2
+           Al-Mahala SC Tripoli   v Al-Wahda SC Tripoli     1-0
+
+▪ Matchday 9
+  Fri Mar 15
+           That Al-Remal          v Al-Africy Derna         1-0
+  Sun May 19
+           Al-Wahda SC Tripoli    v Al-Ahli Tripoli         2-1
+  Sun May 26
+           Al-Tahaddi SC Benghazi v Al-Hilal SC Benghazi    0-0
+           Al-Mahala SC Tripoli   v Al-Madina SC Tripoli    0-0
+
+▪ Matchday 10
+  Fri May 3
+           Al-Hilal SC Benghazi   v That Al-Remal           1-0
+           Al-Africy Derna        v Al-Wahda SC Tripoli     0-0
+  Sun Jun 2
+           Al-Mahala SC Tripoli   v Al-Tahaddi SC Benghazi  0-1
+  Tue Jun 4
+           Al-Ahli Tripoli        v Al-Madina SC Tripoli    2-2
+
+▪ Matchday 11
+  Wed May 8
+           Al-Africy Derna        v Al-Tahaddi SC Benghazi  1-1
+  Tue May 14
+           That Al-Remal          v Al-Madina SC Tripoli    1-1
+  Thu Jun 13
+           Al-Wahda SC Tripoli    v Al-Hilal SC Benghazi    0-0
+  Sat Jun 22
+           Al-Ahli Tripoli        v Al-Mahala SC Tripoli    1-0
+
+▪ Matchday 12
+  Sat May 11
+           Al-Madina SC Tripoli   v Al-Africy Derna         3-0
+  Mon May 13
+           Al-Hilal SC Benghazi   v Al-Mahala SC Tripoli    0-0
+  Mon Jun 3
+           Al-Wahda SC Tripoli    v That Al-Remal           1-0
+  Fri Jun 7
+           Al-Ahli Tripoli        v Al-Tahaddi SC Benghazi  0-0
+
+▪ Matchday 13
+  Sat May 11
+           Al-Tahaddi SC Benghazi v Al-Wahda SC Tripoli     1-1
+  Tue May 14
+           Al-Africy Derna        v Al-Ahli Tripoli         0-0
+  Thu May 23
+           That Al-Remal          v Al-Mahala SC Tripoli    0-2 [awarded]
+  Sun Jun 23
+           Al-Madina SC Tripoli   v Al-Hilal SC Benghazi    4-2
+
+▪ Matchday 14
+  Fri May 17
+           Al-Mahala SC Tripoli   v Al-Africy Derna         0-0
+           Al-Tahaddi SC Benghazi v That Al-Remal           2-0
+  Sun Jun 16
+           Al-Hilal SC Benghazi   v Al-Ahli Tripoli         2-2
+           Al-Madina SC Tripoli   v Al-Wahda SC Tripoli     2-0
