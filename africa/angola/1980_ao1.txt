@@ -1,0 +1,213 @@
+= Angola | Girabola 1980
+
+# Date       Sun May 11 1980 - Sun Oct 26 1980 (168d)
+# Teams      14
+# Matches    63
+# Source     https://www.rsssf.org/tablesa/ango80.html
+# No date    Académica do Lobito v Diabos Verdes  1-2
+# No date    Desportivo da Chela v Sagrada Esperança  2-1
+# No date    Desportivo da TAAG v Construção e Habitação  3-0
+# No date    FC Uíge v Desportivo Sassamba  4-2
+# No date    Ferroviário da Huíla v Nacional de Benguela  1-1
+# No date    GD Welwitschia v Clube Desportivo 1º de Agosto  0-4
+# No date    Mambroa do Huambo v Palancas do Huambo  3-0
+# No date    Clube Desportivo 1º de Agosto v Ferroviário da Huíla  2-0
+# No date    Construção e Habitação v Académica do Lobito  1-1
+# No date    Desportivo da Chela v Mambroa do Huambo  1-2
+# No date    Desportivo Sassamba v GD Welwitschia  1-0
+# No date    Nacional de Benguela v Diabos Verdes  1-1
+# No date    Palancas do Huambo v Desportivo da TAAG  0-2
+# No date    Sagrada Esperança v FC Uíge  0-2
+# No date    Desportivo da TAAG v Desportivo da Chela  2-1
+# No date    Diabos Verdes v Construção e Habitação  2-1
+# No date    FC Uíge v Mambroa do Huambo  0-0
+# No date    Ferroviário da Huíla v Desportivo Sassamba  4-0
+# No date    GD Welwitschia v Sagrada Esperança  0-0
+# No date    Nacional de Benguela v Clube Desportivo 1º de Agosto  1-2
+# No date    Palancas do Huambo v Académica do Lobito  1-2
+# No date    Académica do Lobito v GD Welwitschia  2-1
+# No date    Construção e Habitação v FC Uíge  1-0
+# No date    Desportivo da Chela v Palancas do Huambo  3-1
+# No date    Desportivo Sassamba v Diabos Verdes  0-0
+# No date    Desportivo da TAAG v Ferroviário da Huíla  1-1
+# No date    Mambroa do Huambo v Nacional de Benguela  1-2
+# No date    Sagrada Esperança v Clube Desportivo 1º de Agosto  0-2
+# No date    Clube Desportivo 1º de Agosto v Mambroa do Huambo  0-0
+# No date    Construção e Habitação v GD Welwitschia  3-0
+# No date    Diabos Verdes v Desportivo da Chela  0-0
+# No date    Ferroviário da Huíla v Académica do Lobito  2-1
+# No date    Nacional de Benguela v Desportivo da TAAG  0-0
+# No date    Palancas do Huambo v FC Uíge  2-4
+# No date    Sagrada Esperança v Desportivo Sassamba  3-2
+# No date    Académica do Lobito v Nacional de Benguela  1-1
+# No date    Construção e Habitação v Ferroviário da Huíla  1-1
+# No date    Desportivo da Chela v FC Uíge  2-2
+# No date    Desportivo da TAAG v Clube Desportivo 1º de Agosto  2-0
+# No date    Diabos Verdes v Sagrada Esperança  0-0
+# No date    GD Welwitschia v Palancas do Huambo  0-3
+# No date    Mambroa do Huambo v Desportivo Sassamba  2-0
+# No date    Clube Desportivo 1º de Agosto v Académica do Lobito  2-0
+# No date    Desportivo da Chela v GD Welwitschia  0-0
+# No date    Desportivo Sassamba v Desportivo da TAAG  0-3
+# No date    FC Uíge v Diabos Verdes  3-2
+# No date    Nacional de Benguela v Construção e Habitação  1-0
+# No date    Palancas do Huambo v Ferroviário da Huíla  0-1
+# No date    Sagrada Esperança v Mambroa do Huambo  0-1
+# No date    Académica do Lobito v Sagrada Esperança  1-0
+# No date    Desportivo da Chela v Nacional de Benguela  1-3
+# No date    Desportivo Sassamba v Construção e Habitação  1-2
+# No date    Desportivo da TAAG v Mambroa do Huambo  1-0
+# No date    Diabos Verdes v GD Welwitschia  1-0
+# No date    FC Uíge v Ferroviário da Huíla  0-0
+# No date    Palancas do Huambo v Clube Desportivo 1º de Agosto  0-6
+# No date    Clube Desportivo 1º de Agosto v Desportivo da Chela  7-0
+# No date    Construção e Habitação v Sagrada Esperança  1-4
+# No date    Desportivo Sassamba v Palancas do Huambo  1-1
+# No date    Desportivo da TAAG v Diabos Verdes  0-0
+# No date    Ferroviário da Huíla v GD Welwitschia  4-2
+# No date    Mambroa do Huambo v Académica do Lobito  2-0
+# No date    Nacional de Benguela v FC Uíge  3-0
+# No date    Académica do Lobito v Desportivo da TAAG  1-0
+# No date    Desportivo da Chela v Desportivo Sassamba  3-1
+# No date    Diabos Verdes v Ferroviário da Huíla  1-0
+# No date    FC Uíge v Clube Desportivo 1º de Agosto  0-4
+# No date    GD Welwitschia v Nacional de Benguela  0-1
+# No date    Mambroa do Huambo v Construção e Habitação  8-1
+# No date    Sagrada Esperança v Palancas do Huambo  0-1
+# No date    Clube Desportivo 1º de Agosto v Nacional de Benguela  3-1
+# No date    Académica do Lobito v Palancas do Huambo  0-0
+# No date    Construção e Habitação v Diabos Verdes  0-1
+# No date    Desportivo da Chela v Desportivo da TAAG  0-1
+# No date    Desportivo Sassamba v Ferroviário da Huíla  1-0
+# No date    Mambroa do Huambo v FC Uíge  0-0
+# No date    Sagrada Esperança v GD Welwitschia  2-2
+# No date    Desportivo da Chela v Académica do Lobito  1-0
+# No date    Diabos Verdes v Clube Desportivo 1º de Agosto  2-3
+# No date    FC Uíge v Desportivo da TAAG  0-2
+# No date    Ferroviário da Huíla v Sagrada Esperança  0-0
+# No date    GD Welwitschia v Mambroa do Huambo  0-1
+# No date    Nacional de Benguela v Desportivo Sassamba  3-0
+# No date    Palancas do Huambo v Construção e Habitação  2-0
+# No date    Académica do Lobito v FC Uíge  1-0
+# No date    Construção e Habitação v Desportivo da Chela  1-1
+# No date    Desportivo Sassamba v Clube Desportivo 1º de Agosto  1-3
+# No date    Desportivo da TAAG v GD Welwitschia  9-0
+# No date    Ferroviário da Huíla v Mambroa do Huambo  0-1
+# No date    Palancas do Huambo v Diabos Verdes  1-0
+# No date    Sagrada Esperança v Nacional de Benguela  0-1
+# No date    Clube Desportivo 1º de Agosto v Sagrada Esperança  3-0
+# No date    Diabos Verdes v Desportivo Sassamba  1-1
+# No date    FC Uíge v Construção e Habitação  1-1
+# No date    Ferroviário da Huíla v Desportivo da TAAG  1-5
+# No date    GD Welwitschia v Académica do Lobito  0-2
+# No date    Nacional de Benguela v Mambroa do Huambo  1-2
+# No date    Palancas do Huambo v Desportivo da Chela  2-1
+# No date    Académica do Lobito v Ferroviário da Huíla  1-0
+# No date    Desportivo da Chela v Diabos Verdes  5-2
+# No date    Desportivo Sassamba v Sagrada Esperança  2-4
+# No date    Desportivo da TAAG v Nacional de Benguela  1-2
+# No date    FC Uíge v Palancas do Huambo  1-1
+# No date    GD Welwitschia v Construção e Habitação  0-4
+# No date    Mambroa do Huambo v Clube Desportivo 1º de Agosto  1-1
+# No date    Clube Desportivo 1º de Agosto v Desportivo da TAAG  2-0
+# No date    Desportivo Sassamba v Mambroa do Huambo  1-2
+# No date    FC Uíge v Desportivo da Chela  1-2
+# No date    Ferroviário da Huíla v Construção e Habitação  1-1
+# No date    Nacional de Benguela v Académica do Lobito  4-2
+# No date    Palancas do Huambo v GD Welwitschia  1-1
+# No date    Sagrada Esperança v Diabos Verdes  2-3
+# No date    Académica do Lobito v Clube Desportivo 1º de Agosto  0-3
+# No date    Construção e Habitação v Nacional de Benguela  1-0
+# No date    Desportivo da TAAG v Desportivo Sassamba  11-2
+# No date    Diabos Verdes v FC Uíge  4-3
+# No date    Ferroviário da Huíla v Palancas do Huambo  4-0
+# No date    GD Welwitschia v Desportivo da Chela  0-1
+# No date    Mambroa do Huambo v Sagrada Esperança  3-0
+
+
+▪ Matchday 1
+           Clube Desportivo 1º de Agosto v Construção e Habitação         5-0
+           Académica do Lobito           v Desportivo Sassamba            0-0
+           Desportivo da Chela           v Ferroviário da Huíla           0-1
+           Desportivo da TAAG            v Sagrada Esperança              3-1
+           Diabos Verdes                 v Mambroa do Huambo              3-5
+           FC Uíge                       v GD Welwitschia                 5-0
+           Palancas do Huambo            v Nacional de Benguela           0-3
+
+▪ Matchday 2
+           Clube Desportivo 1º de Agosto v Palancas do Huambo             3-0
+           Construção e Habitação        v Desportivo Sassamba            2-1
+           Ferroviário da Huíla          v FC Uíge                        1-1
+           GD Welwitschia                v Diabos Verdes                  0-2
+           Mambroa do Huambo             v Desportivo da TAAG             1-1
+           Nacional de Benguela          v Desportivo da Chela            2-1
+           Sagrada Esperança             v Académica do Lobito            3-2
+
+▪ Matchday 3
+           Académica do Lobito           v Mambroa do Huambo              0-1
+           Desportivo da Chela           v Clube Desportivo 1º de Agosto  1-2
+           Diabos Verdes                 v Desportivo da TAAG             1-4
+           FC Uíge                       v Nacional de Benguela           2-4
+           GD Welwitschia                v Ferroviário da Huíla           1-0
+           Palancas do Huambo            v Desportivo Sassamba            3-1
+           Sagrada Esperança             v Construção e Habitação         2-0
+
+▪ Matchday 4
+  Sun May 11 1980
+           Clube Desportivo 1º de Agosto v FC Uíge                        0-0
+           Construção e Habitação        v Mambroa do Huambo              2-2
+           Desportivo Sassamba           v Desportivo da Chela            4-1
+           Desportivo da TAAG            v Académica do Lobito            5-3
+           Ferroviário da Huíla          v Diabos Verdes                  1-3
+           Nacional de Benguela          v GD Welwitschia                 1-0
+           Palancas do Huambo            v Sagrada Esperança              0-4
+
+▪ Matchday 8
+  Sun Jun 8
+           Clube Desportivo 1º de Agosto v Diabos Verdes                  2-1
+           Académica do Lobito           v Desportivo da Chela            7-1
+           Construção e Habitação        v Palancas do Huambo             2-2
+           Desportivo Sassamba           v Nacional de Benguela           1-1
+           Desportivo da TAAG            v FC Uíge                        2-1
+           Mambroa do Huambo             v GD Welwitschia                 3-2
+           Sagrada Esperança             v Ferroviário da Huíla           1-2
+
+▪ Matchday 9
+  Sat Jun 14
+           Clube Desportivo 1º de Agosto v Desportivo Sassamba            9-0
+           Desportivo da Chela           v Construção e Habitação         1-1
+           Diabos Verdes                 v Palancas do Huambo             3-0
+           FC Uíge                       v Académica do Lobito            2-1
+           GD Welwitschia                v Desportivo da TAAG             0-3
+           Mambroa do Huambo             v Ferroviário da Huíla           3-0
+           Nacional de Benguela          v Sagrada Esperança              3-1
+
+▪ Matchday 14
+  Sun Aug 17
+           Construção e Habitação        v Clube Desportivo 1º de Agosto  0-1
+           Desportivo Sassamba           v Académica do Lobito            0-1
+           Ferroviário da Huíla          v Desportivo da Chela            1-1
+           GD Welwitschia                v FC Uíge                        0-6
+           Mambroa do Huambo             v Diabos Verdes                  2-1
+           Nacional de Benguela          v Palancas do Huambo             5-1
+           Sagrada Esperança             v Desportivo da TAAG             0-2
+
+▪ Matchday 18
+  Sat Sep 13
+           Clube Desportivo 1º de Agosto v GD Welwitschia                 11-0
+           Construção e Habitação        v Desportivo da TAAG             1-2
+           Desportivo Sassamba           v FC Uíge                        1-2
+           Diabos Verdes                 v Académica do Lobito            0-4
+           Nacional de Benguela          v Ferroviário da Huíla           0-0
+           Palancas do Huambo            v Mambroa do Huambo              1-3
+           Sagrada Esperança             v Desportivo da Chela            1-1
+
+▪ Matchday 19
+  Sun Oct 26
+           Académica do Lobito           v Construção e Habitação         2-1
+           Desportivo da TAAG            v Palancas do Huambo             6-0
+           Diabos Verdes                 v Nacional de Benguela           1-4
+           FC Uíge                       v Sagrada Esperança              2-1
+           Ferroviário da Huíla          v Clube Desportivo 1º de Agosto  0-0
+           GD Welwitschia                v Desportivo Sassamba            4-0
+           Mambroa do Huambo             v Desportivo da Chela            3-3
