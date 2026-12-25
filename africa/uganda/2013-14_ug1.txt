@@ -1,0 +1,376 @@
+= Uganda | Premier League 2013/2014
+
+# Date       Tue Aug 20 2013 - Fri May 09 2014 (262d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tableso/oeg2014.html
+# Left out   Vipers SC v SC Villa Kampala  2013-11-05 (abandoned)
+# Left out   Masaka Local Council FC v Police FC  2014-02-25 (abandoned)
+# Left out   Masaka Local Council FC v Police FC  2014-04-13 (cancelled)
+
+
+▪ Matchday 1
+  Tue Aug 20 2013
+           SC Villa Kampala        v KCCA FC                  1-1
+           Soana FC                v CRO FC Mbale             1-0
+           Masaka Local Council FC v Vipers SC                0-2
+  Fri Aug 23
+           Express FC              v Entebbe FC               0-0
+           BUL FC                  v URA SC Kampala           0-0
+           Bright Stars FC         v SC Victoria University   0-1
+           Kiira Young FC          v Police FC                1-1
+  Tue Aug 27
+           Proline SC              v Simba SC                 0-2
+
+▪ Matchday 2
+  Tue Aug 27
+           Kiira Young FC          v Soana FC                 0-3
+  Fri Aug 30
+           Police FC               v KCCA FC                  0-2
+           URA SC Kampala          v Express FC               2-0
+           Vipers SC               v Entebbe FC               1-1
+           Simba SC                v BUL FC                   0-0
+           SC Victoria University  v Masaka Local Council FC  3-1
+           SC Villa Kampala        v Proline SC               1-0
+           CRO FC Mbale            v Bright Stars FC          0-1
+
+▪ Matchday 3
+  Tue Sep 10
+           Proline SC              v Police FC                1-1
+           Express FC              v Vipers SC                0-0
+  Fri Sep 13
+           URA SC Kampala          v Simba SC                 2-0
+           Entebbe FC              v SC Victoria University   1-1
+           BUL FC                  v SC Villa Kampala         3-1
+           Masaka Local Council FC v CRO FC Mbale             1-0
+           Bright Stars FC         v Kiira Young FC           1-0
+           KCCA FC                 v Soana FC                 1-2
+
+▪ Matchday 4
+  Tue Sep 17
+           SC Victoria University  v Vipers SC                3-1
+           SC Villa Kampala        v URA SC Kampala           0-4
+           CRO FC Mbale            v Entebbe FC               3-2
+           Police FC               v BUL FC                   1-0
+  Fri Sep 20
+           Simba SC                v Express FC               2-1
+           Kiira Young FC          v Masaka Local Council FC  2-0
+           Soana FC                v Proline SC               2-1
+           KCCA FC                 v Bright Stars FC          4-1
+
+▪ Matchday 5
+  Tue Sep 24
+           Entebbe FC              v Kiira Young FC           0-2
+  Fri Sep 27
+           Express FC              v SC Victoria University   0-2
+           Simba SC                v SC Villa Kampala         0-1
+           Vipers SC               v CRO FC Mbale             3-1
+           URA SC Kampala          v Police FC                2-1
+           BUL FC                  v Soana FC                 4-2
+           Masaka Local Council FC v KCCA FC                  1-2
+           Proline SC              v Bright Stars FC          2-1
+
+▪ Matchday 6
+  Tue Oct 1
+           KCCA FC                 v Entebbe FC               3-0
+           Police FC               v Simba SC                 3-2
+           Bright Stars FC         v BUL FC                   1-1
+  Fri Oct 4
+           SC Villa Kampala        v Express FC               0-1
+           CRO FC Mbale            v SC Victoria University   0-1
+           Kiira Young FC          v Vipers SC                1-0
+           Soana FC                v URA SC Kampala           0-0
+           Proline SC              v Masaka Local Council FC  2-2
+
+▪ Matchday 7
+  Tue Oct 8
+           Express FC              v CRO FC Mbale             6-0
+           SC Villa Kampala        v Police FC                1-2
+           SC Victoria University  v Kiira Young FC           0-0
+           Simba SC                v Soana FC                 1-1
+           Vipers SC               v KCCA FC                  2-1
+           URA SC Kampala          v Bright Stars FC          3-0
+           Proline SC              v Entebbe FC               1-1
+           BUL FC                  v Masaka Local Council FC  2-0
+
+▪ Matchday 8
+  Tue Oct 15
+           Kiira Young FC          v CRO FC Mbale             3-0
+           Soana FC                v SC Villa Kampala         0-2
+           Proline SC              v Vipers SC                1-3
+  Fri Oct 18
+           Police FC               v Express FC               1-0
+           KCCA FC                 v SC Victoria University   0-0
+           Bright Stars FC         v Simba SC                 1-1
+           Masaka Local Council FC v URA SC Kampala           0-0
+           BUL FC                  v Entebbe FC               2-1
+
+▪ Matchday 9
+  Tue Oct 22
+           SC Victoria University  v Proline SC               0-1
+           CRO FC Mbale            v KCCA FC                  0-7
+           Vipers SC               v BUL FC                   1-0
+           URA SC Kampala          v Entebbe FC               2-2
+           Express FC              v Kiira Young FC           1-4
+           Police FC               v Soana FC                 0-1
+           SC Villa Kampala        v Bright Stars FC          3-1
+           Simba SC                v Masaka Local Council FC  1-0
+
+▪ Matchday 10
+  Fri Oct 25
+           Bright Stars FC         v Police FC                2-1
+           Entebbe FC              v Simba SC                 1-1
+           Proline SC              v CRO FC Mbale             2-1
+           URA SC Kampala          v Vipers SC                0-0
+           Soana FC                v Express FC               2-1
+           Masaka Local Council FC v SC Villa Kampala         1-2
+           KCCA FC                 v Kiira Young FC           3-0
+           BUL FC                  v SC Victoria University   1-1
+
+▪ Matchday 11
+  Tue Oct 29
+           SC Victoria University  v URA SC Kampala           2-0
+           SC Villa Kampala        v Entebbe FC               1-0
+           Police FC               v Masaka Local Council FC  1-1
+  Fri Nov 1
+           Express FC              v KCCA FC                  1-1
+           Soana FC                v Bright Stars FC          0-0
+           Kiira Young FC          v Proline SC               1-0
+           CRO FC Mbale            v BUL FC                   0-1
+           Simba SC                v Vipers SC                0-3
+
+▪ Matchday 12
+  Tue Nov 5
+           Simba SC                v SC Victoria University   0-1
+           KCCA FC                 v Proline SC               0-1
+           BUL FC                  v Kiira Young FC           0-1
+           URA SC Kampala          v CRO FC Mbale             4-0
+           Entebbe FC              v Police FC                1-4
+           Bright Stars FC         v Express FC               0-0
+           Masaka Local Council FC v Soana FC                 0-0
+  Sun Nov 10
+           Vipers SC               v SC Villa Kampala         1-1
+
+▪ Matchday 13
+  Fri Nov 8
+           Bright Stars FC         v Masaka Local Council FC  2-1
+           Kiira Young FC          v URA SC Kampala           1-0
+           Police FC               v Vipers SC                0-0
+  Tue Nov 12
+           SC Villa Kampala        v SC Victoria University   1-1
+           CRO FC Mbale            v Simba SC                 1-2
+           Express FC              v Proline SC               1-0
+           KCCA FC                 v BUL FC                   1-0
+           Soana FC                v Entebbe FC               2-0
+
+▪ Matchday 14
+  Tue Nov 19
+           Vipers SC               v Soana FC                 4-0
+           SC Victoria University  v Police FC                1-1
+           SC Villa Kampala        v CRO FC Mbale             0-1
+           Entebbe FC              v Bright Stars FC          2-2
+           Masaka Local Council FC v Express FC               2-0
+  Tue Nov 26
+           BUL FC                  v Proline SC               2-0
+           URA SC Kampala          v KCCA FC                  2-3
+  Tue Dec 3
+           Simba SC                v Kiira Young FC           0-0
+
+▪ Matchday 15
+  Fri Nov 22
+           Bright Stars FC         v Vipers SC                0-1
+           Masaka Local Council FC v Entebbe FC               1-1
+           Express FC              v BUL FC                   1-2
+           Police FC               v CRO FC Mbale             4-0
+  Sat Nov 23
+           Soana FC                v SC Victoria University   1-1
+  Tue Nov 26
+           Kiira Young FC          v SC Villa Kampala         1-2
+  Fri Nov 29
+           Proline SC              v URA SC Kampala           1-3
+  Fri Dec 6
+           KCCA FC                 v Simba SC                 0-1
+
+▪ Matchday 16
+  Fri Feb 7 2014
+           SC Villa Kampala        v Soana FC                 1-1
+           CRO FC Mbale            v Kiira Young FC           0-0
+           Vipers SC               v Proline SC               1-0
+           Simba SC                v Bright Stars FC          0-0
+           URA SC Kampala          v Masaka Local Council FC  2-0
+           Entebbe FC              v BUL FC                   1-1
+  Tue Feb 11
+           Express FC              v Police FC                1-1
+  Tue Mar 18
+           SC Victoria University  v KCCA FC                  2-2
+
+▪ Matchday 17
+  Tue Feb 18
+           KCCA FC                 v CRO FC Mbale             8-1
+  Fri Feb 21
+           Kiira Young FC          v Express FC               1-0
+           BUL FC                  v Vipers SC                2-1
+           Soana FC                v Police FC                1-0
+           Bright Stars FC         v SC Villa Kampala         1-1
+           Proline SC              v SC Victoria University   0-0
+           Masaka Local Council FC v Simba SC                 1-1
+           Entebbe FC              v URA SC Kampala           1-2
+
+▪ Matchday 18
+  Tue Feb 11
+           Proline SC              v Kiira Young FC           0-2
+  Tue Feb 25
+           Vipers SC               v Simba SC                 1-0
+           Entebbe FC              v SC Villa Kampala         0-0
+           Bright Stars FC         v Soana FC                 2-1
+           BUL FC                  v CRO FC Mbale             1-1
+           URA SC Kampala          v SC Victoria University   1-2
+  Tue Apr 22
+           KCCA FC                 v Express FC               2-3
+  Fri May 9
+           Masaka Local Council FC v Police FC                1-0
+
+▪ Matchday 19
+  Fri Feb 28
+           CRO FC Mbale            v Police FC                1-1
+           SC Victoria University  v Soana FC                 0-1
+           Vipers SC               v Bright Stars FC          0-0
+           SC Villa Kampala        v Kiira Young FC           2-1
+           Entebbe FC              v Masaka Local Council FC  1-1
+           BUL FC                  v Express FC               0-0
+           URA SC Kampala          v Proline SC               3-0
+  Fri Apr 11
+           Simba SC                v KCCA FC                  0-1
+
+▪ Matchday 20
+  Tue Mar 4
+           Express FC              v URA SC Kampala           1-1
+           Proline SC              v SC Villa Kampala         0-1
+  Fri Mar 7
+           Soana FC                v Kiira Young FC           1-0
+           Entebbe FC              v Vipers SC                1-1
+           Bright Stars FC         v CRO FC Mbale             0-0
+           BUL FC                  v Simba SC                 1-0
+  Tue Apr 8
+           KCCA FC                 v Police FC                1-0
+           Masaka Local Council FC v SC Victoria University   0-1
+
+▪ Matchday 21
+  Tue Mar 11
+           Soana FC                v KCCA FC                  1-2
+           SC Victoria University  v Entebbe FC               3-0
+  Fri Mar 14
+           SC Villa Kampala        v BUL FC                   1-1
+           Police FC               v Proline SC               4-2
+           Vipers SC               v Express FC               1-0
+           Simba SC                v URA SC Kampala           0-1
+           Kiira Young FC          v Bright Stars FC          2-1
+           CRO FC Mbale            v Masaka Local Council FC  2-1
+
+▪ Matchday 22
+  Tue Mar 18
+           Entebbe FC              v CRO FC Mbale             3-2
+  Fri Mar 21
+           Vipers SC               v SC Victoria University   1-0
+           URA SC Kampala          v SC Villa Kampala         1-1
+           Bright Stars FC         v KCCA FC                  1-3
+           Proline SC              v Soana FC                 1-2
+           Masaka Local Council FC v Kiira Young FC           1-1
+           BUL FC                  v Police FC                0-0
+           Express FC              v Simba SC                 3-0 [awarded]
+
+▪ Matchday 23
+  Tue Mar 25
+           Kiira Young FC          v Entebbe FC               1-1
+           Police FC               v URA SC Kampala           1-1
+  Fri Mar 28
+           SC Victoria University  v Express FC               1-0
+           KCCA FC                 v Masaka Local Council FC  1-0
+           Soana FC                v BUL FC                   0-1
+           CRO FC Mbale            v Vipers SC                0-0
+           SC Villa Kampala        v Simba SC                 1-0
+  Tue Apr 1
+           Bright Stars FC         v Proline SC               1-1
+
+▪ Matchday 24
+  Tue Apr 1
+           Entebbe FC              v KCCA FC                  1-0
+  Fri Apr 4
+           Express FC              v SC Villa Kampala         2-0
+           SC Victoria University  v CRO FC Mbale             5-0
+           Masaka Local Council FC v Proline SC               1-1
+           Vipers SC               v Kiira Young FC           0-0
+           URA SC Kampala          v Soana FC                 0-0
+           Simba SC                v Police FC                1-0
+           BUL FC                  v Bright Stars FC          0-0
+
+▪ Matchday 25
+  Tue Apr 8
+           Soana FC                v Simba SC                 1-0
+           Bright Stars FC         v URA SC Kampala           0-4
+           Entebbe FC              v Proline SC               1-0
+  Tue Apr 15
+           Police FC               v SC Villa Kampala         1-1
+           CRO FC Mbale            v Express FC               1-1
+           Masaka Local Council FC v BUL FC                   2-1
+           KCCA FC                 v Vipers SC                2-1
+           Kiira Young FC          v SC Victoria University   1-1
+
+▪ Matchday 26
+  Fri Apr 18
+           Vipers SC               v URA SC Kampala           0-0
+           SC Villa Kampala        v Masaka Local Council FC  1-1
+           SC Victoria University  v BUL FC                   1-0
+           Express FC              v Soana FC                 2-0
+           Police FC               v Bright Stars FC          0-0
+           Simba SC                v Entebbe FC               0-0
+  Sat Apr 19
+           Proline SC              v CRO FC Mbale             2-0
+  Sun May 4
+           Kiira Young FC          v KCCA FC                  0-0
+
+▪ Matchday 27
+  Tue Apr 22
+           Soana FC                v Masaka Local Council FC  3-3
+           Kiira Young FC          v BUL FC                   0-0
+  Fri Apr 25
+           Police FC               v Entebbe FC               3-2
+           CRO FC Mbale            v URA SC Kampala           0-4
+           SC Villa Kampala        v Vipers SC                2-2
+           SC Victoria University  v Simba SC                 0-0
+           Express FC              v Bright Stars FC          1-0
+           Proline SC              v KCCA FC                  0-4
+
+▪ Matchday 28
+  Tue Apr 29
+           Express FC              v Masaka Local Council FC  1-0
+           Bright Stars FC         v Entebbe FC               1-1
+           KCCA FC                 v URA SC Kampala           1-1
+           Kiira Young FC          v Simba SC                 0-1
+           Police FC               v SC Victoria University   2-3
+           CRO FC Mbale            v SC Villa Kampala         0-2
+  Sun May 4
+           Soana FC                v Vipers SC                0-3
+           Proline SC              v BUL FC                   0-1
+
+▪ Matchday 29
+  Fri May 2
+           Proline SC              v Express FC               0-1
+           SC Victoria University  v SC Villa Kampala         3-1
+           Simba SC                v CRO FC Mbale             2-0
+           URA SC Kampala          v Kiira Young FC           1-0
+           BUL FC                  v KCCA FC                  0-1
+           Masaka Local Council FC v Bright Stars FC          0-0
+           Vipers SC               v Police FC                1-1
+           Entebbe FC              v Soana FC                 1-0
+
+▪ Matchday 30
+  Tue May 6
+           KCCA FC                 v SC Villa Kampala         3-1
+           Vipers SC               v Masaka Local Council FC  0-3
+           CRO FC Mbale            v Soana FC                 0-1
+           Entebbe FC              v Express FC               2-2
+           URA SC Kampala          v BUL FC                   1-1
+           SC Victoria University  v Bright Stars FC          1-0
+           Police FC               v Kiira Young FC           3-0
+           Simba SC                v Proline SC               2-1

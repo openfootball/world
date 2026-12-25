@@ -1,0 +1,428 @@
+= Uganda | Premier League 2006/2007
+
+# Date       Sat Nov 25 2006 - Wed Jul 18 2007 (235d)
+# Teams      17
+# Matches    272
+# Source     https://www.rsssf.org/tableso/oeg07.html
+# Left out   Maji FC Kampala v Masindi Town Council  2007-04-26 (abandoned)
+
+
+  Sat Nov 25 2006
+           KCCA FC                        v SC Villa Kampala                2-3
+  Sun Nov 26
+           City Lads Kampala              v Express FC                      2-1
+           Kinyara Sugar Works FC Masindi v Victors FC Kampala              4-0
+           Mbale Heroes FC                v Simba SC                        0-2
+           Masaka Local Council FC        v Police FC                       1-0
+           Iganga Town Council FC         v Maji FC Kampala                 2-1
+           Kanoni Mukono United FC        v Vipers SC                       3-4
+           Boroboro Tigers FC Lira        v Masindi Town Council            0-0
+  Wed Nov 29
+           Maji FC Kampala                v KCCA FC                         1-1
+           Masindi Town Council           v Kinyara Sugar Works FC Masindi  1-3
+  Fri Dec 1
+           Vipers SC                      v Masaka Local Council FC         1-1
+           SC Villa Kampala               v Iganga Town Council FC          1-0
+  Sat Dec 2
+           Express FC                     v Mbale Heroes FC                 2-1
+           Boroboro Tigers FC Lira        v City Lads Kampala               1-0
+  Sun Dec 3
+           Police FC                      v Kanoni Mukono United FC         2-1
+  Wed Dec 6
+           Mbale Heroes FC                v Maji FC Kampala                 2-2
+           City Lads Kampala              v KCCA FC                         2-3
+  Fri Dec 8
+           Masaka Local Council FC        v Express FC                      0-1
+  Sat Dec 9
+           SC Villa Kampala               v Kanoni Mukono United FC         3-0
+           Iganga Town Council FC         v Victors FC Kampala              0-1
+           Vipers SC                      v Boroboro Tigers FC Lira         0-0
+  Sun Dec 10
+           Maji FC Kampala                v Boroboro Tigers FC Lira         3-1
+  Tue Dec 12
+           KCCA FC                        v Mbale Heroes FC                 3-1
+           Kinyara Sugar Works FC Masindi v Iganga Town Council FC          1-1
+  Fri Dec 15
+           City Lads Kampala              v Police FC                       1-1
+  Sat Dec 16
+           Victors FC Kampala             v URA SC Kampala                  1-3
+           Masindi Town Council           v Iganga Town Council FC          1-1
+  Sun Dec 17
+           Express FC                     v Vipers SC                       2-1
+           Kanoni Mukono United FC        v Masaka Local Council FC         1-1
+  Wed Dec 20
+           URA SC Kampala                 v SC Villa Kampala                1-0
+           Boroboro Tigers FC Lira        v Victors FC Kampala              1-2
+  Fri Dec 22
+           Vipers SC                      v Mbale Heroes FC                 1-3
+           Express FC                     v Kinyara Sugar Works FC Masindi  2-2
+           Masaka Local Council FC        v City Lads Kampala               2-1
+  Sat Dec 23
+           URA SC Kampala                 v Police FC                       0-3
+           KCCA FC                        v Masindi Town Council            2-1
+  Sun Dec 24
+           Boroboro Tigers FC Lira        v Kanoni Mukono United FC         0-0
+  Tue Dec 26
+           URA SC Kampala                 v Simba SC                        0-2 [awarded]
+           Kinyara Sugar Works FC Masindi v Kanoni Mukono United FC         1-0
+  Wed Dec 27
+           Iganga Town Council FC         v Express FC                      0-0
+           Maji FC Kampala                v Masaka Local Council FC         0-0
+  Thu Dec 28
+           Masindi Town Council           v Mbale Heroes FC                 2-1
+           Vipers SC                      v City Lads Kampala               2-1
+           Police FC                      v KCCA FC                         0-0
+  Fri Dec 29
+           Kinyara Sugar Works FC Masindi v Mbale Heroes FC                 3-2
+           SC Villa Kampala               v Boroboro Tigers FC Lira         3-0
+  Sat Dec 30
+           Kanoni Mukono United FC        v URA SC Kampala                  1-1
+           Simba SC                       v Boroboro Tigers FC Lira         2-2
+  Tue Jan 2 2007
+           Masaka Local Council FC        v Iganga Town Council FC          1-0
+           Maji FC Kampala                v Police FC                       0-2
+  Wed Jan 3
+           City Lads Kampala              v Victors FC Kampala              1-2
+           Mbale Heroes FC                v SC Villa Kampala                1-2
+           Express FC                     v Masindi Town Council            1-1
+  Thu Jan 4
+           KCCA FC                        v Kinyara Sugar Works FC Masindi  3-1
+           URA SC Kampala                 v Masindi Town Council            3-0
+  Fri Jan 5
+           Vipers SC                      v Simba SC                        0-0
+  Sat Jan 6
+           Victors FC Kampala             v Maji FC Kampala                 0-2
+           Iganga Town Council FC         v Kanoni Mukono United FC         1-1
+  Tue Jan 9
+           SC Villa Kampala               v City Lads Kampala               3-1
+           Simba SC                       v Maji FC Kampala                 1-0
+  Wed Jan 10
+           KCCA FC                        v Vipers SC                       2-0
+  Fri Jan 12
+           Kinyara Sugar Works FC Masindi v Masaka Local Council FC         1-1
+           Simba SC                       v Express FC                      4-0
+           Boroboro Tigers FC Lira        v Mbale Heroes FC                 2-0
+  Sat Jan 13
+           Kanoni Mukono United FC        v Victors FC Kampala              0-0
+           City Lads Kampala              v Maji FC Kampala                 4-5
+           Iganga Town Council FC         v Vipers SC                       1-0
+  Sun Jan 14
+           Masaka Local Council FC        v Masindi Town Council            2-1
+  Tue Jan 16
+           City Lads Kampala              v Mbale Heroes FC                 1-4
+           SC Villa Kampala               v Kinyara Sugar Works FC Masindi  0-1
+  Wed Jan 17
+           KCCA FC                        v Victors FC Kampala              2-0
+  Thu Jan 18
+           Simba SC                       v Kanoni Mukono United FC         1-0
+  Fri Jan 19
+           Iganga Town Council FC         v Boroboro Tigers FC Lira         1-0
+           Vipers SC                      v Maji FC Kampala                 2-2
+  Sat Jan 20
+           Express FC                     v SC Villa Kampala                0-0
+           City Lads Kampala              v Masindi Town Council            1-1
+  Tue Jan 23
+           Victors FC Kampala             v Masaka Local Council FC         0-0
+           Kinyara Sugar Works FC Masindi v Vipers SC                       0-0
+  Wed Jan 24
+           Maji FC Kampala                v SC Villa Kampala                2-2
+           Kanoni Mukono United FC        v KCCA FC                         0-3
+           Police FC                      v Iganga Town Council FC          1-1
+           Masindi Town Council           v Vipers SC                       0-1
+  Fri Jan 26
+           Boroboro Tigers FC Lira        v Express FC                      3-0
+  Sat Jan 27
+           Kinyara Sugar Works FC Masindi v City Lads Kampala               2-1
+           Mbale Heroes FC                v Police FC                       0-0
+           Victors FC Kampala             v Simba SC                        1-1
+  Sun Feb 11
+           KCCA FC                        v Iganga Town Council FC          2-0
+           Masaka Local Council FC        v Mbale Heroes FC                 1-0
+  Tue Feb 13
+           Victors FC Kampala             v Police FC                       1-0
+  Wed Feb 14
+           Masindi Town Council           v Simba SC                        1-2
+           City Lads Kampala              v Kanoni Mukono United FC         1-0
+           Masaka Local Council FC        v Boroboro Tigers FC Lira         1-1
+           URA SC Kampala                 v Express FC                      3-0
+  Fri Feb 16
+           Vipers SC                      v SC Villa Kampala                2-1
+           Police FC                      v Boroboro Tigers FC Lira         4-0
+  Sat Feb 17
+           Express FC                     v KCCA FC                         1-1
+           Simba SC                       v Kinyara Sugar Works FC Masindi  0-1
+           URA SC Kampala                 v Maji FC Kampala                 2-0
+  Sun Feb 18
+           Mbale Heroes FC                v Iganga Town Council FC          0-0
+  Mon Feb 19
+           Police FC                      v SC Villa Kampala                1-1
+  Tue Feb 20
+           URA SC Kampala                 v Kinyara Sugar Works FC Masindi  4-1
+           Victors FC Kampala             v Masindi Town Council            3-0
+  Wed Feb 21
+           Simba SC                       v KCCA FC                         0-2
+  Thu Feb 22
+           Kanoni Mukono United FC        v Mbale Heroes FC                 1-2
+  Fri Feb 23
+           Iganga Town Council FC         v URA SC Kampala                  0-0
+           Express FC                     v Police FC                       0-0
+  Sat Feb 24
+           Boroboro Tigers FC Lira        v KCCA FC                         0-2
+           Masaka Local Council FC        v Simba SC                        0-0
+  Sun Feb 25
+           Victors FC Kampala             v SC Villa Kampala                0-1
+  Mon Feb 26
+           URA SC Kampala                 v City Lads Kampala               1-0
+           Kanoni Mukono United FC        v Express FC                      2-1
+  Tue Feb 27
+           Police FC                      v Masindi Town Council            4-0
+           Maji FC Kampala                v Kinyara Sugar Works FC Masindi  3-1
+  Wed Feb 28
+           Vipers SC                      v URA SC Kampala                  1-3
+           SC Villa Kampala               v Masaka Local Council FC         2-0 [awarded]
+  Thu Mar 1
+           Express FC                     v Victors FC Kampala              0-0
+           Masindi Town Council           v Kanoni Mukono United FC         1-0
+  Fri Mar 2
+           Police FC                      v Simba SC                        1-0
+           Iganga Town Council FC         v City Lads Kampala               1-0
+           Kinyara Sugar Works FC Masindi v Boroboro Tigers FC Lira         2-0
+  Sat Mar 3
+           Mbale Heroes FC                v URA SC Kampala                  0-1
+  Mon Mar 5
+           Victors FC Kampala             v Vipers SC                       0-3
+           SC Villa Kampala               v Simba SC                        2-0
+  Tue Mar 6
+           Police FC                      v Kinyara Sugar Works FC Masindi  1-2
+           Maji FC Kampala                v Kanoni Mukono United FC         2-1
+  Wed Mar 7
+           KCCA FC                        v URA SC Kampala                  1-1
+  Thu Mar 8
+           Simba SC                       v Iganga Town Council FC          2-0
+  Fri Mar 9
+           Maji FC Kampala                v Express FC                      1-1
+           SC Villa Kampala               v Masindi Town Council            4-0
+  Sat Mar 10
+           Masaka Local Council FC        v KCCA FC                         1-0
+           Boroboro Tigers FC Lira        v URA SC Kampala                  0-1
+           Vipers SC                      v Police FC                       0-0
+           Mbale Heroes FC                v Victors FC Kampala              0-1
+  Mon Mar 12
+           City Lads Kampala              v Simba SC                        2-1
+           Masindi Town Council           v Maji FC Kampala                 0-0
+  Tue Mar 13
+           URA SC Kampala                 v Masaka Local Council FC         3-1
+  Sat Apr 7
+           Express FC                     v Maji FC Kampala                 0-0
+           Kanoni Mukono United FC        v City Lads Kampala               0-0
+           Masaka Local Council FC        v Victors FC Kampala              0-0
+           Iganga Town Council FC         v KCCA FC                         2-1
+           Kinyara Sugar Works FC Masindi v URA SC Kampala                  0-0
+  Sun Apr 8
+           Masindi Town Council           v URA SC Kampala                  0-0
+           Boroboro Tigers FC Lira        v SC Villa Kampala                0-0
+  Mon Apr 9
+           Police FC                      v Mbale Heroes FC                 1-0
+  Tue Apr 10
+           KCCA FC                        v City Lads Kampala               2-1
+           Express FC                     v Iganga Town Council FC          0-0
+           Masaka Local Council FC        v Maji FC Kampala                 1-0
+           Kinyara Sugar Works FC Masindi v SC Villa Kampala                0-2
+  Wed Apr 11
+           Masindi Town Council           v SC Villa Kampala                1-1
+           Vipers SC                      v Kanoni Mukono United FC         5-1
+           URA SC Kampala                 v Boroboro Tigers FC Lira         1-0
+  Thu Apr 12
+           Victors FC Kampala             v Boroboro Tigers FC Lira         2-1
+  Fri Apr 13
+           Police FC                      v Express FC                      1-0
+           Mbale Heroes FC                v Masaka Local Council FC         1-0
+  Sat Apr 14
+           Iganga Town Council FC         v Masaka Local Council FC         2-2
+           Simba SC                       v Masindi Town Council            4-0
+  Sun Apr 15
+           URA SC Kampala                 v Vipers SC                       2-1
+           Kanoni Mukono United FC        v Masindi Town Council            1-0
+  Mon Apr 16
+           City Lads Kampala              v Kinyara Sugar Works FC Masindi  0-0
+           Mbale Heroes FC                v KCCA FC                         1-0
+  Tue Apr 17
+           Police FC                      v Maji FC Kampala                 3-0
+           Masaka Local Council FC        v Kanoni Mukono United FC         0-2
+  Wed Apr 18
+           Simba SC                       v Victors FC Kampala              0-1
+           Boroboro Tigers FC Lira        v Iganga Town Council FC          0-0
+           Masindi Town Council           v Express FC                      2-2
+  Thu Apr 19
+           SC Villa Kampala               v Mbale Heroes FC                 2-0
+           Kinyara Sugar Works FC Masindi v Express FC                      0-0
+  Fri Apr 20
+           Maji FC Kampala                v Vipers SC                       0-0
+  Sat Apr 21
+           City Lads Kampala              v URA SC Kampala                  1-2
+           Boroboro Tigers FC Lira        v Masaka Local Council FC         2-0 [awarded]
+           Kanoni Mukono United FC        v Police FC                       0-2
+  Sun Apr 22
+           Victors FC Kampala             v KCCA FC                         2-1
+           Iganga Town Council FC         v SC Villa Kampala                2-1
+  Mon Apr 23
+           Simba SC                       v Vipers SC                       3-1
+  Tue Apr 24
+           Police FC                      v City Lads Kampala               1-0
+           Express FC                     v Boroboro Tigers FC Lira         1-2
+           Mbale Heroes FC                v Kinyara Sugar Works FC Masindi  1-1
+  Wed Apr 25
+           KCCA FC                        v Boroboro Tigers FC Lira         2-1
+           URA SC Kampala                 v Kanoni Mukono United FC         5-0
+           Masaka Local Council FC        v Masindi Town Council            1-1
+           Iganga Town Council FC         v Kinyara Sugar Works FC Masindi  0-0
+  Fri Apr 27
+           Victors FC Kampala             v Express FC                      1-1
+           Mbale Heroes FC                v City Lads Kampala               3-1
+  Sat Apr 28
+           Kinyara Sugar Works FC Masindi v Police FC                       1-1
+           Kanoni Mukono United FC        v Simba SC                        2-1
+  Sun Apr 29
+           Masindi Town Council           v Police FC                       0-1
+  Mon Apr 30
+           City Lads Kampala              v SC Villa Kampala                0-3
+           URA SC Kampala                 v Victors FC Kampala              3-1
+  Tue May 1
+           KCCA FC                        v Maji FC Kampala                 3-0
+           Express FC                     v Kanoni Mukono United FC         1-0
+           Mbale Heroes FC                v Boroboro Tigers FC Lira         4-0
+  Wed May 2
+           Simba SC                       v Masaka Local Council FC         0-1
+  Thu May 3
+           Vipers SC                      v Victors FC Kampala              0-0
+           URA SC Kampala                 v Iganga Town Council FC          3-0
+  Fri May 4
+           KCCA FC                        v Kanoni Mukono United FC         2-0
+           Express FC                     v City Lads Kampala               1-0
+  Sat May 5
+           SC Villa Kampala               v Maji FC Kampala                 1-1
+           Mbale Heroes FC                v Masindi Town Council            2-0
+  Sun May 6
+           Simba SC                       v URA SC Kampala                  1-0
+           Iganga Town Council FC         v Masindi Town Council            1-0
+           Boroboro Tigers FC Lira        v Vipers SC                       0-1
+  Mon May 7
+           City Lads Kampala              v Masaka Local Council FC         1-0
+  Tue May 8
+           SC Villa Kampala               v Kanoni Mukono United FC         1-0
+           Mbale Heroes FC                v Express FC                      0-0
+           Kinyara Sugar Works FC Masindi v KCCA FC                         0-1
+  Wed May 9
+           Maji FC Kampala                v URA SC Kampala                  1-2
+           Masindi Town Council           v KCCA FC                         1-2
+  Thu May 10
+           Victors FC Kampala             v City Lads Kampala               1-1
+  Fri May 11
+           Masaka Local Council FC        v SC Villa Kampala                1-1
+           Simba SC                       v Police FC                       0-1
+  Sat May 12
+           Vipers SC                      v KCCA FC                         0-2
+           Kanoni Mukono United FC        v Boroboro Tigers FC Lira         3-0
+           Iganga Town Council FC         v Mbale Heroes FC                 0-0
+  Mon May 14
+           Maji FC Kampala                v Simba SC                        0-2
+           Masindi Town Council           v Victors FC Kampala              0-4
+  Tue May 15
+           Police FC                      v Vipers SC                       1-0
+           Masaka Local Council FC        v URA SC Kampala                  1-3
+  Wed May 16
+           City Lads Kampala              v Iganga Town Council FC          2-0
+  Thu May 17
+           KCCA FC                        v Simba SC                        2-2
+  Fri May 18
+           Boroboro Tigers FC Lira        v Maji FC Kampala                 2-1
+           SC Villa Kampala               v Police FC                       2-0
+  Sat May 19
+           Kanoni Mukono United FC        v Iganga Town Council FC          3-0
+           Kinyara Sugar Works FC Masindi v Maji FC Kampala                 2-0
+  Sun May 20
+           KCCA FC                        v Masaka Local Council FC         1-1
+  Mon May 21
+           Boroboro Tigers FC Lira        v Police FC                       0-0
+           SC Villa Kampala               v Victors FC Kampala              2-1
+  Tue May 22
+           Maji FC Kampala                v Mbale Heroes FC                 2-0
+  Wed May 23
+           Vipers SC                      v Express FC                      2-1
+  Thu May 24
+           Police FC                      v Masaka Local Council FC         2-1
+  Sat May 26
+           Kanoni Mukono United FC        v Kinyara Sugar Works FC Masindi  2-1
+  Sun May 27
+           SC Villa Kampala               v Vipers SC                       0-1
+  Mon May 28
+           Maji FC Kampala                v Iganga Town Council FC          1-1
+           Masaka Local Council FC        v Kinyara Sugar Works FC Masindi  0-0
+  Thu May 31
+           Maji FC Kampala                v Victors FC Kampala              3-2
+  Fri Jun 1
+           Mbale Heroes FC                v Vipers SC                       0-2
+           Victors FC Kampala             v Mbale Heroes FC                 1-1
+  Sun Jun 3
+           Kanoni Mukono United FC        v Maji FC Kampala                 4-1
+  Mon Jun 4
+           SC Villa Kampala               v Express FC                      1-0
+           Masindi Town Council           v City Lads Kampala               2-2
+           Boroboro Tigers FC Lira        v Simba SC                        2-0 [awarded]
+  Sat Jun 9
+           Victors FC Kampala             v Kinyara Sugar Works FC Masindi  1-1
+           Masindi Town Council           v Boroboro Tigers FC Lira         0-1
+  Sun Jun 10
+           Iganga Town Council FC         v Simba SC                        0-1
+  Mon Jun 11
+           Masaka Local Council FC        v Vipers SC                       0-1
+  Tue Jun 12
+           Victors FC Kampala             v Kanoni Mukono United FC         2-1
+  Wed Jun 13
+           Simba SC                       v Mbale Heroes FC                 2-0
+  Thu Jun 14
+           City Lads Kampala              v Vipers SC                       0-1
+  Fri Jun 15
+           Maji FC Kampala                v Masindi Town Council            2-0
+  Sat Jun 16
+           Vipers SC                      v Masindi Town Council            2-0
+  Mon Jun 18
+           Victors FC Kampala             v Iganga Town Council FC          3-0
+  Tue Jun 19
+           Simba SC                       v SC Villa Kampala                0-1
+  Wed Jun 20
+           Kinyara Sugar Works FC Masindi v Masindi Town Council            3-0
+  Thu Jun 21
+           Vipers SC                      v Iganga Town Council FC          2-0
+  Fri Jun 22
+           City Lads Kampala              v Simba SC                        0-0
+  Sat Jun 23
+           URA SC Kampala                 v SC Villa Kampala                1-1
+           Boroboro Tigers FC Lira        v Kinyara Sugar Works FC Masindi  1-1
+           Police FC                      v Victors FC Kampala              0-0
+  Tue Jun 26
+           URA SC Kampala                 v Mbale Heroes FC                 2-0 [awarded]
+  Fri Jun 29
+           URA SC Kampala                 v KCCA FC                         2-0 [awarded]
+  Sat Jun 30
+           Express FC                     v Simba SC                        1-0
+  Mon Jul 2
+           Vipers SC                      v Kinyara Sugar Works FC Masindi  1-0
+  Wed Jul 4
+           KCCA FC                        v Express FC                      0-1
+  Thu Jul 5
+           Maji FC Kampala                v City Lads Kampala               0-0
+  Fri Jul 6
+           Police FC                      v URA SC Kampala                  0-1
+  Sat Jul 7
+           SC Villa Kampala               v KCCA FC                         2-1
+           Kinyara Sugar Works FC Masindi v Simba SC                        1-0
+  Wed Jul 11
+           Express FC                     v URA SC Kampala                  0-0
+           KCCA FC                        v Police FC                       2-5
+  Thu Jul 12
+           Mbale Heroes FC                v Kanoni Mukono United FC         0-2 [awarded]
+           City Lads Kampala              v Boroboro Tigers FC Lira         0-3
+  Wed Jul 18
+           Iganga Town Council FC         v Police FC                       0-1
+           Express FC                     v Masaka Local Council FC         1-0

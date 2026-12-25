@@ -1,0 +1,317 @@
+= Uganda | Premier League 2016/2017
+
+# Date       Fri Aug 19 2016 - Sat May 20 2017 (274d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tableso/oeg2017.html
+
+
+  Fri Aug 19 2016
+           BUL FC            v Proline SC         0-0
+           Express FC        v Lweza FC           2-1
+           Kirinya-Jinja SS  v URA SC Kampala     0-0
+           KCCA FC           v JMC Hippos FC      2-1
+           Onduparaka FC     v Soana FC           0-0
+           Police FC         v SC Villa Kampala   0-0
+           The Saints FC     v Sadolin Paints FC  0-0
+           Vipers SC         v Bright Stars FC    1-1
+  Tue Aug 23
+           Bright Stars FC   v Onduparaka FC      2-0
+           JMC Hippos FC     v Kirinya-Jinja SS   0-0
+           Lweza FC          v KCCA FC            0-1
+           Proline SC        v Express FC         1-1
+           Sadolin Paints FC v SC Villa Kampala   0-2
+           Soana FC          v The Saints FC      3-1
+           Vipers SC         v Police FC          4-0
+           URA SC Kampala    v BUL FC             1-1
+  Tue Sep 6
+           KCCA FC           v Soana FC           2-0
+           URA SC Kampala    v Vipers SC          1-1
+           Express FC        v Onduparaka FC      1-1
+           SC Villa Kampala  v JMC Hippos FC      1-0
+           BUL FC            v The Saints FC      0-1
+           Bright Stars FC   v Lweza FC           0-1
+           Police FC         v Proline SC         0-0
+           Kirinya-Jinja SS  v Sadolin Paints FC  0-0
+  Fri Sep 9
+           Onduparaka FC     v KCCA FC            2-1
+  Sat Sep 10
+           The Saints FC     v Express FC         1-2
+           Lweza FC          v SC Villa Kampala   0-0
+           Proline SC        v Bright Stars FC    2-2
+           Vipers SC         v BUL FC             1-0
+           Soana FC          v Kirinya-Jinja SS   1-0
+           Sadolin Paints FC v Police FC          0-1
+           JMC Hippos FC     v URA SC Kampala     1-3
+  Tue Sep 20
+           KCCA FC           v The Saints FC      1-0
+           Kirinya-Jinja SS  v Onduparaka FC      0-0
+           SC Villa Kampala  v Proline SC         3-0
+           Police FC         v Soana FC           0-3
+           Bright Stars FC   v Sadolin Paints FC  1-0
+           JMC Hippos FC     v Vipers SC          1-1
+           URA SC Kampala    v Lweza FC           2-2
+           Express FC        v BUL FC             0-1
+  Fri Sep 23
+           Vipers SC         v Express FC         0-1
+  Sat Sep 24
+           BUL FC            v KCCA FC            1-3
+           Lweza FC          v JMC Hippos FC      2-1
+           Onduparaka FC     v Police FC          2-1
+           Proline SC        v URA SC Kampala     1-1
+           Soana FC          v Bright Stars FC    0-0
+           The Saints FC     v Kirinya-Jinja SS   1-0
+  Tue Sep 27
+           Kirinya-Jinja SS  v BUL FC             0-0
+           JMC Hippos FC     v Proline SC         1-2
+           KCCA FC           v Express FC         3-1
+           Lweza FC          v Vipers SC          0-1
+           Police FC         v The Saints FC      0-1
+           SC Villa Kampala  v Soana FC           1-1
+           URA SC Kampala    v Sadolin Paints FC  1-2
+  Fri Sep 30
+           Vipers SC         v KCCA FC            2-1
+           Sadolin Paints FC v JMC Hippos FC      1-0
+  Sat Oct 1
+           Express FC        v Kirinya-Jinja SS   1-1
+           Soana FC          v URA SC Kampala     0-0
+           Proline SC        v Lweza FC           3-3
+           Onduparaka FC     v SC Villa Kampala   4-3
+           BUL FC            v Police FC          1-1
+           The Saints FC     v Bright Stars FC    1-1
+  Tue Oct 11
+           Lweza FC          v Sadolin Paints FC  1-1
+           SC Villa Kampala  v The Saints FC      2-1
+           Bright Stars FC   v BUL FC             2-1
+           Kirinya-Jinja SS  v KCCA FC            1-1
+  Fri Oct 14
+           Police FC         v Express FC         3-3
+  Sat Oct 15
+           URA SC Kampala    v Onduparaka FC      3-1
+           Proline SC        v Vipers SC          2-2
+           JMC Hippos FC     v Soana FC           0-1
+  Tue Oct 18
+           The Saints FC     v URA SC Kampala     0-2
+           Onduparaka FC     v JMC Hippos FC      1-1
+           Sadolin Paints FC v Proline SC         1-1
+           Vipers SC         v Kirinya-Jinja SS   1-0
+  Fri Oct 21
+           BUL FC            v SC Villa Kampala   0-1
+           Soana FC          v Lweza FC           2-2
+           KCCA FC           v Police FC          3-0
+  Sat Oct 22
+           Express FC        v Bright Stars FC    0-0
+  Tue Oct 25
+           URA SC Kampala    v Police FC          0-0
+           Lweza FC          v Onduparaka FC      0-0
+           Bright Stars FC   v KCCA FC            1-2
+           JMC Hippos FC     v The Saints FC      0-1
+  Fri Oct 28
+           Proline SC        v Soana FC           1-2
+           Sadolin Paints FC v Vipers SC          0-0
+  Sat Oct 29
+           SC Villa Kampala  v Express FC         3-2
+           Police FC         v Kirinya-Jinja SS   1-0
+  Tue Nov 1
+           KCCA FC           v SC Villa Kampala   3-1
+           Express FC        v URA SC Kampala     1-1
+           Onduparaka FC     v Proline SC         1-1
+           Kirinya-Jinja SS  v Bright Stars FC    1-1
+           Soana FC          v Sadolin Paints FC  1-2
+           The Saints FC     v Lweza FC           1-1
+  Wed Nov 2
+           BUL FC            v JMC Hippos FC      3-1
+  Tue Nov 15
+           Sadolin Paints FC v BUL FC             0-0
+           Onduparaka FC     v Vipers SC          1-0
+           SC Villa Kampala  v Bright Stars FC    5-3
+  Fri Dec 2
+           Bright Stars FC   v URA SC Kampala     0-0
+           Kirinya-Jinja SS  v Lweza FC           1-1
+  Sat Dec 3
+           BUL FC            v Soana FC           0-3
+           Express FC        v Sadolin Paints FC  0-0
+           KCCA FC           v Proline SC         3-2
+           Police FC         v JMC Hippos FC      3-1
+           The Saints FC     v Onduparaka FC      0-1
+           Vipers SC         v SC Villa Kampala   1-2
+  Tue Dec 6
+           Lweza FC          v Police FC          1-0
+           JMC Hippos FC     v Bright Stars FC    0-0
+           Proline SC        v Kirinya-Jinja SS   1-0
+           Onduparaka FC     v BUL FC             1-1
+           Soana FC          v Express FC         1-2
+           The Saints FC     v Vipers SC          1-1
+           URA SC Kampala    v SC Villa Kampala   2-2
+  Wed Dec 7
+           Sadolin Paints FC v KCCA FC            1-1
+  Fri Dec 9
+           JMC Hippos FC     v Express FC         0-3 [awarded]
+           Soana FC          v Vipers SC          0-1
+  Sat Dec 10
+           Bright Stars FC   v Police FC          3-0
+           Lweza FC          v BUL FC             0-0
+           Proline SC        v The Saints FC      2-2
+           Sadolin Paints FC v Onduparaka FC      0-1
+           SC Villa Kampala  v Kirinya-Jinja SS   2-0
+           URA SC Kampala    v KCCA FC            1-0
+  Tue Feb 7 2017
+           Bright Stars FC   v SC Villa Kampala   0-0
+           Vipers SC         v Lweza FC           2-0
+           Express FC        v The Saints FC      1-1
+           KCCA FC           v BUL FC             2-0
+           URA SC Kampala    v JMC Hippos FC      2-2
+           Police FC         v Sadolin Paints FC  2-0
+           Kirinya-Jinja SS  v Soana FC           1-1
+  Wed Feb 8
+           Proline SC        v Onduparaka FC      3-1
+  Sun Feb 12
+           Sadolin Paints FC v Kirinya-Jinja SS   0-2
+           JMC Hippos FC     v SC Villa Kampala   1-1
+           Lweza FC          v Bright Stars FC    1-2
+  Tue Feb 14
+           Proline SC        v Police FC          0-1
+           BUL FC            v Express FC         3-0
+           Onduparaka FC     v URA SC Kampala     2-2
+  Fri Feb 17
+           Onduparaka FC     v Kirinya-Jinja SS   1-0
+           The Saints FC     v BUL FC             2-0
+  Sat Feb 18
+           Bright Stars FC   v Soana FC           1-1
+           SC Villa Kampala  v Lweza FC           2-2
+  Fri Feb 24
+           Express FC        v Vipers SC          0-0
+           URA SC Kampala    v Proline SC         0-1
+           Soana FC          v Police FC          1-2
+  Sat Feb 25
+           KCCA FC           v Onduparaka FC      7-0
+           JMC Hippos FC     v Lweza FC           1-1
+  Sun Feb 26
+           SC Villa Kampala  v Sadolin Paints FC  1-0
+  Tue Feb 28
+           Police FC         v Onduparaka FC      0-2
+           Kirinya-Jinja SS  v The Saints FC      2-0
+           Vipers SC         v JMC Hippos FC      0-0
+           Lweza FC          v URA SC Kampala     0-2
+  Fri Mar 3
+           The Saints FC     v KCCA FC            0-1
+           BUL FC            v Vipers SC          1-2
+  Sat Mar 4
+           Proline SC        v SC Villa Kampala   0-0
+           Sadolin Paints FC v Bright Stars FC    3-0
+  Tue Mar 7
+           BUL FC            v Kirinya-Jinja SS   0-0
+           Onduparaka FC     v Bright Stars FC    0-0
+           The Saints FC     v Police FC          1-1
+           Proline SC        v JMC Hippos FC      4-2
+           Sadolin Paints FC v URA SC Kampala     0-1
+  Fri Mar 10
+           URA SC Kampala    v Soana FC           2-0
+           Lweza FC          v Proline SC         0-0
+           Police FC         v BUL FC             0-1
+           JMC Hippos FC     v Sadolin Paints FC  0-1
+  Sun Mar 12
+           SC Villa Kampala  v Onduparaka FC      4-1
+           Kirinya-Jinja SS  v Express FC         0-1
+           Bright Stars FC   v The Saints FC      1-1
+  Tue Mar 14
+           Soana FC          v JMC Hippos FC      1-1
+           Sadolin Paints FC v Lweza FC           0-0
+           Express FC        v Police FC          4-3
+           The Saints FC     v SC Villa Kampala   0-2
+           BUL FC            v Bright Stars FC    2-0
+  Tue Mar 28
+           Bright Stars FC   v Express FC         0-2
+           Soana FC          v KCCA FC            1-1
+           Vipers SC         v Proline SC         3-0
+  Fri Mar 31
+           Kirinya-Jinja SS  v Vipers SC          1-0
+           Lweza FC          v Soana FC           0-1
+           Police FC         v KCCA FC            2-2
+  Sat Apr 1
+           Proline SC        v Sadolin Paints FC  2-0
+           JMC Hippos FC     v Onduparaka FC      1-1
+           SC Villa Kampala  v BUL FC             1-0
+           URA SC Kampala    v The Saints FC      2-0
+  Tue Apr 4
+           Vipers SC         v Sadolin Paints FC  0-0
+           KCCA FC           v Bright Stars FC    2-1
+           BUL FC            v URA SC Kampala     1-2
+  Wed Apr 5
+           Onduparaka FC     v Lweza FC           1-0
+  Fri Apr 7
+           Express FC        v SC Villa Kampala   1-0
+           Kirinya-Jinja SS  v Police FC          1-0
+           The Saints FC     v JMC Hippos FC      2-1
+           Soana FC          v Proline SC         3-2
+  Tue Apr 11
+           JMC Hippos FC     v BUL FC             1-2
+           Bright Stars FC   v Kirinya-Jinja SS   0-0
+  Fri Apr 14
+           URA SC Kampala    v Express FC         1-1
+           Police FC         v Vipers SC          2-0
+           The Saints FC     v Lweza FC           0-2
+  Sat Apr 15
+           Sadolin Paints FC v Soana FC           2-3
+  Tue Apr 18
+           Police FC         v Bright Stars FC    0-0
+           Kirinya-Jinja SS  v SC Villa Kampala   1-0
+           Express FC        v JMC Hippos FC      3-0 [awarded]
+  Wed Apr 19
+           KCCA FC           v URA SC Kampala     2-2
+  Fri Apr 21
+           Vipers SC         v Soana FC           2-0
+           The Saints FC     v Proline SC         1-1
+  Sat Apr 22
+           Onduparaka FC     v Sadolin Paints FC  0-0
+           BUL FC            v Lweza FC           2-1
+           SC Villa Kampala  v KCCA FC            1-1
+  Tue Apr 25
+           KCCA FC           v Vipers SC          1-2
+  Fri Apr 28
+           Express FC        v KCCA FC            0-1
+           SC Villa Kampala  v Police FC          2-2
+  Sat Apr 29
+           Vipers SC         v URA SC Kampala     1-0
+           Soana FC          v Onduparaka FC      2-1
+  Tue May 2
+           Bright Stars FC   v Vipers SC          0-0
+           JMC Hippos FC     v KCCA FC            0-1
+           Lweza FC          v Express FC         4-2
+           Proline SC        v BUL FC             2-1
+           URA SC Kampala    v Kirinya-Jinja SS   1-1
+  Fri May 5
+           Onduparaka FC     v Express FC         2-1
+           Sadolin Paints FC v The Saints FC      0-2
+  Sat May 6
+           KCCA FC           v Kirinya-Jinja SS   5-1
+           Bright Stars FC   v Proline SC         1-1
+           Soana FC          v SC Villa Kampala   0-2
+  Tue May 9
+           Vipers SC         v Onduparaka FC      4-1
+           Kirinya-Jinja SS  v JMC Hippos FC      4-0
+           KCCA FC           v Lweza FC           2-0
+           Police FC         v URA SC Kampala     1-3
+           Express FC        v Proline SC         0-3 [awarded]
+           BUL FC            v Sadolin Paints FC  4-2
+           The Saints FC     v Soana FC           2-0
+  Tue May 16
+           SC Villa Kampala  v Vipers SC          1-0
+           Lweza FC          v Kirinya-Jinja SS   0-0
+           Soana FC          v BUL FC             1-0
+           Sadolin Paints FC v Express FC         0-1
+           Onduparaka FC     v The Saints FC      3-2
+           JMC Hippos FC     v Police FC          0-3 [awarded]
+           URA SC Kampala    v Bright Stars FC    1-0
+  Wed May 17
+           Proline SC        v KCCA FC            0-2
+  Fri May 19
+           SC Villa Kampala  v URA SC Kampala     1-0
+  Sat May 20
+           Bright Stars FC   v JMC Hippos FC      2-0
+           BUL FC            v Onduparaka FC      1-1
+           Express FC        v Soana FC           2-2
+           KCCA FC           v Sadolin Paints FC  2-1
+           Kirinya-Jinja SS  v Proline SC         2-2
+           Police FC         v Lweza FC           0-1
+           Vipers SC         v The Saints FC      2-0
