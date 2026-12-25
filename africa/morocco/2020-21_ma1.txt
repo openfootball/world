@@ -1,0 +1,404 @@
+= Morocco | Botola Pro 2020/2021
+
+# Date       Fri Dec 04 2020 - Wed Jul 28 2021 (236d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesm/maro2021.html
+
+
+▪ Matchday 1
+  Fri Dec 4 2020
+           Moghreb Athlétic de Tétouan         v Sporting Club Chabab Mohammedia      0-2
+           Maghreb Association Sportive de Fès v FAR Rabat                            2-1
+  Sat Dec 5
+           RCA Zemamra                         v RS Berkane                           0-2
+           Rapide Oued Zem                     v Mouloudia Club Oujda                 1-1
+           Olympique Club de Safi              v Difaâ Hassani El Jadidi              4-3
+  Sun Dec 6
+           Hassania Union Sport Agadir         v Ittihad Tanger                       0-1
+           WAC Casablanca                      v CAY Berrechid                        2-0
+           FUS Rabat                           v Raja de Casablanca                   3-3
+
+▪ Matchday 2
+  Tue Dec 8
+           RS Berkane                          v Maghreb Association Sportive de Fès  1-1
+           FAR Rabat                           v Moghreb Athlétic de Tétouan          2-3
+           Sporting Club Chabab Mohammedia     v RCA Zemamra                          1-0
+  Wed Dec 9
+           Difaâ Hassani El Jadidi             v WAC Casablanca                       0-1
+           CAY Berrechid                       v Hassania Union Sport Agadir          0-0
+           Ittihad Tanger                      v Olympique Club de Safi               1-0
+  Thu Dec 10
+           Mouloudia Club Oujda                v FUS Rabat                            0-1
+           Raja de Casablanca                  v Rapide Oued Zem                      3-2
+
+▪ Matchday 3
+  Fri Dec 11
+           RCA Zemamra                         v FAR Rabat                            0-2
+  Sat Dec 12
+           Maghreb Association Sportive de Fès v CAY Berrechid                        1-1
+           Olympique Club de Safi              v WAC Casablanca                       2-1
+           Hassania Union Sport Agadir         v Sporting Club Chabab Mohammedia      0-0
+  Sun Dec 13
+           Rapide Oued Zem                     v RS Berkane                           1-3
+           Moghreb Athlétic de Tétouan         v Difaâ Hassani El Jadidi              2-2
+           Raja de Casablanca                  v Mouloudia Club Oujda                 3-0
+           FUS Rabat                           v Ittihad Tanger                       0-1
+
+▪ Matchday 4
+  Sat Dec 19
+           CAY Berrechid                       v Olympique Club de Safi               0-0
+           WAC Casablanca                      v Hassania Union Sport Agadir          3-0
+           Sporting Club Chabab Mohammedia     v Rapide Oued Zem                      0-0
+           RS Berkane                          v Raja de Casablanca                   0-1
+  Sun Dec 20
+           FAR Rabat                           v FUS Rabat                            0-0
+           Mouloudia Club Oujda                v RCA Zemamra                          1-2
+           Ittihad Tanger                      v Moghreb Athlétic de Tétouan          1-1
+           Difaâ Hassani El Jadidi             v Maghreb Association Sportive de Fès  1-2
+
+▪ Matchday 5
+  Fri Dec 25
+           Moghreb Athlétic de Tétouan         v CAY Berrechid                        0-0
+           FUS Rabat                           v Difaâ Hassani El Jadidi              1-1
+  Sat Dec 26
+           Rapide Oued Zem                     v FAR Rabat                            0-0
+           Raja de Casablanca                  v Sporting Club Chabab Mohammedia      1-0
+           Maghreb Association Sportive de Fès v WAC Casablanca                       0-1
+  Sun Dec 27
+           RCA Zemamra                         v Ittihad Tanger                       4-1
+           Hassania Union Sport Agadir         v Olympique Club de Safi               2-0
+           Mouloudia Club Oujda                v RS Berkane                           0-1
+
+▪ Matchday 6
+  Sat Feb 13 2021
+           Hassania Union Sport Agadir         v Moghreb Athlétic de Tétouan          1-1
+           Ittihad Tanger                      v Rapide Oued Zem                      0-1
+           Difaâ Hassani El Jadidi             v RCA Zemamra                          1-0
+  Sun Feb 14
+           Sporting Club Chabab Mohammedia     v Mouloudia Club Oujda                 0-1
+           Olympique Club de Safi              v Maghreb Association Sportive de Fès  1-1
+           CAY Berrechid                       v RS Berkane                           1-0
+  Tue Feb 16
+           WAC Casablanca                      v FUS Rabat                            3-2
+  Wed Feb 17
+           FAR Rabat                           v Raja de Casablanca                   1-1
+
+▪ Matchday 7
+  Fri Feb 19
+           RCA Zemamra                         v WAC Casablanca                       1-2
+  Sat Feb 20
+           Moghreb Athlétic de Tétouan         v Olympique Club de Safi               1-3
+           FUS Rabat                           v CAY Berrechid                        1-2
+           Mouloudia Club Oujda                v FAR Rabat                            1-2
+  Sun Feb 21
+           RS Berkane                          v Sporting Club Chabab Mohammedia      1-1
+           Rapide Oued Zem                     v Difaâ Hassani El Jadidi              0-2
+           Maghreb Association Sportive de Fès v Hassania Union Sport Agadir          0-0
+  Thu Feb 25
+           Raja de Casablanca                  v Ittihad Tanger                       2-0
+
+▪ Matchday 8
+  Fri Feb 26
+           FAR Rabat                           v Sporting Club Chabab Mohammedia      1-1
+           Maghreb Association Sportive de Fès v Moghreb Athlétic de Tétouan          0-0
+  Sat Feb 27
+           Hassania Union Sport Agadir         v RCA Zemamra                          1-0
+           CAY Berrechid                       v Rapide Oued Zem                      1-1
+  Sun Feb 28
+           Olympique Club de Safi              v FUS Rabat                            0-1
+           Ittihad Tanger                      v Mouloudia Club Oujda                 1-2
+           Difaâ Hassani El Jadidi             v Raja de Casablanca                   0-0
+  Sun May 2
+           WAC Casablanca                      v RS Berkane                           4-0
+
+▪ Matchday 9
+  Sat Mar 6
+           RS Berkane                          v FAR Rabat                            1-2
+  Sun Mar 7
+           Raja de Casablanca                  v CAY Berrechid                        1-1
+  Thu Mar 11
+           Moghreb Athlétic de Tétouan         v WAC Casablanca                       2-2
+  Sat Mar 13
+           RCA Zemamra                         v Olympique Club de Safi               1-2
+           FUS Rabat                           v Hassania Union Sport Agadir          0-0
+  Sun Mar 14
+           Mouloudia Club Oujda                v Difaâ Hassani El Jadidi              4-0
+           Sporting Club Chabab Mohammedia     v Ittihad Tanger                       1-2
+           Rapide Oued Zem                     v Maghreb Association Sportive de Fès  0-0
+
+▪ Matchday 10
+  Sun Mar 21
+           Olympique Club de Safi              v RS Berkane                           0-0
+           WAC Casablanca                      v Raja de Casablanca                   2-0
+  Fri Apr 2
+           Ittihad Tanger                      v FAR Rabat                            1-2
+           Hassania Union Sport Agadir         v Rapide Oued Zem                      3-1
+  Sat Apr 3
+           Moghreb Athlétic de Tétouan         v RCA Zemamra                          3-0
+           Difaâ Hassani El Jadidi             v Sporting Club Chabab Mohammedia      0-0
+           CAY Berrechid                       v Mouloudia Club Oujda                 0-1
+  Sun Apr 4
+           Maghreb Association Sportive de Fès v FUS Rabat                            1-1
+
+▪ Matchday 11
+  Wed Apr 7
+           RS Berkane                          v Ittihad Tanger                       1-2
+           Raja de Casablanca                  v Hassania Union Sport Agadir          0-1
+           Rapide Oued Zem                     v WAC Casablanca                       0-1
+  Fri Apr 9
+           FAR Rabat                           v Difaâ Hassani El Jadidi              1-0
+  Sat Apr 10
+           Mouloudia Club Oujda                v Maghreb Association Sportive de Fès  3-0
+  Sun Apr 11
+           RCA Zemamra                         v CAY Berrechid                        0-0
+           Sporting Club Chabab Mohammedia     v Olympique Club de Safi               3-0
+           FUS Rabat                           v Moghreb Athlétic de Tétouan          2-1
+
+▪ Matchday 12
+  Thu Apr 15
+           WAC Casablanca                      v Mouloudia Club Oujda                 1-1
+  Fri Apr 16
+           Hassania Union Sport Agadir         v RS Berkane                           1-2
+           Moghreb Athlétic de Tétouan         v Raja de Casablanca                   2-3
+  Sat Apr 17
+           Olympique Club de Safi              v Rapide Oued Zem                      2-1
+           FUS Rabat                           v RCA Zemamra                          1-2
+  Sun Apr 18
+           CAY Berrechid                       v FAR Rabat                            1-1
+           Maghreb Association Sportive de Fès v Sporting Club Chabab Mohammedia      1-1
+           Difaâ Hassani El Jadidi             v Ittihad Tanger                       0-0
+
+▪ Matchday 13
+  Fri Apr 23
+           FAR Rabat                           v Hassania Union Sport Agadir          0-2
+           RCA Zemamra                         v Maghreb Association Sportive de Fès  1-1
+  Sat Apr 24
+           Rapide Oued Zem                     v FUS Rabat                            2-1
+           Mouloudia Club Oujda                v Moghreb Athlétic de Tétouan          1-2
+           Sporting Club Chabab Mohammedia     v CAY Berrechid                        0-1
+  Sun Apr 25
+           Ittihad Tanger                      v WAC Casablanca                       3-2
+           Raja de Casablanca                  v Olympique Club de Safi               2-0
+           RS Berkane                          v Difaâ Hassani El Jadidi              2-0
+
+▪ Matchday 14
+  Thu Apr 29
+           WAC Casablanca                      v Sporting Club Chabab Mohammedia      1-1
+  Fri Apr 30
+           Hassania Union Sport Agadir         v Mouloudia Club Oujda                 1-0
+  Sat May 1
+           CAY Berrechid                       v Difaâ Hassani El Jadidi              0-1
+           Olympique Club de Safi              v FAR Rabat                            0-3
+           Maghreb Association Sportive de Fès v Ittihad Tanger                       2-1
+  Sun May 2
+           Moghreb Athlétic de Tétouan         v Rapide Oued Zem                      1-1
+           RCA Zemamra                         v Raja de Casablanca                   1-1
+  Wed May 5
+           FUS Rabat                           v RS Berkane                           3-1
+
+▪ Matchday 15
+  Fri May 7
+           Ittihad Tanger                      v CAY Berrechid                        2-0
+  Sat May 8
+           Rapide Oued Zem                     v RCA Zemamra                          3-2
+           Mouloudia Club Oujda                v Olympique Club de Safi               3-2
+           Sporting Club Chabab Mohammedia     v FUS Rabat                            0-0
+           Difaâ Hassani El Jadidi             v Hassania Union Sport Agadir          1-0
+  Sun May 9
+           Raja de Casablanca                  v Maghreb Association Sportive de Fès  1-0
+           RS Berkane                          v Moghreb Athlétic de Tétouan          1-1
+           FAR Rabat                           v WAC Casablanca                       0-0
+
+▪ Matchday 16
+  Tue May 11
+           Ittihad Tanger                      v Hassania Union Sport Agadir          1-1
+           Mouloudia Club Oujda                v Rapide Oued Zem                      0-0
+           Difaâ Hassani El Jadidi             v Olympique Club de Safi               0-1
+  Wed May 12
+           Raja de Casablanca                  v FUS Rabat                            1-1
+           Sporting Club Chabab Mohammedia     v Moghreb Athlétic de Tétouan          0-0
+           FAR Rabat                           v Maghreb Association Sportive de Fès  3-2
+           RS Berkane                          v RCA Zemamra                          2-0
+  Thu Jun 3
+           CAY Berrechid                       v WAC Casablanca                       0-1
+
+▪ Matchday 17
+  Sat May 15
+           Olympique Club de Safi              v Ittihad Tanger                       1-1
+           RCA Zemamra                         v Sporting Club Chabab Mohammedia      1-1
+           Moghreb Athlétic de Tétouan         v FAR Rabat                            0-0
+  Sun May 16
+           FUS Rabat                           v Mouloudia Club Oujda                 0-3
+           Maghreb Association Sportive de Fès v RS Berkane                           2-0
+           Hassania Union Sport Agadir         v CAY Berrechid                        2-1
+  Thu Jun 3
+           Rapide Oued Zem                     v Raja de Casablanca                   0-2
+  Wed Jun 9
+           WAC Casablanca                      v Difaâ Hassani El Jadidi              4-2
+
+▪ Matchday 18
+  Tue May 18
+           Difaâ Hassani El Jadidi             v Moghreb Athlétic de Tétouan          2-2
+           WAC Casablanca                      v Olympique Club de Safi               3-1
+  Wed May 19
+           CAY Berrechid                       v Maghreb Association Sportive de Fès  1-1
+           Sporting Club Chabab Mohammedia     v Hassania Union Sport Agadir          0-0
+           RS Berkane                          v Rapide Oued Zem                      0-0
+  Thu May 20
+           Ittihad Tanger                      v FUS Rabat                            1-2
+           Mouloudia Club Oujda                v Raja de Casablanca                   0-2
+           FAR Rabat                           v RCA Zemamra                          2-1
+
+▪ Matchday 19
+  Sat May 22
+           Maghreb Association Sportive de Fès v Difaâ Hassani El Jadidi              1-3
+           Rapide Oued Zem                     v Sporting Club Chabab Mohammedia      3-2
+           Olympique Club de Safi              v CAY Berrechid                        1-1
+  Sun May 23
+           FUS Rabat                           v FAR Rabat                            2-1
+           RCA Zemamra                         v Mouloudia Club Oujda                 3-4
+           Moghreb Athlétic de Tétouan         v Ittihad Tanger                       1-0
+  Sun Jun 13
+           Hassania Union Sport Agadir         v WAC Casablanca                       3-5
+           Raja de Casablanca                  v RS Berkane                           0-1
+
+▪ Matchday 20
+  Tue May 25
+           Olympique Club de Safi              v Hassania Union Sport Agadir          1-0
+  Wed May 26
+           WAC Casablanca                      v Maghreb Association Sportive de Fès  2-0
+           Ittihad Tanger                      v RCA Zemamra                          2-0
+           Difaâ Hassani El Jadidi             v FUS Rabat                            3-1
+           FAR Rabat                           v Rapide Oued Zem                      1-1
+  Thu May 27
+           CAY Berrechid                       v Moghreb Athlétic de Tétouan          0-3
+           Sporting Club Chabab Mohammedia     v Raja de Casablanca                   1-2
+  Thu Jun 3
+           RS Berkane                          v Mouloudia Club Oujda                 3-1
+
+▪ Matchday 21
+  Sat May 29
+           RCA Zemamra                         v Difaâ Hassani El Jadidi              1-0
+           Maghreb Association Sportive de Fès v Olympique Club de Safi               1-2
+           Rapide Oued Zem                     v Ittihad Tanger                       1-2
+  Sun May 30
+           Mouloudia Club Oujda                v Sporting Club Chabab Mohammedia      3-2
+           FUS Rabat                           v WAC Casablanca                       0-0
+           Raja de Casablanca                  v FAR Rabat                            3-2
+           Moghreb Athlétic de Tétouan         v Hassania Union Sport Agadir          2-1
+  Wed Jun 9
+           RS Berkane                          v CAY Berrechid                        1-1
+
+▪ Matchday 22
+  Wed Jun 16
+           WAC Casablanca                      v RCA Zemamra                          0-0
+           Ittihad Tanger                      v Raja de Casablanca                   0-3
+  Sat Jun 19
+           FAR Rabat                           v Mouloudia Club Oujda                 1-0
+           Olympique Club de Safi              v Moghreb Athlétic de Tétouan          0-0
+           Sporting Club Chabab Mohammedia     v RS Berkane                           2-0
+  Sun Jun 20
+           Difaâ Hassani El Jadidi             v Rapide Oued Zem                      1-1
+           CAY Berrechid                       v FUS Rabat                            2-1
+           Hassania Union Sport Agadir         v Maghreb Association Sportive de Fès  1-1
+
+▪ Matchday 23
+  Tue Jun 22
+           RS Berkane                          v WAC Casablanca                       0-2
+  Thu Jun 24
+           Raja de Casablanca                  v Difaâ Hassani El Jadidi              2-0
+  Sat Jun 26
+           Moghreb Athlétic de Tétouan         v Maghreb Association Sportive de Fès  0-0
+           Mouloudia Club Oujda                v Ittihad Tanger                       0-0
+           Rapide Oued Zem                     v CAY Berrechid                        2-0
+  Sun Jun 27
+           RCA Zemamra                         v Hassania Union Sport Agadir          1-0
+           Sporting Club Chabab Mohammedia     v FAR Rabat                            0-2
+           FUS Rabat                           v Olympique Club de Safi               2-1
+
+▪ Matchday 24
+  Tue Jun 29
+           Difaâ Hassani El Jadidi             v Mouloudia Club Oujda                 2-2
+           Maghreb Association Sportive de Fès v Rapide Oued Zem                      2-1
+  Wed Jun 30
+           Hassania Union Sport Agadir         v FUS Rabat                            0-0
+           WAC Casablanca                      v Moghreb Athlétic de Tétouan          4-2
+           CAY Berrechid                       v Raja de Casablanca                   1-0
+  Thu Jul 1
+           FAR Rabat                           v RS Berkane                           3-1
+           Ittihad Tanger                      v Sporting Club Chabab Mohammedia      0-1
+           Olympique Club de Safi              v RCA Zemamra                          2-2
+
+▪ Matchday 25
+  Sat Jul 3
+           FUS Rabat                           v Maghreb Association Sportive de Fès  0-1
+           Mouloudia Club Oujda                v CAY Berrechid                        3-1
+           Rapide Oued Zem                     v Hassania Union Sport Agadir          0-1
+           Raja de Casablanca                  v WAC Casablanca                       1-2
+  Sun Jul 4
+           RCA Zemamra                         v Moghreb Athlétic de Tétouan          3-0
+           FAR Rabat                           v Ittihad Tanger                       2-1
+           Sporting Club Chabab Mohammedia     v Difaâ Hassani El Jadidi              2-0
+           RS Berkane                          v Olympique Club de Safi               3-0
+
+▪ Matchday 26
+  Tue Jul 6
+           Hassania Union Sport Agadir         v Raja de Casablanca                   0-0
+           Maghreb Association Sportive de Fès v Mouloudia Club Oujda                 2-1
+  Wed Jul 7
+           CAY Berrechid                       v RCA Zemamra                          1-1
+           Olympique Club de Safi              v Sporting Club Chabab Mohammedia      1-1
+           WAC Casablanca                      v Rapide Oued Zem                      2-0
+  Thu Jul 8
+           Moghreb Athlétic de Tétouan         v FUS Rabat                            2-2
+           Difaâ Hassani El Jadidi             v FAR Rabat                            1-0
+           Ittihad Tanger                      v RS Berkane                           0-2
+
+▪ Matchday 27
+  Tue Jul 13
+           RCA Zemamra                         v FUS Rabat                            1-0
+           FAR Rabat                           v CAY Berrechid                        3-2
+           RS Berkane                          v Hassania Union Sport Agadir          1-0
+           Rapide Oued Zem                     v Olympique Club de Safi               2-1
+  Wed Jul 14
+           Raja de Casablanca                  v Moghreb Athlétic de Tétouan          4-1
+           Ittihad Tanger                      v Difaâ Hassani El Jadidi              0-1
+           Mouloudia Club Oujda                v WAC Casablanca                       0-2
+           Sporting Club Chabab Mohammedia     v Maghreb Association Sportive de Fès  1-1
+
+▪ Matchday 28
+  Sat Jul 17
+           Olympique Club de Safi              v Raja de Casablanca                   2-2
+           Hassania Union Sport Agadir         v FAR Rabat                            0-1
+           Moghreb Athlétic de Tétouan         v Mouloudia Club Oujda                 0-1
+  Sun Jul 18
+           WAC Casablanca                      v Ittihad Tanger                       2-4
+           FUS Rabat                           v Rapide Oued Zem                      0-0
+           Maghreb Association Sportive de Fès v RCA Zemamra                          2-2
+           CAY Berrechid                       v Sporting Club Chabab Mohammedia      0-1
+           Difaâ Hassani El Jadidi             v RS Berkane                           3-1
+
+▪ Matchday 29
+  Fri Jul 23
+           Difaâ Hassani El Jadidi             v CAY Berrechid                        2-3
+           Rapide Oued Zem                     v Moghreb Athlétic de Tétouan          2-1
+           Raja de Casablanca                  v RCA Zemamra                          1-0
+           RS Berkane                          v FUS Rabat                            3-2
+  Sat Jul 24
+           Sporting Club Chabab Mohammedia     v WAC Casablanca                       1-1
+           Mouloudia Club Oujda                v Hassania Union Sport Agadir          1-0
+           FAR Rabat                           v Olympique Club de Safi               0-0
+           Ittihad Tanger                      v Maghreb Association Sportive de Fès  0-0
+
+▪ Matchday 30
+  Tue Jul 27
+           CAY Berrechid                       v Ittihad Tanger                       1-0
+           RCA Zemamra                         v Rapide Oued Zem                      1-1
+           FUS Rabat                           v Sporting Club Chabab Mohammedia      2-0
+           Moghreb Athlétic de Tétouan         v RS Berkane                           2-3
+  Wed Jul 28
+           Maghreb Association Sportive de Fès v Raja de Casablanca                   2-3
+           WAC Casablanca                      v FAR Rabat                            2-0
+           Olympique Club de Safi              v Mouloudia Club Oujda                 0-0
+           Hassania Union Sport Agadir         v Difaâ Hassani El Jadidi              2-0
