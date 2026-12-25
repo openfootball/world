@@ -1,0 +1,327 @@
+= Mauritania | Ligue 1 2019/2020
+
+# Date       Fri Aug 30 2019 - Wed Oct 28 2020 (425d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesm/maur2020.html
+
+
+▪ Matchday 1
+  Fri Aug 30 2019
+           AS Garde Nationale Nouakchott v ASC Kédia Zouérat              1-2
+  Sat Aug 31
+           ASC SNIM Nouadhibou           v FC Sahel                       2-1
+           ASC Tidjikja                  v Kaédi FC                       1-0
+           ASAC Concorde                 v FC Ksar                        3-1
+  Sun Sep 1
+           Nouakchott King's             v ASC Corpus Police Nouakchott   1-1
+           JAHE El Mina                  v ASC Trarza Nadi Sporting       0-2
+  Mon Feb 10 2020
+           ASC Tevragh-Zeïna Nouakchott  v FC Nouadhibou ASJN             0-1
+
+▪ Matchday 2
+  Wed Sep 11 2019
+           ASAC Concorde                 v ASC Trarza Nadi Sporting       2-1
+           ASC Tidjikja                  v FC Sahel                       3-2
+           AS Garde Nationale Nouakchott v FC Nouadhibou ASJN             0-1
+  Thu Sep 12
+           Kaédi FC                      v FC Ksar                        2-0
+           ASC SNIM Nouadhibou           v Nouakchott King's              1-1
+           JAHE El Mina                  v ASC Kédia Zouérat              0-1
+           ASC Corpus Police Nouakchott  v ASC Tevragh-Zeïna Nouakchott   0-1
+
+▪ Matchday 3
+  Mon Sep 16
+           FC Sahel                      v ASAC Concorde                  0-0
+           ASC Tevragh-Zeïna Nouakchott  v AS Garde Nationale Nouakchott  2-1
+  Tue Sep 17
+           ASC Kédia Zouérat             v ASC Corpus Police Nouakchott   0-0
+           ASC SNIM Nouadhibou           v ASC Trarza Nadi Sporting       3-1
+           FC Ksar                       v ASC Tidjikja                   0-4
+           Nouakchott King's             v JAHE El Mina                   1-1
+  Sun Feb 23 2020
+           FC Nouadhibou ASJN            v Kaédi FC                       0-0
+
+▪ Matchday 4
+  Tue Sep 24 2019
+           Kaédi FC                      v ASC Corpus Police Nouakchott   2-0
+           ASC Kédia Zouérat             v ASC Trarza Nadi Sporting       0-1
+           ASC Tidjikja                  v JAHE El Mina                   3-0
+           FC Ksar                       v AS Garde Nationale Nouakchott  0-4
+  Sun Dec 8
+           FC Sahel                      v ASC Tevragh-Zeïna Nouakchott   0-1
+           ASAC Concorde                 v ASC SNIM Nouadhibou            2-0
+  Thu Dec 19
+           Nouakchott King's             v FC Nouadhibou ASJN             2-1
+
+▪ Matchday 5
+  Sat Oct 5
+           ASC Kédia Zouérat             v FC Sahel                       2-0
+           ASC Corpus Police Nouakchott  v ASC Tidjikja                   0-2
+  Sun Oct 6
+           Nouakchott King's             v ASC Trarza Nadi Sporting       4-0
+           AS Garde Nationale Nouakchott v Kaédi FC                       1-1
+  Mon Oct 28
+           JAHE El Mina                  v ASAC Concorde                  0-6
+           ASC Tevragh-Zeïna Nouakchott  v FC Ksar                        2-0
+  Tue Mar 3 2020
+           FC Nouadhibou ASJN            v ASC SNIM Nouadhibou            2-0
+
+▪ Matchday 6
+  Thu Oct 17 2019
+           ASC SNIM Nouadhibou           v JAHE El Mina                   1-1
+  Fri Oct 18
+           FC Sahel                      v Nouakchott King's              1-1
+           FC Ksar                       v ASC Kédia Zouérat              0-3
+           ASC Tidjikja                  v AS Garde Nationale Nouakchott  1-1
+  Sat Dec 21
+           Kaédi FC                      v ASC Tevragh-Zeïna Nouakchott   2-2
+  Mon Dec 23
+           FC Nouadhibou ASJN            v ASC Trarza Nadi Sporting       4-1
+           ASAC Concorde                 v ASC Corpus Police Nouakchott   0-2
+
+▪ Matchday 7
+  Sun Sep 15
+           JAHE El Mina                  v FC Nouadhibou ASJN             1-2
+  Wed Oct 23
+           Nouakchott King's             v FC Ksar                        0-0
+  Thu Oct 24
+           FC Sahel                      v ASC Trarza Nadi Sporting       1-0
+           ASC Kédia Zouérat             v Kaédi FC                       0-0
+           ASC Corpus Police Nouakchott  v ASC SNIM Nouadhibou            0-2
+           AS Garde Nationale Nouakchott v ASAC Concorde                  0-1
+           ASC Tevragh-Zeïna Nouakchott  v ASC Tidjikja                   3-1
+
+▪ Matchday 8
+  Fri Sep 20
+           FC Sahel                      v FC Nouadhibou ASJN             0-2
+  Sat Nov 2
+           ASC SNIM Nouadhibou           v AS Garde Nationale Nouakchott  0-1
+           Kaédi FC                      v Nouakchott King's              0-1
+           FC Ksar                       v ASC Trarza Nadi Sporting       0-0
+           ASC Corpus Police Nouakchott  v JAHE El Mina                   0-0
+  Sun Nov 3
+           ASC Tidjikja                  v ASC Kédia Zouérat              1-2
+           ASAC Concorde                 v ASC Tevragh-Zeïna Nouakchott   0-2
+
+▪ Matchday 9
+  Fri Nov 8
+           ASC Tevragh-Zeïna Nouakchott  v ASC SNIM Nouadhibou            0-0
+  Sat Nov 9
+           ASC Kédia Zouérat             v ASAC Concorde                  3-1
+           Kaédi FC                      v ASC Trarza Nadi Sporting       1-2
+           AS Garde Nationale Nouakchott v JAHE El Mina                   2-0
+           Nouakchott King's             v ASC Tidjikja                   2-1
+  Sun Nov 10
+           FC Sahel                      v FC Ksar                        2-0
+           FC Nouadhibou ASJN            v ASC Corpus Police Nouakchott   2-3
+
+▪ Matchday 10
+  Thu Nov 21
+           FC Nouadhibou ASJN            v FC Ksar                        3-0
+  Fri Nov 22
+           ASAC Concorde                 v Nouakchott King's              0-4
+           ASC Corpus Police Nouakchott  v AS Garde Nationale Nouakchott  1-0
+  Sat Nov 23
+           Kaédi FC                      v FC Sahel                       3-0
+  Sun Nov 24
+           ASC SNIM Nouadhibou           v ASC Kédia Zouérat              0-1
+           ASC Tidjikja                  v ASC Trarza Nadi Sporting       1-2
+           JAHE El Mina                  v ASC Tevragh-Zeïna Nouakchott   1-2
+
+▪ Matchday 11
+  Sun Dec 1
+           FC Sahel                      v ASC Corpus Police Nouakchott   0-1
+  Mon Dec 2
+           ASC SNIM Nouadhibou           v Kaédi FC                       3-0
+           AS Garde Nationale Nouakchott v ASC Trarza Nadi Sporting       0-3
+           ASC Tidjikja                  v ASAC Concorde                  0-3
+  Tue Dec 3
+           ASC Tevragh-Zeïna Nouakchott  v Nouakchott King's              2-0
+           JAHE El Mina                  v FC Ksar                        2-1
+  Wed Dec 4
+           FC Nouadhibou ASJN            v ASC Kédia Zouérat              2-1
+
+▪ Matchday 12
+  Fri Dec 13
+           AS Garde Nationale Nouakchott v FC Sahel                       0-1
+  Sat Dec 14
+           Kaédi FC                      v JAHE El Mina                   6-2
+           ASC Kédia Zouérat             v Nouakchott King's              1-0
+           ASC Corpus Police Nouakchott  v FC Ksar                        1-1
+           ASC Tidjikja                  v ASC SNIM Nouadhibou            2-0
+  Sun Dec 15
+           ASC Tevragh-Zeïna Nouakchott  v ASC Trarza Nadi Sporting       1-1
+           ASAC Concorde                 v FC Nouadhibou ASJN             2-0
+
+▪ Matchday 13
+  Tue Dec 31
+           ASC SNIM Nouadhibou           v FC Ksar                        0-0
+           ASC Corpus Police Nouakchott  v ASC Trarza Nadi Sporting       2-1
+  Wed Jan 1 2020
+           FC Sahel                      v JAHE El Mina                   1-0
+           ASC Tevragh-Zeïna Nouakchott  v ASC Kédia Zouérat              1-0
+           ASAC Concorde                 v Kaédi FC                       1-0
+  Thu Jan 2
+           AS Garde Nationale Nouakchott v Nouakchott King's              1-1
+  Sat Jan 4
+           ASC Tidjikja                  v FC Nouadhibou ASJN             1-0
+
+▪ Matchday 14
+  Sat Oct 19 2019
+           FC Nouadhibou ASJN            v ASC Tevragh-Zeïna Nouakchott   2-1
+  Sat Jan 25 2020
+           ASC Kédia Zouérat             v AS Garde Nationale Nouakchott  0-0
+           Kaédi FC                      v ASC Tidjikja                   1-1
+           FC Ksar                       v ASAC Concorde                  0-2
+  Sun Jan 26
+           ASC Trarza Nadi Sporting      v JAHE El Mina                   0-0
+           ASC Corpus Police Nouakchott  v Nouakchott King's              3-1
+  Mon Jan 27
+           FC Sahel                      v ASC SNIM Nouadhibou            2-0
+
+▪ Matchday 15
+  Tue Feb 4
+           ASC Kédia Zouérat             v JAHE El Mina                   1-0
+           ASC Trarza Nadi Sporting      v ASAC Concorde                  0-1
+           FC Sahel                      v ASC Tidjikja                   1-6
+  Wed Feb 5
+           FC Ksar                       v Kaédi FC                       0-1
+           Nouakchott King's             v ASC SNIM Nouadhibou            0-0
+  Thu Feb 6
+           ASC Tevragh-Zeïna Nouakchott  v ASC Corpus Police Nouakchott   0-0
+           FC Nouadhibou ASJN            v AS Garde Nationale Nouakchott  2-0
+
+▪ Matchday 16
+  Tue Feb 11
+           JAHE El Mina                  v Nouakchott King's              2-3
+           ASAC Concorde                 v FC Sahel                       2-2
+  Wed Feb 12
+           ASC Corpus Police Nouakchott  v ASC Kédia Zouérat              0-0
+           ASC Trarza Nadi Sporting      v ASC SNIM Nouadhibou            0-2
+  Thu Feb 13
+           ASC Tidjikja                  v FC Ksar                        0-0
+  Fri Feb 14
+           AS Garde Nationale Nouakchott v ASC Tevragh-Zeïna Nouakchott   0-1
+  Sat Feb 15
+           Kaédi FC                      v FC Nouadhibou ASJN             1-1
+
+▪ Matchday 17
+  Mon Feb 17
+           ASC Trarza Nadi Sporting      v ASC Kédia Zouérat              0-1
+           JAHE El Mina                  v ASC Tidjikja                   2-1
+  Tue Feb 18
+           AS Garde Nationale Nouakchott v FC Ksar                        1-0
+           ASC SNIM Nouadhibou           v ASAC Concorde                  0-0
+           ASC Tevragh-Zeïna Nouakchott  v FC Sahel                       1-0
+  Wed Feb 19
+           ASC Corpus Police Nouakchott  v Kaédi FC                       1-1
+           FC Nouadhibou ASJN            v Nouakchott King's              2-1
+
+▪ Matchday 18
+  Wed Feb 26
+           ASC Tidjikja                  v ASC Corpus Police Nouakchott   1-2
+           FC Sahel                      v ASC Kédia Zouérat              1-1
+  Thu Feb 27
+           ASC Trarza Nadi Sporting      v Nouakchott King's              1-2
+           ASAC Concorde                 v JAHE El Mina                   2-0
+  Fri Feb 28
+           Kaédi FC                      v AS Garde Nationale Nouakchott  3-2
+           FC Ksar                       v ASC Tevragh-Zeïna Nouakchott   1-1
+           ASC SNIM Nouadhibou           v FC Nouadhibou ASJN             0-2
+
+▪ Matchday 19
+  Mon Mar 9
+           ASC Corpus Police Nouakchott  v ASAC Concorde                  0-0
+  Tue Mar 10
+           AS Garde Nationale Nouakchott v ASC Tidjikja                   2-1
+           ASC Tevragh-Zeïna Nouakchott  v Kaédi FC                       2-1
+  Wed Mar 11
+           ASC Trarza Nadi Sporting      v FC Nouadhibou ASJN             0-1
+           ASC Kédia Zouérat             v FC Ksar                        1-1
+           JAHE El Mina                  v ASC SNIM Nouadhibou            0-2
+           Nouakchott King's             v FC Sahel                       3-0
+
+▪ Matchday 20
+  Fri Sep 4
+           FC Ksar                       v Nouakchott King's              0-1
+           ASC Tidjikja                  v ASC Tevragh-Zeïna Nouakchott   1-0
+  Sat Sep 5
+           ASC Trarza Nadi Sporting      v FC Sahel                       2-0
+           Kaédi FC                      v ASC Kédia Zouérat              0-1
+           ASAC Concorde                 v AS Garde Nationale Nouakchott  1-1
+  Sun Sep 6
+           FC Nouadhibou ASJN            v JAHE El Mina                   3-0 [awarded]
+           ASC SNIM Nouadhibou           v ASC Corpus Police Nouakchott   0-1
+
+▪ Matchday 21
+  Fri Sep 11
+           ASC Corpus Police Nouakchott  v JAHE El Mina                   2-1
+           FC Nouadhibou ASJN            v FC Sahel                       3-0
+  Sat Sep 12
+           ASC Kédia Zouérat             v ASC Tidjikja                   0-0
+           ASC Trarza Nadi Sporting      v FC Ksar                        1-0
+           ASC Tevragh-Zeïna Nouakchott  v ASAC Concorde                  0-0
+  Sun Sep 13
+           AS Garde Nationale Nouakchott v ASC SNIM Nouadhibou            0-1
+           Nouakchott King's             v Kaédi FC                       0-1
+
+▪ Matchday 22
+  Tue Sep 22
+           JAHE El Mina                  v AS Garde Nationale Nouakchott  1-4
+           ASC Trarza Nadi Sporting      v Kaédi FC                       1-0
+           ASAC Concorde                 v ASC Kédia Zouérat              2-1
+  Wed Sep 23
+           ASC SNIM Nouadhibou           v ASC Tevragh-Zeïna Nouakchott   0-1
+           ASC Tidjikja                  v Nouakchott King's              2-0
+  Thu Sep 24
+           ASC Corpus Police Nouakchott  v FC Nouadhibou ASJN             0-1
+           FC Ksar                       v FC Sahel                       1-1
+
+▪ Matchday 23
+  Sat Sep 26
+           ASC Tevragh-Zeïna Nouakchott  v JAHE El Mina                   2-0
+           Nouakchott King's             v ASAC Concorde                  2-1
+  Sun Sep 27
+           ASC Kédia Zouérat             v ASC SNIM Nouadhibou            1-0
+           ASC Trarza Nadi Sporting      v ASC Tidjikja                   1-1
+           FC Sahel                      v Kaédi FC                       1-0
+  Mon Sep 28
+           FC Nouadhibou ASJN            v FC Ksar                        1-0
+           AS Garde Nationale Nouakchott v ASC Corpus Police Nouakchott   1-0
+
+▪ Matchday 24
+  Fri Oct 2
+           Nouakchott King's             v ASC Tevragh-Zeïna Nouakchott   2-2
+  Sat Oct 3
+           Kaédi FC                      v ASC SNIM Nouadhibou            0-0
+           ASAC Concorde                 v ASC Tidjikja                   2-2
+           ASC Kédia Zouérat             v FC Nouadhibou ASJN             1-0
+           FC Ksar                       v JAHE El Mina                   0-2
+  Sun Oct 4
+           ASC Trarza Nadi Sporting      v AS Garde Nationale Nouakchott  0-3
+           ASC Corpus Police Nouakchott  v FC Sahel                       2-1
+
+▪ Matchday 25
+  Wed Oct 21
+           FC Ksar                       v ASC Corpus Police Nouakchott   0-0
+           ASC SNIM Nouadhibou           v ASC Tidjikja                   2-0
+           Nouakchott King's             v ASC Kédia Zouérat              4-1
+  Thu Oct 22
+           JAHE El Mina                  v Kaédi FC                       0-4
+           FC Sahel                      v AS Garde Nationale Nouakchott  1-1
+  Fri Oct 23
+           ASC Trarza Nadi Sporting      v ASC Tevragh-Zeïna Nouakchott   1-0
+           FC Nouadhibou ASJN            v ASAC Concorde                  1-0
+
+▪ Matchday 26
+  Mon Oct 26
+           FC Ksar                       v ASC SNIM Nouadhibou            0-2
+           JAHE El Mina                  v FC Sahel                       1-5
+  Tue Oct 27
+           Nouakchott King's             v AS Garde Nationale Nouakchott  1-0
+           ASC Trarza Nadi Sporting      v ASC Corpus Police Nouakchott   2-1
+  Wed Oct 28
+           ASC Kédia Zouérat             v ASC Tevragh-Zeïna Nouakchott   0-1
+           Kaédi FC                      v ASAC Concorde                  0-1
+           FC Nouadhibou ASJN            v ASC Tidjikja                   1-1

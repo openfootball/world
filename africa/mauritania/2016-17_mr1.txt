@@ -1,0 +1,312 @@
+= Mauritania | Ligue 1 2016/2017
+
+# Date       Sat Sep 24 2016 - Thu May 25 2017 (243d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesm/maur2017.html
+
+
+▪ Matchday 1
+  Sat Sep 24 2016
+           FC Deuz                       v FC Toujounine                  0-0
+           Nouakchott King's             v ASC Tevragh-Zeïna Nouakchott   3-0 [awarded]
+           FC Nouadhibou ASJN            v AS Armée Nationale Nouakchott  5-2
+           ASC Kédia Zouérat             v ASAC Concorde                  0-1
+  Sun Sep 25
+           FC Ksar                       v ASC Tidjikja                   1-1
+           ASC Corpus Police Nouakchott  v Amicale Jeunesse Riadh         1-2
+           AS Garde Nationale Nouakchott v ASC SNIM Nouadhibou            0-0
+
+▪ Matchday 2
+  Fri Sep 30
+           AS Armée Nationale Nouakchott v ASC Corpus Police Nouakchott   0-0
+  Sat Oct 1
+           ASC SNIM Nouadhibou           v Nouakchott King's              0-0
+           ASC Tevragh-Zeïna Nouakchott  v FC Ksar                        2-1
+           FC Toujounine                 v AS Garde Nationale Nouakchott  1-3
+  Sun Oct 2
+           ASC Tidjikja                  v FC Nouadhibou ASJN             1-0
+           Amicale Jeunesse Riadh        v ASC Kédia Zouérat              1-1
+           ASAC Concorde                 v FC Deuz                        1-2
+
+▪ Matchday 3
+  Fri Oct 14
+           FC Deuz                       v Amicale Jeunesse Riadh         2-1
+  Sat Oct 15
+           AS Garde Nationale Nouakchott v Nouakchott King's              0-0
+           ASC Kédia Zouérat             v AS Armée Nationale Nouakchott  2-0
+           FC Nouadhibou ASJN            v ASC Tevragh-Zeïna Nouakchott   0-0
+           ASC Corpus Police Nouakchott  v ASC Tidjikja                   0-0
+  Sun Oct 16
+           FC Ksar                       v ASC SNIM Nouadhibou            2-1
+           FC Toujounine                 v ASAC Concorde                  1-2
+
+▪ Matchday 4
+  Fri Oct 21
+           ASC Tevragh-Zeïna Nouakchott  v ASC Corpus Police Nouakchott   3-0
+           Nouakchott King's             v FC Ksar                        0-2
+  Sat Oct 22
+           ASAC Concorde                 v AS Garde Nationale Nouakchott  1-0
+           ASC SNIM Nouadhibou           v FC Nouadhibou ASJN             1-3
+           ASC Tidjikja                  v ASC Kédia Zouérat              1-0
+  Sun Oct 23
+           Amicale Jeunesse Riadh        v FC Toujounine                  1-2
+           AS Armée Nationale Nouakchott v FC Deuz                        1-1
+
+▪ Matchday 5
+  Fri Oct 28
+           FC Deuz                       v ASC Tidjikja                   0-0
+  Sat Oct 29
+           FC Toujounine                 v AS Armée Nationale Nouakchott  2-0
+           ASC Corpus Police Nouakchott  v ASC SNIM Nouadhibou            1-1
+           ASC Kédia Zouérat             v ASC Tevragh-Zeïna Nouakchott   0-1
+           FC Nouadhibou ASJN            v Nouakchott King's              5-0
+  Sun Oct 30
+           ASAC Concorde                 v Amicale Jeunesse Riadh         4-0
+           AS Garde Nationale Nouakchott v FC Ksar                        1-1
+
+▪ Matchday 6
+  Fri Nov 4
+           Nouakchott King's             v ASC Corpus Police Nouakchott   0-1
+           ASC Tevragh-Zeïna Nouakchott  v FC Deuz                        1-0
+  Sat Nov 5
+           AS Armée Nationale Nouakchott v ASAC Concorde                  2-7
+           ASC Tidjikja                  v FC Toujounine                  0-1
+           ASC SNIM Nouadhibou           v ASC Kédia Zouérat              3-2
+  Sun Nov 6
+           FC Ksar                       v FC Nouadhibou ASJN             3-2
+           Amicale Jeunesse Riadh        v AS Garde Nationale Nouakchott  3-0
+
+▪ Matchday 7
+  Fri Nov 18
+           FC Deuz                       v ASC SNIM Nouadhibou            1-1
+           Amicale Jeunesse Riadh        v AS Armée Nationale Nouakchott  2-1
+           ASC Kédia Zouérat             v Nouakchott King's              0-0
+  Sat Nov 19
+           FC Toujounine                 v ASC Tevragh-Zeïna Nouakchott   0-3
+           AS Garde Nationale Nouakchott v FC Nouadhibou ASJN             1-0
+  Sun Nov 20
+           ASC Corpus Police Nouakchott  v FC Ksar                        2-1
+           ASAC Concorde                 v ASC Tidjikja                   1-1
+
+▪ Matchday 8
+  Wed Nov 23
+           AS Armée Nationale Nouakchott v AS Garde Nationale Nouakchott  0-1
+           Nouakchott King's             v FC Deuz                        1-3
+           ASC SNIM Nouadhibou           v FC Toujounine                  3-2
+  Thu Nov 24
+           FC Nouadhibou ASJN            v ASC Corpus Police Nouakchott   0-0
+           ASC Tidjikja                  v Amicale Jeunesse Riadh         2-3
+  Fri Nov 25
+           FC Ksar                       v ASC Kédia Zouérat              1-0
+           ASC Tevragh-Zeïna Nouakchott  v ASAC Concorde                  1-1
+
+▪ Matchday 9
+  Fri Dec 2
+           AS Armée Nationale Nouakchott v ASC Tidjikja                   0-2
+           FC Deuz                       v FC Ksar                        0-0
+  Sat Dec 3
+           ASC Kédia Zouérat             v FC Nouadhibou ASJN             2-2
+           FC Toujounine                 v Nouakchott King's              1-0
+           Amicale Jeunesse Riadh        v ASC Tevragh-Zeïna Nouakchott   0-1
+  Sun Dec 4
+           ASAC Concorde                 v ASC SNIM Nouadhibou            1-1
+           AS Garde Nationale Nouakchott v ASC Corpus Police Nouakchott   0-0
+
+▪ Matchday 10
+  Fri Dec 9
+           ASC Tevragh-Zeïna Nouakchott  v AS Armée Nationale Nouakchott  6-1
+  Sat Dec 10
+           Nouakchott King's             v ASAC Concorde                  2-1
+           ASC Tidjikja                  v AS Garde Nationale Nouakchott  3-0
+           ASC SNIM Nouadhibou           v Amicale Jeunesse Riadh         5-1
+  Sun Dec 11
+           ASC Corpus Police Nouakchott  v ASC Kédia Zouérat              4-1
+           FC Ksar                       v FC Toujounine                  3-1
+           FC Nouadhibou ASJN            v FC Deuz                        0-1
+
+▪ Matchday 11
+  Fri Dec 16
+           FC Deuz                       v ASC Corpus Police Nouakchott   1-0
+           ASC Tidjikja                  v ASC Tevragh-Zeïna Nouakchott   0-1
+  Sat Dec 17
+           AS Garde Nationale Nouakchott v ASC Kédia Zouérat              3-3
+           AS Armée Nationale Nouakchott v ASC SNIM Nouadhibou            1-1
+  Sun Dec 18
+           FC Toujounine                 v FC Nouadhibou ASJN             0-3
+           Amicale Jeunesse Riadh        v Nouakchott King's              1-1
+           ASAC Concorde                 v FC Ksar                        1-4
+
+▪ Matchday 12
+  Sat Dec 24
+           ASC Tevragh-Zeïna Nouakchott  v AS Garde Nationale Nouakchott  4-0
+           FC Nouadhibou ASJN            v ASAC Concorde                  0-0
+           ASC Kédia Zouérat             v FC Deuz                        0-2
+           Nouakchott King's             v AS Armée Nationale Nouakchott  0-1
+  Sun Dec 25
+           ASC SNIM Nouadhibou           v ASC Tidjikja                   1-2
+           ASC Corpus Police Nouakchott  v FC Toujounine                  1-2
+           FC Ksar                       v Amicale Jeunesse Riadh         3-0
+
+▪ Matchday 13
+  Fri Dec 30
+           AS Armée Nationale Nouakchott v FC Ksar                        2-1
+           ASC Tevragh-Zeïna Nouakchott  v ASC SNIM Nouadhibou            2-0
+  Sat Dec 31
+           FC Toujounine                 v ASC Kédia Zouérat              0-2
+           ASC Tidjikja                  v Nouakchott King's              0-0
+  Sun Jan 1 2017
+           AS Garde Nationale Nouakchott v FC Deuz                        1-2
+           Amicale Jeunesse Riadh        v FC Nouadhibou ASJN             3-5
+           ASAC Concorde                 v ASC Corpus Police Nouakchott   3-1
+
+▪ Matchday 14
+  Fri Jan 20
+           Amicale Jeunesse Riadh        v ASC Corpus Police Nouakchott   1-1
+           FC Toujounine                 v FC Deuz                        1-2
+  Sat Jan 21
+           ASC Tevragh-Zeïna Nouakchott  v Nouakchott King's              0-0
+           AS Armée Nationale Nouakchott v FC Nouadhibou ASJN             0-4
+           ASC SNIM Nouadhibou           v AS Garde Nationale Nouakchott  0-3
+  Sun Jan 22
+           ASAC Concorde                 v ASC Kédia Zouérat              1-0
+           ASC Tidjikja                  v FC Ksar                        3-1
+
+▪ Matchday 15
+  Fri Jan 27
+           ASC Corpus Police Nouakchott  v AS Armée Nationale Nouakchott  0-0
+  Sat Jan 28
+           AS Garde Nationale Nouakchott v FC Toujounine                  3-1
+           FC Nouadhibou ASJN            v ASC Tidjikja                   0-1
+           FC Ksar                       v ASC Tevragh-Zeïna Nouakchott   2-1
+  Sun Jan 29
+           Nouakchott King's             v ASC SNIM Nouadhibou            1-1
+           ASC Kédia Zouérat             v Amicale Jeunesse Riadh         4-3
+           FC Deuz                       v ASAC Concorde                  4-3
+
+▪ Matchday 16
+  Fri Feb 3
+           Amicale Jeunesse Riadh        v FC Deuz                        1-0
+           ASAC Concorde                 v FC Toujounine                  1-0
+  Sat Feb 4
+           ASC SNIM Nouadhibou           v FC Ksar                        6-1
+           ASC Tidjikja                  v ASC Corpus Police Nouakchott   0-0
+           ASC Tevragh-Zeïna Nouakchott  v FC Nouadhibou ASJN             0-2
+  Sun Feb 5
+           AS Armée Nationale Nouakchott v ASC Kédia Zouérat              0-2
+           Nouakchott King's             v AS Garde Nationale Nouakchott  0-0
+
+▪ Matchday 17
+  Fri Feb 17
+           ASC Corpus Police Nouakchott  v ASC Tevragh-Zeïna Nouakchott   0-2
+  Sat Feb 18
+           FC Deuz                       v AS Armée Nationale Nouakchott  1-0
+           ASC Kédia Zouérat             v ASC Tidjikja                   1-0
+           FC Nouadhibou ASJN            v ASC SNIM Nouadhibou            0-0
+           FC Ksar                       v Nouakchott King's              0-0
+  Sun Feb 19
+           FC Toujounine                 v Amicale Jeunesse Riadh         2-3
+           AS Garde Nationale Nouakchott v ASAC Concorde                  1-4
+
+▪ Matchday 18
+  Sat Feb 25
+           ASC SNIM Nouadhibou           v ASC Corpus Police Nouakchott   1-2
+           Nouakchott King's             v FC Nouadhibou ASJN             0-2
+           ASC Tidjikja                  v FC Deuz                        2-1
+  Sun Feb 26
+           Amicale Jeunesse Riadh        v ASAC Concorde                  2-3
+           FC Ksar                       v AS Garde Nationale Nouakchott  0-1
+  Mon Feb 27
+           AS Armée Nationale Nouakchott v FC Toujounine                  0-2
+  Fri Mar 10
+           ASC Tevragh-Zeïna Nouakchott  v ASC Kédia Zouérat              2-0
+
+▪ Matchday 19
+  Fri Mar 17
+           AS Garde Nationale Nouakchott v Amicale Jeunesse Riadh         1-0
+  Sat Mar 18
+           ASAC Concorde                 v AS Armée Nationale Nouakchott  5-1
+           ASC Kédia Zouérat             v ASC SNIM Nouadhibou            1-0
+           FC Nouadhibou ASJN            v FC Ksar                        2-1
+           ASC Corpus Police Nouakchott  v Nouakchott King's              2-0
+  Sun Mar 19
+           FC Deuz                       v ASC Tevragh-Zeïna Nouakchott   2-1
+           FC Toujounine                 v ASC Tidjikja                   0-2
+
+▪ Matchday 20
+  Fri Apr 7
+           ASC Tidjikja                  v ASAC Concorde                  1-2
+           FC Nouadhibou ASJN            v AS Garde Nationale Nouakchott  1-1
+           ASC Tevragh-Zeïna Nouakchott  v FC Toujounine                  4-0
+  Sat Apr 8
+           FC Ksar                       v ASC Corpus Police Nouakchott   0-1
+           ASC SNIM Nouadhibou           v FC Deuz                        1-2
+           Nouakchott King's             v ASC Kédia Zouérat              1-0
+  Sun Apr 9
+           AS Armée Nationale Nouakchott v Amicale Jeunesse Riadh         1-0
+
+▪ Matchday 21
+  Mon Apr 17
+           AS Garde Nationale Nouakchott v AS Armée Nationale Nouakchott  1-1
+           FC Toujounine                 v ASC SNIM Nouadhibou            0-0
+  Tue Apr 18
+           ASAC Concorde                 v ASC Tevragh-Zeïna Nouakchott   1-0
+           FC Deuz                       v Nouakchott King's              1-0
+           ASC Corpus Police Nouakchott  v FC Nouadhibou ASJN             0-5
+           Amicale Jeunesse Riadh        v ASC Tidjikja                   1-2
+  Wed Apr 19
+           ASC Kédia Zouérat             v FC Ksar                        1-2
+
+▪ Matchday 22
+  Sun Apr 23
+           ASC Corpus Police Nouakchott  v AS Garde Nationale Nouakchott  1-1
+           ASC SNIM Nouadhibou           v ASAC Concorde                  1-3
+           ASC Tevragh-Zeïna Nouakchott  v Amicale Jeunesse Riadh         5-0
+           ASC Tidjikja                  v AS Armée Nationale Nouakchott  5-0
+           Nouakchott King's             v FC Toujounine                  4-0
+  Mon Apr 24
+           FC Nouadhibou ASJN            v ASC Kédia Zouérat              1-1
+           FC Ksar                       v FC Deuz                        0-0
+
+▪ Matchday 23
+  Thu Apr 27
+           AS Armée Nationale Nouakchott v ASC Tevragh-Zeïna Nouakchott   0-4
+           AS Garde Nationale Nouakchott v ASC Tidjikja                   1-1
+  Fri Apr 28
+           Amicale Jeunesse Riadh        v ASC SNIM Nouadhibou            1-3
+           ASAC Concorde                 v Nouakchott King's              1-1
+           ASC Kédia Zouérat             v ASC Corpus Police Nouakchott   0-0
+           FC Toujounine                 v FC Ksar                        3-1
+           FC Deuz                       v FC Nouadhibou ASJN             2-0
+
+▪ Matchday 24
+  Fri May 5
+           ASC Kédia Zouérat             v AS Garde Nationale Nouakchott  0-1
+           ASC Corpus Police Nouakchott  v FC Deuz                        1-0
+           FC Nouadhibou ASJN            v FC Toujounine                  2-1
+           ASC Tevragh-Zeïna Nouakchott  v ASC Tidjikja                   0-0
+  Sat May 6
+           ASC SNIM Nouadhibou           v AS Armée Nationale Nouakchott  2-1
+           Nouakchott King's             v Amicale Jeunesse Riadh         0-1
+           FC Ksar                       v ASAC Concorde                  0-1
+
+▪ Matchday 25
+  Fri May 19
+           AS Armée Nationale Nouakchott v Nouakchott King's              0-3
+           ASC Tidjikja                  v ASC SNIM Nouadhibou            3-0
+           FC Toujounine                 v ASC Corpus Police Nouakchott   1-2
+  Sat May 20
+           AS Garde Nationale Nouakchott v ASC Tevragh-Zeïna Nouakchott   0-1
+           FC Deuz                       v ASC Kédia Zouérat              3-1
+           ASAC Concorde                 v FC Nouadhibou ASJN             2-1
+           Amicale Jeunesse Riadh        v FC Ksar                        1-2
+
+▪ Matchday 26
+  Thu May 25
+           FC Ksar                       v AS Armée Nationale Nouakchott  2-1
+           FC Nouadhibou ASJN            v Amicale Jeunesse Riadh         1-1
+           ASC Kédia Zouérat             v FC Toujounine                  1-0
+           Nouakchott King's             v ASC Tidjikja                   0-0
+           ASC Corpus Police Nouakchott  v ASAC Concorde                  0-3
+           ASC SNIM Nouadhibou           v ASC Tevragh-Zeïna Nouakchott   1-3
+           FC Deuz                       v AS Garde Nationale Nouakchott  1-2
