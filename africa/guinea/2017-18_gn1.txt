@@ -1,0 +1,328 @@
+= Guinea | Ligue 1 2017/2018
+
+# Date       Fri Nov 03 2017 - Thu Jun 07 2018 (216d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesg/guinea2018.html
+
+
+▪ Matchday 1
+  Fri Nov 3 2017
+           Eléphant Coléah     v Hafia FC             1-1
+           Gangan FC           v Ashanti Golden Boys  2-0
+           FC Renaissance      v Horoya AC            0-2
+  Sat Nov 4
+           Atlético Coléah     v Milo FC              0-0
+           CI Kamsar           v Wakriya AC           1-1
+           Fello Star          v ASFAG                2-3
+           Satellite FC        v AS Kaloum Star       2-0
+
+▪ Matchday 2
+  Mon Nov 6
+           Horoya AC           v Eléphant Coléah      2-1
+  Tue Nov 7
+           ASFAG               v Atlético Coléah      0-0
+           Hafia FC            v CI Kamsar            1-0
+           Wakriya AC          v AS Kaloum Star       1-0
+  Wed Nov 8
+           Ashanti Golden Boys v FC Renaissance       0-0
+           Fello Star          v Satellite FC         2-1
+           Milo FC             v Gangan FC            1-1
+
+▪ Matchday 3
+  Fri Nov 17
+           AS Kaloum Star      v CI Kamsar            0-0
+           Atlético Coléah     v Eléphant Coléah      0-0
+           Hafia FC            v Ashanti Golden Boys  1-0
+  Sat Nov 18
+           Gangan FC           v Fello Star           2-1
+           Horoya AC           v Satellite FC         1-0
+           FC Renaissance      v Wakriya AC           2-2
+  Sun Nov 19
+           Milo FC             v ASFAG                0-0
+
+▪ Matchday 4
+  Mon Nov 20
+           Ashanti Golden Boys v CI Kamsar            0-0
+  Tue Nov 21
+           FC Renaissance      v Fello Star           1-0
+  Wed Nov 22
+           Milo FC             v Horoya AC            2-2
+           Wakriya AC          v Atlético Coléah      1-0
+           Eléphant Coléah     v Gangan FC            1-2
+           Satellite FC        v Hafia FC             1-0
+  Thu Nov 23
+           ASFAG               v AS Kaloum Star       1-0
+
+▪ Matchday 5
+  Sat Nov 25
+           Fello Star          v Milo FC              1-1
+           Ashanti Golden Boys v Satellite FC         1-1
+           Gangan FC           v Wakriya AC           1-3
+           Atlético Coléah     v FC Renaissance       1-1
+  Sun Nov 26
+           Hafia FC            v Horoya AC            1-2
+           CI Kamsar           v ASFAG                1-1
+           AS Kaloum Star      v Eléphant Coléah      0-1
+
+▪ Matchday 6
+  Fri Dec 1
+           CI Kamsar           v Milo FC              1-2
+           Atlético Coléah     v Satellite FC         0-0
+           FC Renaissance      v Eléphant Coléah      0-0
+  Sat Dec 2
+           Gangan FC           v ASFAG                0-0
+           Ashanti Golden Boys v Wakriya AC           2-2
+           Horoya AC           v AS Kaloum Star       2-1
+  Sun Dec 3
+           Hafia FC            v Fello Star           3-2
+
+▪ Matchday 7
+  Tue Dec 5
+           Wakriya AC          v Milo FC              3-3
+           Satellite FC        v Gangan FC            0-0
+           CI Kamsar           v Eléphant Coléah      0-0
+           ASFAG               v FC Renaissance       3-0
+  Wed Dec 6
+           AS Kaloum Star      v Ashanti Golden Boys  4-2
+           Hafia FC            v Atlético Coléah      3-0
+           Fello Star          v Horoya AC            0-3
+
+▪ Matchday 8
+  Sat Dec 9
+           Horoya AC           v CI Kamsar            1-0
+           ASFAG               v Satellite FC         2-0
+           Wakriya AC          v Eléphant Coléah      3-1
+  Sun Dec 10
+           AS Kaloum Star      v Fello Star           3-0
+           Atlético Coléah     v Ashanti Golden Boys  1-2
+           FC Renaissance      v Gangan FC            1-1
+           Milo FC             v Hafia FC             1-2
+
+▪ Matchday 9
+  Wed Dec 13
+           Atlético Coléah     v AS Kaloum Star       1-1
+           Fello Star          v Wakriya AC           0-0
+           Milo FC             v Ashanti Golden Boys  0-1
+           Hafia FC            v FC Renaissance       2-1
+  Thu Dec 14
+           Eléphant Coléah     v Satellite FC         1-2
+           Gangan FC           v CI Kamsar            2-3
+           Horoya AC           v ASFAG                1-0
+
+▪ Matchday 10
+  Sun Dec 17
+           CI Kamsar           v Satellite FC         3-0
+           Gangan FC           v Atlético Coléah      3-0
+           Wakriya AC          v Horoya AC            0-0
+           AS Kaloum Star      v Hafia FC             1-0
+  Mon Dec 18
+           ASFAG               v Eléphant Coléah      1-0
+           Ashanti Golden Boys v Fello Star           2-2
+           Milo FC             v FC Renaissance       0-3
+
+▪ Matchday 11
+  Wed Dec 20
+           Horoya AC           v Gangan FC            0-0
+           Atlético Coléah     v CI Kamsar            2-1
+           Hafia FC            v Wakriya AC           3-3
+  Thu Dec 21
+           FC Renaissance      v AS Kaloum Star       1-0
+           Ashanti Golden Boys v ASFAG                0-0
+           Fello Star          v Eléphant Coléah      0-1
+           Satellite FC        v Milo FC              1-0
+
+▪ Matchday 12
+  Tue Jan 30 2018
+           AS Kaloum Star      v Gangan FC            1-0
+           ASFAG               v Hafia FC             1-3
+           Ashanti Golden Boys v Horoya AC            0-3
+           CI Kamsar           v FC Renaissance       2-1
+  Wed Jan 31
+           Eléphant Coléah     v Milo FC              2-0
+           Fello Star          v Atlético Coléah      3-0
+           Satellite FC        v Wakriya AC           0-0
+
+▪ Matchday 13
+  Sat Feb 3
+           Horoya AC           v Atlético Coléah      4-2
+           Wakriya AC          v ASFAG                1-0
+           CI Kamsar           v Fello Star           0-1
+           Gangan FC           v Hafia FC             1-3
+  Mon Feb 5
+           AS Kaloum Star      v Milo FC              1-1
+           Satellite FC        v FC Renaissance       1-2
+           Eléphant Coléah     v Ashanti Golden Boys  2-0
+
+▪ Matchday 14
+  Fri Feb 9
+           ASFAG               v Wakriya AC           1-1
+  Sat Feb 10
+           Fello Star          v CI Kamsar            0-1
+           Ashanti Golden Boys v Eléphant Coléah      1-2
+  Sun Feb 11
+           Milo FC             v AS Kaloum Star       0-1
+  Mon Feb 12
+           FC Renaissance      v Satellite FC         1-2
+  Thu Feb 15
+           Hafia FC            v Gangan FC            0-2
+  Fri Feb 16
+           Atlético Coléah     v Horoya AC            1-2
+
+▪ Matchday 15
+  Sat Feb 17
+           FC Renaissance      v CI Kamsar            1-1
+           Milo FC             v Eléphant Coléah      0-0
+  Sun Feb 18
+           Wakriya AC          v Satellite FC         2-0
+  Mon Feb 19
+           Atlético Coléah     v Fello Star           0-1
+  Fri Feb 23
+           Gangan FC           v AS Kaloum Star       0-1
+  Sun Feb 25
+           Hafia FC            v ASFAG                2-0
+           Horoya AC           v Ashanti Golden Boys  6-0
+
+▪ Matchday 16
+  Sat Feb 24
+           Milo FC             v Satellite FC         1-0
+           Eléphant Coléah     v Fello Star           0-0
+  Sun Feb 25
+           CI Kamsar           v Atlético Coléah      2-3
+  Mon Feb 26
+           AS Kaloum Star      v FC Renaissance       1-0
+  Thu Mar 1
+           Wakriya AC          v Hafia FC             1-1
+           Gangan FC           v Horoya AC            2-1
+  Sat Mar 3
+           ASFAG               v Ashanti Golden Boys  1-1
+
+▪ Matchday 17
+  Wed Mar 7
+           Fello Star          v Ashanti Golden Boys  1-0
+           FC Renaissance      v Milo FC              2-1
+           Eléphant Coléah     v ASFAG                0-1
+           Satellite FC        v CI Kamsar            2-1
+  Thu Mar 8
+           Atlético Coléah     v Gangan FC            1-1
+  Fri Mar 9
+           Hafia FC            v AS Kaloum Star       4-1
+  Wed Apr 4
+           Horoya AC           v Wakriya AC           2-1
+
+▪ Matchday 18
+  Sat Mar 10
+           Satellite FC        v Eléphant Coléah      0-1
+  Tue Mar 13
+           Wakriya AC          v Fello Star           1-1
+           AS Kaloum Star      v Atlético Coléah      0-0
+  Tue Mar 20
+           CI Kamsar           v Gangan FC            1-1
+  Thu Mar 22
+           FC Renaissance      v Hafia FC             1-1
+  Fri Mar 23
+           Ashanti Golden Boys v Milo FC              1-0
+  Sun Apr 8
+           ASFAG               v Horoya AC            0-0
+
+▪ Matchday 19
+  Fri Mar 16
+           Gangan FC           v FC Renaissance       1-0
+           Hafia FC            v Milo FC              1-0
+           Ashanti Golden Boys v Atlético Coléah      1-0
+  Sat Mar 17
+           Eléphant Coléah     v Wakriya AC           1-1
+  Sun Mar 18
+           Fello Star          v AS Kaloum Star       4-0
+  Sun Mar 25
+           Satellite FC        v ASFAG                2-2
+  Wed Apr 11
+           CI Kamsar           v Horoya AC            0-5
+
+▪ Matchday 20
+  Fri Mar 30
+           Milo FC             v Wakriya AC           0-1
+           Atlético Coléah     v Hafia FC             1-1
+           Eléphant Coléah     v CI Kamsar            2-0
+  Sat Mar 31
+           Ashanti Golden Boys v AS Kaloum Star       0-0
+           Horoya AC           v Fello Star           2-0
+  Sun Apr 1
+           FC Renaissance      v ASFAG                0-2
+           Gangan FC           v Satellite FC         2-0
+
+▪ Matchday 21
+  Fri Apr 13
+           Eléphant Coléah     v FC Renaissance       3-2
+           Satellite FC        v Atlético Coléah      0-0
+  Sat Apr 14
+           Wakriya AC          v Ashanti Golden Boys  4-1
+           ASFAG               v Gangan FC            0-1
+           Fello Star          v Hafia FC             0-2
+  Sun Apr 15
+           Milo FC             v CI Kamsar            3-0
+           AS Kaloum Star      v Horoya AC            1-0
+
+▪ Matchday 22
+  Fri Apr 20
+           FC Renaissance      v Atlético Coléah      2-0
+           Satellite FC        v Ashanti Golden Boys  0-1
+           Wakriya AC          v Gangan FC            0-2
+  Sat Apr 21
+           Eléphant Coléah     v AS Kaloum Star       0-2
+           Milo FC             v Fello Star           0-1
+           ASFAG               v CI Kamsar            1-2
+  Sun Apr 22
+           Horoya AC           v Hafia FC             3-1
+
+▪ Matchday 23
+  Thu May 10
+           Horoya AC           v Milo FC              0-0
+  Fri May 11
+           Fello Star          v FC Renaissance       1-3
+  Sat May 12
+           AS Kaloum Star      v ASFAG                1-0
+           CI Kamsar           v Ashanti Golden Boys  2-0
+  Sun May 13
+           Atlético Coléah     v Wakriya AC           0-2
+           Gangan FC           v Eléphant Coléah      0-0
+           Hafia FC            v Satellite FC         2-0
+
+▪ Matchday 24
+  Wed May 16
+           Satellite FC        v Horoya AC            0-5
+  Fri May 25
+           Ashanti Golden Boys v Hafia FC             0-0
+           Fello Star          v Gangan FC            1-0
+  Sat May 26
+           CI Kamsar           v AS Kaloum Star       0-0
+           Wakriya AC          v FC Renaissance       4-1
+  Sun May 27
+           ASFAG               v Milo FC              1-2
+           Eléphant Coléah     v Atlético Coléah      1-3
+
+▪ Matchday 25
+  Wed May 30
+           Eléphant Coléah     v Horoya AC            1-4
+  Thu May 31
+           AS Kaloum Star      v Wakriya AC           4-1
+           CI Kamsar           v Hafia FC             0-1
+  Fri Jun 1
+           Gangan FC           v Milo FC              3-4
+           FC Renaissance      v Ashanti Golden Boys  0-2
+  Sat Jun 2
+           Atlético Coléah     v ASFAG                1-1
+           Satellite FC        v Fello Star           2-1
+
+▪ Matchday 26
+  Mon Jun 4
+           Horoya AC           v FC Renaissance       3-0
+  Tue Jun 5
+           AS Kaloum Star      v Satellite FC         0-0
+           Wakriya AC          v CI Kamsar            2-3
+  Wed Jun 6
+           Milo FC             v Atlético Coléah      2-0
+           Ashanti Golden Boys v Gangan FC            2-1
+  Thu Jun 7
+           ASFAG               v Fello Star           1-2
+           Hafia FC            v Eléphant Coléah      5-0

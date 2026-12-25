@@ -1,0 +1,189 @@
+= Guinea | Ligue 1 2019/2020
+
+# Date       Sat Oct 26 2019 - Sun Mar 15 2020 (141d)
+# Teams      14
+# Matches    94
+# Source     https://www.rsssf.org/tablesg/guinea2020.html
+
+
+▪ Matchday 1
+  Sat Oct 26 2019
+           Loubha FC           v Eléphant Coléah      0-1
+           Santoba FC          v Hafia FC             2-2
+  Mon Oct 28
+           Fello Star          v AS Kaloum Star       0-1
+           Flamme Olympique    v CI Kamsar            1-2
+  Tue Oct 29
+           Satellite FC        v Wakriya AC           0-3
+           Académie SOAR       v ASFAG                0-0
+  Thu Nov 7
+           Horoya AC           v Ashanti Golden Boys  1-0
+
+▪ Matchday 2
+  Fri Nov 1
+           Satellite FC        v CI Kamsar            1-5
+  Sat Nov 2
+           Fello Star          v Wakriya AC           1-1
+           Santoba FC          v Flamme Olympique     1-2
+  Sun Nov 3
+           Hafia FC            v Ashanti Golden Boys  0-0
+           AS Kaloum Star      v ASFAG                1-0
+  Thu Nov 7
+           Loubha FC           v Académie SOAR        3-1
+  Thu Dec 12
+           Horoya AC           v Eléphant Coléah      2-0
+
+▪ Matchday 3
+  Sun Nov 10
+           ASFAG               v Fello Star           2-2
+           Wakriya AC          v Santoba FC           3-1
+  Mon Nov 11
+           AS Kaloum Star      v Loubha FC            1-1
+           Ashanti Golden Boys v Académie SOAR        1-0
+  Tue Nov 12
+           Flamme Olympique    v Hafia FC             3-3
+  Wed Nov 13
+           Eléphant Coléah     v Satellite FC         0-0
+  Sun Dec 15
+           CI Kamsar           v Horoya AC            0-0
+
+▪ Matchday 4
+  Fri Dec 20
+           ASFAG               v Ashanti Golden Boys  0-0
+  Sat Dec 21
+           Hafia FC            v AS Kaloum Star       1-1
+           Wakriya AC          v Horoya AC            1-0
+  Sun Dec 22
+           Satellite FC        v Fello Star           1-2
+           CI Kamsar           v Santoba FC           3-1
+           Académie SOAR       v Eléphant Coléah      0-1
+           Flamme Olympique    v Loubha FC            1-1
+
+▪ Matchday 5
+  Wed Dec 25
+           Santoba FC          v ASFAG                2-1
+  Thu Dec 26
+           AS Kaloum Star      v Eléphant Coléah      1-0
+           Fello Star          v Flamme Olympique     2-1
+           Loubha FC           v CI Kamsar            1-0
+           Ashanti Golden Boys v Wakriya AC           3-0
+           Hafia FC            v Académie SOAR        1-1
+  Thu Jan 2 2020
+           Horoya AC           v Satellite FC         3-2
+
+▪ Matchday 6
+  Mon Dec 30 2019
+           ASFAG               v Flamme Olympique     2-2
+           Ashanti Golden Boys v CI Kamsar            1-1
+           Loubha FC           v Wakriya AC           2-1
+           Eléphant Coléah     v Hafia FC             0-1
+  Mon Jan 6 2020
+           Fello Star          v Horoya AC            1-1
+           AS Kaloum Star      v Santoba FC           0-1
+           Satellite FC        v Académie SOAR        0-1
+
+▪ Matchday 7
+  Fri Jan 10
+           ASFAG               v Loubha FC            1-1
+  Sun Jan 12
+           Flamme Olympique    v Satellite FC         0-1
+           Eléphant Coléah     v Ashanti Golden Boys  0-1
+           Académie SOAR       v Santoba FC           0-2
+           CI Kamsar           v Fello Star           1-2
+  Sat Jan 18
+           Wakriya AC          v AS Kaloum Star       0-0
+  Sun Jan 19
+           Horoya AC           v Hafia FC             1-0
+
+▪ Matchday 8
+  Tue Jan 14
+           Hafia FC            v ASFAG                2-1
+  Thu Jan 16
+           Satellite FC        v Ashanti Golden Boys  0-2
+           Santoba FC          v Eléphant Coléah      1-2
+           Académie SOAR       v Fello Star           1-1
+  Wed Jan 22
+           AS Kaloum Star      v Flamme Olympique     1-0
+  Sat Jan 25
+           Wakriya AC          v CI Kamsar            1-0
+  Fri Feb 7
+           Horoya AC           v Loubha FC            1-0
+
+▪ Matchday 9
+  Sun Jan 19
+           CI Kamsar           v Eléphant Coléah      2-0
+  Thu Jan 23
+           Loubha FC           v Satellite FC         0-0
+  Fri Jan 24
+           Fello Star          v Hafia FC             0-1
+  Sun Jan 26
+           Ashanti Golden Boys v AS Kaloum Star       1-0
+  Mon Jan 27
+           Flamme Olympique    v Académie SOAR        4-0
+  Thu Jan 30
+           ASFAG               v Wakriya AC           0-1
+  Mon Feb 10
+           Santoba FC          v Horoya AC            1-2
+
+▪ Matchday 10
+  Fri Jan 31
+           Ashanti Golden Boys v Loubha FC            3-0
+  Tue Feb 4
+           Eléphant Coléah     v Flamme Olympique     1-2
+           Fello Star          v Santoba FC           2-1
+  Wed Feb 5
+           Hafia FC            v CI Kamsar            0-0
+           Académie SOAR       v Wakriya AC           0-1
+           ASFAG               v Satellite FC         3-0
+  Fri Feb 14
+           AS Kaloum Star      v Horoya AC            2-0
+
+▪ Matchday 11
+  Sun Feb 9
+           Wakriya AC          v Hafia FC             0-0
+           AS Kaloum Star      v CI Kamsar            2-2
+           Eléphant Coléah     v ASFAG                0-2
+  Mon Feb 10
+           Flamme Olympique    v Ashanti Golden Boys  1-0
+  Tue Feb 11
+           Loubha FC           v Fello Star           3-0
+  Thu Feb 13
+           Satellite FC        v Santoba FC           0-1
+  Fri Mar 13
+           Académie SOAR       v Horoya AC            0-1
+
+▪ Matchday 12
+  Fri Feb 14
+           Wakriya AC          v Eléphant Coléah      0-0
+  Sat Feb 15
+           Fello Star          v Ashanti Golden Boys  1-0
+           CI Kamsar           v ASFAG                2-2
+  Sun Feb 16
+           Santoba FC          v Loubha FC            2-0
+  Tue Feb 18
+           Hafia FC            v Satellite FC         2-1
+  Thu Feb 20
+           Horoya AC           v Flamme Olympique     1-0
+  Fri Feb 21
+           Académie SOAR       v AS Kaloum Star       1-0
+
+▪ Matchday 13
+  Wed Feb 19
+           Eléphant Coléah     v Fello Star           0-1
+  Sat Feb 22
+           Ashanti Golden Boys v Santoba FC           0-0
+           Loubha FC           v Hafia FC             1-0
+  Sun Feb 23
+           ASFAG               v Horoya AC            0-1
+  Mon Feb 24
+           Satellite FC        v AS Kaloum Star       1-1
+           CI Kamsar           v Académie SOAR        0-0
+  Tue Feb 25
+           Flamme Olympique    v Wakriya AC           2-0
+
+▪ Matchday 14
+  Sat Mar 14
+           CI Kamsar           v Flamme Olympique     1-2
+  Sun Mar 15
+           Wakriya AC          v Satellite FC         3-0
+           AS Kaloum Star      v Fello Star           2-1

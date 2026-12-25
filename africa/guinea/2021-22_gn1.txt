@@ -1,0 +1,340 @@
+= Guinea | Ligue 1 2021/2022
+
+# Date       Sat Oct 30 2021 - Sun May 08 2022 (190d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesg/guinea2022.html
+
+
+▪ Matchday 1
+  Sat Oct 30 2021
+           Milo FC             v Académie SOAR        1-0
+           CI Kamsar           v AS Kaloum Star       1-0
+  Sun Oct 31
+           Ashanti Golden Boys v Eléphant Coléah      1-1
+           Loubha FC           v Satellite FC         2-1
+           Horoya AC           v FC Séquence          1-0
+           Fello Star          v Hafia FC             1-0
+  Mon Nov 1
+           Wakriya AC          v Flamme Olympique     1-0
+
+▪ Matchday 2
+  Wed Nov 3
+           Milo FC             v Eléphant Coléah      2-1
+  Thu Nov 4
+           Loubha FC           v Hafia FC             1-2
+           Horoya AC           v Satellite FC         0-0
+           Ashanti Golden Boys v Académie SOAR        0-0
+  Fri Nov 5
+           Fello Star          v FC Séquence          1-0
+  Sat Nov 6
+           Wakriya AC          v AS Kaloum Star       1-0
+  Sun Nov 7
+           CI Kamsar           v Flamme Olympique     2-1
+
+▪ Matchday 3
+  Mon Nov 8
+           Loubha FC           v Eléphant Coléah      2-1
+  Tue Nov 9
+           Fello Star          v Académie SOAR        1-2
+  Wed Nov 10
+           Hafia FC            v Wakriya AC           1-1
+  Sun Nov 14
+           Satellite FC        v CI Kamsar            1-1
+  Mon Nov 15
+           FC Séquence         v Ashanti Golden Boys  1-2
+           AS Kaloum Star      v Milo FC              0-3
+  Tue Nov 23
+           Flamme Olympique    v Horoya AC            2-1
+
+▪ Matchday 4
+  Thu Nov 18
+           Eléphant Coléah     v Fello Star           1-2
+  Fri Nov 19
+           Horoya AC           v Loubha FC            5-0
+           Académie SOAR       v Flamme Olympique     2-0
+  Sat Nov 20
+           Hafia FC            v CI Kamsar            0-0
+           Satellite FC        v Wakriya AC           1-2
+  Sun Nov 21
+           AS Kaloum Star      v Ashanti Golden Boys  1-0
+           FC Séquence         v Milo FC              2-0
+
+▪ Matchday 5
+  Wed Nov 24
+           Wakriya AC          v Loubha FC            2-2
+  Thu Nov 25
+           CI Kamsar           v Fello Star           1-0
+  Sat Nov 27
+           Académie SOAR       v FC Séquence          1-0
+           Flamme Olympique    v Satellite FC         1-2
+           Milo FC             v Hafia FC             1-0
+  Sun Nov 28
+           Ashanti Golden Boys v Horoya AC            1-0
+           Eléphant Coléah     v AS Kaloum Star       1-2
+
+▪ Matchday 6
+  Mon Nov 29
+           Wakriya AC          v Fello Star           0-2
+  Wed Dec 1
+           CI Kamsar           v Loubha FC            0-1
+  Thu Dec 2
+           Eléphant Coléah     v Flamme Olympique     0-0
+           FC Séquence         v AS Kaloum Star       1-2
+           Ashanti Golden Boys v Hafia FC             2-1
+  Fri Dec 3
+           Milo FC             v Horoya AC            0-0
+  Sat Dec 4
+           Académie SOAR       v Satellite FC         3-1
+
+▪ Matchday 7
+  Tue Dec 7
+           Hafia FC            v Eléphant Coléah      2-0
+           Loubha FC           v FC Séquence          1-3
+  Thu Dec 9
+           Fello Star          v Horoya AC            0-3
+           Flamme Olympique    v Milo FC              1-1
+           AS Kaloum Star      v Académie SOAR        1-2
+  Sat Dec 11
+           Satellite FC        v Ashanti Golden Boys  1-2
+           CI Kamsar           v Wakriya AC           0-1
+
+▪ Matchday 8
+  Sat Dec 11
+           Hafia FC            v FC Séquence          1-1
+  Mon Dec 13
+           Fello Star          v AS Kaloum Star       0-0
+  Tue Dec 14
+           Loubha FC           v Académie SOAR        1-1
+  Wed Dec 15
+           Flamme Olympique    v Ashanti Golden Boys  0-2
+           Satellite FC        v Milo FC              2-1
+  Fri Dec 17
+           Eléphant Coléah     v CI Kamsar            1-2
+           Horoya AC           v Wakriya AC           1-0
+
+▪ Matchday 9
+  Sun Dec 19
+           AS Kaloum Star      v Flamme Olympique     1-0
+           Satellite FC        v Hafia FC             1-2
+  Mon Dec 20
+           Milo FC             v Loubha FC            3-1
+  Tue Dec 21
+           FC Séquence         v Eléphant Coléah      1-1
+           Ashanti Golden Boys v Fello Star           0-1
+  Wed Dec 22
+           Académie SOAR       v Wakriya AC           1-0
+           Horoya AC           v CI Kamsar            1-0
+
+▪ Matchday 10
+  Sat Dec 25
+           Ashanti Golden Boys v Loubha FC            1-0
+  Sun Dec 26
+           Milo FC             v Fello Star           2-1
+           Flamme Olympique    v Hafia FC             0-3
+           Eléphant Coléah     v Satellite FC         1-3
+           AS Kaloum Star      v Horoya AC            0-2
+  Mon Dec 27
+           Académie SOAR       v CI Kamsar            0-0
+           Wakriya AC          v FC Séquence          2-1
+
+▪ Matchday 11
+  Thu Dec 30
+           Fello Star          v Loubha FC            3-1
+           Satellite FC        v AS Kaloum Star       0-1
+  Fri Dec 31
+           Flamme Olympique    v FC Séquence          1-2
+  Sat Jan 1 2022
+           Hafia FC            v Horoya AC            0-1
+           Académie SOAR       v Eléphant Coléah      2-2
+           CI Kamsar           v Ashanti Golden Boys  2-1
+           Wakriya AC          v Milo FC              1-0
+
+▪ Matchday 12
+  Mon Jan 3
+           FC Séquence         v Satellite FC         0-1
+           Loubha FC           v AS Kaloum Star       0-0
+  Tue Jan 4
+           CI Kamsar           v Milo FC              2-0
+           Fello Star          v Flamme Olympique     2-3
+           Hafia FC            v Académie SOAR        1-0
+           Horoya AC           v Eléphant Coléah      2-0
+           Wakriya AC          v Ashanti Golden Boys  2-0
+
+▪ Matchday 13
+  Fri Jan 7
+           Eléphant Coléah     v Wakriya AC           1-0
+           FC Séquence         v CI Kamsar            0-0
+  Sat Jan 8
+           Satellite FC        v Fello Star           1-2
+           Horoya AC           v Académie SOAR        2-0
+           Flamme Olympique    v Loubha FC            1-1
+           AS Kaloum Star      v Hafia FC             2-1
+  Sun Jan 9
+           Ashanti Golden Boys v Milo FC              0-2
+
+▪ Matchday 14
+  Sat Jan 29
+           AS Kaloum Star      v CI Kamsar            1-1
+           Satellite FC        v Loubha FC            5-1
+           Flamme Olympique    v Wakriya AC           2-4
+           FC Séquence         v Horoya AC            0-2
+  Sun Jan 30
+           Académie SOAR       v Milo FC              1-1
+           Eléphant Coléah     v Ashanti Golden Boys  0-1
+           Hafia FC            v Fello Star           0-2
+
+▪ Matchday 15
+  Fri Feb 4
+           Eléphant Coléah     v Milo FC              1-3
+           Académie SOAR       v Ashanti Golden Boys  1-0
+  Sat Feb 5
+           Satellite FC        v Horoya AC            0-1
+           AS Kaloum Star      v Wakriya AC           0-0
+           Flamme Olympique    v CI Kamsar            0-2
+  Sun Feb 6
+           Hafia FC            v Loubha FC            4-0
+           FC Séquence         v Fello Star           1-0
+
+▪ Matchday 16
+  Sat Feb 19
+           Eléphant Coléah     v Loubha FC            4-2
+           Académie SOAR       v Fello Star           3-1
+  Sun Feb 20
+           Wakriya AC          v Hafia FC             0-0
+           CI Kamsar           v Satellite FC         1-2
+           Ashanti Golden Boys v FC Séquence          0-0
+  Mon Feb 21
+           Milo FC             v AS Kaloum Star       2-1
+  Wed Apr 6
+           Horoya AC           v Flamme Olympique     2-0
+
+▪ Matchday 17
+  Thu Feb 24
+           Ashanti Golden Boys v AS Kaloum Star       2-1
+  Fri Feb 25
+           Milo FC             v FC Séquence          2-1
+           Wakriya AC          v Satellite FC         1-0
+           CI Kamsar           v Hafia FC             1-1
+  Sat Feb 26
+           Fello Star          v Eléphant Coléah      1-1
+           Flamme Olympique    v Académie SOAR        1-1
+  Sun Mar 27
+           Loubha FC           v Horoya AC            0-3
+
+▪ Matchday 18
+  Wed Mar 2
+           Fello Star          v CI Kamsar            1-1
+           Loubha FC           v Wakriya AC           0-3
+  Thu Mar 3
+           Hafia FC            v Milo FC              4-3
+           Horoya AC           v Ashanti Golden Boys  0-0
+  Sat Mar 5
+           FC Séquence         v Académie SOAR        1-2
+           Satellite FC        v Flamme Olympique     1-1
+  Sun Mar 6
+           AS Kaloum Star      v Eléphant Coléah      3-1
+
+▪ Matchday 19
+  Sun Mar 6
+           Fello Star          v Wakriya AC           0-1
+           Loubha FC           v CI Kamsar            0-4
+  Mon Mar 7
+           Horoya AC           v Milo FC              3-0
+  Tue Mar 8
+           Hafia FC            v Ashanti Golden Boys  1-1
+  Sun Mar 13
+           Flamme Olympique    v Eléphant Coléah      2-3
+           Satellite FC        v Académie SOAR        1-2
+           AS Kaloum Star      v FC Séquence          0-2
+
+▪ Matchday 20
+  Thu Mar 17
+           Académie SOAR       v AS Kaloum Star       4-2
+  Fri Mar 18
+           Eléphant Coléah     v Hafia FC             2-0
+  Sat Mar 19
+           Milo FC             v Flamme Olympique     0-0
+           FC Séquence         v Loubha FC            8-1
+           Wakriya AC          v CI Kamsar            0-2
+  Sun Mar 20
+           Ashanti Golden Boys v Satellite FC         1-0
+  Wed Mar 23
+           Horoya AC           v Fello Star           3-0
+
+▪ Matchday 21
+  Wed Mar 23
+           Milo FC             v Satellite FC         2-0
+  Thu Mar 24
+           Ashanti Golden Boys v Flamme Olympique     1-0
+  Fri Mar 25
+           CI Kamsar           v Eléphant Coléah      2-0
+  Sat Mar 26
+           FC Séquence         v Hafia FC             0-2
+  Sun Mar 27
+           AS Kaloum Star      v Fello Star           2-1
+  Sat Apr 2
+           Académie SOAR       v Loubha FC            2-1
+  Sun Apr 10
+           Wakriya AC          v Horoya AC            0-2
+
+▪ Matchday 22
+  Wed Apr 6
+           Loubha FC           v Milo FC              0-2
+           Fello Star          v Ashanti Golden Boys  0-1
+           Wakriya AC          v Académie SOAR        1-1
+  Sat Apr 9
+           Eléphant Coléah     v FC Séquence          2-3
+           Hafia FC            v Satellite FC         2-1
+  Sun Apr 10
+           Flamme Olympique    v AS Kaloum Star       1-2
+  Thu Apr 14
+           CI Kamsar           v Horoya AC            0-1
+
+▪ Matchday 23
+  Sun Apr 10
+           Loubha FC           v Ashanti Golden Boys  0-1
+           CI Kamsar           v Académie SOAR        0-1
+           Fello Star          v Milo FC              2-3
+  Fri Apr 15
+           FC Séquence         v Wakriya AC           0-0
+  Sun Apr 17
+           Hafia FC            v Flamme Olympique     2-0
+           Satellite FC        v Eléphant Coléah      2-1
+  Wed Apr 20
+           Horoya AC           v AS Kaloum Star       3-0 [awarded]
+
+▪ Matchday 24
+  Sat Apr 23
+           Eléphant Coléah     v Académie SOAR        1-2
+           Loubha FC           v Fello Star           2-2
+           FC Séquence         v Flamme Olympique     0-2
+           Ashanti Golden Boys v CI Kamsar            2-0
+  Sun Apr 24
+           Milo FC             v Wakriya AC           1-0
+           AS Kaloum Star      v Satellite FC         3-1
+           Horoya AC           v Hafia FC             2-1
+
+▪ Matchday 25
+  Wed Apr 27
+           Milo FC             v CI Kamsar            0-1
+  Thu Apr 28
+           Ashanti Golden Boys v Wakriya AC           0-0
+           AS Kaloum Star      v Loubha FC            0-2
+           Eléphant Coléah     v Horoya AC            1-1
+           Flamme Olympique    v Fello Star           3-2
+           Académie SOAR       v Hafia FC             0-0
+  Fri Apr 29
+           Satellite FC        v FC Séquence          0-2
+
+▪ Matchday 26
+  Fri May 6
+           Fello Star          v Satellite FC         0-0
+  Sat May 7
+           Wakriya AC          v Eléphant Coléah      1-1
+           CI Kamsar           v FC Séquence          1-0
+           Loubha FC           v Flamme Olympique     2-3
+  Sun May 8
+           Académie SOAR       v Horoya AC            0-1
+           Hafia FC            v AS Kaloum Star       0-0
+           Milo FC             v Ashanti Golden Boys  3-3

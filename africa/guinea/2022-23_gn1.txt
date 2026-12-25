@@ -1,0 +1,342 @@
+= Guinea | Ligue 1 2022/2023
+
+# Date       Fri Oct 28 2022 - Sun Jun 18 2023 (233d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesg/guinea2023.html
+# Left out   Satellite FC v CI Kamsar  2023-05-31 (abandoned)
+# Left out   Fello Star v Association Sportive des Mineurs de Sangarédi  2023-06-06 (abandoned)
+
+
+▪ Matchday 1
+  Fri Oct 28 2022
+           Hafia FC                                      v Association Sportive des Mineurs de Sangarédi  0-1
+  Sat Oct 29
+           AS Kaloum Star                                v Fello Star                                     1-1
+           Horoya AC                                     v Satellite FC                                   4-1
+  Mon Oct 31
+           FC Renaissance                                v Milo FC                                        0-2
+           Académie SOAR                                 v Ashanti Golden Boys                            2-0
+  Tue Nov 1
+           Flamme Olympique                              v CI Kamsar                                      3-0 [awarded]
+           FC Séquence                                   v Wakriya AC                                     1-0
+
+▪ Matchday 2
+  Sat Nov 5
+           Horoya AC                                     v Fello Star                                     2-0
+  Sun Nov 6
+           Satellite FC                                  v Hafia FC                                       0-1
+           FC Renaissance                                v Ashanti Golden Boys                            4-3
+           AS Kaloum Star                                v Association Sportive des Mineurs de Sangarédi  1-0
+  Mon Nov 7
+           Académie SOAR                                 v Milo FC                                        1-0
+           Flamme Olympique                              v Wakriya AC                                     1-0
+           FC Séquence                                   v CI Kamsar                                      2-0
+
+▪ Matchday 3
+  Fri Nov 11
+           Association Sportive des Mineurs de Sangarédi v Flamme Olympique                               1-3
+  Sat Nov 12
+           Wakriya AC                                    v Académie SOAR                                  0-1
+           Milo FC                                       v Satellite FC                                   1-0
+           Hafia FC                                      v AS Kaloum Star                                 1-1
+  Sun Nov 13
+           CI Kamsar                                     v Horoya AC                                      0-1
+           Ashanti Golden Boys                           v FC Séquence                                    1-3
+           FC Renaissance                                v Fello Star                                     1-1
+
+▪ Matchday 4
+  Thu Nov 17
+           Wakriya AC                                    v Horoya AC                                      0-0
+           Ashanti Golden Boys                           v Satellite FC                                   1-0
+           Flamme Olympique                              v AS Kaloum Star                                 1-1
+  Fri Nov 18
+           Fello Star                                    v Hafia FC                                       2-0
+           Milo FC                                       v FC Séquence                                    3-0
+  Sun Nov 20
+           Association Sportive des Mineurs de Sangarédi v FC Renaissance                                 0-1
+  Mon Nov 28
+           CI Kamsar                                     v Académie SOAR                                  2-1
+
+▪ Matchday 5
+  Wed Nov 23
+           Fello Star                                    v FC Séquence                                    0-0
+           Horoya AC                                     v Milo FC                                        2-0
+           Hafia FC                                      v Ashanti Golden Boys                            3-2
+           CI Kamsar                                     v FC Renaissance                                 1-2
+  Fri Nov 25
+           Association Sportive des Mineurs de Sangarédi v Académie SOAR                                  0-4
+  Sat Nov 26
+           AS Kaloum Star                                v Wakriya AC                                     0-1
+  Fri Dec 16
+           Satellite FC                                  v Flamme Olympique                               2-0
+
+▪ Matchday 6
+  Sun Nov 27
+           Hafia FC                                      v Milo FC                                        4-0
+           Horoya AC                                     v Ashanti Golden Boys                            2-0
+  Tue Nov 29
+           FC Séquence                                   v Association Sportive des Mineurs de Sangarédi  0-1
+  Wed Nov 30
+           Wakriya AC                                    v FC Renaissance                                 1-0
+  Sat Dec 3
+           AS Kaloum Star                                v CI Kamsar                                      0-0
+           Académie SOAR                                 v Flamme Olympique                               0-0
+  Tue Dec 20
+           Satellite FC                                  v Fello Star                                     1-1
+
+▪ Matchday 7
+  Tue Dec 6
+           Ashanti Golden Boys                           v Wakriya AC                                     1-0
+           Satellite FC                                  v Association Sportive des Mineurs de Sangarédi  0-1
+  Wed Dec 7
+           Milo FC                                       v CI Kamsar                                      1-0
+           Flamme Olympique                              v Horoya AC                                      0-1
+           FC Renaissance                                v Hafia FC                                       1-4
+           Académie SOAR                                 v Fello Star                                     0-1
+  Thu Dec 8
+           FC Séquence                                   v AS Kaloum Star                                 1-3
+
+▪ Matchday 8
+  Sat Dec 10
+           Ashanti Golden Boys                           v CI Kamsar                                      2-0
+  Sun Dec 11
+           Horoya AC                                     v Association Sportive des Mineurs de Sangarédi  2-0
+           Hafia FC                                      v Académie SOAR                                  3-0
+           Milo FC                                       v Wakriya AC                                     1-1
+  Mon Dec 12
+           Satellite FC                                  v AS Kaloum Star                                 2-1
+           Flamme Olympique                              v Fello Star                                     1-0
+  Tue Dec 13
+           FC Renaissance                                v FC Séquence                                    0-0
+
+▪ Matchday 9
+  Fri Dec 23
+           Association Sportive des Mineurs de Sangarédi v Milo FC                                        2-3
+  Sat Dec 24
+           Wakriya AC                                    v Satellite FC                                   0-0
+           FC Séquence                                   v Flamme Olympique                               1-3
+  Sun Dec 25
+           Académie SOAR                                 v Horoya AC                                      0-1
+           AS Kaloum Star                                v FC Renaissance                                 0-0
+           CI Kamsar                                     v Hafia FC                                       1-0
+  Mon Dec 26
+           Fello Star                                    v Ashanti Golden Boys                            1-1
+
+▪ Matchday 10
+  Wed Dec 28
+           CI Kamsar                                     v Satellite FC                                   4-2
+  Thu Dec 29
+           Association Sportive des Mineurs de Sangarédi v Ashanti Golden Boys                            1-0
+           Fello Star                                    v Milo FC                                        2-0
+  Fri Dec 30
+           Flamme Olympique                              v FC Renaissance                                 0-0
+           Horoya AC                                     v AS Kaloum Star                                 1-1
+           Wakriya AC                                    v Hafia FC                                       0-1
+  Sat Dec 31
+           FC Séquence                                   v Académie SOAR                                  2-3
+
+▪ Matchday 11
+  Sat Jan 7 2023
+           Association Sportive des Mineurs de Sangarédi v Fello Star                                     2-2
+           Ashanti Golden Boys                           v Flamme Olympique                               2-1
+           Satellite FC                                  v Académie SOAR                                  0-1
+  Sun Jan 8
+           Hafia FC                                      v FC Séquence                                    4-1
+           Milo FC                                       v AS Kaloum Star                                 1-0
+           FC Renaissance                                v Horoya AC                                      1-0
+           Wakriya AC                                    v CI Kamsar                                      0-1
+
+▪ Matchday 12
+  Wed Jan 11
+           Ashanti Golden Boys                           v AS Kaloum Star                                 1-0
+  Thu Jan 12
+           Milo FC                                       v Flamme Olympique                               2-2
+  Fri Jan 13
+           Satellite FC                                  v FC Séquence                                    0-2
+  Sat Jan 14
+           CI Kamsar                                     v Association Sportive des Mineurs de Sangarédi  3-1
+           Académie SOAR                                 v FC Renaissance                                 2-2
+  Sun Jan 15
+           Fello Star                                    v Wakriya AC                                     2-2
+           Horoya AC                                     v Hafia FC                                       0-1
+
+▪ Matchday 13
+  Fri Jan 20
+           FC Renaissance                                v Satellite FC                                   1-2
+  Sat Jan 21
+           AS Kaloum Star                                v Académie SOAR                                  0-1
+           Association Sportive des Mineurs de Sangarédi v Wakriya AC                                     1-3
+           FC Séquence                                   v Horoya AC                                      0-4
+           Fello Star                                    v CI Kamsar                                      1-0
+           Flamme Olympique                              v Hafia FC                                       2-0
+           Milo FC                                       v Ashanti Golden Boys                            3-1
+
+▪ Matchday 14
+  Fri Mar 3
+           Milo FC                                       v FC Renaissance                                 1-1
+  Sat Mar 4
+           Association Sportive des Mineurs de Sangarédi v Hafia FC                                       1-3
+           CI Kamsar                                     v Flamme Olympique                               1-0
+           Ashanti Golden Boys                           v Académie SOAR                                  1-0
+  Sun Mar 5
+           Wakriya AC                                    v FC Séquence                                    0-1
+           Fello Star                                    v AS Kaloum Star                                 0-1
+  Sun Mar 12
+           Satellite FC                                  v Horoya AC                                      0-1
+
+▪ Matchday 15
+  Tue Mar 7
+           Milo FC                                       v Académie SOAR                                  2-1
+  Wed Mar 8
+           Ashanti Golden Boys                           v FC Renaissance                                 0-1
+           CI Kamsar                                     v FC Séquence                                    2-1
+           Hafia FC                                      v Satellite FC                                   1-1
+  Thu Mar 9
+           Wakriya AC                                    v Flamme Olympique                               2-1
+  Tue Mar 14
+           Association Sportive des Mineurs de Sangarédi v AS Kaloum Star                                 2-2
+  Mon May 1
+           Fello Star                                    v Horoya AC                                      1-3
+
+▪ Matchday 16
+  Tue Mar 14
+           Fello Star                                    v FC Renaissance                                 0-0
+  Fri Mar 17
+           Satellite FC                                  v Milo FC                                        2-1
+  Sat Mar 18
+           Flamme Olympique                              v Association Sportive des Mineurs de Sangarédi  0-1
+           FC Séquence                                   v Ashanti Golden Boys                            3-1
+  Sun Mar 19
+           AS Kaloum Star                                v Hafia FC                                       2-0
+           Académie SOAR                                 v Wakriya AC                                     0-1
+  Sun Apr 23
+           Horoya AC                                     v CI Kamsar                                      3-0
+
+▪ Matchday 17
+  Tue Mar 21
+           Satellite FC                                  v Ashanti Golden Boys                            0-2
+  Wed Mar 22
+           FC Séquence                                   v Milo FC                                        1-2
+  Sat Mar 25
+           FC Renaissance                                v Association Sportive des Mineurs de Sangarédi  1-0
+           AS Kaloum Star                                v Flamme Olympique                               2-2
+  Sun Mar 26
+           Hafia FC                                      v Fello Star                                     2-1
+           Académie SOAR                                 v CI Kamsar                                      3-1
+  Thu Apr 27
+           Horoya AC                                     v Wakriya AC                                     0-1
+
+▪ Matchday 18
+  Fri Mar 31
+           FC Séquence                                   v Fello Star                                     1-1
+  Sat Apr 1
+           Flamme Olympique                              v Satellite FC                                   6-1
+           Ashanti Golden Boys                           v Hafia FC                                       1-1
+           Académie SOAR                                 v Association Sportive des Mineurs de Sangarédi  0-1
+  Sun Apr 2
+           FC Renaissance                                v CI Kamsar                                      0-1
+           Wakriya AC                                    v AS Kaloum Star                                 0-0
+  Sun Apr 9
+           Milo FC                                       v Horoya AC                                      1-1
+
+▪ Matchday 19
+  Tue Apr 4
+           Ashanti Golden Boys                           v Horoya AC                                      2-1
+  Wed Apr 5
+           Milo FC                                       v Hafia FC                                       2-2
+  Thu Apr 6
+           CI Kamsar                                     v AS Kaloum Star                                 2-3
+  Sat Apr 8
+           FC Renaissance                                v Wakriya AC                                     1-1
+  Sun Apr 9
+           Flamme Olympique                              v Académie SOAR                                  0-0
+           Association Sportive des Mineurs de Sangarédi v FC Séquence                                    0-2
+  Tue Apr 18
+           Fello Star                                    v Satellite FC                                   1-1
+
+▪ Matchday 20
+  Sat Mar 11
+           Fello Star                                    v Académie SOAR                                  1-0
+  Sun May 14
+           Hafia FC                                      v FC Renaissance                                 3-1
+           AS Kaloum Star                                v FC Séquence                                    0-0
+           Wakriya AC                                    v Ashanti Golden Boys                            2-2
+  Mon May 15
+           CI Kamsar                                     v Milo FC                                        2-0
+           Association Sportive des Mineurs de Sangarédi v Satellite FC                                   0-0
+  Tue May 16
+           Horoya AC                                     v Flamme Olympique                               0-2
+
+▪ Matchday 21
+  Fri May 5
+           Fello Star                                    v Flamme Olympique                               2-2
+  Thu May 18
+           Wakriya AC                                    v Milo FC                                        2-0
+  Fri May 19
+           FC Séquence                                   v FC Renaissance                                 1-0
+           CI Kamsar                                     v Ashanti Golden Boys                            1-0
+  Sat May 20
+           AS Kaloum Star                                v Satellite FC                                   2-1
+           Académie SOAR                                 v Hafia FC                                       3-1
+           Association Sportive des Mineurs de Sangarédi v Horoya AC                                      1-0
+
+▪ Matchday 22
+  Wed Apr 26
+           FC Renaissance                                v AS Kaloum Star                                 1-1
+  Thu Apr 27
+           Flamme Olympique                              v FC Séquence                                    3-0
+           Satellite FC                                  v Wakriya AC                                     0-3
+           Milo FC                                       v Fello Star                                     3-0
+  Fri Apr 28
+           Hafia FC                                      v CI Kamsar                                      2-0
+           Ashanti Golden Boys                           v Association Sportive des Mineurs de Sangarédi  1-1
+           Horoya AC                                     v Académie SOAR                                  2-0
+
+▪ Matchday 23
+  Wed May 31
+           Milo FC                                       v Association Sportive des Mineurs de Sangarédi  0-3
+  Thu Jun 1
+           Satellite FC                                  v CI Kamsar                                      1-1
+           AS Kaloum Star                                v Horoya AC                                      0-2
+           Hafia FC                                      v Wakriya AC                                     2-0
+           Ashanti Golden Boys                           v Fello Star                                     2-1
+  Fri Jun 2
+           Académie SOAR                                 v FC Séquence                                    3-1
+           FC Renaissance                                v Flamme Olympique                               2-1
+
+▪ Matchday 24
+  Mon Jun 5
+           AS Kaloum Star                                v Milo FC                                        1-2
+           Flamme Olympique                              v Ashanti Golden Boys                            0-0
+  Tue Jun 6
+           FC Séquence                                   v Hafia FC                                       1-2
+           CI Kamsar                                     v Wakriya AC                                     2-0
+           Horoya AC                                     v FC Renaissance                                 0-1
+  Wed Jun 7
+           Fello Star                                    v Association Sportive des Mineurs de Sangarédi  2-2
+           Académie SOAR                                 v Satellite FC                                   1-1
+
+▪ Matchday 25
+  Fri Jun 9
+           AS Kaloum Star                                v Ashanti Golden Boys                            1-0
+           Flamme Olympique                              v Milo FC                                        0-0
+  Sat Jun 10
+           FC Renaissance                                v Académie SOAR                                  0-3
+           Hafia FC                                      v Horoya AC                                      1-1
+  Sun Jun 11
+           Wakriya AC                                    v Fello Star                                     2-1
+           Association Sportive des Mineurs de Sangarédi v CI Kamsar                                      3-0
+           FC Séquence                                   v Satellite FC                                   2-0
+
+▪ Matchday 26
+  Thu Jun 15
+           Satellite FC                                  v FC Renaissance                                 2-3
+           Académie SOAR                                 v AS Kaloum Star                                 0-0
+           Ashanti Golden Boys                           v Milo FC                                        1-2
+           CI Kamsar                                     v Fello Star                                     1-0
+  Fri Jun 16
+           Wakriya AC                                    v Association Sportive des Mineurs de Sangarédi  0-3
+  Sun Jun 18
+           Hafia FC                                      v Flamme Olympique                               3-1
+           Horoya AC                                     v FC Séquence                                    5-1

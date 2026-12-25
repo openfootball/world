@@ -1,0 +1,276 @@
+= Guinea | Ligue 1 2014/2015
+
+# Date       Sat Dec 13 2014 - Fri Aug 07 2015 (237d)
+# Teams      12
+# Matches    132
+# Source     https://www.rsssf.org/tablesg/guinea2015.html
+# Left out   Ashanti Golden Boys v Gangan FC  2015-03-08 (cancelled)
+
+
+▪ Matchday 1
+  Sat Dec 13 2014
+           AS Kaloum Star      v FC Séquence          0-0
+  Sun Dec 14
+           Horoya AC           v Hafia FC             1-1
+           Soumba FC           v Gangan FC            1-0
+           Fello Star          v Santoba FC           0-0
+           Ashanti Golden Boys v Satellite FC         0-0
+           CI Kamsar           v Atlético Coléah      2-0
+
+▪ Matchday 2
+  Fri Dec 19
+           Santoba FC          v CI Kamsar            0-0
+  Sat Dec 20
+           Hafia FC            v FC Séquence          2-2
+  Sun Dec 21
+           Soumba FC           v Horoya AC            2-2
+           Gangan FC           v AS Kaloum Star       0-0
+           Satellite FC        v Atlético Coléah      0-0
+           Ashanti Golden Boys v Fello Star           1-0
+
+▪ Matchday 3
+  Thu Dec 25
+           FC Séquence         v Horoya AC            0-1
+  Fri Dec 26
+           AS Kaloum Star      v Soumba FC            0-0
+  Sat Dec 27
+           Atlético Coléah     v Ashanti Golden Boys  3-0
+  Sun Dec 28
+           Gangan FC           v Santoba FC           2-1
+           CI Kamsar           v Fello Star           1-0
+           Satellite FC        v Hafia FC             2-2
+
+▪ Matchday 4
+  Fri Jan 2 2015
+           Satellite FC        v FC Séquence          1-0
+  Sat Jan 3
+           Santoba FC          v Horoya AC            0-3
+  Sun Jan 4
+           Atlético Coléah     v AS Kaloum Star       0-1
+           CI Kamsar           v Ashanti Golden Boys  0-0
+  Mon Jan 5
+           Gangan FC           v Hafia FC             0-1
+  Tue Jan 6
+           Fello Star          v Soumba FC            0-1
+
+▪ Matchday 5
+  Fri Jan 9
+           Hafia FC            v Ashanti Golden Boys  0-0
+  Sat Jan 10
+           FC Séquence         v Soumba FC            0-1
+  Sun Jan 11
+           Fello Star          v Atlético Coléah      0-0
+           AS Kaloum Star      v Santoba FC           1-1
+           CI Kamsar           v Satellite FC         2-1
+           Gangan FC           v Horoya AC            0-1
+
+▪ Matchday 6
+  Fri Feb 6
+           AS Kaloum Star      v Satellite FC         2-0
+  Sat Feb 7
+           Horoya AC           v Fello Star           3-1
+  Thu Feb 12
+           FC Séquence         v Ashanti Golden Boys  0-2
+  Sun Feb 15
+           Atlético Coléah     v Hafia FC             0-0
+           CI Kamsar           v Gangan FC            3-4
+           Soumba FC           v Santoba FC           0-0
+
+▪ Matchday 7
+  Thu Feb 19
+           FC Séquence         v Gangan FC            1-1
+  Fri Feb 20
+           Satellite FC        v Fello Star           1-0
+  Sat Feb 21
+           Soumba FC           v CI Kamsar            0-0
+  Sun Feb 22
+           Ashanti Golden Boys v Santoba FC           1-0
+           AS Kaloum Star      v Hafia FC             0-1
+  Fri Feb 27
+           Atlético Coléah     v Horoya AC            0-0
+
+▪ Matchday 8
+  Sat Feb 28
+           FC Séquence         v CI Kamsar            2-0
+  Sun Mar 1
+           Fello Star          v Hafia FC             2-1
+           Gangan FC           v Satellite FC         0-0
+           Ashanti Golden Boys v Soumba FC            2-1
+  Mon Mar 2
+           Santoba FC          v Atlético Coléah      2-1
+  Sun Apr 12
+           Horoya AC           v AS Kaloum Star       1-1
+
+▪ Matchday 9
+  Thu Mar 5
+           Santoba FC          v FC Séquence          0-0
+  Fri Mar 6
+           Atlético Coléah     v Soumba FC            4-3
+  Sat Mar 7
+           Hafia FC            v CI Kamsar            1-1
+  Tue Mar 17
+           Ashanti Golden Boys v Gangan FC            1-1
+  Thu Apr 16
+           Horoya AC           v Satellite FC         1-0
+  Fri May 8
+           Fello Star          v AS Kaloum Star       0-2
+
+▪ Matchday 10
+  Wed Mar 18
+           Atlético Coléah     v FC Séquence          1-1
+  Thu Mar 19
+           Satellite FC        v Santoba FC           2-1
+  Fri Mar 20
+           Hafia FC            v Soumba FC            1-2
+  Sun Mar 22
+           Gangan FC           v Fello Star           1-0
+  Sat Apr 25
+           AS Kaloum Star      v Ashanti Golden Boys  1-0
+  Sun Apr 26
+           Horoya AC           v CI Kamsar            0-1
+
+▪ Matchday 11
+  Sat Mar 28
+           Santoba FC          v Hafia FC             1-1
+           Fello Star          v FC Séquence          2-1
+  Sun Mar 29
+           Gangan FC           v Atlético Coléah      1-2
+           Soumba FC           v Satellite FC         0-0
+  Tue Apr 21
+           Horoya AC           v Ashanti Golden Boys  2-0
+  Sun Jul 26
+           CI Kamsar           v AS Kaloum Star       0-1
+
+▪ Matchday 12
+  Fri May 1
+           Satellite FC        v Soumba FC            3-0
+  Sat May 2
+           Atlético Coléah     v Gangan FC            5-0
+  Sun May 3
+           Hafia FC            v Santoba FC           1-0
+  Mon May 4
+           FC Séquence         v Fello Star           1-4
+           Ashanti Golden Boys v Horoya AC            0-3 [awarded]
+  Sun May 24
+           AS Kaloum Star      v CI Kamsar            2-0
+
+▪ Matchday 13
+  Sat May 9
+           FC Séquence         v Atlético Coléah      2-1
+  Sun May 10
+           Santoba FC          v Satellite FC         1-0
+           Soumba FC           v Hafia FC             0-0
+  Tue May 12
+           Fello Star          v Gangan FC            0-0
+  Tue May 19
+           Ashanti Golden Boys v AS Kaloum Star       0-1
+  Sun Jul 12
+           CI Kamsar           v Horoya AC            0-2
+
+▪ Matchday 14
+  Fri May 15
+           FC Séquence         v Santoba FC           0-1
+  Sun May 17
+           Soumba FC           v Atlético Coléah      3-0 [awarded]
+           Satellite FC        v Horoya AC            0-1
+  Sun May 24
+           Gangan FC           v Ashanti Golden Boys  3-0
+  Wed May 27
+           AS Kaloum Star      v Fello Star           0-3 [awarded]
+  Thu Jun 4
+           CI Kamsar           v Hafia FC             2-1
+
+▪ Matchday 15
+  Fri May 29
+           Atlético Coléah     v Santoba FC           0-0
+  Sat May 30
+           Satellite FC        v Gangan FC            3-2
+  Sun May 31
+           Hafia FC            v Fello Star           2-0
+           Soumba FC           v Ashanti Golden Boys  2-2
+           CI Kamsar           v FC Séquence          0-0
+  Sun Jun 28
+           AS Kaloum Star      v Horoya AC            1-0
+
+▪ Matchday 16
+  Mon May 25
+           Horoya AC           v Atlético Coléah      3-2
+  Fri Jun 5
+           Santoba FC          v Ashanti Golden Boys  1-1
+  Sun Jun 7
+           Gangan FC           v FC Séquence          0-2
+           Fello Star          v Satellite FC         0-1
+           CI Kamsar           v Soumba FC            0-0
+  Sun Jul 12
+           Hafia FC            v AS Kaloum Star       0-0
+
+▪ Matchday 17
+  Fri Jun 19
+           Santoba FC          v Soumba FC            0-4
+  Sun Jun 21
+           Ashanti Golden Boys v FC Séquence          2-0
+           Gangan FC           v CI Kamsar            1-0
+  Fri Jul 3
+           Hafia FC            v Atlético Coléah      1-2
+  Thu Jul 16
+           Satellite FC        v AS Kaloum Star       1-1
+           Fello Star          v Horoya AC            2-2
+
+▪ Matchday 18
+  Thu Jun 25
+           Atlético Coléah     v Fello Star           0-0
+           Santoba FC          v AS Kaloum Star       2-1
+           Horoya AC           v Gangan FC            4-1
+  Fri Jun 26
+           Satellite FC        v CI Kamsar            0-1
+  Sun Jun 28
+           Ashanti Golden Boys v Hafia FC             1-0
+           Soumba FC           v FC Séquence          2-0
+
+▪ Matchday 19
+  Thu Jul 2
+           FC Séquence         v Satellite FC         1-2
+  Fri Jul 3
+           Ashanti Golden Boys v CI Kamsar            1-0
+           Soumba FC           v Fello Star           0-1
+  Thu Jul 23
+           Horoya AC           v Santoba FC           3-2
+  Fri Jul 24
+           Hafia FC            v Gangan FC            0-0
+  Mon Aug 3
+           AS Kaloum Star      v Atlético Coléah      0-2
+
+▪ Matchday 20
+  Wed Jul 1
+           Fello Star          v CI Kamsar            2-0
+  Sun Jul 5
+           Gangan FC           v Santoba FC           2-1
+  Tue Jul 7
+           Hafia FC            v Satellite FC         1-1
+  Sun Jul 12
+           Ashanti Golden Boys v Atlético Coléah      1-0
+  Sun Jul 26
+           Horoya AC           v FC Séquence          8-1
+  Tue Jul 28
+           Soumba FC           v AS Kaloum Star       0-1
+
+▪ Matchday 21
+  Wed Jul 29
+           FC Séquence         v Hafia FC             0-3
+           Atlético Coléah     v Satellite FC         1-0
+           Fello Star          v Ashanti Golden Boys  2-0
+           CI Kamsar           v Santoba FC           3-1
+  Fri Jul 31
+           Horoya AC           v Soumba FC            2-1
+           AS Kaloum Star      v Gangan FC            3-0
+
+▪ Matchday 22
+  Mon Aug 3
+           Satellite FC        v Ashanti Golden Boys  6-1
+  Thu Aug 6
+           Santoba FC          v Fello Star           1-2
+           Atlético Coléah     v CI Kamsar            2-1
+           Gangan FC           v Soumba FC            0-2
+  Fri Aug 7
+           FC Séquence         v AS Kaloum Star       2-5
+           Hafia FC            v Horoya AC            2-1
