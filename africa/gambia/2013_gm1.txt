@@ -1,0 +1,234 @@
+= Gambia | GFA League First Division 2013
+
+# Date       Sat Jan 19 2013 - Wed Jul 03 2013 (165d)
+# Teams      12
+# Matches    132
+# Source     https://www.rsssf.org/tablesg/gamb2013.html
+
+
+▪ Matchday 1
+  Sat Jan 19 2013
+           Real de Banjul FC         v Hawks FC                   1-0
+           Bakau United FC           v Gambia Armed Forces FC     1-0
+           Brikama United            v Young Africans             1-1
+  Sun Jan 20
+           GAMTEL FC                 v Steve Biko FC              0-1
+           Samger FC                 v Sea View                   0-0
+           Gambia Ports Authority FC v Interior                   4-1
+
+▪ Matchday 2
+  Sat Jan 26
+           Real de Banjul FC         v Steve Biko FC              1-0
+           Gambia Armed Forces FC    v GAMTEL FC                  1-3
+           Hawks FC                  v Sea View                   1-1
+  Sun Jan 27
+           Bakau United FC           v Young Africans             0-1
+           Brikama United            v Interior                   1-1
+           Gambia Ports Authority FC v Samger FC                  0-1
+
+▪ Matchday 3
+  Sat Feb 2
+           Real de Banjul FC         v Gambia Armed Forces FC     1-0
+           Brikama United            v GAMTEL FC                  1-0
+           Hawks FC                  v Young Africans             2-0
+  Sun Feb 3
+           Interior                  v Sea View                   0-0
+           Steve Biko FC             v Samger FC                  3-1
+           Gambia Ports Authority FC v Bakau United FC            3-1
+
+▪ Matchday 4
+  Sat Feb 9
+           GAMTEL FC                 v Interior                   1-0
+           Samger FC                 v Real de Banjul FC          0-0
+           Gambia Ports Authority FC v Sea View                   0-0
+  Sun Feb 10
+           Steve Biko FC             v Brikama United             0-0
+           Gambia Armed Forces FC    v Young Africans             1-0
+           Bakau United FC           v Hawks FC                   1-0
+
+▪ Matchday 5
+  Wed Feb 13
+           Gambia Ports Authority FC v Hawks FC                   0-0
+  Sat Feb 16
+           Young Africans            v Sea View                   1-1
+           Samger FC                 v Interior                   0-0
+  Wed Feb 20
+           Gambia Armed Forces FC    v Steve Biko FC              0-1
+  Wed Mar 13
+           Brikama United            v Real de Banjul FC          0-0
+  Wed Mar 27
+           Bakau United FC           v GAMTEL FC                  1-0
+
+▪ Matchday 6
+  Sat Feb 23
+           Gambia Ports Authority FC v Gambia Armed Forces FC     0-2
+           Samger FC                 v Young Africans             1-1
+           Real de Banjul FC         v Bakau United FC            2-2
+  Sun Feb 24
+           Steve Biko FC             v Interior                   0-0
+           Brikama United            v Hawks FC                   2-1
+           GAMTEL FC                 v Sea View                   2-0
+
+▪ Matchday 7
+  Wed Feb 27
+           Gambia Armed Forces FC    v Sea View                   2-0
+           Samger FC                 v Bakau United FC            0-0
+  Sun Mar 3
+           Interior                  v Young Africans             0-0
+           Steve Biko FC             v Hawks FC                   1-0
+  Wed Mar 27
+           Gambia Ports Authority FC v Brikama United             0-0
+  Mon Apr 1
+           GAMTEL FC                 v Real de Banjul FC          0-0
+
+▪ Matchday 8
+  Sat Mar 9
+           Real de Banjul FC         v Young Africans             2-0
+           Bakau United FC           v Sea View                   0-0
+           Gambia Armed Forces FC    v Interior                   0-2
+  Sun Mar 10
+           Gambia Ports Authority FC v Steve Biko FC              1-4
+           Hawks FC                  v GAMTEL FC                  0-2
+           Brikama United            v Samger FC                  3-0
+
+▪ Matchday 9
+  Sat Mar 16
+           Steve Biko FC             v Bakau United FC            0-0
+           Gambia Armed Forces FC    v Samger FC                  2-1
+           Gambia Ports Authority FC v Real de Banjul FC          1-1
+  Sun Mar 17
+           Sea View                  v Brikama United             1-1
+           Interior                  v Hawks FC                   1-0
+  Wed Apr 10
+           Young Africans            v GAMTEL FC                  2-0
+
+▪ Matchday 10
+  Sat Mar 23
+           Interior                  v Real de Banjul FC          1-1
+           Gambia Ports Authority FC v Young Africans             1-0
+           Brikama United            v Bakau United FC            1-1
+  Sun Mar 24
+           GAMTEL FC                 v Samger FC                  0-1
+           Hawks FC                  v Gambia Armed Forces FC     0-0
+           Sea View                  v Steve Biko FC              0-0
+
+▪ Matchday 11
+  Fri Apr 12
+           Hawks FC                  v Samger FC                  1-0
+           Sea View                  v Real de Banjul FC          1-0
+           Brikama United            v Gambia Armed Forces FC     2-2
+  Sun Apr 14
+           Steve Biko FC             v Young Africans             2-0
+           Interior                  v Bakau United FC            0-0
+           Gambia Ports Authority FC v GAMTEL FC                  0-1
+
+▪ Matchday 12
+  Sat Apr 20
+           Steve Biko FC             v Real de Banjul FC          0-0
+           GAMTEL FC                 v Gambia Armed Forces FC     0-2
+           Sea View                  v Hawks FC                   2-3
+  Sun Apr 21
+           Young Africans            v Bakau United FC            1-2
+           Interior                  v Brikama United             1-1
+           Samger FC                 v Gambia Ports Authority FC  0-0
+
+▪ Matchday 13
+  Sat Apr 27
+           Real de Banjul FC         v Interior                   1-0
+           Samger FC                 v GAMTEL FC                  1-0
+           Bakau United FC           v Brikama United             1-1
+  Sun Apr 28
+           Young Africans            v Gambia Ports Authority FC  2-0
+           Gambia Armed Forces FC    v Hawks FC                   1-2
+           Steve Biko FC             v Sea View                   1-1
+
+▪ Matchday 14
+  Sat May 4
+           Gambia Armed Forces FC    v Real de Banjul FC          1-0
+           GAMTEL FC                 v Brikama United             2-1
+           Young Africans            v Hawks FC                   1-2
+  Sun May 5
+           Interior                  v Sea View                   0-1
+           Samger FC                 v Steve Biko FC              1-2
+           Bakau United FC           v Gambia Ports Authority FC  2-2
+
+▪ Matchday 15
+  Sat May 11
+           Gambia Armed Forces FC    v Gambia Ports Authority FC  1-2
+           Young Africans            v Samger FC                  0-0
+           Bakau United FC           v Real de Banjul FC          0-0
+  Sun May 12
+           Interior                  v Steve Biko FC              1-0
+           Hawks FC                  v Brikama United             0-0
+           Sea View                  v GAMTEL FC                  0-2
+
+▪ Matchday 16
+  Sat May 18
+           Hawks FC                  v Real de Banjul FC          0-0
+           Gambia Armed Forces FC    v Bakau United FC            1-0
+           Steve Biko FC             v GAMTEL FC                  1-1
+  Sun May 19
+           Young Africans            v Brikama United             2-1
+           Sea View                  v Samger FC                  0-0
+           Interior                  v Gambia Ports Authority FC  1-2
+
+▪ Matchday 17
+  Sat May 25
+           Young Africans            v Steve Biko FC              0-0
+           Samger FC                 v Hawks FC                   1-0
+           Bakau United FC           v Interior                   2-2
+  Sun May 26
+           Real de Banjul FC         v Sea View                   0-0
+           Gambia Armed Forces FC    v Brikama United             3-1
+           GAMTEL FC                 v Gambia Ports Authority FC  3-1
+
+▪ Matchday 18
+  Wed May 29
+           Young Africans            v Real de Banjul FC          1-2
+           Sea View                  v Bakau United FC            0-0
+           Interior                  v Gambia Armed Forces FC     2-1
+  Thu May 30
+           Steve Biko FC             v Gambia Ports Authority FC  0-0
+           GAMTEL FC                 v Hawks FC                   0-1
+           Samger FC                 v Brikama United             0-1
+
+▪ Matchday 19
+  Sat Jun 1
+           Sea View                  v Young Africans             2-0
+  Sun Jun 2
+           Hawks FC                  v Gambia Ports Authority FC  1-2
+           Steve Biko FC             v Gambia Armed Forces FC     1-1
+           Interior                  v Samger FC                  1-2
+  Mon Jun 3
+           GAMTEL FC                 v Bakau United FC            3-3
+           Brikama United            v Real de Banjul FC          1-1
+
+▪ Matchday 20
+  Sat Jun 15
+           Brikama United            v Sea View                   0-0
+           Real de Banjul FC         v Gambia Ports Authority FC  1-0
+  Sun Jun 16
+           GAMTEL FC                 v Young Africans             3-0
+           Samger FC                 v Gambia Armed Forces FC     0-0
+           Hawks FC                  v Interior                   4-0
+  Mon Jun 17
+           Bakau United FC           v Steve Biko FC              0-0
+
+▪ Matchday 21
+  Sat Jun 22
+           Real de Banjul FC         v Samger FC                  0-2
+           Interior                  v GAMTEL FC                  1-0
+           Sea View                  v Gambia Ports Authority FC  1-1
+  Sun Jun 23
+           Brikama United            v Steve Biko FC              0-0
+           Young Africans            v Gambia Armed Forces FC     0-1
+           Hawks FC                  v Bakau United FC            0-0
+
+▪ Matchday 22
+  Wed Jul 3
+           Real de Banjul FC         v GAMTEL FC                  1-0
+           Hawks FC                  v Steve Biko FC              0-1
+           Young Africans            v Interior                   0-1
+           Bakau United FC           v Samger FC                  2-3
+           Brikama United            v Gambia Ports Authority FC  0-0
+           Sea View                  v Gambia Armed Forces FC     1-0
