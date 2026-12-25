@@ -1,0 +1,375 @@
+= Cameroon | Elite One 2019/2020
+
+# Date       Fri Oct 18 2019 - Mon Mar 16 2020 (150d)
+# Teams      18
+# Matches    253
+# Source     https://www.rsssf.org/tablesk/kam2020.html
+# Left out   APEJES Football Academy Mfou v Stade Renard de Melong  2020-03-29 (cancelled)
+# Left out   Avion du Nkam FC Douala v Dragon FC Yaoundé  2020-03-29 (cancelled)
+# Left out   Canon Sportif de Yaoundé v Union Sportive de Douala  2020-03-29 (cancelled)
+# Left out   AS Fortuna Mfou v Colombe Sportive du Dja et Lobo  2020-03-29 (cancelled)
+# Left out   Panthère du Ndé Bangangté v Fovu Club Baham  2020-03-29 (cancelled)
+# Left out   PWD Social Club de Bamenda v Feutcheu FC  2020-03-29 (cancelled)
+# Left out   UMS de Loum v Bamboutos FC de Mbouda  2020-03-29 (cancelled)
+# Left out   YOSA Bamenda v Tonnerre Kalara Club de Yaoundé  2020-03-29 (cancelled)
+
+
+▪ Matchday 1
+  Fri Oct 18 2019
+           Colombe Sportive du Dja et Lobo v Bamboutos FC de Mbouda           2-5
+  Sun Oct 20
+           APEJES Football Academy Mfou    v Panthère du Ndé Bangangté        0-1
+           Canon Sportif de Yaoundé        v Avion du Nkam FC Douala          3-0
+           Coton Sport FC Garoua           v Feutcheu FC                      1-1
+           Fovu Club Baham                 v Tonnerre Kalara Club de Yaoundé  2-1
+           UMS de Loum                     v Eding Sport FC de la Lékié Mfou  1-1
+           Union Sportive de Douala        v Dragon FC Yaoundé                1-2
+           YOSA Bamenda                    v Stade Renard de Melong           2-1
+  Wed Nov 27
+           AS Fortuna Mfou                 v PWD Social Club de Bamenda       0-0
+
+▪ Matchday 2
+  Wed Oct 23
+           Avion du Nkam FC Douala         v Colombe Sportive du Dja et Lobo  0-2
+           Bamboutos FC de Mbouda          v AS Fortuna Mfou                  0-0
+           Dragon FC Yaoundé               v UMS de Loum                      1-0
+           Stade Renard de Melong          v Canon Sportif de Yaoundé         3-1
+           Tonnerre Kalara Club de Yaoundé v Union Sportive de Douala         0-1
+  Thu Oct 24
+           Coton Sport FC Garoua           v YOSA Bamenda                     6-1
+           Eding Sport FC de la Lékié Mfou v Fovu Club Baham                  1-0
+           Feutcheu FC                     v APEJES Football Academy Mfou     1-2
+  Wed Dec 11
+           PWD Social Club de Bamenda      v Panthère du Ndé Bangangté        0-0
+
+▪ Matchday 3
+  Sun Oct 27
+           Colombe Sportive du Dja et Lobo v Tonnerre Kalara Club de Yaoundé  0-0
+           Feutcheu FC                     v Eding Sport FC de la Lékié Mfou  3-1
+           AS Fortuna Mfou                 v Stade Renard de Melong           2-0
+           Fovu Club Baham                 v Dragon FC Yaoundé                1-0
+           UMS de Loum                     v Avion du Nkam FC Douala          0-1
+           Union Sportive de Douala        v Bamboutos FC de Mbouda           1-3
+  Mon Oct 28
+           APEJES Football Academy Mfou    v YOSA Bamenda                     1-0
+  Wed Oct 30
+           Panthère du Ndé Bangangté       v Coton Sport FC Garoua            0-0
+  Thu Oct 31
+           Canon Sportif de Yaoundé        v PWD Social Club de Bamenda       1-2
+
+▪ Matchday 4
+  Sat Nov 2
+           Eding Sport FC de la Lékié Mfou v Union Sportive de Douala         0-2
+  Sun Nov 3
+           Fovu Club Baham                 v APEJES Football Academy Mfou     1-0
+           Tonnerre Kalara Club de Yaoundé v Panthère du Ndé Bangangté        0-0
+           Dragon FC Yaoundé               v Colombe Sportive du Dja et Lobo  1-1
+           Stade Renard de Melong          v Coton Sport FC Garoua            1-2
+           YOSA Bamenda                    v Feutcheu FC                      2-0
+           Bamboutos FC de Mbouda          v Canon Sportif de Yaoundé         1-1
+           Avion du Nkam FC Douala         v AS Fortuna Mfou                  1-1
+           PWD Social Club de Bamenda      v UMS de Loum                      0-1
+
+▪ Matchday 5
+  Wed Nov 6
+           Panthère du Ndé Bangangté       v Bamboutos FC de Mbouda           0-0
+           AS Fortuna Mfou                 v Eding Sport FC de la Lékié Mfou  1-2
+           UMS de Loum                     v Stade Renard de Melong           1-0
+           Union Sportive de Douala        v Avion du Nkam FC Douala          2-1
+           PWD Social Club de Bamenda      v YOSA Bamenda                     1-0
+           Feutcheu FC                     v Fovu Club Baham                  2-1
+           APEJES Football Academy Mfou    v Dragon FC Yaoundé                3-3
+  Thu Nov 7
+           Canon Sportif de Yaoundé        v Tonnerre Kalara Club de Yaoundé  0-0
+           Coton Sport FC Garoua           v Colombe Sportive du Dja et Lobo  2-1
+
+▪ Matchday 6
+  Sun Nov 10
+           Tonnerre Kalara Club de Yaoundé v AS Fortuna Mfou                  2-0
+           Avion du Nkam FC Douala         v Stade Renard de Melong           2-2
+           Panthère du Ndé Bangangté       v Union Sportive de Douala         1-0
+           Dragon FC Yaoundé               v Canon Sportif de Yaoundé         1-1
+           Bamboutos FC de Mbouda          v Fovu Club Baham                  2-0
+           YOSA Bamenda                    v UMS de Loum                      0-0
+           Eding Sport FC de la Lékié Mfou v APEJES Football Academy Mfou     1-2
+  Mon Nov 11
+           Colombe Sportive du Dja et Lobo v Feutcheu FC                      2-0
+           Coton Sport FC Garoua           v PWD Social Club de Bamenda       5-0
+
+▪ Matchday 7
+  Sun Nov 17
+           AS Fortuna Mfou                 v Feutcheu FC                      0-2
+           UMS de Loum                     v Colombe Sportive du Dja et Lobo  0-0
+           Stade Renard de Melong          v Eding Sport FC de la Lékié Mfou  2-0
+           APEJES Football Academy Mfou    v Bamboutos FC de Mbouda           1-1
+           Avion du Nkam FC Douala         v YOSA Bamenda                     3-2
+           Fovu Club Baham                 v Canon Sportif de Yaoundé         1-2
+           Dragon FC Yaoundé               v Panthère du Ndé Bangangté        0-1
+           PWD Social Club de Bamenda      v Tonnerre Kalara Club de Yaoundé  1-1
+  Wed Nov 27
+           Union Sportive de Douala        v Coton Sport FC Garoua            2-2
+
+▪ Matchday 8
+  Wed Nov 20
+           Colombe Sportive du Dja et Lobo v Fovu Club Baham                  1-1
+           Coton Sport FC Garoua           v Dragon FC Yaoundé                0-1
+           Eding Sport FC de la Lékié Mfou v PWD Social Club de Bamenda       2-1
+           Feutcheu FC                     v Avion du Nkam FC Douala          0-1
+           Union Sportive de Douala        v APEJES Football Academy Mfou     2-1
+           Panthère du Ndé Bangangté       v Stade Renard de Melong           0-0
+           AS Fortuna Mfou                 v UMS de Loum                      0-2
+           Bamboutos FC de Mbouda          v Tonnerre Kalara Club de Yaoundé  1-2
+           Canon Sportif de Yaoundé        v YOSA Bamenda                     0-1
+
+▪ Matchday 9
+  Wed Nov 20
+           Stade Renard de Melong          v Union Sportive de Douala         1-0
+           Dragon FC Yaoundé               v PWD Social Club de Bamenda       2-3
+           Fovu Club Baham                 v Coton Sport FC Garoua            0-2
+           Tonnerre Kalara Club de Yaoundé v Feutcheu FC                      0-0
+           Bamboutos FC de Mbouda          v Eding Sport FC de la Lékié Mfou  0-1
+           APEJES Football Academy Mfou    v Colombe Sportive du Dja et Lobo  0-0
+           YOSA Bamenda                    v AS Fortuna Mfou                  0-0
+           UMS de Loum                     v Canon Sportif de Yaoundé         0-1
+           Avion du Nkam FC Douala         v Panthère du Ndé Bangangté        1-0
+
+▪ Matchday 10
+  Sun Dec 1
+           Colombe Sportive du Dja et Lobo v YOSA Bamenda                     3-1
+           Panthère du Ndé Bangangté       v Eding Sport FC de la Lékié Mfou  0-0
+           Canon Sportif de Yaoundé        v Coton Sport FC Garoua            3-0
+           APEJES Football Academy Mfou    v Avion du Nkam FC Douala          0-0
+           Union Sportive de Douala        v UMS de Loum                      0-3
+           Fovu Club Baham                 v AS Fortuna Mfou                  1-1
+           PWD Social Club de Bamenda      v Bamboutos FC de Mbouda           0-0
+           Tonnerre Kalara Club de Yaoundé v Stade Renard de Melong           1-0
+           Feutcheu FC                     v Dragon FC Yaoundé                1-1
+
+▪ Matchday 11
+  Wed Dec 4
+           Avion du Nkam FC Douala         v Fovu Club Baham                  1-0
+           Canon Sportif de Yaoundé        v APEJES Football Academy Mfou     0-1
+           Eding Sport FC de la Lékié Mfou v Tonnerre Kalara Club de Yaoundé  0-1
+           AS Fortuna Mfou                 v Dragon FC Yaoundé                1-2
+           PWD Social Club de Bamenda      v Union Sportive de Douala         1-0
+           Stade Renard de Melong          v Colombe Sportive du Dja et Lobo  3-1
+           UMS de Loum                     v Feutcheu FC                      0-1
+           YOSA Bamenda                    v Panthère du Ndé Bangangté        2-2
+  Thu Dec 5
+           Coton Sport FC Garoua           v Bamboutos FC de Mbouda           2-1
+
+▪ Matchday 12
+  Sun Dec 8
+           Feutcheu FC                     v PWD Social Club de Bamenda       0-3
+           Coton Sport FC Garoua           v Eding Sport FC de la Lékié Mfou  2-0
+           Dragon FC Yaoundé               v Avion du Nkam FC Douala          1-1
+           Colombe Sportive du Dja et Lobo v AS Fortuna Mfou                  2-1
+           Union Sportive de Douala        v Canon Sportif de Yaoundé         0-0
+           Stade Renard de Melong          v APEJES Football Academy Mfou     1-0
+           Tonnerre Kalara Club de Yaoundé v YOSA Bamenda                     1-0
+           Fovu Club Baham                 v Panthère du Ndé Bangangté        1-0
+  Mon Dec 9
+           Bamboutos FC de Mbouda          v UMS de Loum                      3-2
+
+▪ Matchday 13
+  Sun Dec 15
+           Eding Sport FC de la Lékié Mfou v Dragon FC Yaoundé                2-0
+           Bamboutos FC de Mbouda          v Stade Renard de Melong           1-0
+           PWD Social Club de Bamenda      v Avion du Nkam FC Douala          3-0
+           APEJES Football Academy Mfou    v Tonnerre Kalara Club de Yaoundé  1-1
+           YOSA Bamenda                    v Union Sportive de Douala         2-1
+           Fovu Club Baham                 v UMS de Loum                      1-0
+           Feutcheu FC                     v Canon Sportif de Yaoundé         1-0
+           Panthère du Ndé Bangangté       v Colombe Sportive du Dja et Lobo  0-2
+           AS Fortuna Mfou                 v Coton Sport FC Garoua            1-2
+
+▪ Matchday 14
+  Wed Dec 18
+           YOSA Bamenda                    v Bamboutos FC de Mbouda           3-1
+           Colombe Sportive du Dja et Lobo v PWD Social Club de Bamenda       0-2
+           Union Sportive de Douala        v Fovu Club Baham                  1-1
+           Avion du Nkam FC Douala         v Tonnerre Kalara Club de Yaoundé  2-1
+           APEJES Football Academy Mfou    v AS Fortuna Mfou                  1-1
+           Canon Sportif de Yaoundé        v Eding Sport FC de la Lékié Mfou  0-1
+           Panthère du Ndé Bangangté       v Feutcheu FC                      2-1
+           UMS de Loum                     v Coton Sport FC Garoua            0-0
+           Dragon FC Yaoundé               v Stade Renard de Melong           1-0
+
+▪ Matchday 15
+  Sun Dec 22
+           Coton Sport FC Garoua           v Avion du Nkam FC Douala          2-1
+           Bamboutos FC de Mbouda          v Feutcheu FC                      0-0
+           Colombe Sportive du Dja et Lobo v Union Sportive de Douala         1-1
+           AS Fortuna Mfou                 v Canon Sportif de Yaoundé         1-0
+           Eding Sport FC de la Lékié Mfou v YOSA Bamenda                     1-4
+           Stade Renard de Melong          v Fovu Club Baham                  1-1
+           UMS de Loum                     v Panthère du Ndé Bangangté        0-0
+           PWD Social Club de Bamenda      v APEJES Football Academy Mfou     5-1
+           Tonnerre Kalara Club de Yaoundé v Dragon FC Yaoundé                1-0
+
+▪ Matchday 16
+  Sun Jan 5 2020
+           Canon Sportif de Yaoundé        v Panthère du Ndé Bangangté        1-0
+           Bamboutos FC de Mbouda          v Avion du Nkam FC Douala          1-0
+           APEJES Football Academy Mfou    v UMS de Loum                      2-1
+           Feutcheu FC                     v Stade Renard de Melong           2-1
+           AS Fortuna Mfou                 v Union Sportive de Douala         0-0
+           Tonnerre Kalara Club de Yaoundé v Coton Sport FC Garoua            0-1
+           YOSA Bamenda                    v Dragon FC Yaoundé                5-1
+           Fovu Club Baham                 v PWD Social Club de Bamenda       2-1
+  Mon Jan 6
+           Eding Sport FC de la Lékié Mfou v Colombe Sportive du Dja et Lobo  1-3
+
+▪ Matchday 17
+  Sun Jan 12
+           Avion du Nkam FC Douala         v Eding Sport FC de la Lékié Mfou  1-0
+           Colombe Sportive du Dja et Lobo v Canon Sportif de Yaoundé         3-2
+           Coton Sport FC Garoua           v APEJES Football Academy Mfou     1-1
+           Dragon FC Yaoundé               v Bamboutos FC de Mbouda           0-0
+           Fovu Club Baham                 v YOSA Bamenda                     0-0
+           Panthère du Ndé Bangangté       v AS Fortuna Mfou                  0-1
+           Stade Renard de Melong          v PWD Social Club de Bamenda       1-1
+           UMS de Loum                     v Tonnerre Kalara Club de Yaoundé  2-1
+           Union Sportive de Douala        v Feutcheu FC                      0-2
+
+▪ Matchday 18
+  Wed Jan 29
+           Avion du Nkam FC Douala         v Canon Sportif de Yaoundé         1-3
+           Bamboutos FC de Mbouda          v Colombe Sportive du Dja et Lobo  1-0
+           Dragon FC Yaoundé               v Union Sportive de Douala         0-2
+           Eding Sport FC de la Lékié Mfou v UMS de Loum                      0-0
+           Feutcheu FC                     v Coton Sport FC Garoua            1-1
+           Panthère du Ndé Bangangté       v APEJES Football Academy Mfou     1-1
+           PWD Social Club de Bamenda      v AS Fortuna Mfou                  1-0
+           Stade Renard de Melong          v YOSA Bamenda                     4-1
+           Tonnerre Kalara Club de Yaoundé v Fovu Club Baham                  2-1
+
+▪ Matchday 19
+  Sun Feb 2
+           APEJES Football Academy Mfou    v Feutcheu FC                      1-1
+           Canon Sportif de Yaoundé        v Stade Renard de Melong           0-2
+           Colombe Sportive du Dja et Lobo v Avion du Nkam FC Douala          2-1
+           AS Fortuna Mfou                 v Bamboutos FC de Mbouda           2-2
+           Fovu Club Baham                 v Eding Sport FC de la Lékié Mfou  2-0
+           Panthère du Ndé Bangangté       v PWD Social Club de Bamenda       1-1
+           UMS de Loum                     v Dragon FC Yaoundé                3-0
+           Union Sportive de Douala        v Tonnerre Kalara Club de Yaoundé  1-0
+           YOSA Bamenda                    v Coton Sport FC Garoua            0-0
+
+▪ Matchday 20
+  Wed Feb 5
+           Avion du Nkam FC Douala         v UMS de Loum                      0-1
+           Bamboutos FC de Mbouda          v Union Sportive de Douala         2-0
+           Dragon FC Yaoundé               v Fovu Club Baham                  2-0
+           Eding Sport FC de la Lékié Mfou v Feutcheu FC                      1-5
+           PWD Social Club de Bamenda      v Canon Sportif de Yaoundé         0-2
+           Stade Renard de Melong          v AS Fortuna Mfou                  0-0
+           Tonnerre Kalara Club de Yaoundé v Colombe Sportive du Dja et Lobo  0-1
+           YOSA Bamenda                    v APEJES Football Academy Mfou     0-0
+  Fri Feb 7
+           Coton Sport FC Garoua           v Panthère du Ndé Bangangté        0-2
+
+▪ Matchday 21
+  Tue Feb 11
+           APEJES Football Academy Mfou    v Fovu Club Baham                  2-0
+           Colombe Sportive du Dja et Lobo v Dragon FC Yaoundé                2-0
+           Coton Sport FC Garoua           v Stade Renard de Melong           1-1
+           Feutcheu FC                     v YOSA Bamenda                     4-2
+           AS Fortuna Mfou                 v Avion du Nkam FC Douala          1-0
+           UMS de Loum                     v PWD Social Club de Bamenda       0-2
+           Union Sportive de Douala        v Eding Sport FC de la Lékié Mfou  3-0
+  Wed Feb 12
+           Canon Sportif de Yaoundé        v Bamboutos FC de Mbouda           0-0
+           Panthère du Ndé Bangangté       v Tonnerre Kalara Club de Yaoundé  1-0
+
+▪ Matchday 22
+  Sun Feb 16
+           Avion du Nkam FC Douala         v Union Sportive de Douala         0-2
+           Bamboutos FC de Mbouda          v Panthère du Ndé Bangangté        1-1
+           Colombe Sportive du Dja et Lobo v Coton Sport FC Garoua            2-0
+           Dragon FC Yaoundé               v APEJES Football Academy Mfou     1-2
+           Eding Sport FC de la Lékié Mfou v AS Fortuna Mfou                  2-1
+           Fovu Club Baham                 v Feutcheu FC                      2-0
+           Stade Renard de Melong          v UMS de Loum                      1-0
+           Tonnerre Kalara Club de Yaoundé v Canon Sportif de Yaoundé         1-2
+           YOSA Bamenda                    v PWD Social Club de Bamenda       3-0
+
+▪ Matchday 23
+  Wed Feb 19
+           APEJES Football Academy Mfou    v Eding Sport FC de la Lékié Mfou  1-3
+           Canon Sportif de Yaoundé        v Dragon FC Yaoundé                4-2
+           Feutcheu FC                     v Colombe Sportive du Dja et Lobo  0-1
+           AS Fortuna Mfou                 v Tonnerre Kalara Club de Yaoundé  1-0
+           Fovu Club Baham                 v Bamboutos FC de Mbouda           0-0
+           PWD Social Club de Bamenda      v Coton Sport FC Garoua            1-1
+           Stade Renard de Melong          v Avion du Nkam FC Douala          0-1
+           UMS de Loum                     v YOSA Bamenda                     2-1
+           Union Sportive de Douala        v Panthère du Ndé Bangangté        3-0
+
+▪ Matchday 24
+  Sun Feb 23
+           Bamboutos FC de Mbouda          v APEJES Football Academy Mfou     1-1
+           Canon Sportif de Yaoundé        v Fovu Club Baham                  1-4
+           Colombe Sportive du Dja et Lobo v UMS de Loum                      0-1
+           Coton Sport FC Garoua           v Union Sportive de Douala         0-2
+           Eding Sport FC de la Lékié Mfou v Stade Renard de Melong           0-0
+           Feutcheu FC                     v AS Fortuna Mfou                  1-0
+           Panthère du Ndé Bangangté       v Dragon FC Yaoundé                1-2
+           Tonnerre Kalara Club de Yaoundé v PWD Social Club de Bamenda       0-1
+           YOSA Bamenda                    v Avion du Nkam FC Douala          1-0
+
+▪ Matchday 25
+  Sun Mar 1
+           Avion du Nkam FC Douala         v Feutcheu FC                      0-1
+           Dragon FC Yaoundé               v Coton Sport FC Garoua            0-1
+           Fovu Club Baham                 v Colombe Sportive du Dja et Lobo  3-0
+           PWD Social Club de Bamenda      v Eding Sport FC de la Lékié Mfou  3-3
+           Stade Renard de Melong          v Panthère du Ndé Bangangté        2-0
+           Tonnerre Kalara Club de Yaoundé v Bamboutos FC de Mbouda           0-0
+           UMS de Loum                     v AS Fortuna Mfou                  2-2
+           YOSA Bamenda                    v Canon Sportif de Yaoundé         2-0
+  Mon Mar 2
+           APEJES Football Academy Mfou    v Union Sportive de Douala         2-1
+
+▪ Matchday 26
+  Wed Mar 4
+           Canon Sportif de Yaoundé        v UMS de Loum                      1-0
+           Feutcheu FC                     v Tonnerre Kalara Club de Yaoundé  0-0
+           AS Fortuna Mfou                 v YOSA Bamenda                     4-0
+           Panthère du Ndé Bangangté       v Avion du Nkam FC Douala          0-0
+           PWD Social Club de Bamenda      v Dragon FC Yaoundé                1-0
+  Thu Mar 5
+           Colombe Sportive du Dja et Lobo v APEJES Football Academy Mfou     0-0
+           Coton Sport FC Garoua           v Fovu Club Baham                  1-2
+           Eding Sport FC de la Lékié Mfou v Bamboutos FC de Mbouda           1-0
+           Union Sportive de Douala        v Stade Renard de Melong           1-0
+
+▪ Matchday 27
+  Sun Mar 8
+           Avion du Nkam FC Douala         v APEJES Football Academy Mfou     4-2
+           Bamboutos FC de Mbouda          v PWD Social Club de Bamenda       1-0
+           Coton Sport FC Garoua           v Canon Sportif de Yaoundé         1-0
+           Dragon FC Yaoundé               v Feutcheu FC                      1-1
+           Eding Sport FC de la Lékié Mfou v Panthère du Ndé Bangangté        2-3
+           Stade Renard de Melong          v Tonnerre Kalara Club de Yaoundé  1-2
+           UMS de Loum                     v Union Sportive de Douala         0-0
+           YOSA Bamenda                    v Colombe Sportive du Dja et Lobo  1-1
+  Mon Mar 9
+           AS Fortuna Mfou                 v Fovu Club Baham                  3-0
+
+▪ Matchday 28
+  Wed Mar 11
+           Colombe Sportive du Dja et Lobo v Stade Renard de Melong           0-0
+           Feutcheu FC                     v UMS de Loum                      0-1
+           Panthère du Ndé Bangangté       v YOSA Bamenda                     1-3
+           Tonnerre Kalara Club de Yaoundé v Eding Sport FC de la Lékié Mfou  1-2
+           Union Sportive de Douala        v PWD Social Club de Bamenda       1-2
+  Thu Mar 12
+           APEJES Football Academy Mfou    v Canon Sportif de Yaoundé         1-1
+           Bamboutos FC de Mbouda          v Coton Sport FC Garoua            2-2
+           Dragon FC Yaoundé               v AS Fortuna Mfou                  0-4
+           Fovu Club Baham                 v Avion du Nkam FC Douala          1-1
+
+▪ Matchday 29
+  Mon Mar 16
+           Eding Sport FC de la Lékié Mfou v Coton Sport FC Garoua            2-1
