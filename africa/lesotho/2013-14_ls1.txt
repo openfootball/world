@@ -1,0 +1,301 @@
+= Lesotho | Premier League 2013/2014
+
+# Date       Sat Aug 24 2013 - Sun May 25 2014 (274d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesl/leso2014.html
+
+
+▪ Matchday 1
+  Sat Aug 24 2013
+           LMPS FC             v Linare FC            0-3
+           LCS FC              v Joy FC               1-0
+  Sun Aug 25
+           Lioli FC            v Mpharane Celtics     6-0
+           Matlama FC          v Mphatlalatsane FC    2-0
+           LDF FC              v Likhopo FC           1-0
+           Bantu FC            v Qoaling Highlanders  0-0
+           Nyenye Rovers       v Melele               1-0
+
+▪ Matchday 2
+  Sat Aug 31
+           Mpharane Celtics    v Nyenye Rovers        1-1
+           Qoaling Highlanders v Lioli FC             0-3
+           Linare FC           v LCS FC               1-0
+           Melele              v Matlama FC           1-3
+  Sun Sep 1
+           Likhopo FC          v Bantu FC             0-0
+           Joy FC              v LDF FC               0-1
+           Mphatlalatsane FC   v LMPS FC              2-1
+
+▪ Matchday 3
+  Sat Sep 14
+           Lioli FC            v Likhopo FC           3-1
+           Bantu FC            v Joy FC               9-0
+           LCS FC              v Mphatlalatsane FC    0-1
+           LDF FC              v Linare FC            3-1
+  Sun Sep 15
+           Mpharane Celtics    v Qoaling Highlanders  1-3
+           Nyenye Rovers       v Matlama FC           1-2
+           LMPS FC             v Melele               1-1
+
+▪ Matchday 4
+  Sat Sep 21
+           Qoaling Highlanders v Nyenye Rovers        1-0
+           Melele              v LCS FC               1-4
+           Mphatlalatsane FC   v LDF FC               0-0
+           Matlama FC          v LMPS FC              1-0
+  Sun Sep 22
+           Joy FC              v Lioli FC             1-3
+           Likhopo FC          v Mpharane Celtics     1-0
+           Linare FC           v Bantu FC             0-1
+
+▪ Matchday 5
+  Sat Sep 28
+           LDF FC              v Melele               2-0
+           Bantu FC            v Mphatlalatsane FC    1-0
+           Lioli FC            v Linare FC            1-1
+  Sun Sep 29
+           Nyenye Rovers       v LMPS FC              0-1
+           Mpharane Celtics    v Joy FC               3-0
+           Qoaling Highlanders v Likhopo FC           0-2
+           LCS FC              v Matlama FC           0-1
+
+▪ Matchday 6
+  Sat Oct 12
+           Likhopo FC          v Nyenye Rovers        2-2
+           Melele              v Bantu FC             0-1
+           LMPS FC             v LCS FC               0-0
+           Matlama FC          v LDF FC               0-0
+  Sun Oct 13
+           Linare FC           v Mpharane Celtics     3-1
+           Mphatlalatsane FC   v Lioli FC             0-1
+           Joy FC              v Qoaling Highlanders  0-2
+
+▪ Matchday 7
+  Sat Oct 19
+           Lioli FC            v Melele               4-1
+           Mpharane Celtics    v Mphatlalatsane FC    5-4
+           Qoaling Highlanders v Linare FC            0-1
+  Sun Oct 20
+           Likhopo FC          v Joy FC               2-1
+           LDF FC              v LMPS FC              2-0
+           Bantu FC            v Matlama FC           2-0
+           Nyenye Rovers       v LCS FC               0-1
+
+▪ Matchday 8
+  Sat Oct 26
+           Joy FC              v Nyenye Rovers        0-0
+           Linare FC           v Likhopo FC           1-1
+           Melele              v Mpharane Celtics     3-0
+           Matlama FC          v Lioli FC             1-2
+  Sun Oct 27
+           LMPS FC             v Bantu FC             0-1
+           LCS FC              v LDF FC               0-0
+           Mphatlalatsane FC   v Qoaling Highlanders  2-2
+
+▪ Matchday 9
+  Sat Nov 2
+           Bantu FC            v LCS FC               1-1
+           Likhopo FC          v Mphatlalatsane FC    2-0
+           Joy FC              v Linare FC            1-2
+  Sun Nov 3
+           Qoaling Highlanders v Melele               0-0
+           Nyenye Rovers       v LDF FC               3-1
+           Lioli FC            v LMPS FC              2-1
+           Mpharane Celtics    v Matlama FC           1-1
+
+▪ Matchday 10
+  Sat Nov 9
+           Melele              v Likhopo FC           0-3
+           Matlama FC          v Qoaling Highlanders  1-0
+           LMPS FC             v Mpharane Celtics     4-1
+  Sun Nov 10
+           Mphatlalatsane FC   v Joy FC               4-0
+           Linare FC           v Nyenye Rovers        1-1
+           LCS FC              v Lioli FC             0-1
+           LDF FC              v Bantu FC             0-2
+
+▪ Matchday 11
+  Sat Nov 16
+           LDF FC              v Mpharane Celtics     1-1
+           Matlama FC          v Joy FC               4-0
+  Sun Nov 17
+           Bantu FC            v Lioli FC             2-1
+           Mphatlalatsane FC   v Nyenye Rovers        0-0
+           Melele              v Linare FC            0-2
+           LMPS FC             v Likhopo FC           1-0
+  Sat Dec 21
+           LCS FC              v Qoaling Highlanders  1-0
+
+▪ Matchday 12
+  Sat Nov 23
+           Nyenye Rovers       v Bantu FC             1-1
+           Linare FC           v Mphatlalatsane FC    1-1
+           Lioli FC            v LDF FC               1-1
+  Sun Nov 24
+           Joy FC              v Melele               2-1
+           Mpharane Celtics    v LCS FC               0-1
+           Qoaling Highlanders v LMPS FC              2-1
+  Sun Dec 22
+           Likhopo FC          v Matlama FC           1-2
+
+▪ Matchday 13
+  Sat Nov 30
+           Mphatlalatsane FC   v Melele               1-1
+           Qoaling Highlanders v LDF FC               0-0
+           Joy FC              v LMPS FC              1-2
+  Sun Dec 1
+           Nyenye Rovers       v Lioli FC             1-0
+           Mpharane Celtics    v Bantu FC             1-2
+  Sat Jan 4 2014
+           Likhopo FC          v LCS FC               1-1
+           Linare FC           v Matlama FC           1-1
+
+▪ Matchday 14
+  Sun Feb 2
+           Lioli FC            v Nyenye Rovers        1-0
+           LCS FC              v Likhopo FC           0-1
+           LMPS FC             v Joy FC               0-0
+  Fri Apr 18
+           Matlama FC          v Linare FC            1-1
+           Melele              v Mphatlalatsane FC    1-0
+           Bantu FC            v Mpharane Celtics     8-1
+  Mon Apr 21
+           LDF FC              v Qoaling Highlanders  1-1
+
+▪ Matchday 15
+  Sat Feb 8
+           Melele              v Joy FC               3-3
+           Qoaling Highlanders v LMPS FC              2-0
+           LCS FC              v Mpharane Celtics     3-1
+  Sun Feb 9
+           Bantu FC            v Nyenye Rovers        5-0
+           Matlama FC          v Likhopo FC           3-1
+  Fri Apr 18
+           LDF FC              v Lioli FC             1-2
+  Mon Apr 21
+           Mphatlalatsane FC   v Linare FC            1-1
+
+▪ Matchday 16
+  Sat Mar 1
+           Joy FC              v Matlama FC           1-1
+           Mpharane Celtics    v LDF FC               0-2
+           Qoaling Highlanders v LCS FC               1-1
+           Lioli FC            v Bantu FC             0-1
+  Sun Mar 2
+           Nyenye Rovers       v Mphatlalatsane FC    1-0
+           Linare FC           v Melele               2-1
+           Likhopo FC          v LMPS FC              4-1
+
+▪ Matchday 17
+  Sat Mar 8
+           Joy FC              v Mphatlalatsane FC    1-2
+           Nyenye Rovers       v Linare FC            0-2
+           Mpharane Celtics    v LMPS FC              2-2
+           Bantu FC            v LDF FC               1-1
+           Qoaling Highlanders v Matlama FC           0-0
+  Mon Apr 21
+           Lioli FC            v LCS FC               0-2
+           Likhopo FC          v Melele               3-0
+
+▪ Matchday 18
+  Sat Mar 15
+           Melele              v Qoaling Highlanders  1-2
+           LDF FC              v Nyenye Rovers        3-1
+           LMPS FC             v Lioli FC             0-1
+           Matlama FC          v Mpharane Celtics     1-2
+  Sun Mar 16
+           LCS FC              v Bantu FC             0-0
+           Mphatlalatsane FC   v Likhopo FC           1-1
+           Linare FC           v Joy FC               0-0
+
+▪ Matchday 19
+  Sat Mar 22
+           Nyenye Rovers       v Joy FC               2-1
+           Likhopo FC          v Linare FC            0-2
+           Mpharane Celtics    v Melele               1-0
+           Lioli FC            v Matlama FC           0-1
+  Sun Mar 23
+           Bantu FC            v LMPS FC              2-1
+           LDF FC              v LCS FC               0-0
+           Qoaling Highlanders v Mphatlalatsane FC    1-1
+
+▪ Matchday 20
+  Sat Mar 29
+           Melele              v Lioli FC             0-1
+           LCS FC              v Nyenye Rovers        2-1
+  Sun Mar 30
+           Matlama FC          v Bantu FC             0-1
+           Joy FC              v Likhopo FC           1-1
+           LMPS FC             v LDF FC               1-2
+           Linare FC           v Qoaling Highlanders  1-0
+           Mphatlalatsane FC   v Mpharane Celtics     2-3
+
+▪ Matchday 21
+  Sat Apr 5
+           Qoaling Highlanders v Joy FC               1-0
+           Mpharane Celtics    v Linare FC            0-4
+           Bantu FC            v Melele               5-0
+           Nyenye Rovers       v Likhopo FC           1-2
+           Lioli FC            v Mphatlalatsane FC    2-0
+           LCS FC              v LMPS FC              0-1
+  Thu May 1
+           LDF FC              v Matlama FC           0-2
+
+▪ Matchday 22
+  Sat Apr 12
+           LMPS FC             v Nyenye Rovers        1-1
+           Matlama FC          v LCS FC               0-1
+           Melele              v LDF FC               0-0
+  Sun Apr 13
+           Joy FC              v Mpharane Celtics     1-2
+           Likhopo FC          v Qoaling Highlanders  3-0
+           Mphatlalatsane FC   v Bantu FC             0-0
+           Linare FC           v Lioli FC             1-0
+
+▪ Matchday 23
+  Mon Apr 21
+           LMPS FC             v Matlama FC           1-0
+  Thu May 1
+           LCS FC              v Melele               1-0
+           Nyenye Rovers       v Qoaling Highlanders  1-1
+           Mpharane Celtics    v Likhopo FC           0-2
+           Bantu FC            v Linare FC            2-1
+           Lioli FC            v Joy FC               1-0
+  Sun May 18
+           LDF FC              v Mphatlalatsane FC    2-0
+
+▪ Matchday 24
+  Sat Apr 26
+           Melele              v LMPS FC              0-1
+           Linare FC           v LDF FC               0-0
+           Likhopo FC          v Lioli FC             1-1
+           Qoaling Highlanders v Mpharane Celtics     1-2
+           Mphatlalatsane FC   v LCS FC               1-1
+  Thu May 8
+           Joy FC              v Bantu FC             0-0
+  Sat May 17
+           Matlama FC          v Nyenye Rovers        1-1
+
+▪ Matchday 25
+  Sun May 4
+           Lioli FC            v Qoaling Highlanders  2-0
+           LDF FC              v Joy FC               2-1
+           Matlama FC          v Melele               10-0
+           Nyenye Rovers       v Mpharane Celtics     0-1
+           Bantu FC            v Likhopo FC           0-1
+           LCS FC              v Linare FC            1-2
+           LMPS FC             v Mphatlalatsane FC    2-0
+
+▪ Matchday 26
+  Sat May 10
+           Melele              v Nyenye Rovers        0-0
+           Mphatlalatsane FC   v Matlama FC           0-0
+           Mpharane Celtics    v Lioli FC             0-2
+           Qoaling Highlanders v Bantu FC             0-3
+           Linare FC           v LMPS FC              0-0
+  Sat May 24
+           Joy FC              v LCS FC               0-3
+  Sun May 25
+           Likhopo FC          v LDF FC               0-1

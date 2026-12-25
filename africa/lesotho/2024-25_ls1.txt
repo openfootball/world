@@ -1,0 +1,366 @@
+= Lesotho | Premier League 2024/2025
+
+# Date       Sat Sep 21 2024 - Sat May 24 2025 (245d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesl/leso2025.html
+
+
+▪ Matchday 1
+  Sat Sep 21 2024
+           Lioli FC                 v Majantja FC               2-0
+  Sun Sep 22
+           LDF FC                   v Machokha                  3-1
+           Lifofane FC              v LMPS FC                   0-0
+           Lijabatho                v Liphakoe FC               2-0
+           Manonyane FC             v Matlama FC                0-2
+  Wed Oct 2
+           LCS FC                   v ACE Maseru                1-1
+           Bantu FC                 v Mzamane FC                3-0
+           Limkokwing University FC v Linare FC                 1-2
+
+▪ Matchday 2
+  Sat Sep 28
+           Liphakoe FC              v Limkokwing University FC  0-4
+           Matlama FC               v LCS FC                    0-2
+           Lioli FC                 v Linare FC                 1-0
+           Machokha                 v Lifofane FC               1-2
+  Sun Sep 29
+           LMPS FC                  v Lijabatho                 1-1
+           ACE Maseru               v LDF FC                    0-5
+           Mzamane FC               v Manonyane FC              0-1
+           Majantja FC              v Bantu FC                  0-2
+
+▪ Matchday 3
+  Sat Oct 12
+           Lioli FC                 v Liphakoe FC               3-1
+           Majantja FC              v LCS FC                    2-3
+           ACE Maseru               v Lijabatho                 0-2
+  Sun Oct 13
+           Bantu FC                 v Manonyane FC              3-3
+           Machokha                 v Limkokwing University FC  1-1
+  Wed Oct 30
+           LMPS FC                  v Linare FC                 1-0
+           Matlama FC               v Lifofane FC               2-0
+           Mzamane FC               v LDF FC                    0-4
+
+▪ Matchday 4
+  Sat Oct 19
+           LCS FC                   v Bantu FC                  1-2
+           LDF FC                   v Majantja FC               1-1
+           Lifofane FC              v Mzamane FC                3-1
+           Lijabatho                v Matlama FC                1-2
+  Sun Oct 20
+           Limkokwing University FC v ACE Maseru                2-2
+           Manonyane FC             v Lioli FC                  0-1
+           Linare FC                v Machokha                  0-0
+           Liphakoe FC              v LMPS FC                   0-2
+
+▪ Matchday 5
+  Sat Oct 26
+           Machokha                 v Liphakoe FC               2-1
+           Matlama FC               v Limkokwing University FC  3-0
+  Sun Oct 27
+           Mzamane FC               v Lijabatho                 0-7
+           Manonyane FC             v LCS FC                    2-1
+           Majantja FC              v Lifofane FC               0-0
+  Wed Nov 27
+           Bantu FC                 v LDF FC                    0-2
+           ACE Maseru               v Linare FC                 3-4
+           Lioli FC                 v LMPS FC                   1-2
+
+▪ Matchday 6
+  Sat Nov 2
+           Liphakoe FC              v ACE Maseru                1-0
+           Limkokwing University FC v Mzamane FC                4-0
+           Lijabatho                v Majantja FC               0-0
+           LMPS FC                  v Machokha                  0-0
+  Thu Dec 12
+           LDF FC                   v Manonyane FC              3-0
+           Lifofane FC              v Bantu FC                  1-0
+           Linare FC                v Matlama FC                1-2
+           LCS FC                   v Lioli FC                  0-1
+
+▪ Matchday 7
+  Sat Nov 9
+           Majantja FC              v Limkokwing University FC  1-0
+           ACE Maseru               v LMPS FC                   1-2
+           Matlama FC               v Liphakoe FC               3-1
+           Mzamane FC               v Linare FC                 2-4
+  Sun Nov 10
+           Lioli FC                 v Machokha                  0-0
+           Bantu FC                 v Lijabatho                 4-2
+  Wed Nov 27
+           Manonyane FC             v Lifofane FC               1-1
+  Wed Jan 29 2025
+           LCS FC                   v LDF FC                    1-0
+
+▪ Matchday 8
+  Sat Nov 16 2024
+           LDF FC                   v Lioli FC                  1-2
+           Liphakoe FC              v Mzamane FC                2-1
+           Lifofane FC              v LCS FC                    1-0
+           Machokha                 v ACE Maseru                1-1
+           LMPS FC                  v Matlama FC                3-2
+           Lijabatho                v Manonyane FC              0-2
+  Wed Jan 29 2025
+           Bantu FC                 v Limkokwing University FC  2-1
+           Linare FC                v Majantja FC               0-1
+
+▪ Matchday 9
+  Sat Nov 23 2024
+           LDF FC                   v Lifofane FC               0-0
+           Matlama FC               v Machokha                  4-0
+           Mzamane FC               v LMPS FC                   1-8
+           Majantja FC              v Liphakoe FC               3-0
+  Sun Nov 24
+           Lioli FC                 v ACE Maseru                4-1
+           LCS FC                   v Lijabatho                 2-0
+           Manonyane FC             v Limkokwing University FC  0-0
+           Bantu FC                 v Linare FC                 2-0
+
+▪ Matchday 10
+  Sat Nov 30
+           ACE Maseru               v Matlama FC                0-4
+           Lijabatho                v LDF FC                    4-2
+           Linare FC                v Manonyane FC              0-1
+           Bantu FC                 v Liphakoe FC               8-0
+  Sun Dec 1
+           Machokha                 v Mzamane FC                1-0
+           Lifofane FC              v Lioli FC                  0-0
+           LMPS FC                  v Majantja FC               2-2
+           Limkokwing University FC v LCS FC                    0-3
+
+▪ Matchday 11
+  Sat Dec 7
+           Matlama FC               v Lioli FC                  1-0
+           Mzamane FC               v ACE Maseru                1-0
+           Majantja FC              v Machokha                  0-0
+           LDF FC                   v Limkokwing University FC  1-0
+  Sun Dec 8
+           Manonyane FC             v Liphakoe FC               0-0
+           LCS FC                   v Linare FC                 0-2
+           Lifofane FC              v Lijabatho                 0-2
+           Bantu FC                 v LMPS FC                   4-2
+
+▪ Matchday 12
+  Sun Dec 15
+           Limkokwing University FC v Lifofane FC               0-2
+           Lioli FC                 v Lijabatho                 3-0
+           Majantja FC              v ACE Maseru                8-0
+           Manonyane FC             v LMPS FC                   0-2
+           Linare FC                v LDF FC                    0-2
+           Liphakoe FC              v LCS FC                    0-3
+           Matlama FC               v Mzamane FC                3-0
+           Bantu FC                 v Machokha                  3-0
+
+▪ Matchday 13
+  Sat Jan 11 2025
+           Bantu FC                 v ACE Maseru                8-1
+           LCS FC                   v LMPS FC                   0-1
+           Manonyane FC             v Machokha                  0-1
+           Lioli FC                 v Mzamane FC                6-0
+  Sun Jan 12
+           Majantja FC              v Matlama FC                0-1
+           LDF FC                   v Liphakoe FC               4-0
+           Lifofane FC              v Linare FC                 0-0
+           Lijabatho                v Limkokwing University FC  1-1
+
+▪ Matchday 14
+  Sat Jan 18
+           Lifofane FC              v ACE Maseru                3-1
+           Lijabatho                v Machokha                  1-1
+           LCS FC                   v Mzamane FC                5-1
+           Manonyane FC             v Majantja FC               2-2
+  Sun Jan 19
+           LDF FC                   v Matlama FC                1-2
+           Limkokwing University FC v LMPS FC                   1-3
+           Linare FC                v Liphakoe FC               2-0
+           Bantu FC                 v Lioli FC                  0-2
+
+▪ Matchday 15
+  Sat Jan 25
+           Limkokwing University FC v Lioli FC                  0-2
+           Linare FC                v Lijabatho                 1-0
+           Liphakoe FC              v Lifofane FC               1-1
+           LMPS FC                  v LDF FC                    1-3
+  Sun Jan 26
+           ACE Maseru               v Manonyane FC              1-1
+           Machokha                 v LCS FC                    0-1
+           Mzamane FC               v Majantja FC               0-4
+           Matlama FC               v Bantu FC                  2-2
+
+▪ Matchday 16
+  Sat Feb 8
+           Liphakoe FC              v Matlama FC                3-5
+           LDF FC                   v LCS FC                    2-1
+           Lifofane FC              v Manonyane FC              1-2
+           Lijabatho                v Bantu FC                  4-0
+  Sun Feb 9
+           Limkokwing University FC v Majantja FC               1-0
+           LMPS FC                  v ACE Maseru                0-0
+           Linare FC                v Mzamane FC                5-0
+           Machokha                 v Lioli FC                  0-1
+
+▪ Matchday 17
+  Sat Feb 15
+           LCS FC                   v Lifofane FC               1-0
+           Matlama FC               v LMPS FC                   2-2
+           Mzamane FC               v Liphakoe FC               0-0
+           ACE Maseru               v Machokha                  3-2
+  Sun Feb 16
+           Lioli FC                 v LDF FC                    1-3
+           Manonyane FC             v Lijabatho                 0-2
+           Majantja FC              v Linare FC                 0-0
+           Limkokwing University FC v Bantu FC                  2-3
+
+▪ Matchday 18
+  Sat Feb 22
+           Lioli FC                 v Lifofane FC               2-1
+           Majantja FC              v LMPS FC                   1-1
+           LDF FC                   v Lijabatho                 0-1
+  Sun Feb 23
+           Liphakoe FC              v Bantu FC                  0-2
+           Manonyane FC             v Linare FC                 0-4
+           LCS FC                   v Limkokwing University FC  1-0
+           Mzamane FC               v Machokha                  2-0
+           Matlama FC               v ACE Maseru                2-2
+
+▪ Matchday 19
+  Sat Mar 1
+           Mzamane FC               v Matlama FC                0-1
+           LCS FC                   v Liphakoe FC               2-0
+           Machokha                 v Bantu FC                  2-1
+           Lijabatho                v Lioli FC                  0-0
+  Sun Mar 2
+           ACE Maseru               v Majantja FC               1-2
+           LMPS FC                  v Manonyane FC              2-0
+           LDF FC                   v Linare FC                 1-1
+           Lifofane FC              v Limkokwing University FC  1-2
+
+▪ Matchday 20
+  Sat Mar 29
+           Majantja FC              v Lioli FC                  0-1
+           ACE Maseru               v LCS FC                    0-3
+           Mzamane FC               v Bantu FC                  0-1
+  Sun Mar 30
+           Liphakoe FC              v Lijabatho                 1-1
+           LMPS FC                  v Lifofane FC               1-1
+           Linare FC                v Limkokwing University FC  0-0
+           Machokha                 v LDF FC                    0-3
+           Matlama FC               v Manonyane FC              5-0
+
+▪ Matchday 21
+  Sat Apr 12
+           Limkokwing University FC v Machokha                  1-1
+           Linare FC                v LMPS FC                   1-0
+           Lijabatho                v ACE Maseru                2-0
+           Liphakoe FC              v Lioli FC                  0-3
+  Sun Apr 13
+           LDF FC                   v Mzamane FC                2-0
+           Lifofane FC              v Matlama FC                0-2
+           Manonyane FC             v Bantu FC                  0-2
+           LCS FC                   v Majantja FC               2-0
+
+▪ Matchday 22
+  Fri Apr 18
+           ACE Maseru               v Lioli FC                  0-2
+           Limkokwing University FC v Manonyane FC              2-1
+           Machokha                 v Matlama FC                1-2
+           Lijabatho                v LCS FC                    1-0
+           Linare FC                v Bantu FC                  0-1
+           Lifofane FC              v LDF FC                    1-1
+           Liphakoe FC              v Majantja FC               0-1
+           LMPS FC                  v Mzamane FC                4-0
+
+▪ Matchday 23
+  Mon Apr 21
+           ACE Maseru               v Limkokwing University FC  2-0
+           Majantja FC              v LDF FC                    0-1
+           LMPS FC                  v Liphakoe FC               3-2
+           Mzamane FC               v Lifofane FC               2-1
+           Bantu FC                 v LCS FC                    2-0
+           Machokha                 v Linare FC                 0-0
+  Tue Apr 22
+           Lioli FC                 v Manonyane FC              3-0
+           Matlama FC               v Lijabatho                 1-1
+
+▪ Matchday 24
+  Sat Apr 26
+           Machokha                 v Lijabatho                 0-0
+           Lioli FC                 v Bantu FC                  3-1
+           LMPS FC                  v Limkokwing University FC  1-1
+           Majantja FC              v Manonyane FC              1-1
+           Liphakoe FC              v Linare FC                 0-2
+  Sun Apr 27
+           ACE Maseru               v Lifofane FC               1-3
+           Mzamane FC               v LCS FC                    0-1
+           Matlama FC               v LDF FC                    0-1
+
+▪ Matchday 25
+  Thu May 1
+           Liphakoe FC              v Manonyane FC              0-0
+           ACE Maseru               v Mzamane FC                0-0
+           Linare FC                v LCS FC                    0-2
+           Machokha                 v Majantja FC               0-1
+           Lijabatho                v Lifofane FC               2-0
+           LMPS FC                  v Bantu FC                  1-2
+           Limkokwing University FC v LDF FC                    1-4
+           Lioli FC                 v Matlama FC                3-3
+
+▪ Matchday 26
+  Sun May 4
+           Limkokwing University FC v Liphakoe FC               1-1
+           LDF FC                   v ACE Maseru                2-2
+           Manonyane FC             v Mzamane FC                2-0
+           Lifofane FC              v Machokha                  2-1
+           Linare FC                v Lioli FC                  0-2
+           Lijabatho                v LMPS FC                   0-2
+           LCS FC                   v Matlama FC                1-1
+           Bantu FC                 v Majantja FC               2-2
+
+▪ Matchday 27
+  Wed May 7
+           ACE Maseru               v Bantu FC                  0-2
+           Machokha                 v Manonyane FC              1-2
+           Limkokwing University FC v Lijabatho                 0-1
+           LMPS FC                  v LCS FC                    0-1
+           Mzamane FC               v Lioli FC                  0-1
+           Matlama FC               v Majantja FC               1-1
+           Liphakoe FC              v LDF FC                    0-2
+           Linare FC                v Lifofane FC               1-2
+
+▪ Matchday 28
+  Sat May 10
+           Limkokwing University FC v Matlama FC                0-2
+           Lifofane FC              v Majantja FC               2-1
+           LDF FC                   v Bantu FC                  0-2
+  Sun May 11
+           Liphakoe FC              v Machokha                  1-0
+           Lijabatho                v Mzamane FC                3-0
+           LMPS FC                  v Lioli FC                  0-2
+           Linare FC                v ACE Maseru                1-1
+           LCS FC                   v Manonyane FC              3-0
+
+▪ Matchday 29
+  Sat May 17
+           ACE Maseru               v Liphakoe FC               0-1
+           Machokha                 v LMPS FC                   1-0
+           Majantja FC              v Lijabatho                 0-2
+           Mzamane FC               v Limkokwing University FC  3-1
+  Sun May 18
+           Bantu FC                 v Lifofane FC               1-2
+           Lioli FC                 v LCS FC                    0-0
+           Manonyane FC             v LDF FC                    0-2
+           Matlama FC               v Linare FC                 2-0
+
+▪ Matchday 30
+  Sat May 24
+           Majantja FC              v Mzamane FC                2-0
+           Bantu FC                 v Matlama FC                1-1
+           LCS FC                   v Machokha                  0-1
+           LDF FC                   v LMPS FC                   4-0
+           Lifofane FC              v Liphakoe FC               2-0
+           Lijabatho                v Linare FC                 1-0
+           Lioli FC                 v Limkokwing University FC  3-1
+           Manonyane FC             v ACE Maseru                3-1

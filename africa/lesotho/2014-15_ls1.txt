@@ -1,0 +1,302 @@
+= Lesotho | Premier League 2014/2015
+
+# Date       Sat Aug 23 2014 - Sat Apr 25 2015 (245d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesl/leso2015.html
+# Left out   Qoaling Highlanders v Likhopo FC  2014-10-26 (abandoned)
+# Left out   LCS FC v Lioli FC  2014-09-14 (abandoned)
+
+
+▪ Matchday 1
+  Sat Aug 23 2014
+           LCS FC              v LMPS FC              5-2
+           Lioli FC            v Sundawana            2-0
+           LDF FC              v Nyenye Rovers        1-1
+           Mphatlalatsane FC   v Matlama FC           1-1
+  Sun Aug 24
+           Linare FC           v Qoaling Highlanders  1-0
+           Likhopo FC          v Likila United        1-2
+           Bantu FC            v FC Kick 4 Life       2-1
+
+▪ Matchday 2
+  Sat Aug 30
+           Nyenye Rovers       v Sundawana            1-2
+           Qoaling Highlanders v Mphatlalatsane FC    2-1
+           Matlama FC          v LDF FC               1-2
+  Sun Aug 31
+           LCS FC              v FC Kick 4 Life       1-0
+           Likhopo FC          v Bantu FC             0-1
+           Likila United       v Linare FC            2-1
+  Wed Sep 17
+           LMPS FC             v Lioli FC             0-1
+
+▪ Matchday 3
+  Sat Sep 6
+           Matlama FC          v Linare FC            2-0
+           LDF FC              v Mphatlalatsane FC    2-0
+           FC Kick 4 Life      v Likila United        1-0
+           Sundawana           v LCS FC               0-0
+  Wed Sep 24
+           LMPS FC             v Bantu FC             1-0
+  Sat Oct 25
+           Nyenye Rovers       v Lioli FC             1-2
+  Wed Dec 3
+           Qoaling Highlanders v Likhopo FC           1-5
+
+▪ Matchday 4
+  Sat Sep 13
+           Linare FC           v LDF FC               0-1
+           Bantu FC            v Sundawana            5-1
+           Mphatlalatsane FC   v Nyenye Rovers        1-0
+  Sun Sep 14
+           Likhopo FC          v Matlama FC           0-0
+           Likila United       v LMPS FC              1-1
+           FC Kick 4 Life      v Qoaling Highlanders  3-3
+  Wed Dec 3
+           LCS FC              v Lioli FC             0-2
+
+▪ Matchday 5
+  Sat Sep 20
+           Sundawana           v Likila United        2-2
+           LDF FC              v Likhopo FC           2-1
+           Mphatlalatsane FC   v Linare FC            2-1
+  Sun Sep 21
+           Nyenye Rovers       v LCS FC               1-3
+           Matlama FC          v FC Kick 4 Life       1-1
+           LMPS FC             v Qoaling Highlanders  1-1
+           Lioli FC            v Bantu FC             0-0
+
+▪ Matchday 6
+  Sat Sep 27
+           Likhopo FC          v Mphatlalatsane FC    2-1
+           FC Kick 4 Life      v LDF FC               0-2
+           Qoaling Highlanders v Sundawana            2-2
+  Sun Sep 28
+           Linare FC           v Nyenye Rovers        3-0
+           LMPS FC             v Matlama FC           0-1
+           Likila United       v Lioli FC             0-2
+           Bantu FC            v LCS FC               2-1
+
+▪ Matchday 7
+  Sat Oct 11
+           Mphatlalatsane FC   v FC Kick 4 Life       1-0
+           Linare FC           v Likhopo FC           1-0
+  Sat Oct 25
+           LCS FC              v Likila United        0-1
+  Sun Oct 26
+           Sundawana           v Matlama FC           1-0
+  Sun Nov 16
+           Nyenye Rovers       v Bantu FC             1-0
+  Wed Dec 10
+           Lioli FC            v Qoaling Highlanders  2-0
+  Sat Dec 13
+           LDF FC              v LMPS FC              2-1
+
+▪ Matchday 8
+  Sat Oct 18
+           Qoaling Highlanders v LCS FC               0-1
+           LMPS FC             v Mphatlalatsane FC    0-0
+           Sundawana           v LDF FC               0-1
+  Sun Oct 19
+           FC Kick 4 Life      v Linare FC            1-0
+           Likila United       v Bantu FC             1-1
+           Likhopo FC          v Nyenye Rovers        0-2
+           Matlama FC          v Lioli FC             2-0
+
+▪ Matchday 9
+  Sat Nov 1
+           Nyenye Rovers       v Likila United        0-0
+           Bantu FC            v Qoaling Highlanders  6-1
+           Likhopo FC          v FC Kick 4 Life       2-2
+  Sun Nov 2
+           Lioli FC            v LDF FC               3-0
+  Sun Nov 16
+           Linare FC           v LMPS FC              1-0
+           Mphatlalatsane FC   v Sundawana            0-2
+  Wed Dec 10
+           LCS FC              v Matlama FC           0-0
+
+▪ Matchday 10
+  Sat Nov 8
+           LDF FC              v LCS FC               0-0
+           Sundawana           v Linare FC            0-1
+           Matlama FC          v Bantu FC             0-0
+  Sun Nov 9
+           Lioli FC            v Mphatlalatsane FC    4-0
+           Qoaling Highlanders v Likila United        0-3
+           FC Kick 4 Life      v Nyenye Rovers        4-0
+           LMPS FC             v Likhopo FC           1-2
+
+▪ Matchday 11
+  Sat Nov 22
+           Nyenye Rovers       v Qoaling Highlanders  0-0
+           FC Kick 4 Life      v LMPS FC              2-0
+  Sun Nov 23
+           Bantu FC            v LDF FC               3-1
+  Sat Dec 13
+           Likhopo FC          v Sundawana            3-1
+           LCS FC              v Mphatlalatsane FC    1-0
+           Likila United       v Matlama FC           1-2
+           Linare FC           v Lioli FC             0-1
+
+▪ Matchday 12
+  Sat Nov 29
+           Mphatlalatsane FC   v Bantu FC             0-3
+           LDF FC              v Likila United        2-1
+  Sun Nov 30
+           Matlama FC          v Qoaling Highlanders  1-0
+           Sundawana           v FC Kick 4 Life       2-1
+           LMPS FC             v Nyenye Rovers        0-1
+           Lioli FC            v Likhopo FC           3-0
+           LCS FC              v Linare FC            1-0
+
+▪ Matchday 13
+  Sat Dec 6
+           FC Kick 4 Life      v Lioli FC             0-2
+           Qoaling Highlanders v LDF FC               1-1
+           LMPS FC             v Sundawana            2-1
+           Nyenye Rovers       v Matlama FC           0-3
+  Sun Dec 7
+           Linare FC           v Bantu FC             0-2
+           Likhopo FC          v LCS FC               0-1
+           Likila United       v Mphatlalatsane FC    2-0
+
+▪ Matchday 14
+  Sat Jan 17 2015
+           Sundawana           v Lioli FC             0-0
+           Nyenye Rovers       v LDF FC               0-1
+           Qoaling Highlanders v Linare FC            0-1
+           Matlama FC          v Mphatlalatsane FC    2-1
+           FC Kick 4 Life      v Bantu FC             0-2
+  Sun Jan 18
+           LMPS FC             v LCS FC               0-1
+           Likila United       v Likhopo FC           0-0
+
+▪ Matchday 15
+  Sat Jan 31
+           Lioli FC            v Nyenye Rovers        1-0
+           LCS FC              v Sundawana            1-0
+           Mphatlalatsane FC   v LDF FC               0-0
+  Sun Feb 1
+           Likhopo FC          v Qoaling Highlanders  3-2
+           Likila United       v FC Kick 4 Life       1-0
+           Linare FC           v Matlama FC           2-2
+           Bantu FC            v LMPS FC              2-1
+
+▪ Matchday 16
+  Sat Feb 7
+           Matlama FC          v Likhopo FC           1-1
+           LMPS FC             v Likila United        0-1
+           Qoaling Highlanders v FC Kick 4 Life       0-2
+  Sun Feb 8
+           Lioli FC            v LCS FC               1-1
+           Sundawana           v Bantu FC             0-1
+           LDF FC              v Linare FC            2-1
+           Mphatlalatsane FC   v Nyenye Rovers        1-1
+
+▪ Matchday 17
+  Sat Feb 14
+           Sundawana           v Qoaling Highlanders  3-0
+  Sat Feb 21
+           Matlama FC          v LMPS FC              0-1
+           Nyenye Rovers       v Linare FC            2-0
+           LDF FC              v FC Kick 4 Life       2-0
+           LCS FC              v Bantu FC             1-1
+  Sun Feb 22
+           Lioli FC            v Likila United        2-1
+           Mphatlalatsane FC   v Likhopo FC           0-2
+
+▪ Matchday 18
+  Sat Mar 7
+           Matlama FC          v Sundawana            1-0
+           Qoaling Highlanders v Lioli FC             0-5
+           LMPS FC             v LDF FC               1-0
+  Sun Mar 8
+           FC Kick 4 Life      v Mphatlalatsane FC    1-2
+           Likila United       v LCS FC               1-1
+           Likhopo FC          v Linare FC            1-0
+           Bantu FC            v Nyenye Rovers        1-0
+
+▪ Matchday 19
+  Wed Mar 11
+           Bantu FC            v Likhopo FC           1-1
+           Lioli FC            v LMPS FC              7-0
+           Linare FC           v Likila United        0-0
+           FC Kick 4 Life      v LCS FC               0-1
+           LDF FC              v Matlama FC           1-1
+           Mphatlalatsane FC   v Qoaling Highlanders  3-3
+           Sundawana           v Nyenye Rovers        2-3
+
+▪ Matchday 20
+  Sat Mar 14
+           Linare FC           v FC Kick 4 Life       2-1
+           Bantu FC            v Likila United        4-1
+           Nyenye Rovers       v Likhopo FC           1-1
+  Sun Mar 15
+           Lioli FC            v Matlama FC           1-1
+           LDF FC              v Sundawana            1-0
+           Mphatlalatsane FC   v LMPS FC              1-1
+           LCS FC              v Qoaling Highlanders  6-0
+
+▪ Matchday 21
+  Sat Mar 28
+           Sundawana           v Mphatlalatsane FC    1-0
+           LDF FC              v Lioli FC             0-2
+           LMPS FC             v Linare FC            1-0
+  Sun Mar 29
+           Matlama FC          v LCS FC               3-0
+           Qoaling Highlanders v Bantu FC             0-2
+           Likila United       v Nyenye Rovers        1-1
+           FC Kick 4 Life      v Likhopo FC           1-2
+
+▪ Matchday 22
+  Fri Apr 3
+           Bantu FC            v Lioli FC             1-1
+           Linare FC           v Mphatlalatsane FC    0-0
+           LCS FC              v Nyenye Rovers        3-0
+           Likhopo FC          v LDF FC               2-0
+           Likila United       v Sundawana            3-1
+           FC Kick 4 Life      v Matlama FC           1-1
+           Qoaling Highlanders v LMPS FC              0-2
+
+▪ Matchday 23
+  Mon Apr 6
+           Likhopo FC          v LMPS FC              0-0
+           Likila United       v Qoaling Highlanders  4-0
+           Nyenye Rovers       v FC Kick 4 Life       0-3
+           Bantu FC            v Matlama FC           1-0
+           Linare FC           v Sundawana            0-1
+           LCS FC              v LDF FC               0-0
+           Mphatlalatsane FC   v Lioli FC             0-0
+
+▪ Matchday 24
+  Sat Apr 11
+           Lioli FC            v Linare FC            1-0
+           LDF FC              v Bantu FC             1-2
+  Sun Apr 12
+           Sundawana           v Likhopo FC           1-1
+           Matlama FC          v Likila United        2-1
+           Qoaling Highlanders v Nyenye Rovers        0-1
+           Mphatlalatsane FC   v LCS FC               0-0
+           LMPS FC             v FC Kick 4 Life       1-0
+
+▪ Matchday 25
+  Sat Apr 18
+           Nyenye Rovers       v LMPS FC              1-2
+           Qoaling Highlanders v Matlama FC           0-6
+           FC Kick 4 Life      v Sundawana            3-0
+           Likila United       v LDF FC               1-1
+           Likhopo FC          v Lioli FC             0-3
+           Bantu FC            v Mphatlalatsane FC    1-1
+           Linare FC           v LCS FC               2-0
+
+▪ Matchday 26
+  Sat Apr 25
+           LCS FC              v Likhopo FC           2-1
+           Matlama FC          v Nyenye Rovers        2-0
+           LDF FC              v Qoaling Highlanders  5-0
+           Mphatlalatsane FC   v Likila United        2-1
+           Sundawana           v LMPS FC              1-0
+           Linare FC           v Bantu FC             1-1
+           Lioli FC            v FC Kick 4 Life       1-0

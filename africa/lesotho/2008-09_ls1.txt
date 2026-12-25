@@ -1,0 +1,385 @@
+= Lesotho | Premier League 2008/2009
+
+# Date       Sat Sep 27 2008 - Sun May 31 2009 (246d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesl/leso09.html
+# Left out   Rovers FC v Mphatlalatsane FC  2008-11-09 (abandoned)
+# Left out   Linare FC v Rovers FC  2009-02-15 (abandoned)
+# Left out   Matlama FC v Lioli FC  2009-02-15 (abandoned)
+# Left out   Rovers FC v LMPS FC  2009-04-18 (abandoned)
+
+
+▪ Matchday 1
+  Sat Sep 27 2008
+           Majantja FC               v LDF FC                     0-1
+  Sun Sep 28
+           LCS FC                    v Rovers FC                  3-0
+           Swallows FC               v LMPS FC                    1-0
+           Naughty Boys FC           v Likhopo FC                 1-2
+           Mphatlalatsane FC         v Sekamaneng Young Stars FC  0-1
+           Lioli FC                  v Joy FC                     3-0
+           Linare FC                 v Botha Bothe Roses          2-0
+           Matlama FC                v Lerotholi Polytechnic FC   3-0 [awarded]
+
+▪ Matchday 2
+  Sun Oct 5
+           Sekamaneng Young Stars FC v Matlama FC                 0-0
+           Lerotholi Polytechnic FC  v Linare FC                  2-2
+           Majantja FC               v Rovers FC                  0-1
+           Likhopo FC                v Joy FC                     0-1
+           Botha Bothe Roses         v Mphatlalatsane FC          1-1
+  Sat Oct 18
+           Swallows FC               v Naughty Boys FC            3-1
+  Wed Dec 10
+           LDF FC                    v LMPS FC                    0-1
+  Sat Feb 7 2009
+           LCS FC                    v Lioli FC                   2-2
+
+▪ Matchday 3
+  Sat Oct 11 2008
+           Swallows FC               v Matlama FC                 1-2
+           Likhopo FC                v Linare FC                  1-2
+           Mphatlalatsane FC         v LDF FC                     0-2
+  Sun Oct 12
+           Joy FC                    v Naughty Boys FC            1-0
+           Rovers FC                 v Sekamaneng Young Stars FC  0-0
+           Majantja FC               v Botha Bothe Roses          0-0
+  Thu Oct 16
+           LMPS FC                   v LCS FC                     0-2
+  Wed Dec 3
+           Lerotholi Polytechnic FC  v Lioli FC                   0-1
+
+▪ Matchday 4
+  Sat Nov 1
+           LCS FC                    v Linare FC                  3-1
+           Rovers FC                 v Botha Bothe Roses          1-1
+           Matlama FC                v Majantja FC                3-0
+           Swallows FC               v Likhopo FC                 0-0
+           LMPS FC                   v Mphatlalatsane FC          0-1
+  Sun Nov 2
+           Lerotholi Polytechnic FC  v Joy FC                     2-2
+           Sekamaneng Young Stars FC v Naughty Boys FC            1-1
+           Lioli FC                  v LDF FC                     1-1
+
+▪ Matchday 5
+  Sat Nov 8
+           LDF FC                    v LCS FC                     0-0
+           Botha Bothe Roses         v Sekamaneng Young Stars FC  3-0
+           Joy FC                    v Rovers FC                  0-1
+           Likhopo FC                v LMPS FC                    0-0
+           Mphatlalatsane FC         v Lerotholi Polytechnic FC   1-0
+           Majantja FC               v Swallows FC                0-0
+           Naughty Boys FC           v Lioli FC                   0-3
+           Linare FC                 v Matlama FC                 0-0
+
+▪ Matchday 6
+  Wed Nov 5
+           Lioli FC                  v Sekamaneng Young Stars FC  6-0
+  Sun Nov 9
+           LCS FC                    v Naughty Boys FC            5-3
+           Matlama FC                v LDF FC                     0-3
+           Swallows FC               v Linare FC                  2-0
+           LMPS FC                   v Majantja FC                0-0
+           Lerotholi Polytechnic FC  v Likhopo FC                 1-1
+           Botha Bothe Roses         v Joy FC                     0-2
+  Sun Feb 8 2009
+           Rovers FC                 v Mphatlalatsane FC          1-2
+
+▪ Matchday 7
+  Sat Nov 15 2008
+           Swallows FC               v Sekamaneng Young Stars FC  2-0
+           Rovers FC                 v Linare FC                  2-1
+           Naughty Boys FC           v LMPS FC                    0-2
+           Lioli FC                  v Matlama FC                 1-1
+  Sun Nov 16
+           LCS FC                    v Botha Bothe Roses          4-1
+           LDF FC                    v Lerotholi Polytechnic FC   2-0
+           Joy FC                    v Majantja FC                4-0
+           Mphatlalatsane FC         v Likhopo FC                 0-0
+
+▪ Matchday 8
+  Sat Nov 22
+           Mphatlalatsane FC         v LCS FC                     0-0
+           Matlama FC                v Joy FC                     1-1
+           Botha Bothe Roses         v LDF FC                     0-2
+           Sekamaneng Young Stars FC v Majantja FC                0-2
+  Sun Nov 23
+           Naughty Boys FC           v Linare FC                  2-1
+           Lerotholi Polytechnic FC  v LMPS FC                    0-1
+           Lioli FC                  v Likhopo FC                 2-1
+           Rovers FC                 v Swallows FC                0-1
+
+▪ Matchday 9
+  Sat Dec 6
+           LCS FC                    v Lerotholi Polytechnic FC   5-0
+           Lioli FC                  v Rovers FC                  1-0
+           Majantja FC               v Linare FC                  1-1
+           Swallows FC               v Botha Bothe Roses          0-0
+  Sun Dec 7
+           Naughty Boys FC           v Mphatlalatsane FC          0-0
+           Joy FC                    v Sekamaneng Young Stars FC  1-0
+           LMPS FC                   v Matlama FC                 2-1
+  Sat Jan 24 2009
+           LDF FC                    v Likhopo FC                 3-0
+
+▪ Matchday 10
+  Sat Dec 13 2008
+           Lerotholi Polytechnic FC  v Botha Bothe Roses          2-0
+           LDF FC                    v Naughty Boys FC            5-1
+           Joy FC                    v Swallows FC                1-0
+           LMPS FC                   v Rovers FC                  2-2
+  Sun Dec 14
+           Matlama FC                v Mphatlalatsane FC          0-0
+           Linare FC                 v Sekamaneng Young Stars FC  4-1
+           Majantja FC               v Lioli FC                   0-3 [awarded]
+  Sun Feb 8 2009
+           LCS FC                    v Likhopo FC                 2-1
+
+▪ Matchday 11
+  Sat Dec 20 2008
+           Majantja FC               v LCS FC                     0-0
+           Likhopo FC                v Matlama FC                 0-0
+           Mphatlalatsane FC         v Swallows FC                0-0
+           LMPS FC                   v Joy FC                     1-4
+           Linare FC                 v Lioli FC                   0-3
+  Sun Dec 21
+           Rovers FC                 v Lerotholi Polytechnic FC   0-2
+           Sekamaneng Young Stars FC v LDF FC                     0-3
+           Botha Bothe Roses         v Naughty Boys FC            2-2
+
+▪ Matchday 12
+  Sat Jan 10 2009
+           LDF FC                    v Linare FC                  2-1
+           Matlama FC                v Rovers FC                  3-1
+           Lerotholi Polytechnic FC  v Swallows FC                2-1
+           LCS FC                    v Joy FC                     2-2
+  Sun Jan 11
+           Naughty Boys FC           v Majantja FC                1-0
+           Sekamaneng Young Stars FC v Likhopo FC                 0-2
+           Lioli FC                  v Mphatlalatsane FC          1-0
+           Botha Bothe Roses         v LMPS FC                    2-3
+
+▪ Matchday 13
+  Sat Jan 17
+           Botha Bothe Roses         v Likhopo FC                 0-5
+           Mphatlalatsane FC         v Majantja FC                2-0
+           Joy FC                    v Linare FC                  1-2
+           LDF FC                    v Rovers FC                  1-0
+  Sun Jan 18
+           Naughty Boys FC           v Lerotholi Polytechnic FC   1-1
+           Sekamaneng Young Stars FC v LMPS FC                    0-2
+           Swallows FC               v Lioli FC                   1-2
+           Matlama FC                v LCS FC                     2-0
+
+▪ Matchday 14
+  Sat Jan 24
+           Lioli FC                  v LMPS FC                    0-2
+           Botha Bothe Roses         v Matlama FC                 1-0
+  Sun Jan 25
+           LCS FC                    v Swallows FC                6-0
+           Likhopo FC                v Majantja FC                1-0
+           Linare FC                 v Mphatlalatsane FC          0-1
+           LDF FC                    v Joy FC                     0-0
+           Rovers FC                 v Naughty Boys FC            2-0
+           Sekamaneng Young Stars FC v Lerotholi Polytechnic FC   1-2
+
+▪ Matchday 15
+  Sat Jan 24
+           Sekamaneng Young Stars FC v LCS FC                     1-5
+  Sat Jan 31
+           Rovers FC                 v Likhopo FC                 0-0
+           Matlama FC                v Naughty Boys FC            1-0
+           LDF FC                    v Swallows FC                1-0
+           Lerotholi Polytechnic FC  v Majantja FC                3-0
+  Sun Feb 1
+           Lioli FC                  v Botha Bothe Roses          3-0
+           Joy FC                    v Mphatlalatsane FC          3-4
+           Linare FC                 v LMPS FC                    1-2
+
+▪ Matchday 16
+  Sun Feb 15
+           LMPS FC                   v Naughty Boys FC            0-3 [awarded]
+           Botha Bothe Roses         v LCS FC                     3-4
+           Lerotholi Polytechnic FC  v LDF FC                     1-2
+           Likhopo FC                v Mphatlalatsane FC          2-0
+  Wed Mar 11
+           Linare FC                 v Rovers FC                  1-2
+           Sekamaneng Young Stars FC v Swallows FC                0-1
+           Matlama FC                v Lioli FC                   2-1
+  Sun Apr 26
+           Majantja FC               v Joy FC                     0-2
+
+▪ Matchday 17
+  Sat Feb 21
+           LCS FC                    v Matlama FC                 0-1
+           Lioli FC                  v Swallows FC                2-0
+           Lerotholi Polytechnic FC  v Naughty Boys FC            5-0
+  Sun Feb 22
+           Linare FC                 v Joy FC                     1-1
+           LMPS FC                   v Sekamaneng Young Stars FC  1-0
+           Likhopo FC                v Botha Bothe Roses          2-2
+  Sat Mar 28
+           Majantja FC               v Mphatlalatsane FC          1-0
+  Sat Apr 25
+           Rovers FC                 v LDF FC                     1-2
+
+▪ Matchday 18
+  Sat Feb 28
+           Mphatlalatsane FC         v Joy FC                     0-1
+           LMPS FC                   v Linare FC                  0-1
+           LCS FC                    v Sekamaneng Young Stars FC  7-0
+  Sun Mar 1
+           Majantja FC               v Lerotholi Polytechnic FC   0-1
+           Swallows FC               v LDF FC                     0-0
+           Naughty Boys FC           v Matlama FC                 3-2
+  Sun Mar 22
+           Likhopo FC                v Rovers FC                  0-0
+  Sun May 3
+           Botha Bothe Roses         v Lioli FC                   1-2
+
+▪ Matchday 19
+  Sat Mar 14
+           Naughty Boys FC           v Joy FC                     1-3
+           Sekamaneng Young Stars FC v Rovers FC                  0-3
+  Sun Mar 15
+           LDF FC                    v Mphatlalatsane FC          1-0
+           Linare FC                 v Likhopo FC                 2-2
+           Matlama FC                v Swallows FC                1-0
+           LCS FC                    v LMPS FC                    0-0
+  Sat May 16
+           Lioli FC                  v Lerotholi Polytechnic FC   2-0
+           Botha Bothe Roses         v Majantja FC                2-3
+
+▪ Matchday 20
+  Sat Mar 21
+           LMPS FC                   v Botha Bothe Roses          2-0
+           Mphatlalatsane FC         v Lioli FC                   0-2
+           Likhopo FC                v Sekamaneng Young Stars FC  6-0
+           Joy FC                    v LCS FC                     0-2
+           Rovers FC                 v Matlama FC                 0-0
+  Sun Mar 22
+           Linare FC                 v LDF FC                     0-3
+           Swallows FC               v Lerotholi Polytechnic FC   0-0
+           Majantja FC               v Naughty Boys FC            2-0
+
+▪ Matchday 21
+  Sat Mar 28
+           Linare FC                 v Lerotholi Polytechnic FC   3-2
+           Lioli FC                  v LCS FC                     3-1
+           LDF FC                    v LMPS FC                    2-1
+           Naughty Boys FC           v Swallows FC                0-3
+  Sun Mar 29
+           Mphatlalatsane FC         v Botha Bothe Roses          2-3
+           Joy FC                    v Likhopo FC                 3-1
+           Rovers FC                 v Majantja FC                1-1
+           Matlama FC                v Sekamaneng Young Stars FC  2-1
+
+▪ Matchday 22
+  Sat Apr 4
+           Matlama FC                v Botha Bothe Roses          2-0
+           Lerotholi Polytechnic FC  v Sekamaneng Young Stars FC  2-1
+           Naughty Boys FC           v Rovers FC                  2-2
+           Joy FC                    v LDF FC                     1-0
+  Sun Apr 5
+           Swallows FC               v LCS FC                     0-1
+           Majantja FC               v Likhopo FC                 0-2
+           Mphatlalatsane FC         v Linare FC                  1-1
+           LMPS FC                   v Lioli FC                   0-0
+
+▪ Matchday 23
+  Fri Apr 10
+           Lioli FC                  v Linare FC                  1-1
+           Lerotholi Polytechnic FC  v Rovers FC                  1-1
+           LDF FC                    v Sekamaneng Young Stars FC  4-0
+           Naughty Boys FC           v Botha Bothe Roses          2-1
+           LCS FC                    v Majantja FC                3-1
+           Matlama FC                v Likhopo FC                 1-2
+           Swallows FC               v Mphatlalatsane FC          0-2
+           Joy FC                    v LMPS FC                    2-2
+
+▪ Matchday 24
+  Sun Apr 12
+           Likhopo FC                v LDF FC                     0-1
+           Matlama FC                v LMPS FC                    1-1
+           Linare FC                 v Majantja FC                3-2
+           Mphatlalatsane FC         v Naughty Boys FC            2-1
+           Sekamaneng Young Stars FC v Joy FC                     1-1
+           Rovers FC                 v Lioli FC                   1-1
+           Lerotholi Polytechnic FC  v LCS FC                     1-3
+  Mon Apr 13
+           Botha Bothe Roses         v Swallows FC                2-0
+
+▪ Matchday 25
+  Sat Apr 18
+           Botha Bothe Roses         v Lerotholi Polytechnic FC   1-1
+           Swallows FC               v Joy FC                     0-0
+           Sekamaneng Young Stars FC v Linare FC                  0-6
+  Sun Apr 19
+           Likhopo FC                v LCS FC                     0-2
+           Lioli FC                  v Majantja FC                1-0
+           Mphatlalatsane FC         v Matlama FC                 5-1
+           Naughty Boys FC           v LDF FC                     0-4
+  Sun May 10
+           Rovers FC                 v LMPS FC                    1-3
+
+▪ Matchday 26
+  Sat Apr 25
+           Naughty Boys FC           v LCS FC                     0-1
+           Majantja FC               v LMPS FC                    1-2
+  Sun Apr 26
+           Linare FC                 v Swallows FC                2-1
+           LDF FC                    v Matlama FC                 0-0
+           Likhopo FC                v Lerotholi Polytechnic FC   1-0
+           Mphatlalatsane FC         v Rovers FC                  2-0
+  Sat May 9
+           Sekamaneng Young Stars FC v Lioli FC                   1-3
+  Sun May 17
+           Joy FC                    v Botha Bothe Roses          0-1
+
+▪ Matchday 27
+  Sat May 2
+           LDF FC                    v Botha Bothe Roses          2-0
+           Likhopo FC                v Lioli FC                   0-2
+           LMPS FC                   v Lerotholi Polytechnic FC   1-0
+           Joy FC                    v Matlama FC                 0-2
+  Sun May 3
+           Majantja FC               v Sekamaneng Young Stars FC  1-0
+           Linare FC                 v Naughty Boys FC            1-1
+           Swallows FC               v Rovers FC                  0-0
+           LCS FC                    v Mphatlalatsane FC          3-0
+
+▪ Matchday 28
+  Sat May 9
+           Linare FC                 v LCS FC                     1-0
+           Botha Bothe Roses         v Rovers FC                  3-0 [awarded]
+           Likhopo FC                v Swallows FC                3-0
+           Mphatlalatsane FC         v LMPS FC                    0-1
+  Sun May 10
+           Majantja FC               v Matlama FC                 2-2
+           Joy FC                    v Lerotholi Polytechnic FC   2-2
+           Naughty Boys FC           v Sekamaneng Young Stars FC  3-0 [awarded]
+           LDF FC                    v Lioli FC                   0-3
+
+▪ Matchday 29
+  Sat May 23
+           Lerotholi Polytechnic FC  v Mphatlalatsane FC          0-1
+           LCS FC                    v LDF FC                     0-3
+           LMPS FC                   v Likhopo FC                 1-1
+           Matlama FC                v Linare FC                  2-1
+           Swallows FC               v Majantja FC                0-1
+           Lioli FC                  v Naughty Boys FC            3-0
+           Sekamaneng Young Stars FC v Botha Bothe Roses          1-1
+           Rovers FC                 v Joy FC                     1-0
+
+▪ Matchday 30
+  Sat May 30
+           Botha Bothe Roses         v Linare FC                  1-1
+           Joy FC                    v Lioli FC                   1-2
+           Sekamaneng Young Stars FC v Mphatlalatsane FC          0-1
+           Likhopo FC                v Naughty Boys FC            3-1
+           Rovers FC                 v LCS FC                     2-2
+           LDF FC                    v Majantja FC                0-0
+  Sun May 31
+           LMPS FC                   v Swallows FC                1-0
+           Lerotholi Polytechnic FC  v Matlama FC                 2-3
