@@ -1,0 +1,379 @@
+= South Africa | South African Premiership 2009/2010
+
+# Date       Fri Aug 07 2009 - Sat Mar 06 2010 (211d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesz/zaf2010.html
+# Left out   Kaizer Chiefs v AmaZulu  2009-12-02 (abandoned)
+# Left out   Mamelodi Sundowns v Santos  2009-12-02 (abandoned)
+# Left out   Mamelodi Sundowns v Moroka Swallows  2010-02-17 (abandoned)
+# Left out   Kaizer Chiefs v Mpumalanga Black Aces  2010-02-17 (abandoned)
+
+
+▪ Matchday 1
+  Fri Aug 7 2009
+           Durban City               v Siwelele FC                1-1
+  Sat Aug 8
+           Kaizer Chiefs             v Santos                     0-0
+           Mamelodi Sundowns         v Mpumalanga Black Aces      2-0
+           Moroka Swallows           v Lamontville Golden Arrows  0-0
+           Jomo Cosmos               v Platinum Stars             0-0
+  Sun Aug 9
+           AmaZulu                   v Marumo Gallants            2-2
+           Royal AM                  v Casric Stars               2-2
+           Ajax Cape Town            v Orlando Pirates            0-1
+
+▪ Matchday 2
+  Tue Aug 18
+           Siwelele FC               v Kaizer Chiefs              1-0
+  Wed Aug 19
+           Lamontville Golden Arrows v Jomo Cosmos                2-0
+           Platinum Stars            v AmaZulu                    0-1
+           Santos                    v Royal AM                   0-1
+           Mpumalanga Black Aces     v Moroka Swallows            2-1
+           Casric Stars              v Ajax Cape Town             1-1
+           Orlando Pirates           v Mamelodi Sundowns          0-0
+           Marumo Gallants           v Durban City                1-1
+
+▪ Matchday 3
+  Wed Aug 26
+           Lamontville Golden Arrows v Platinum Stars             1-1
+           Mamelodi Sundowns         v Casric Stars               1-1
+           Royal AM                  v Siwelele FC                1-1
+           Durban City               v AmaZulu                    2-0
+           Kaizer Chiefs             v Marumo Gallants            0-1
+           Jomo Cosmos               v Mpumalanga Black Aces      2-1
+           Ajax Cape Town            v Santos                     0-2
+           Moroka Swallows           v Orlando Pirates            0-1
+
+▪ Matchday 4
+  Sat Aug 29
+           Marumo Gallants           v Royal AM                   1-1
+           Mpumalanga Black Aces     v Lamontville Golden Arrows  0-0
+           Siwelele FC               v Ajax Cape Town             0-1
+           Platinum Stars            v Durban City                1-0
+           Orlando Pirates           v Jomo Cosmos                4-0
+           Santos                    v Mamelodi Sundowns          1-0
+  Sun Aug 30
+           AmaZulu                   v Kaizer Chiefs              2-3
+           Casric Stars              v Moroka Swallows            0-1
+
+▪ Matchday 5
+  Sat Sep 12
+           Jomo Cosmos               v Casric Stars               0-0
+           Kaizer Chiefs             v Durban City                0-1
+           Lamontville Golden Arrows v Orlando Pirates            0-0
+           Mamelodi Sundowns         v Siwelele FC                1-1
+           Mpumalanga Black Aces     v Platinum Stars             1-1
+  Sun Sep 13
+           Ajax Cape Town            v Marumo Gallants            1-1
+           Royal AM                  v AmaZulu                    1-1
+           Moroka Swallows           v Santos                     1-0
+
+▪ Matchday 6
+  Tue Sep 15
+           Platinum Stars            v Kaizer Chiefs              0-1
+  Wed Sep 16
+           Casric Stars              v Lamontville Golden Arrows  3-1
+           Orlando Pirates           v Mpumalanga Black Aces      1-0
+           AmaZulu                   v Ajax Cape Town             0-1
+           Santos                    v Jomo Cosmos                1-1
+           Siwelele FC               v Moroka Swallows            4-2
+           Durban City               v Royal AM                   2-4
+           Marumo Gallants           v Mamelodi Sundowns          4-2
+
+▪ Matchday 7
+  Tue Sep 22
+           Jomo Cosmos               v Siwelele FC                1-3
+  Wed Sep 23
+           Orlando Pirates           v Platinum Stars             1-0
+           Ajax Cape Town            v Durban City                1-1
+           Moroka Swallows           v Marumo Gallants            0-2
+           Lamontville Golden Arrows v Santos                     1-1
+           Mamelodi Sundowns         v AmaZulu                    2-0
+           Royal AM                  v Kaizer Chiefs              1-0
+           Mpumalanga Black Aces     v Casric Stars               1-1
+
+▪ Matchday 8
+  Sat Sep 26
+           Casric Stars              v Siwelele FC                0-1
+           Lamontville Golden Arrows v Durban City                1-1
+           Santos                    v Platinum Stars             2-0
+           Orlando Pirates           v Marumo Gallants            1-1
+           Mamelodi Sundowns         v Ajax Cape Town             1-2
+  Sun Sep 27
+           Jomo Cosmos               v Kaizer Chiefs              1-2
+           Moroka Swallows           v Royal AM                   0-0
+           Mpumalanga Black Aces     v AmaZulu                    2-0
+
+▪ Matchday 9
+  Fri Oct 2
+           Santos                    v Mpumalanga Black Aces      1-0
+           Durban City               v Mamelodi Sundowns          1-5
+  Sat Oct 3
+           Platinum Stars            v Royal AM                   1-2
+           AmaZulu                   v Moroka Swallows            2-1
+           Casric Stars              v Orlando Pirates            0-0
+           Siwelele FC               v Lamontville Golden Arrows  1-1
+  Sun Oct 4
+           Marumo Gallants           v Jomo Cosmos                3-1
+           Ajax Cape Town            v Kaizer Chiefs              0-3
+
+▪ Matchday 10
+  Sat Oct 17
+           Lamontville Golden Arrows v Marumo Gallants            3-3
+           Mpumalanga Black Aces     v Siwelele FC                0-5
+           Mamelodi Sundowns         v Kaizer Chiefs              2-2
+           Casric Stars              v Platinum Stars             0-1
+           Orlando Pirates           v Santos                     0-1
+           Jomo Cosmos               v AmaZulu                    1-1
+  Sun Oct 18
+           Moroka Swallows           v Durban City                2-0
+           Ajax Cape Town            v Royal AM                   1-0
+
+▪ Matchday 11
+  Wed Sep 30
+           AmaZulu                   v Lamontville Golden Arrows  0-1
+           Platinum Stars            v Ajax Cape Town             0-1
+  Wed Oct 21
+           Royal AM                  v Mamelodi Sundowns          0-2
+           Kaizer Chiefs             v Moroka Swallows            1-2
+           Durban City               v Jomo Cosmos                1-1
+           Santos                    v Casric Stars               2-2
+           Siwelele FC               v Orlando Pirates            3-0
+           Marumo Gallants           v Mpumalanga Black Aces      0-1
+
+▪ Matchday 12
+  Tue Oct 27
+           Siwelele FC               v Santos                     2-2
+  Wed Oct 28
+           Ajax Cape Town            v Moroka Swallows            2-0
+           Platinum Stars            v Mamelodi Sundowns          2-0
+           Royal AM                  v Jomo Cosmos                3-3
+           Durban City               v Mpumalanga Black Aces      1-0
+           AmaZulu                   v Orlando Pirates            2-1
+           Kaizer Chiefs             v Lamontville Golden Arrows  2-0
+           Marumo Gallants           v Casric Stars               1-1
+
+▪ Matchday 13
+  Sat Oct 31
+           Kaizer Chiefs             v Orlando Pirates            0-0
+           Durban City               v Casric Stars               1-1
+           Platinum Stars            v Moroka Swallows            0-1
+  Sun Nov 1
+           Marumo Gallants           v Siwelele FC                1-2
+           Ajax Cape Town            v Lamontville Golden Arrows  0-0
+           AmaZulu                   v Santos                     0-2
+           Royal AM                  v Mpumalanga Black Aces      2-0
+           Mamelodi Sundowns         v Jomo Cosmos                3-1
+
+▪ Matchday 14
+  Wed Nov 4
+           Casric Stars              v AmaZulu                    1-0
+           Lamontville Golden Arrows v Royal AM                   1-1
+           Jomo Cosmos               v Ajax Cape Town             0-1
+           Moroka Swallows           v Mamelodi Sundowns          0-1
+           Mpumalanga Black Aces     v Kaizer Chiefs              3-3
+           Orlando Pirates           v Durban City                1-1
+           Siwelele FC               v Platinum Stars             1-1
+           Santos                    v Marumo Gallants            0-0
+
+▪ Matchday 15
+  Sat Nov 7
+           Lamontville Golden Arrows v Mamelodi Sundowns          1-0
+           Platinum Stars            v Marumo Gallants            3-1
+           Siwelele FC               v AmaZulu                    4-2
+           Santos                    v Durban City                4-0
+           Casric Stars              v Kaizer Chiefs              0-1
+           Jomo Cosmos               v Moroka Swallows            1-2
+  Sun Nov 8
+           Orlando Pirates           v Royal AM                   3-1
+           Mpumalanga Black Aces     v Ajax Cape Town             1-2
+
+▪ Matchday 16
+  Fri Nov 20
+           Marumo Gallants           v AmaZulu                    1-2
+           Santos                    v Kaizer Chiefs              0-1
+  Sat Nov 21
+           Platinum Stars            v Jomo Cosmos                2-0
+           Siwelele FC               v Durban City                3-2
+           Orlando Pirates           v Ajax Cape Town             3-0
+           Lamontville Golden Arrows v Moroka Swallows            1-3
+  Sun Nov 22
+           Mpumalanga Black Aces     v Mamelodi Sundowns          0-1
+           Casric Stars              v Royal AM                   0-1
+
+▪ Matchday 17
+  Tue Nov 24
+           Jomo Cosmos               v Lamontville Golden Arrows  0-1
+  Wed Nov 25
+           Ajax Cape Town            v Casric Stars               0-0
+           Kaizer Chiefs             v Siwelele FC                0-2
+           Mamelodi Sundowns         v Orlando Pirates            2-0
+           Royal AM                  v Santos                     1-1
+           Durban City               v Marumo Gallants            1-1
+           AmaZulu                   v Platinum Stars             2-1
+           Moroka Swallows           v Mpumalanga Black Aces      1-1
+
+▪ Matchday 18
+  Sat Nov 28
+           Casric Stars              v Mamelodi Sundowns          2-2
+           Mpumalanga Black Aces     v Jomo Cosmos                0-0
+           Platinum Stars            v Lamontville Golden Arrows  2-1
+           Siwelele FC               v Royal AM                   0-0
+           Orlando Pirates           v Moroka Swallows            2-2
+           Santos                    v Ajax Cape Town             1-0
+  Sun Nov 29
+           AmaZulu                   v Durban City                0-1
+           Marumo Gallants           v Kaizer Chiefs              0-3
+
+▪ Matchday 19
+  Tue Dec 1
+           Ajax Cape Town            v Siwelele FC                1-1
+  Wed Dec 2
+           Lamontville Golden Arrows v Mpumalanga Black Aces      2-1
+           Jomo Cosmos               v Orlando Pirates            1-0
+           Royal AM                  v Marumo Gallants            3-0
+           Durban City               v Platinum Stars             1-3
+  Wed Dec 23
+           Moroka Swallows           v Casric Stars               2-1
+           Kaizer Chiefs             v AmaZulu                    1-0
+  Sun Feb 14 2010
+           Mamelodi Sundowns         v Santos                     0-0
+
+▪ Matchday 20
+  Sat Dec 5 2009
+           Platinum Stars            v Mpumalanga Black Aces      0-1
+           Casric Stars              v Jomo Cosmos                2-2
+           Marumo Gallants           v Ajax Cape Town             0-2
+           Orlando Pirates           v Lamontville Golden Arrows  1-0
+           Santos                    v Moroka Swallows            2-0
+  Sun Dec 6
+           AmaZulu                   v Royal AM                   2-1
+           Durban City               v Kaizer Chiefs              1-3
+  Tue Dec 22
+           Siwelele FC               v Mamelodi Sundowns          0-1
+
+▪ Matchday 21
+  Tue Dec 8
+           Mamelodi Sundowns         v Marumo Gallants            1-0
+  Wed Dec 9
+           Kaizer Chiefs             v Platinum Stars             3-1
+           Ajax Cape Town            v AmaZulu                    0-0
+           Moroka Swallows           v Siwelele FC                0-3
+           Lamontville Golden Arrows v Casric Stars               0-1
+           Royal AM                  v Durban City                0-2
+           Mpumalanga Black Aces     v Orlando Pirates            1-1
+  Wed Dec 23
+           Jomo Cosmos               v Santos                     1-0
+
+▪ Matchday 22
+  Sat Dec 12
+           Marumo Gallants           v Moroka Swallows            0-0
+           Platinum Stars            v Orlando Pirates            0-1
+           Casric Stars              v Mpumalanga Black Aces      2-0
+           Siwelele FC               v Jomo Cosmos                3-0
+           Santos                    v Lamontville Golden Arrows  1-1
+           Kaizer Chiefs             v Royal AM                   1-1
+  Sun Dec 13
+           Durban City               v Ajax Cape Town             2-1
+           AmaZulu                   v Mamelodi Sundowns          0-3
+
+▪ Matchday 23
+  Tue Dec 15
+           Orlando Pirates           v Casric Stars               0-0
+           Mpumalanga Black Aces     v Santos                     1-2
+  Wed Dec 16
+           Mamelodi Sundowns         v Durban City                1-0
+           Jomo Cosmos               v Marumo Gallants            0-0
+           Lamontville Golden Arrows v Siwelele FC                1-0
+           Moroka Swallows           v AmaZulu                    0-4
+           Kaizer Chiefs             v Ajax Cape Town             2-1
+           Royal AM                  v Platinum Stars             2-5
+
+▪ Matchday 24
+  Fri Dec 18
+           Santos                    v Orlando Pirates            0-0
+  Sat Dec 19
+           Kaizer Chiefs             v Mamelodi Sundowns          1-2
+           Marumo Gallants           v Lamontville Golden Arrows  2-1
+           Siwelele FC               v Mpumalanga Black Aces      3-0
+  Sun Dec 20
+           AmaZulu                   v Jomo Cosmos                0-0
+           Royal AM                  v Ajax Cape Town             4-2
+           Durban City               v Moroka Swallows            1-1
+  Sat Feb 13 2010
+           Platinum Stars            v Casric Stars               0-3
+
+▪ Matchday 25
+  Tue Feb 2
+           Jomo Cosmos               v Durban City                0-0
+           Ajax Cape Town            v Platinum Stars             2-0
+           Lamontville Golden Arrows v AmaZulu                    1-2
+           Moroka Swallows           v Kaizer Chiefs              0-0
+  Wed Feb 3
+           Casric Stars              v Santos                     3-3
+           Mpumalanga Black Aces     v Marumo Gallants            1-1
+           Mamelodi Sundowns         v Royal AM                   0-0
+           Orlando Pirates           v Siwelele FC                0-0
+
+▪ Matchday 26
+  Sat Feb 6
+           Siwelele FC               v Casric Stars               2-0
+           Platinum Stars            v Santos                     1-0
+           Kaizer Chiefs             v Jomo Cosmos                2-2
+           Durban City               v Lamontville Golden Arrows  1-0
+           Marumo Gallants           v Orlando Pirates            0-0
+  Sun Feb 7
+           Ajax Cape Town            v Mamelodi Sundowns          0-1
+           Royal AM                  v Moroka Swallows            1-1
+           AmaZulu                   v Mpumalanga Black Aces      0-0
+
+▪ Matchday 27
+  Tue Feb 9
+           Lamontville Golden Arrows v Kaizer Chiefs              0-0
+           Santos                    v Siwelele FC                1-2
+  Wed Feb 10
+           Moroka Swallows           v Ajax Cape Town             2-1
+           Orlando Pirates           v AmaZulu                    2-0
+           Jomo Cosmos               v Royal AM                   0-1
+           Mamelodi Sundowns         v Platinum Stars             1-0
+           Mpumalanga Black Aces     v Durban City                1-0
+           Casric Stars              v Marumo Gallants            1-1
+
+▪ Matchday 28
+  Tue Feb 16
+           Royal AM                  v Lamontville Golden Arrows  2-2
+           Ajax Cape Town            v Jomo Cosmos                1-0
+  Wed Feb 17
+           AmaZulu                   v Casric Stars               1-0
+           Durban City               v Orlando Pirates            2-1
+           Platinum Stars            v Siwelele FC                0-1
+           Marumo Gallants           v Santos                     0-3
+  Fri Feb 19
+           Mamelodi Sundowns         v Moroka Swallows            3-3
+  Wed Feb 24
+           Kaizer Chiefs             v Mpumalanga Black Aces      2-0
+
+▪ Matchday 29
+  Sat Feb 20
+           Orlando Pirates           v Kaizer Chiefs              0-0
+           Mpumalanga Black Aces     v Royal AM                   0-0
+  Wed Feb 24
+           Lamontville Golden Arrows v Ajax Cape Town             1-1
+           Jomo Cosmos               v Mamelodi Sundowns          2-0
+           Siwelele FC               v Marumo Gallants            1-2
+           Santos                    v AmaZulu                    0-1
+           Moroka Swallows           v Platinum Stars             1-0
+           Casric Stars              v Durban City                0-0
+
+▪ Matchday 30
+  Sat Mar 6
+           Durban City               v Santos                     0-1
+           Moroka Swallows           v Jomo Cosmos                1-0
+           Kaizer Chiefs             v Casric Stars               2-1
+           Mamelodi Sundowns         v Lamontville Golden Arrows  3-0
+           AmaZulu                   v Siwelele FC                3-0
+           Marumo Gallants           v Platinum Stars             2-0
+           Royal AM                  v Orlando Pirates            1-1
+           Ajax Cape Town            v Mpumalanga Black Aces      1-1

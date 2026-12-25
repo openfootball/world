@@ -1,0 +1,535 @@
+= South Africa | South African Premiership 1999/2000
+
+# Date       Fri Jul 30 1999 - Sat Jun 17 2000 (323d)
+# Teams      18
+# Matches    306
+# Source     https://www.rsssf.org/tablesz/zaf00.html
+
+
+▪ Matchday 1
+  Fri Jul 30 1999
+           Manning Rangers   v Thanda Royal Zulu  1-0
+           Santos            v Royal AM           2-1
+  Sat Jul 31
+           Kaizer Chiefs     v AmaZulu            4-1
+  Sun Aug 1
+           Casric Stars      v Bush Bucks         1-0
+           Jomo Cosmos       v African Wanderers  3-0
+           Durban City       v Mother City        2-1
+           Marumo Gallants   v Ajax Cape Town     3-1
+  Thu Nov 4
+           Moroka Swallows   v Orlando Pirates    1-1
+           Siwelele FC       v Mamelodi Sundowns  1-4
+
+▪ Matchday 2
+  Thu Aug 5
+           African Wanderers v Manning Rangers    1-4
+  Fri Aug 6
+           Orlando Pirates   v Jomo Cosmos        1-4
+           AmaZulu           v Moroka Swallows    2-1
+           Thanda Royal Zulu v Santos             2-1
+           Mamelodi Sundowns v Durban City        3-2
+  Sat Aug 7
+           Royal AM          v Siwelele FC        1-0
+           Casric Stars      v Ajax Cape Town     1-0
+           Marumo Gallants   v Kaizer Chiefs      0-0
+  Fri Aug 20
+           Mother City       v Bush Bucks         4-1
+
+▪ Matchday 3
+  Sat Aug 7
+           AmaZulu           v Orlando Pirates    0-0
+           Manning Rangers   v Jomo Cosmos        1-0
+  Mon Aug 9
+           Mamelodi Sundowns v Bush Bucks         2-0
+           Moroka Swallows   v Marumo Gallants    0-1
+           Mother City       v Ajax Cape Town     1-2
+           Santos            v African Wanderers  2-0
+           Siwelele FC       v Thanda Royal Zulu  2-1
+           Durban City       v Royal AM           3-1
+  Tue Aug 10
+           Kaizer Chiefs     v Casric Stars       2-1
+
+▪ Matchday 4
+  Sat Aug 14
+           Thanda Royal Zulu v Durban City        6-0
+           Orlando Pirates   v Manning Rangers    5-0
+  Sun Aug 15
+           African Wanderers v Siwelele FC        1-0
+           Royal AM          v Bush Bucks         3-2
+           Casric Stars      v Moroka Swallows    1-0
+           Jomo Cosmos       v Santos             4-1
+           Mamelodi Sundowns v Ajax Cape Town     1-0
+           Mother City       v Kaizer Chiefs      1-1
+           Marumo Gallants   v AmaZulu            0-0
+
+▪ Matchday 5
+  Fri Aug 20
+           AmaZulu           v Casric Stars       1-1
+           Santos            v Manning Rangers    2-1
+           Siwelele FC       v Jomo Cosmos        1-0
+  Sat Aug 21
+           Ajax Cape Town    v Royal AM           1-2
+           Kaizer Chiefs     v Mamelodi Sundowns  1-1
+  Sun Aug 22
+           Thanda Royal Zulu v Bush Bucks         4-1
+           Moroka Swallows   v Mother City        2-0
+           Durban City       v African Wanderers  3-1
+           Marumo Gallants   v Orlando Pirates    0-0
+
+▪ Matchday 6
+  Fri Sep 3
+           Manning Rangers   v Siwelele FC        2-2
+           Mother City       v AmaZulu            0-0
+  Sat Sep 4
+           African Wanderers v Bush Bucks         1-0
+           Casric Stars      v Marumo Gallants    1-0
+           Thanda Royal Zulu v Ajax Cape Town     1-3
+  Sun Sep 5
+           Royal AM          v Kaizer Chiefs      0-0
+           Jomo Cosmos       v Durban City        0-2
+           Mamelodi Sundowns v Moroka Swallows    4-0
+  Wed Oct 20
+           Orlando Pirates   v Santos             3-3
+
+▪ Matchday 7
+  Fri Sep 17
+           Siwelele FC       v Santos             1-1
+  Sat Sep 18
+           African Wanderers v Ajax Cape Town     1-1
+           Durban City       v Manning Rangers    0-2
+  Sun Sep 19
+           Bush Bucks        v Jomo Cosmos        1-1
+  Mon Sep 20
+           Moroka Swallows   v Royal AM           1-0
+           Marumo Gallants   v Mother City        5-0
+  Wed Nov 10
+           Kaizer Chiefs     v Thanda Royal Zulu  0-0
+  Wed Nov 24
+           AmaZulu           v Mamelodi Sundowns  0-1
+           Casric Stars      v Orlando Pirates    0-0
+
+▪ Matchday 8
+  Wed Sep 22
+           Jomo Cosmos       v Ajax Cape Town     2-0
+           Manning Rangers   v Bush Bucks         2-1
+           Santos            v Durban City        1-1
+  Fri Sep 24
+           African Wanderers v Kaizer Chiefs      2-1
+           Royal AM          v AmaZulu            1-2
+           Thanda Royal Zulu v Moroka Swallows    1-1
+           Mamelodi Sundowns v Marumo Gallants    3-0
+           Mother City       v Casric Stars       0-0
+  Wed Nov 10
+           Orlando Pirates   v Siwelele FC        3-2
+
+▪ Matchday 9
+  Sat Sep 25
+           Ajax Cape Town    v Manning Rangers    1-1
+           Bush Bucks        v Santos             3-1
+  Sun Sep 26
+           AmaZulu           v Thanda Royal Zulu  1-4
+           Casric Stars      v Mamelodi Sundowns  0-1
+           Jomo Cosmos       v Kaizer Chiefs      0-0
+           Moroka Swallows   v African Wanderers  1-1
+           Durban City       v Siwelele FC        3-1
+  Fri Oct 1
+           Marumo Gallants   v Royal AM           1-1
+  Wed Dec 15
+           Mother City       v Orlando Pirates    0-2
+
+▪ Matchday 10
+  Tue Oct 5
+           Orlando Pirates   v Durban City        3-0
+  Fri Oct 8
+           Santos            v Ajax Cape Town     2-0
+           Siwelele FC       v Bush Bucks         1-1
+  Sat Oct 9
+           African Wanderers v AmaZulu            0-2
+           Thanda Royal Zulu v Marumo Gallants    2-2
+           Jomo Cosmos       v Moroka Swallows    1-2
+  Sun Oct 10
+           Royal AM          v Casric Stars       1-0
+           Manning Rangers   v Kaizer Chiefs      0-1
+           Mamelodi Sundowns v Mother City        3-1
+
+▪ Matchday 11
+  Fri Oct 22
+           Marumo Gallants   v African Wanderers  1-0
+  Sat Oct 23
+           Ajax Cape Town    v Siwelele FC        1-0
+           Casric Stars      v Thanda Royal Zulu  0-1
+           Kaizer Chiefs     v Santos             3-1
+  Sun Oct 24
+           AmaZulu           v Jomo Cosmos        1-1
+           Bush Bucks        v Durban City        1-2
+           Moroka Swallows   v Manning Rangers    1-2
+  Wed Nov 3
+           Mother City       v Royal AM           3-1
+  Sat Jun 3 2000
+           Orlando Pirates   v Mamelodi Sundowns  0-3
+
+▪ Matchday 12
+  Fri Oct 29 1999
+           Santos            v Moroka Swallows    1-1
+  Sat Oct 30
+           Thanda Royal Zulu v Mother City        2-0
+  Sun Oct 31
+           African Wanderers v Casric Stars       3-0
+           Durban City       v Ajax Cape Town     1-0
+  Wed Nov 10
+           Royal AM          v Mamelodi Sundowns  0-0
+           Jomo Cosmos       v Marumo Gallants    0-0
+  Wed Dec 1
+           Orlando Pirates   v Bush Bucks         2-1
+           Siwelele FC       v Kaizer Chiefs      0-1
+  Wed Dec 15
+           Manning Rangers   v AmaZulu            1-1
+
+▪ Matchday 13
+  Fri Nov 5
+           Ajax Cape Town    v Bush Bucks         2-0
+           Kaizer Chiefs     v Durban City        4-0
+           Marumo Gallants   v Manning Rangers    2-2
+  Sat Nov 6
+           Mother City       v African Wanderers  1-2
+  Sun Nov 7
+           AmaZulu           v Santos             1-1
+           Royal AM          v Orlando Pirates    0-4
+           Casric Stars      v Jomo Cosmos        0-0
+           Mamelodi Sundowns v Thanda Royal Zulu  4-2
+           Moroka Swallows   v Siwelele FC        2-1
+
+▪ Matchday 14
+  Fri Oct 15
+           Siwelele FC       v AmaZulu            1-0
+  Sat Nov 13
+           Thanda Royal Zulu v Royal AM           5-0
+           Manning Rangers   v Casric Stars       2-1
+           Santos            v Marumo Gallants    2-2
+  Sun Nov 14
+           Bush Bucks        v Kaizer Chiefs      0-0
+           Durban City       v Moroka Swallows    5-1
+  Wed Mar 15 2000
+           Orlando Pirates   v Ajax Cape Town     2-3
+  Tue Apr 11
+           Jomo Cosmos       v Mother City        2-1
+  Wed Apr 12
+           African Wanderers v Mamelodi Sundowns  0-2
+
+▪ Matchday 15
+  Tue Nov 16 1999
+           AmaZulu           v Durban City        1-0
+           Royal AM          v African Wanderers  3-1
+           Thanda Royal Zulu v Orlando Pirates    0-0
+           Kaizer Chiefs     v Ajax Cape Town     1-2
+           Mamelodi Sundowns v Jomo Cosmos        3-1
+           Moroka Swallows   v Bush Bucks         1-1
+           Mother City       v Manning Rangers    0-1
+           Marumo Gallants   v Siwelele FC        0-0
+  Wed Jan 19 2000
+           Casric Stars      v Santos             1-1
+
+▪ Matchday 16
+  Sat Nov 20 1999
+           Orlando Pirates   v Kaizer Chiefs      1-0
+           Siwelele FC       v Casric Stars       2-2
+  Sun Nov 21
+           African Wanderers v Thanda Royal Zulu  1-1
+           Ajax Cape Town    v Moroka Swallows    2-1
+           Bush Bucks        v AmaZulu            1-0
+           Durban City       v Marumo Gallants    2-1
+  Mon Nov 22
+           Santos            v Mother City        3-1
+  Wed Jan 12 2000
+           Jomo Cosmos       v Royal AM           3-0
+  Wed Mar 1
+           Manning Rangers   v Mamelodi Sundowns  0-1
+
+▪ Matchday 17
+  Wed Oct 13 1999
+           Orlando Pirates   v African Wanderers  2-1
+  Fri Nov 26
+           Mother City       v Siwelele FC        0-4
+  Sun Nov 28
+           AmaZulu           v Ajax Cape Town     1-2
+           Royal AM          v Manning Rangers    4-4
+           Casric Stars      v Durban City        2-0
+           Thanda Royal Zulu v Jomo Cosmos        0-1
+           Moroka Swallows   v Kaizer Chiefs      1-2
+  Wed Dec 1
+           Mamelodi Sundowns v Santos             1-1
+  Wed Mar 8 2000
+           Marumo Gallants   v Bush Bucks         2-1
+
+▪ Matchday 18
+  Thu Dec 2 1999
+           Mother City       v Durban City        1-2
+  Fri Dec 3
+           Ajax Cape Town    v Marumo Gallants    0-0
+  Sat Dec 4
+           African Wanderers v Jomo Cosmos        2-1
+           Orlando Pirates   v Moroka Swallows    5-0
+  Sun Dec 5
+           AmaZulu           v Kaizer Chiefs      0-2
+           Royal AM          v Santos             4-2
+           Mamelodi Sundowns v Siwelele FC        4-1
+  Wed Mar 29 2000
+           Thanda Royal Zulu v Manning Rangers    4-3
+  Wed May 17
+           Bush Bucks        v Casric Stars       2-2
+
+▪ Matchday 19
+  Wed Dec 8 1999
+           Bush Bucks        v Mother City        2-1
+           Jomo Cosmos       v Orlando Pirates    1-3
+           Kaizer Chiefs     v Marumo Gallants    1-0
+           Moroka Swallows   v AmaZulu            2-0
+           Santos            v Thanda Royal Zulu  0-5
+           Siwelele FC       v Royal AM           1-1
+  Wed Dec 15
+           Ajax Cape Town    v Casric Stars       1-2
+  Thu Feb 17 2000
+           Durban City       v Mamelodi Sundowns  2-2
+  Sun May 21
+           Manning Rangers   v African Wanderers  2-2
+
+▪ Matchday 20
+  Sat Dec 11 1999
+           Ajax Cape Town    v Mother City        2-0
+           Marumo Gallants   v Moroka Swallows    1-0
+  Sun Dec 12
+           African Wanderers v Santos             1-1
+           Royal AM          v Durban City        2-2
+           Thanda Royal Zulu v Siwelele FC        2-0
+  Wed Dec 15
+           Bush Bucks        v Mamelodi Sundowns  4-1
+  Wed Jan 12 2000
+           Casric Stars      v Kaizer Chiefs      0-1
+  Wed Jan 19
+           Jomo Cosmos       v Manning Rangers    1-2
+  Wed Mar 1
+           Orlando Pirates   v AmaZulu            1-0
+
+▪ Matchday 21
+  Fri Dec 17 1999
+           Santos            v Jomo Cosmos        2-2
+           Siwelele FC       v African Wanderers  0-1
+  Sat Dec 18
+           Kaizer Chiefs     v Mother City        2-0
+           Durban City       v Thanda Royal Zulu  5-4
+  Sun Dec 19
+           Ajax Cape Town    v Mamelodi Sundowns  0-2
+           AmaZulu           v Marumo Gallants    1-1
+           Bush Bucks        v Royal AM           1-0
+           Manning Rangers   v Orlando Pirates    0-1
+           Moroka Swallows   v Casric Stars       2-1
+
+▪ Matchday 22
+  Wed Dec 22
+           African Wanderers v Durban City        3-1
+           Royal AM          v Ajax Cape Town     1-1
+           Jomo Cosmos       v Siwelele FC        2-0
+           Mamelodi Sundowns v Kaizer Chiefs      3-1
+           Manning Rangers   v Santos             3-3
+           Mother City       v Moroka Swallows    2-2
+           Orlando Pirates   v Marumo Gallants    1-2
+           Bush Bucks        v Thanda Royal Zulu  1-1
+  Sun Apr 30 2000
+           Casric Stars      v AmaZulu            1-1
+
+▪ Matchday 23
+  Wed Mar 29
+           Bush Bucks        v African Wanderers  4-1
+  Sun Apr 9
+           Ajax Cape Town    v Thanda Royal Zulu  2-1
+  Wed Apr 19
+           AmaZulu           v Mother City        5-0
+           Durban City       v Jomo Cosmos        0-3
+           Kaizer Chiefs     v Royal AM           1-0
+           Siwelele FC       v Manning Rangers    2-2
+           Marumo Gallants   v Casric Stars       0-0
+  Wed May 10
+           Santos            v Orlando Pirates    0-0
+  Sun May 21
+           Moroka Swallows   v Mamelodi Sundowns  1-0
+
+▪ Matchday 24
+  Sun Dec 12 1999
+           Jomo Cosmos       v Bush Bucks         0-0
+  Wed Mar 8 2000
+           Mamelodi Sundowns v AmaZulu            1-0
+  Wed Apr 5
+           Santos            v Siwelele FC        2-2
+  Fri Apr 7
+           Mother City       v Marumo Gallants    0-1
+           Manning Rangers   v Durban City        4-1
+  Wed Apr 12
+           Royal AM          v Moroka Swallows    3-2
+           Orlando Pirates   v Casric Stars       6-0
+  Wed Apr 26
+           Thanda Royal Zulu v Kaizer Chiefs      0-1
+  Sun Apr 30
+           Ajax Cape Town    v African Wanderers  2-1
+
+▪ Matchday 25
+  Sat Jan 8
+           Ajax Cape Town    v Jomo Cosmos        1-1
+           Kaizer Chiefs     v African Wanderers  2-1
+           Marumo Gallants   v Mamelodi Sundowns  3-0
+  Sun Jan 9
+           AmaZulu           v Royal AM           1-0
+           Casric Stars      v Mother City        3-0
+           Moroka Swallows   v Thanda Royal Zulu  1-0
+           Siwelele FC       v Orlando Pirates    3-2
+           Bush Bucks        v Manning Rangers    2-1
+  Mon Jan 10
+           Durban City       v Santos             1-0
+
+▪ Matchday 26
+  Fri Jan 14
+           Royal AM          v Marumo Gallants    3-3
+           Manning Rangers   v Ajax Cape Town     1-2
+           Santos            v Bush Bucks         1-1
+           Siwelele FC       v Durban City        3-0
+  Sat Jan 15
+           Thanda Royal Zulu v AmaZulu            3-1
+  Sat Jan 22
+           African Wanderers v Moroka Swallows    0-1
+  Tue Feb 22
+           Mamelodi Sundowns v Casric Stars       2-1
+  Wed Mar 8
+           Kaizer Chiefs     v Jomo Cosmos        1-1
+  Wed Apr 26
+           Orlando Pirates   v Mother City        6-1
+
+▪ Matchday 27
+  Fri Mar 3
+           Mother City       v Mamelodi Sundowns  0-1
+           Durban City       v Orlando Pirates    0-3
+           Marumo Gallants   v Thanda Royal Zulu  1-0
+  Sun Mar 5
+           Ajax Cape Town    v Santos             1-3
+           AmaZulu           v African Wanderers  0-1
+           Bush Bucks        v Siwelele FC        1-1
+           Kaizer Chiefs     v Manning Rangers    2-0
+           Casric Stars      v Royal AM           1-1
+  Wed Mar 15
+           Moroka Swallows   v Jomo Cosmos        2-2
+
+▪ Matchday 28
+  Fri Mar 10
+           Manning Rangers   v Moroka Swallows    1-1
+  Sat Mar 11
+           Durban City       v Bush Bucks         1-2
+           Siwelele FC       v Ajax Cape Town     1-0
+  Sun Mar 12
+           Jomo Cosmos       v AmaZulu            0-0
+           Mamelodi Sundowns v Orlando Pirates    3-3
+           Santos            v Kaizer Chiefs      1-1
+  Sun Mar 26
+           African Wanderers v Marumo Gallants    0-1
+  Wed May 10
+           Royal AM          v Mother City        6-0
+  Mon May 15
+           Thanda Royal Zulu v Casric Stars       1-1
+
+▪ Matchday 29
+  Thu Feb 17
+           Mother City       v Thanda Royal Zulu  1-3
+           Marumo Gallants   v Jomo Cosmos        0-0
+  Sat Feb 19
+           AmaZulu           v Manning Rangers    1-2
+           Casric Stars      v African Wanderers  1-1
+  Sun Feb 20
+           Ajax Cape Town    v Durban City        3-0
+           Bush Bucks        v Orlando Pirates    0-2
+           Moroka Swallows   v Santos             1-3
+  Wed May 31
+           Mamelodi Sundowns v Royal AM           4-1
+  Sat Jun 17
+           Kaizer Chiefs     v Siwelele FC        1-2
+
+▪ Matchday 30
+  Fri Mar 17
+           Manning Rangers   v Marumo Gallants    1-2
+  Sat Mar 18
+           African Wanderers v Mother City        4-0
+           Orlando Pirates   v Royal AM           1-0
+  Sun Mar 19
+           Bush Bucks        v Ajax Cape Town     2-2
+           Jomo Cosmos       v Casric Stars       3-1
+           Santos            v AmaZulu            0-1
+  Wed Mar 22
+           Thanda Royal Zulu v Mamelodi Sundowns  3-4
+  Wed Mar 29
+           Siwelele FC       v Moroka Swallows    3-2
+  Sun Apr 23
+           Durban City       v Kaizer Chiefs      0-0
+
+▪ Matchday 31
+  Fri Mar 31
+           Marumo Gallants   v Santos             0-1
+  Sun Apr 2
+           Royal AM          v Thanda Royal Zulu  2-0
+           Moroka Swallows   v Durban City        3-0
+           Casric Stars      v Manning Rangers    0-0
+  Sun Apr 9
+           AmaZulu           v Siwelele FC        2-7
+  Tue Apr 11
+           Mother City       v Jomo Cosmos        1-2
+  Wed May 10
+           Mamelodi Sundowns v African Wanderers  2-0
+  Wed May 17
+           Ajax Cape Town    v Orlando Pirates    2-2
+  Tue May 30
+           Kaizer Chiefs     v Bush Bucks         0-0
+
+▪ Matchday 32
+  Wed Apr 26
+           Jomo Cosmos       v Mamelodi Sundowns  2-0
+  Sun Apr 30
+           Siwelele FC       v Marumo Gallants    1-0
+  Wed May 3
+           Ajax Cape Town    v Kaizer Chiefs      1-0
+  Sat May 6
+           Manning Rangers   v Mother City        2-1
+           Orlando Pirates   v Thanda Royal Zulu  2-0
+           Santos            v Casric Stars       0-1
+  Sun May 7
+           African Wanderers v Royal AM           0-1
+           Durban City       v AmaZulu            0-1
+           Bush Bucks        v Moroka Swallows    5-1
+
+▪ Matchday 33
+  Sun Apr 23
+           AmaZulu           v Bush Bucks         4-2
+           Royal AM          v Jomo Cosmos        1-1
+           Moroka Swallows   v Ajax Cape Town     0-0
+           Thanda Royal Zulu v African Wanderers  1-0
+  Wed Apr 26
+           Casric Stars      v Siwelele FC        2-2
+  Mon May 1
+           Mother City       v Santos             0-3
+  Wed May 17
+           Mamelodi Sundowns v Manning Rangers    0-1
+           Marumo Gallants   v Durban City        1-1
+  Tue Jun 13
+           Kaizer Chiefs     v Orlando Pirates    2-2
+
+▪ Matchday 34
+  Sat Apr 1
+           African Wanderers v Orlando Pirates    4-3
+  Sun Apr 30
+           Kaizer Chiefs     v Moroka Swallows    1-0
+  Sat May 20
+           Jomo Cosmos       v Thanda Royal Zulu  2-2
+  Sun May 21
+           Ajax Cape Town    v AmaZulu            2-1
+           Durban City       v Casric Stars       2-0
+           Siwelele FC       v Mother City        4-0
+           Bush Bucks        v Marumo Gallants    4-0
+  Wed May 24
+           Santos            v Mamelodi Sundowns  2-2
+  Sun Jun 4
+           Manning Rangers   v Royal AM           3-1

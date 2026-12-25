@@ -1,0 +1,356 @@
+= South Africa | South African Premiership 2002/2003
+
+# Date       Fri Aug 23 2002 - Wed May 28 2003 (278d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesz/zaf03.html
+
+
+  Fri Aug 23 2002
+           Manning Rangers           v Dynamos                    1-1
+  Sun Aug 25
+           Black Leopards            v Lamontville Golden Arrows  1-2
+           Jomo Cosmos               v Santos                     2-3
+           Moroka Swallows           v African Wanderers          2-0
+  Wed Aug 28
+           Ajax Cape Town            v Siwelele FC                0-2
+  Sun Sep 1
+           Bush Bucks                v Marumo Gallants            2-2
+  Wed Sep 4
+           Marumo Gallants           v Mamelodi Sundowns          1-2
+  Sat Sep 7
+           Lamontville Golden Arrows v Jomo Cosmos                1-1
+  Sun Sep 8
+           African Wanderers         v Black Leopards             2-1
+           Dynamos                   v Bush Bucks                 2-0
+           Santos                    v Manning Rangers            1-0
+  Wed Sep 11
+           Kaizer Chiefs             v Siwelele FC                1-2
+  Fri Sep 13
+           Ajax Cape Town            v Marumo Gallants            0-1
+           Manning Rangers           v Lamontville Golden Arrows  1-1
+  Sun Sep 15
+           Jomo Cosmos               v African Wanderers          4-0
+           Black Leopards            v Thanda Royal Zulu          2-0
+  Fri Sep 20
+           Thanda Royal Zulu         v Jomo Cosmos                2-0
+  Sat Sep 21
+           Dynamos                   v Ajax Cape Town             5-0
+           Lamontville Golden Arrows v Bush Bucks                 2-1
+  Sun Sep 22
+           Santos                    v Mamelodi Sundowns          1-2
+  Tue Sep 24
+           Black Leopards            v Moroka Swallows            1-3
+  Wed Sep 25
+           Bush Bucks                v African Wanderers          2-1
+           Kaizer Chiefs             v Dynamos                    1-0
+           Mamelodi Sundowns         v Lamontville Golden Arrows  0-0
+  Sat Sep 28
+           Thanda Royal Zulu         v Bush Bucks                 0-3
+  Sun Sep 29
+           Dynamos                   v Marumo Gallants            1-1
+           Moroka Swallows           v Jomo Cosmos                1-2
+           African Wanderers         v Mamelodi Sundowns          0-2
+  Wed Oct 2
+           African Wanderers         v Manning Rangers            1-1
+  Wed Oct 9
+           Mamelodi Sundowns         v Dynamos                    0-1
+           Manning Rangers           v Moroka Swallows            3-3
+  Fri Oct 11
+           Ajax Cape Town            v African Wanderers          4-0
+           Marumo Gallants           v Santos                     0-2
+  Sat Oct 12
+           Kaizer Chiefs             v Lamontville Golden Arrows  0-1
+           Mamelodi Sundowns         v Thanda Royal Zulu          3-1
+           Dynamos                   v Siwelele FC                1-2
+  Wed Oct 16
+           Thanda Royal Zulu         v Moroka Swallows            0-0
+  Wed Oct 23
+           Ajax Cape Town            v Thanda Royal Zulu          1-0
+           Orlando Pirates           v Manning Rangers            1-0
+  Sat Oct 26
+           Black Leopards            v Manning Rangers            0-1
+           Orlando Pirates           v Mamelodi Sundowns          2-0
+           Siwelele FC               v Jomo Cosmos                2-3
+  Sun Oct 27
+           African Wanderers         v Kaizer Chiefs              0-0
+           Moroka Swallows           v Bush Bucks                 3-0
+           Santos                    v Dynamos                    1-1
+  Wed Oct 30
+           Marumo Gallants           v Siwelele FC                0-2
+  Sat Nov 2
+           Orlando Pirates           v Thanda Royal Zulu          2-0
+  Wed Nov 6
+           Marumo Gallants           v Kaizer Chiefs              1-0
+           Orlando Pirates           v Black Leopards             3-1
+           Manning Rangers           v Jomo Cosmos                0-1
+           Siwelele FC               v Moroka Swallows            1-1
+           Bush Bucks                v Santos                     1-0
+  Sat Nov 9
+           Marumo Gallants           v African Wanderers          0-0
+           Bush Bucks                v Black Leopards             2-1
+           Santos                    v Siwelele FC                1-1
+           Kaizer Chiefs             v Thanda Royal Zulu          1-0
+  Sun Nov 10
+           Mamelodi Sundowns         v Moroka Swallows            1-0
+           Ajax Cape Town            v Orlando Pirates            0-3
+  Wed Nov 13
+           Dynamos                   v Lamontville Golden Arrows  2-1
+  Wed Nov 20
+           Manning Rangers           v Mamelodi Sundowns          0-1
+           Lamontville Golden Arrows v Marumo Gallants            2-1
+           Kaizer Chiefs             v Ajax Cape Town             1-1
+  Fri Nov 22
+           Thanda Royal Zulu         v Santos                     1-0
+  Sat Nov 23
+           Black Leopards            v Kaizer Chiefs              1-2
+           Orlando Pirates           v Dynamos                    2-0
+           Siwelele FC               v Bush Bucks                 3-2
+  Sun Nov 24
+           African Wanderers         v Lamontville Golden Arrows  0-0
+           Jomo Cosmos               v Ajax Cape Town             1-0
+           Moroka Swallows           v Marumo Gallants            1-3
+  Wed Nov 27
+           Manning Rangers           v Thanda Royal Zulu          3-1
+           Santos                    v African Wanderers          2-0
+  Fri Nov 29
+           Ajax Cape Town            v Black Leopards             2-3
+  Sun Dec 1
+           Dynamos                   v Thanda Royal Zulu          6-2
+           Lamontville Golden Arrows v Siwelele FC                0-1
+           Marumo Gallants           v Orlando Pirates            1-0
+           Bush Bucks                v Manning Rangers            1-1
+  Wed Dec 4
+           African Wanderers         v Dynamos                    0-1
+           Jomo Cosmos               v Black Leopards             1-1
+           Lamontville Golden Arrows v Ajax Cape Town             1-2
+           Siwelele FC               v Manning Rangers            2-3
+  Sat Dec 7
+           Kaizer Chiefs             v Orlando Pirates            1-1
+  Sun Dec 8
+           Black Leopards            v Mamelodi Sundowns          2-1
+           Thanda Royal Zulu         v Marumo Gallants            2-0
+           Lamontville Golden Arrows v Santos                     1-0
+           Moroka Swallows           v Ajax Cape Town             1-0
+  Wed Dec 11
+           Jomo Cosmos               v Bush Bucks                 2-0
+           Siwelele FC               v Black Leopards             2-1
+           Mamelodi Sundowns         v Kaizer Chiefs              0-0
+  Fri Dec 13
+           Ajax Cape Town            v Manning Rangers            0-1
+  Sat Dec 14
+           Lamontville Golden Arrows v Thanda Royal Zulu          3-2
+           Santos                    v Orlando Pirates            1-2
+           Kaizer Chiefs             v Jomo Cosmos                2-0
+  Sun Dec 15
+           African Wanderers         v Siwelele FC                1-4
+           Dynamos                   v Moroka Swallows            0-2
+           Mamelodi Sundowns         v Bush Bucks                 2-1
+  Wed Dec 18
+           Marumo Gallants           v Black Leopards             2-1
+           Moroka Swallows           v Orlando Pirates            0-1
+  Sat Dec 21
+           Jomo Cosmos               v Marumo Gallants            1-1
+           Bush Bucks                v Ajax Cape Town             3-2
+           Black Leopards            v Dynamos                    1-2
+           Orlando Pirates           v Lamontville Golden Arrows  0-1
+  Sun Dec 22
+           Thanda Royal Zulu         v African Wanderers          4-0
+           Moroka Swallows           v Santos                     1-0
+           Manning Rangers           v Kaizer Chiefs              0-0
+           Siwelele FC               v Mamelodi Sundowns          0-2
+  Fri Jan 3 2003
+           Santos                    v Black Leopards             2-1
+  Sat Jan 4
+           Lamontville Golden Arrows v Moroka Swallows            0-2
+           Siwelele FC               v Thanda Royal Zulu          5-0
+           Kaizer Chiefs             v Bush Bucks                 4-0
+  Sun Jan 5
+           Dynamos                   v Jomo Cosmos                0-0
+           Marumo Gallants           v Manning Rangers            1-1
+           African Wanderers         v Orlando Pirates            1-2
+  Wed Jan 8
+           Santos                    v Jomo Cosmos                3-0
+  Thu Jan 9
+           Siwelele FC               v Orlando Pirates            1-1
+  Sat Jan 11
+           Lamontville Golden Arrows v Black Leopards             2-2
+           Siwelele FC               v Ajax Cape Town             1-2
+           Kaizer Chiefs             v Mamelodi Sundowns          2-0
+  Sun Jan 12
+           Thanda Royal Zulu         v Orlando Pirates            1-2
+           African Wanderers         v Moroka Swallows            1-1
+           Dynamos                   v Manning Rangers            3-1
+           Marumo Gallants           v Bush Bucks                 2-1
+  Wed Jan 15
+           Bush Bucks                v Dynamos                    2-1
+           Ajax Cape Town            v Mamelodi Sundowns          1-0
+  Fri Jan 17
+           Manning Rangers           v Santos                     1-1
+  Sat Jan 18
+           Black Leopards            v African Wanderers          0-0
+           Orlando Pirates           v Siwelele FC                0-0
+  Sun Jan 19
+           Jomo Cosmos               v Lamontville Golden Arrows  0-1
+           Mamelodi Sundowns         v Marumo Gallants            0-1
+           Moroka Swallows           v Thanda Royal Zulu          2-1
+           Ajax Cape Town            v Kaizer Chiefs              0-2
+  Wed Jan 22
+           Santos                    v Bush Bucks                 0-1
+  Sat Jan 25
+           African Wanderers         v Jomo Cosmos                2-1
+           Thanda Royal Zulu         v Black Leopards             2-0
+  Sun Jan 26
+           Lamontville Golden Arrows v Manning Rangers            0-1
+           Dynamos                   v Mamelodi Sundowns          2-1
+           Siwelele FC               v Kaizer Chiefs              2-2
+  Wed Jan 29
+           Santos                    v Kaizer Chiefs              0-0
+           Bush Bucks                v Orlando Pirates            0-2
+  Fri Jan 31
+           Ajax Cape Town            v Dynamos                    0-2
+           Manning Rangers           v African Wanderers          2-1
+  Sat Feb 1
+           Black Leopards            v Orlando Pirates            1-0
+           Bush Bucks                v Lamontville Golden Arrows  0-1
+  Sun Feb 2
+           Kaizer Chiefs             v Marumo Gallants            0-2
+           Jomo Cosmos               v Thanda Royal Zulu          2-1
+           Moroka Swallows           v Siwelele FC                3-1
+           Mamelodi Sundowns         v Santos                     0-1
+  Wed Feb 5
+           Mamelodi Sundowns         v Manning Rangers            2-1
+           Orlando Pirates           v Moroka Swallows            1-2
+  Fri Feb 7
+           Santos                    v Ajax Cape Town             2-3
+  Sat Feb 8
+           African Wanderers         v Bush Bucks                 2-1
+           Dynamos                   v Kaizer Chiefs              1-0
+           Moroka Swallows           v Black Leopards             4-2
+           Siwelele FC               v Marumo Gallants            2-3
+           Lamontville Golden Arrows v Mamelodi Sundowns          1-0
+           Orlando Pirates           v Jomo Cosmos                0-0
+  Mon Feb 10
+           Santos                    v Thanda Royal Zulu          0-0
+  Wed Feb 12
+           Ajax Cape Town            v Lamontville Golden Arrows  1-1
+  Fri Feb 14
+           Marumo Gallants           v Dynamos                    2-1
+  Sat Feb 15
+           Black Leopards            v Siwelele FC                0-1
+           Bush Bucks                v Thanda Royal Zulu          0-1
+  Sun Feb 16
+           Kaizer Chiefs             v Santos                     1-0
+           Mamelodi Sundowns         v African Wanderers          4-1
+           Manning Rangers           v Orlando Pirates            0-1
+  Wed Feb 19
+           Santos                    v Marumo Gallants            0-1
+  Sat Feb 22
+           African Wanderers         v Ajax Cape Town             0-3
+           Black Leopards            v Jomo Cosmos                1-2
+           Moroka Swallows           v Manning Rangers            1-0
+           Siwelele FC               v Dynamos                    1-0
+  Sun Feb 23
+           Thanda Royal Zulu         v Mamelodi Sundowns          1-1
+           Lamontville Golden Arrows v Kaizer Chiefs              2-1
+  Wed Feb 26
+           Ajax Cape Town            v Santos                     1-3
+           Jomo Cosmos               v Siwelele FC                1-1
+           Kaizer Chiefs             v Moroka Swallows            4-2
+  Fri Feb 28
+           Manning Rangers           v Black Leopards             1-2
+           Marumo Gallants           v Lamontville Golden Arrows  1-0
+  Sat Mar 1
+           Dynamos                   v Santos                     0-3
+           Bush Bucks                v Moroka Swallows            1-1
+  Sun Mar 2
+           Ajax Cape Town            v Thanda Royal Zulu          3-4
+           Kaizer Chiefs             v African Wanderers          1-2
+           Mamelodi Sundowns         v Orlando Pirates            0-0
+  Wed Mar 5
+           Thanda Royal Zulu         v Manning Rangers            0-1
+           Lamontville Golden Arrows v Dynamos                    2-1
+  Sat Mar 8
+           Black Leopards            v Bush Bucks                 3-0
+           Thanda Royal Zulu         v Kaizer Chiefs              1-3
+           Moroka Swallows           v Mamelodi Sundowns          2-0
+           Siwelele FC               v Santos                     2-1
+  Sun Mar 9
+           African Wanderers         v Marumo Gallants            1-4
+           Jomo Cosmos               v Manning Rangers            1-2
+           Orlando Pirates           v Ajax Cape Town             1-0
+  Thu Mar 13
+           Ajax Cape Town            v Moroka Swallows            1-1
+           Mamelodi Sundowns         v Jomo Cosmos                1-1
+  Fri Mar 14
+           Dynamos                   v African Wanderers          1-0
+           Marumo Gallants           v Thanda Royal Zulu          1-0
+  Sat Mar 15
+           Kaizer Chiefs             v Orlando Pirates            2-0
+           Santos                    v Lamontville Golden Arrows  1-0
+           Manning Rangers           v Siwelele FC                1-2
+  Sun Mar 16
+           Bush Bucks                v Jomo Cosmos                1-1
+           Mamelodi Sundowns         v Black Leopards             2-0
+  Wed Mar 19
+           Marumo Gallants           v Ajax Cape Town             0-0
+           Orlando Pirates           v Santos                     3-0
+  Fri Mar 28
+           Thanda Royal Zulu         v Dynamos                    1-0
+           Black Leopards            v Ajax Cape Town             3-0
+  Sat Mar 29
+           Manning Rangers           v Bush Bucks                 1-0
+  Sun Mar 30
+           Siwelele FC               v Lamontville Golden Arrows  1-2
+           African Wanderers         v Santos                     0-3
+           Jomo Cosmos               v Mamelodi Sundowns          1-0
+  Sat Apr 12
+           Dynamos                   v Orlando Pirates            0-1
+           Kaizer Chiefs             v Black Leopards             0-3
+           Bush Bucks                v Siwelele FC                0-0
+  Sun Apr 13
+           Lamontville Golden Arrows v African Wanderers          3-1
+           Marumo Gallants           v Moroka Swallows            2-2
+  Wed Apr 23
+           Jomo Cosmos               v Kaizer Chiefs              1-3
+  Fri Apr 25
+           Thanda Royal Zulu         v Lamontville Golden Arrows  1-0
+           Manning Rangers           v Ajax Cape Town             1-2
+  Sat Apr 26
+           Black Leopards            v Marumo Gallants            2-0
+           Orlando Pirates           v Bush Bucks                 4-0
+  Sun Apr 27
+           Moroka Swallows           v Dynamos                    5-3
+  Sat May 3
+           Kaizer Chiefs             v Manning Rangers            4-0
+           Lamontville Golden Arrows v Orlando Pirates            0-2
+           Santos                    v Moroka Swallows            1-1
+           Marumo Gallants           v Jomo Cosmos                0-0
+  Sun May 4
+           African Wanderers         v Thanda Royal Zulu          0-2
+           Ajax Cape Town            v Bush Bucks                 0-0
+           Dynamos                   v Black Leopards             1-2
+           Mamelodi Sundowns         v Siwelele FC                0-2
+  Wed May 7
+           Ajax Cape Town            v Jomo Cosmos                1-0
+           Orlando Pirates           v African Wanderers          2-1
+  Wed May 14
+           Jomo Cosmos               v Moroka Swallows            1-3
+  Sat May 17
+           Orlando Pirates           v Marumo Gallants            1-1
+           Siwelele FC               v African Wanderers          5-3
+  Sun May 18
+           Moroka Swallows           v Kaizer Chiefs              2-3
+  Thu May 22
+           Bush Bucks                v Mamelodi Sundowns          3-2
+  Sat May 24
+           Moroka Swallows           v Lamontville Golden Arrows  0-2
+           Jomo Cosmos               v Orlando Pirates            1-1
+           Manning Rangers           v Marumo Gallants            2-4
+  Sun May 25
+           Black Leopards            v Santos                     1-0
+           Thanda Royal Zulu         v Siwelele FC                2-3
+           Mamelodi Sundowns         v Ajax Cape Town             1-1
+           Bush Bucks                v Kaizer Chiefs              1-1
+  Wed May 28
+           Jomo Cosmos               v Dynamos                    2-0
