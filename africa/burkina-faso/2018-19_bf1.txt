@@ -1,0 +1,386 @@
+= Burkina Faso | Premier League 2018/2019
+
+# Date       Fri Aug 31 2018 - Sat May 18 2019 (260d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesb/burkf2019.html
+
+
+▪ Matchday 1
+  Fri Aug 31 2018
+           AS Koudougou                  v ASFB de Bobo-Dioulasso         0-2
+  Sat Sep 1
+           Rahimo FC                     v Rail Club du Kadiogo           1-2
+           Racing Club Bobo-Dioulasso    v Majestic Sporting Club         0-0
+           AS SONABEL                    v AS Douanes de Ouagadougou      2-1
+           AS Police de Ouagadougou      v AJEB de Bobo-Dioulasso         0-0
+  Sun Sep 2
+           Union Sportive de Ouagadougou v Union Sportive de la Comoé     1-2
+           Salitas FC                    v US Forces Armées               2-1
+           Étoile Filante de Ouagadougou v AS Faso-Yennenga               0-1
+
+▪ Matchday 2
+  Fri Sep 7
+           AJEB de Bobo-Dioulasso        v AS Douanes de Ouagadougou      0-3
+           AS Police de Ouagadougou      v AS SONABEL                     0-1
+           Rail Club du Kadiogo          v Racing Club Bobo-Dioulasso     2-1
+  Sat Sep 8
+           Majestic Sporting Club        v Rahimo FC                      1-1
+           Union Sportive de la Comoé    v Salitas FC                     1-2
+           ASFB de Bobo-Dioulasso        v Étoile Filante de Ouagadougou  0-0
+           AS Faso-Yennenga              v AS Koudougou                   1-0
+           US Forces Armées              v Union Sportive de Ouagadougou  4-0
+
+▪ Matchday 3
+  Fri Sep 14
+           AS Douanes de Ouagadougou     v AS Police de Ouagadougou       0-0
+  Sat Sep 15
+           Majestic Sporting Club        v Rail Club du Kadiogo           0-0
+           Racing Club Bobo-Dioulasso    v Rahimo FC                      2-1
+           AS Koudougou                  v Étoile Filante de Ouagadougou  1-0
+           AS SONABEL                    v AJEB de Bobo-Dioulasso         0-0
+           Union Sportive de Ouagadougou v Salitas FC                     0-3
+  Sun Sep 16
+           AS Faso-Yennenga              v ASFB de Bobo-Dioulasso         1-3
+           US Forces Armées              v Union Sportive de la Comoé     3-0
+
+▪ Matchday 4
+  Fri Sep 21
+           AS Douanes de Ouagadougou     v AS Faso-Yennenga               0-4
+           AJEB de Bobo-Dioulasso        v AS Koudougou                   1-1
+  Sat Sep 22
+           US Forces Armées              v Racing Club Bobo-Dioulasso     1-0
+           ASFB de Bobo-Dioulasso        v AS Police de Ouagadougou       2-0
+           Union Sportive de la Comoé    v Rahimo FC                      0-0
+           Union Sportive de Ouagadougou v Rail Club du Kadiogo           3-1
+  Sun Sep 23
+           Salitas FC                    v Majestic Sporting Club         0-1
+           Étoile Filante de Ouagadougou v AS SONABEL                     0-0
+
+▪ Matchday 5
+  Sat Sep 29
+           AS Koudougou                  v AS Douanes de Ouagadougou      0-0
+           Majestic Sporting Club        v Union Sportive de la Comoé     1-1
+           Racing Club Bobo-Dioulasso    v Union Sportive de Ouagadougou  1-0
+           Rahimo FC                     v Salitas FC                     1-0
+           AS SONABEL                    v ASFB de Bobo-Dioulasso         3-1
+           Rail Club du Kadiogo          v US Forces Armées               0-0
+  Sun Sep 30
+           AS Faso-Yennenga              v AJEB de Bobo-Dioulasso         3-1
+           AS Police de Ouagadougou      v Étoile Filante de Ouagadougou  0-1
+
+▪ Matchday 6
+  Fri Oct 5
+           AS Police de Ouagadougou      v AS Koudougou                   2-1
+           AS SONABEL                    v AS Faso-Yennenga               0-2
+  Sat Oct 6
+           ASFB de Bobo-Dioulasso        v AJEB de Bobo-Dioulasso         0-0
+           Union Sportive de la Comoé    v Rail Club du Kadiogo           1-1
+           US Forces Armées              v Majestic Sporting Club         0-1
+           Étoile Filante de Ouagadougou v AS Douanes de Ouagadougou      0-1
+  Sun Oct 7
+           Union Sportive de Ouagadougou v Rahimo FC                      0-3
+           Salitas FC                    v Racing Club Bobo-Dioulasso     2-1
+
+▪ Matchday 7
+  Fri Oct 12
+           Racing Club Bobo-Dioulasso    v Union Sportive de la Comoé     2-3
+           AS Faso-Yennenga              v AS Police de Ouagadougou       0-0
+  Sun Oct 14
+           AJEB de Bobo-Dioulasso        v Étoile Filante de Ouagadougou  1-2
+           Rahimo FC                     v US Forces Armées               1-0
+           AS Koudougou                  v AS SONABEL                     1-0
+           Majestic Sporting Club        v Union Sportive de Ouagadougou  2-0
+           AS Douanes de Ouagadougou     v ASFB de Bobo-Dioulasso         1-0
+           Rail Club du Kadiogo          v Salitas FC                     0-1
+
+▪ Matchday 8
+  Fri Oct 19
+           AJEB de Bobo-Dioulasso        v Majestic Sporting Club         1-1
+  Sat Oct 20
+           Union Sportive de la Comoé    v AS Faso-Yennenga               2-2
+           Rahimo FC                     v AS Douanes de Ouagadougou      1-0
+           ASFB de Bobo-Dioulasso        v US Forces Armées               2-2
+           AS Police de Ouagadougou      v Racing Club Bobo-Dioulasso     1-2
+           Étoile Filante de Ouagadougou v Union Sportive de Ouagadougou  4-0
+  Sun Oct 21
+           Salitas FC                    v AS Koudougou                   1-0
+           AS SONABEL                    v Rail Club du Kadiogo           0-0
+
+▪ Matchday 9
+  Sat Oct 27
+           Rahimo FC                     v AJEB de Bobo-Dioulasso         1-0
+           Racing Club Bobo-Dioulasso    v AS SONABEL                     2-0
+           Majestic Sporting Club        v AS Douanes de Ouagadougou      0-0
+           AS Koudougou                  v Union Sportive de la Comoé     3-1
+           Union Sportive de Ouagadougou v ASFB de Bobo-Dioulasso         0-0
+           Salitas FC                    v AS Faso-Yennenga               1-0
+           Rail Club du Kadiogo          v AS Police de Ouagadougou       2-0
+           US Forces Armées              v Étoile Filante de Ouagadougou  1-0
+
+▪ Matchday 10
+  Fri Nov 2
+           AJEB de Bobo-Dioulasso        v Racing Club Bobo-Dioulasso     0-3
+           AS Douanes de Ouagadougou     v Rail Club du Kadiogo           0-1
+  Sat Nov 3
+           ASFB de Bobo-Dioulasso        v Salitas FC                     2-1
+           US Forces Armées              v AS Koudougou                   1-3
+           AS Police de Ouagadougou      v Majestic Sporting Club         0-0
+  Sun Nov 4
+           Union Sportive de la Comoé    v Étoile Filante de Ouagadougou  2-1
+           AS SONABEL                    v Rahimo FC                      1-0
+           Union Sportive de Ouagadougou v AS Faso-Yennenga               1-1
+
+▪ Matchday 11
+  Fri Nov 9
+           Rahimo FC                     v AS Police de Ouagadougou       1-1
+  Sat Nov 10
+           AS Douanes de Ouagadougou     v Racing Club Bobo-Dioulasso     0-0
+           Étoile Filante de Ouagadougou v Salitas FC                     2-2
+           ASFB de Bobo-Dioulasso        v Union Sportive de la Comoé     5-0
+           Majestic Sporting Club        v AS SONABEL                     1-2
+           AS Koudougou                  v Union Sportive de Ouagadougou  2-1
+           AS Faso-Yennenga              v US Forces Armées               0-0
+  Sun Nov 11
+           Rail Club du Kadiogo          v AJEB de Bobo-Dioulasso         2-1
+
+▪ Matchday 12
+  Fri Nov 23
+           Racing Club Bobo-Dioulasso    v ASFB de Bobo-Dioulasso         0-1
+           Salitas FC                    v AJEB de Bobo-Dioulasso         0-1
+  Sat Nov 24
+           Majestic Sporting Club        v AS Koudougou                   0-1
+           AS Police de Ouagadougou      v US Forces Armées               0-1
+           AS SONABEL                    v Union Sportive de Ouagadougou  0-0
+           Union Sportive de la Comoé    v AS Douanes de Ouagadougou      1-1
+  Sun Nov 25
+           AS Faso-Yennenga              v Rahimo FC                      1-3
+           Rail Club du Kadiogo          v Étoile Filante de Ouagadougou  0-0
+
+▪ Matchday 13
+  Fri Dec 7
+           US Forces Armées              v AS SONABEL                     1-0
+  Sat Dec 8
+           AS Faso-Yennenga              v Majestic Sporting Club         2-0
+           Étoile Filante de Ouagadougou v Racing Club Bobo-Dioulasso     1-2
+           AJEB de Bobo-Dioulasso        v Union Sportive de la Comoé     1-1
+           AS Koudougou                  v Rahimo FC                      2-1
+  Sun Dec 9
+           ASFB de Bobo-Dioulasso        v Rail Club du Kadiogo           2-2
+           Union Sportive de Ouagadougou v AS Police de Ouagadougou       0-0
+           AS Douanes de Ouagadougou     v Salitas FC                     0-2
+
+▪ Matchday 14
+  Fri Dec 14
+           Union Sportive de Ouagadougou v AS Douanes de Ouagadougou      1-0
+           Racing Club Bobo-Dioulasso    v AS Koudougou                   1-1
+  Sat Dec 15
+           Rahimo FC                     v Étoile Filante de Ouagadougou  1-0
+           Majestic Sporting Club        v ASFB de Bobo-Dioulasso         1-1
+           Union Sportive de la Comoé    v AS SONABEL                     0-1
+           US Forces Armées              v AJEB de Bobo-Dioulasso         2-0
+           Rail Club du Kadiogo          v AS Faso-Yennenga               0-1
+  Wed Dec 26
+           Salitas FC                    v AS Police de Ouagadougou       0-0
+
+▪ Matchday 15
+  Fri Dec 28
+           AS Douanes de Ouagadougou     v US Forces Armées               1-1
+  Sat Dec 29
+           AJEB de Bobo-Dioulasso        v Union Sportive de Ouagadougou  2-1
+           AS Koudougou                  v Rail Club du Kadiogo           0-1
+           AS Faso-Yennenga              v Racing Club Bobo-Dioulasso     0-0
+           Étoile Filante de Ouagadougou v Majestic Sporting Club         2-2
+  Sun Dec 30
+           ASFB de Bobo-Dioulasso        v Rahimo FC                      0-2
+           AS Police de Ouagadougou      v Union Sportive de la Comoé     2-1
+           AS SONABEL                    v Salitas FC                     0-2
+
+▪ Matchday 16
+  Fri Jan 25 2019
+           Racing Club Bobo-Dioulasso    v AS Faso-Yennenga               2-1
+           US Forces Armées              v AS Douanes de Ouagadougou      1-1
+           Rail Club du Kadiogo          v AS Koudougou                   1-0
+  Sat Jan 26
+           Majestic Sporting Club        v Étoile Filante de Ouagadougou  0-0
+           Union Sportive de la Comoé    v AS Police de Ouagadougou       0-0
+           Rahimo FC                     v ASFB de Bobo-Dioulasso         2-1
+           Salitas FC                    v AS SONABEL                     1-0
+           Union Sportive de Ouagadougou v AJEB de Bobo-Dioulasso         0-1
+
+▪ Matchday 17
+  Fri Feb 1
+           AS Douanes de Ouagadougou     v Union Sportive de Ouagadougou  1-5
+  Sat Feb 2
+           AJEB de Bobo-Dioulasso        v US Forces Armées               0-1
+           AS Faso-Yennenga              v Rail Club du Kadiogo           0-2
+  Sun Feb 3
+           AS Koudougou                  v Racing Club Bobo-Dioulasso     0-1
+           ASFB de Bobo-Dioulasso        v Majestic Sporting Club         0-1
+           AS SONABEL                    v Union Sportive de la Comoé     1-2
+           Étoile Filante de Ouagadougou v Rahimo FC                      0-1
+  Wed Apr 3
+           AS Police de Ouagadougou      v Salitas FC                     2-1
+
+▪ Matchday 18
+  Sat Feb 9
+           Majestic Sporting Club        v AS Faso-Yennenga               1-2
+           AS Police de Ouagadougou      v Union Sportive de Ouagadougou  0-1
+           Racing Club Bobo-Dioulasso    v Étoile Filante de Ouagadougou  1-1
+           Salitas FC                    v AS Douanes de Ouagadougou      1-1
+           Union Sportive de la Comoé    v AJEB de Bobo-Dioulasso         2-0
+  Sun Feb 10
+           Rahimo FC                     v AS Koudougou                   1-2
+           Rail Club du Kadiogo          v ASFB de Bobo-Dioulasso         0-0
+           AS SONABEL                    v US Forces Armées               0-0
+
+▪ Matchday 19
+  Fri Feb 15
+           Rahimo FC                     v AS Faso-Yennenga               3-1
+           AS Douanes de Ouagadougou     v Union Sportive de la Comoé     2-0
+           Union Sportive de Ouagadougou v AS SONABEL                     0-1
+  Sat Feb 16
+           US Forces Armées              v AS Police de Ouagadougou       0-1
+           Étoile Filante de Ouagadougou v Rail Club du Kadiogo           0-1
+           AS Koudougou                  v Majestic Sporting Club         0-1
+           ASFB de Bobo-Dioulasso        v Racing Club Bobo-Dioulasso     0-2
+  Sun Feb 17
+           AJEB de Bobo-Dioulasso        v Salitas FC                     0-0
+
+▪ Matchday 20
+  Sat Feb 23
+           AJEB de Bobo-Dioulasso        v Rail Club du Kadiogo           0-0
+           Union Sportive de la Comoé    v ASFB de Bobo-Dioulasso         0-1
+  Sun Feb 24
+           Racing Club Bobo-Dioulasso    v AS Douanes de Ouagadougou      1-2
+           AS SONABEL                    v Majestic Sporting Club         4-0
+           US Forces Armées              v AS Faso-Yennenga               0-0
+  Mon Feb 25
+           AS Police de Ouagadougou      v Rahimo FC                      0-1
+           Union Sportive de Ouagadougou v AS Koudougou                   1-1
+  Wed Mar 6
+           Salitas FC                    v Étoile Filante de Ouagadougou  2-1
+
+▪ Matchday 21
+  Sat Mar 2
+           Rahimo FC                     v AS SONABEL                     2-0
+           Étoile Filante de Ouagadougou v Union Sportive de la Comoé     2-1
+           AS Koudougou                  v US Forces Armées               2-0
+           Majestic Sporting Club        v AS Police de Ouagadougou       1-0
+           AS Faso-Yennenga              v Union Sportive de Ouagadougou  1-1
+           Rail Club du Kadiogo          v AS Douanes de Ouagadougou      0-1
+  Sun Mar 3
+           Racing Club Bobo-Dioulasso    v AJEB de Bobo-Dioulasso         2-0
+  Wed May 1
+           Salitas FC                    v ASFB de Bobo-Dioulasso         4-0
+
+▪ Matchday 22
+  Fri Mar 8
+           AJEB de Bobo-Dioulasso        v Rahimo FC                      1-1
+           AS Police de Ouagadougou      v Rail Club du Kadiogo           0-0
+           AS Douanes de Ouagadougou     v Majestic Sporting Club         0-1
+  Sat Mar 9
+           Union Sportive de la Comoé    v AS Koudougou                   0-0
+           ASFB de Bobo-Dioulasso        v Union Sportive de Ouagadougou  0-1
+           Étoile Filante de Ouagadougou v US Forces Armées               2-1
+           AS SONABEL                    v Racing Club Bobo-Dioulasso     2-2
+  Sun Mar 24
+           AS Faso-Yennenga              v Salitas FC                     1-2
+
+▪ Matchday 23
+  Fri Mar 15
+           AS Douanes de Ouagadougou     v Rahimo FC                      0-0
+           Racing Club Bobo-Dioulasso    v AS Police de Ouagadougou       4-2
+  Sat Mar 16
+           Majestic Sporting Club        v AJEB de Bobo-Dioulasso         3-0
+           Rail Club du Kadiogo          v AS SONABEL                     2-2
+           Union Sportive de Ouagadougou v Étoile Filante de Ouagadougou  2-1
+  Sun Mar 17
+           AS Faso-Yennenga              v Union Sportive de la Comoé     0-1
+           US Forces Armées              v ASFB de Bobo-Dioulasso         3-2
+  Wed Apr 17
+           AS Koudougou                  v Salitas FC                     2-0
+
+▪ Matchday 24
+  Fri Apr 5
+           AS SONABEL                    v AS Koudougou                   0-0
+  Sat Apr 6
+           Étoile Filante de Ouagadougou v AJEB de Bobo-Dioulasso         5-1
+           ASFB de Bobo-Dioulasso        v AS Douanes de Ouagadougou      0-1
+           Union Sportive de la Comoé    v Racing Club Bobo-Dioulasso     1-0
+           US Forces Armées              v Rahimo FC                      2-1
+  Sun Apr 7
+           Union Sportive de Ouagadougou v Majestic Sporting Club         0-0
+           AS Police de Ouagadougou      v AS Faso-Yennenga               0-2
+           Salitas FC                    v Rail Club du Kadiogo           1-0
+
+▪ Matchday 25
+  Sat Apr 13
+           AS Douanes de Ouagadougou     v Étoile Filante de Ouagadougou  1-1
+           AJEB de Bobo-Dioulasso        v ASFB de Bobo-Dioulasso         1-3
+           AS Koudougou                  v AS Police de Ouagadougou       0-1
+           Majestic Sporting Club        v US Forces Armées               2-0
+           Rail Club du Kadiogo          v Union Sportive de la Comoé     3-1
+           AS Faso-Yennenga              v AS SONABEL                     1-3
+           Racing Club Bobo-Dioulasso    v Salitas FC                     1-2
+  Sun Apr 14
+           Rahimo FC                     v Union Sportive de Ouagadougou  1-0
+
+▪ Matchday 26
+  Fri Apr 19
+           Union Sportive de Ouagadougou v Racing Club Bobo-Dioulasso     1-0
+           AJEB de Bobo-Dioulasso        v AS Faso-Yennenga               1-1
+           US Forces Armées              v Rail Club du Kadiogo           1-0
+  Sat Apr 20
+           ASFB de Bobo-Dioulasso        v AS SONABEL                     1-2
+           Union Sportive de la Comoé    v Majestic Sporting Club         0-0
+           AS Douanes de Ouagadougou     v AS Koudougou                   0-1
+           Étoile Filante de Ouagadougou v AS Police de Ouagadougou       1-2
+  Sun Apr 21
+           Salitas FC                    v Rahimo FC                      0-0
+
+▪ Matchday 27
+  Fri Apr 26
+           Rail Club du Kadiogo          v Union Sportive de Ouagadougou  0-0
+  Sat Apr 27
+           Rahimo FC                     v Union Sportive de la Comoé     0-1
+           Majestic Sporting Club        v Salitas FC                     0-0
+           AS Koudougou                  v AJEB de Bobo-Dioulasso         3-0
+           AS Faso-Yennenga              v AS Douanes de Ouagadougou      1-2
+           AS SONABEL                    v Étoile Filante de Ouagadougou  0-1
+  Sun Apr 28
+           AS Police de Ouagadougou      v ASFB de Bobo-Dioulasso         0-1
+           Racing Club Bobo-Dioulasso    v US Forces Armées               0-1
+
+▪ Matchday 28
+  Sat May 4
+           AS Police de Ouagadougou      v AS Douanes de Ouagadougou      1-0
+           ASFB de Bobo-Dioulasso        v AS Faso-Yennenga               0-0
+           Union Sportive de la Comoé    v US Forces Armées               1-1
+           Étoile Filante de Ouagadougou v AS Koudougou                   0-0
+           AJEB de Bobo-Dioulasso        v AS SONABEL                     0-1
+           Salitas FC                    v Union Sportive de Ouagadougou  0-1
+           Rail Club du Kadiogo          v Majestic Sporting Club         3-0
+           Rahimo FC                     v Racing Club Bobo-Dioulasso     2-1
+
+▪ Matchday 29
+  Sat May 11
+           AS Douanes de Ouagadougou     v AJEB de Bobo-Dioulasso         2-0
+           AS Koudougou                  v AS Faso-Yennenga               0-0
+           Union Sportive de Ouagadougou v US Forces Armées               0-2
+           AS SONABEL                    v AS Police de Ouagadougou       1-1
+           Racing Club Bobo-Dioulasso    v Rail Club du Kadiogo           1-1
+           Rahimo FC                     v Majestic Sporting Club         2-0
+           Salitas FC                    v Union Sportive de la Comoé     5-0
+           Étoile Filante de Ouagadougou v ASFB de Bobo-Dioulasso         1-1
+
+▪ Matchday 30
+  Sat May 18
+           US Forces Armées              v Salitas FC                     0-0
+           Rail Club du Kadiogo          v Rahimo FC                      1-2
+           AS Douanes de Ouagadougou     v AS SONABEL                     1-1
+           Majestic Sporting Club        v Racing Club Bobo-Dioulasso     4-0
+           Union Sportive de la Comoé    v Union Sportive de Ouagadougou  0-1
+           AJEB de Bobo-Dioulasso        v AS Police de Ouagadougou       0-2
+           ASFB de Bobo-Dioulasso        v AS Koudougou                   2-2
+           AS Faso-Yennenga              v Étoile Filante de Ouagadougou  0-1

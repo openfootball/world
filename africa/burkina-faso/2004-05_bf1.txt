@@ -1,0 +1,300 @@
+= Burkina Faso | Premier League 2004/2005
+
+# Date       Sat Dec 11 2004 - Sat Jul 09 2005 (210d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesb/burkf05.html
+
+
+▪ Matchday 1
+  Sat Dec 11 2004
+           Union Sportive de Ouagadougou v USFRAN de Bobo-Dioulasso       1-0
+           ASFB de Bobo-Dioulasso        v Santos FC de Ouagadougou       0-0
+           Sanmatenga FC                 v Union Sportive de la Comoé     0-1
+  Sun Dec 12
+           AS Faso-Yennenga              v Étoile Filante de Ouagadougou  0-1
+           AS Koudougou                  v AS SONABEL                     1-0
+           Racing Club Bobo-Dioulasso    v Rail Club du Kadiogo           0-0
+  Wed Dec 22
+           US Forces Armées              v Jeunesse Club Bobo-Dioulasso   2-1
+
+▪ Matchday 2
+  Sat Dec 18
+           Rail Club du Kadiogo          v Sanmatenga FC                  2-1
+           Santos FC de Ouagadougou      v Racing Club Bobo-Dioulasso     3-2
+           Jeunesse Club Bobo-Dioulasso  v AS Faso-Yennenga               0-4
+           Union Sportive de la Comoé    v Union Sportive de Ouagadougou  1-0
+  Sun Dec 19
+           AS SONABEL                    v ASFB de Bobo-Dioulasso         0-1
+           Étoile Filante de Ouagadougou v AS Koudougou                   4-1
+           USFRAN de Bobo-Dioulasso      v US Forces Armées               2-2
+
+▪ Matchday 3
+  Sat Dec 25
+           Rail Club du Kadiogo          v Union Sportive de la Comoé     3-0
+           AS Faso-Yennenga              v USFRAN de Bobo-Dioulasso       1-1
+           ASFB de Bobo-Dioulasso        v Étoile Filante de Ouagadougou  0-2
+           Sanmatenga FC                 v Santos FC de Ouagadougou       0-2
+  Sun Dec 26
+           US Forces Armées              v Union Sportive de Ouagadougou  1-2
+           AS Koudougou                  v Jeunesse Club Bobo-Dioulasso   0-0
+           Racing Club Bobo-Dioulasso    v AS SONABEL                     0-1
+
+▪ Matchday 4
+  Sat Jan 8 2005
+           AS SONABEL                    v Sanmatenga FC                  1-0
+           Étoile Filante de Ouagadougou v Racing Club Bobo-Dioulasso     3-0
+           USFRAN de Bobo-Dioulasso      v AS Koudougou                   2-1
+           Union Sportive de la Comoé    v US Forces Armées               2-1
+  Sun Jan 9
+           Union Sportive de Ouagadougou v AS Faso-Yennenga               1-2
+           Santos FC de Ouagadougou      v Rail Club du Kadiogo           0-2
+           Jeunesse Club Bobo-Dioulasso  v ASFB de Bobo-Dioulasso         1-1
+
+▪ Matchday 5
+  Sat Jan 15
+           Santos FC de Ouagadougou      v Union Sportive de la Comoé     3-3
+           AS Faso-Yennenga              v US Forces Armées               1-1
+           AS Koudougou                  v Union Sportive de Ouagadougou  0-0
+           ASFB de Bobo-Dioulasso        v USFRAN de Bobo-Dioulasso       1-0
+           Sanmatenga FC                 v Étoile Filante de Ouagadougou  0-0
+  Sun Jan 16
+           Rail Club du Kadiogo          v AS SONABEL                     3-0
+           Racing Club Bobo-Dioulasso    v Jeunesse Club Bobo-Dioulasso   3-0
+
+▪ Matchday 6
+  Fri Jan 21
+           AS SONABEL                    v Santos FC de Ouagadougou       1-4
+           Étoile Filante de Ouagadougou v Rail Club du Kadiogo           0-1
+  Sun Jan 23
+           Union Sportive de Ouagadougou v ASFB de Bobo-Dioulasso         1-1
+           US Forces Armées              v AS Koudougou                   4-0
+           Jeunesse Club Bobo-Dioulasso  v Sanmatenga FC                  5-2
+           Union Sportive de la Comoé    v AS Faso-Yennenga               1-0
+  Mon Jan 24
+           USFRAN de Bobo-Dioulasso      v Racing Club Bobo-Dioulasso     1-2
+
+▪ Matchday 7
+  Fri Jan 28
+           Santos FC de Ouagadougou      v Étoile Filante de Ouagadougou  1-0
+  Sun Jan 30
+           AS SONABEL                    v Union Sportive de la Comoé     2-1
+           Sanmatenga FC                 v USFRAN de Bobo-Dioulasso       0-0
+           Rail Club du Kadiogo          v Jeunesse Club Bobo-Dioulasso   3-0
+           Racing Club Bobo-Dioulasso    v Union Sportive de Ouagadougou  2-0
+  Wed Feb 2
+           ASFB de Bobo-Dioulasso        v US Forces Armées               1-0
+  Sun Feb 6
+           AS Koudougou                  v AS Faso-Yennenga               0-0
+
+▪ Matchday 8
+  Sun Feb 13
+           Union Sportive de Ouagadougou v Sanmatenga FC                  4-0
+           Jeunesse Club Bobo-Dioulasso  v Santos FC de Ouagadougou       2-2
+           Union Sportive de la Comoé    v AS Koudougou                   0-1
+  Mon Feb 14
+           US Forces Armées              v Racing Club Bobo-Dioulasso     3-2
+           Étoile Filante de Ouagadougou v AS SONABEL                     2-1
+           USFRAN de Bobo-Dioulasso      v Rail Club du Kadiogo           0-2
+  Wed Feb 23
+           AS Faso-Yennenga              v ASFB de Bobo-Dioulasso         1-0
+
+▪ Matchday 9
+  Sat Feb 19
+           Santos FC de Ouagadougou      v USFRAN de Bobo-Dioulasso       2-1
+           Étoile Filante de Ouagadougou v Union Sportive de la Comoé     1-0
+           Sanmatenga FC                 v US Forces Armées               1-2
+  Sun Feb 20
+           Rail Club du Kadiogo          v Union Sportive de Ouagadougou  0-1
+           AS SONABEL                    v Jeunesse Club Bobo-Dioulasso   3-1
+           Racing Club Bobo-Dioulasso    v AS Faso-Yennenga               1-0
+  Wed Mar 2
+           ASFB de Bobo-Dioulasso        v AS Koudougou                   2-0
+
+▪ Matchday 10
+  Fri Feb 25
+           Union Sportive de Ouagadougou v Santos FC de Ouagadougou       3-0
+           US Forces Armées              v Rail Club du Kadiogo           1-2
+  Sun Feb 27
+           AS Faso-Yennenga              v Sanmatenga FC                  4-1
+           AS Koudougou                  v Racing Club Bobo-Dioulasso     0-3 [awarded]
+           Jeunesse Club Bobo-Dioulasso  v Étoile Filante de Ouagadougou  0-3
+           USFRAN de Bobo-Dioulasso      v AS SONABEL                     0-2
+           Union Sportive de la Comoé    v ASFB de Bobo-Dioulasso         1-0
+
+▪ Matchday 11
+  Mon Mar 7
+           Santos FC de Ouagadougou      v US Forces Armées               1-4
+           Étoile Filante de Ouagadougou v USFRAN de Bobo-Dioulasso       2-1
+  Tue Mar 8
+           Jeunesse Club Bobo-Dioulasso  v Union Sportive de la Comoé     0-3
+           AS SONABEL                    v Union Sportive de Ouagadougou  0-2
+           Racing Club Bobo-Dioulasso    v ASFB de Bobo-Dioulasso         0-3
+           Sanmatenga FC                 v AS Koudougou                   0-0
+  Wed Mar 9
+           Rail Club du Kadiogo          v AS Faso-Yennenga               1-0
+
+▪ Matchday 12
+  Sat Mar 12
+           Union Sportive de Ouagadougou v Étoile Filante de Ouagadougou  1-0
+           US Forces Armées              v AS SONABEL                     1-1
+           ASFB de Bobo-Dioulasso        v Sanmatenga FC                  2-1
+           Union Sportive de la Comoé    v Racing Club Bobo-Dioulasso     1-0
+  Sun Mar 13
+           AS Koudougou                  v Rail Club du Kadiogo           0-0
+           USFRAN de Bobo-Dioulasso      v Jeunesse Club Bobo-Dioulasso   3-1
+  Wed Mar 30
+           AS Faso-Yennenga              v Santos FC de Ouagadougou       0-0
+
+▪ Matchday 13
+  Sat Mar 19
+           Santos FC de Ouagadougou      v AS Koudougou                   1-0
+           Jeunesse Club Bobo-Dioulasso  v Union Sportive de Ouagadougou  0-4
+           Sanmatenga FC                 v Racing Club Bobo-Dioulasso     2-1
+  Sun Mar 20
+           Étoile Filante de Ouagadougou v US Forces Armées               2-3
+           USFRAN de Bobo-Dioulasso      v Union Sportive de la Comoé     0-0
+  Wed Mar 30
+           Rail Club du Kadiogo          v ASFB de Bobo-Dioulasso         1-0
+  Wed Apr 6
+           AS SONABEL                    v AS Faso-Yennenga               0-4
+
+▪ Matchday 14
+  Sat Apr 2
+           Jeunesse Club Bobo-Dioulasso  v US Forces Armées               0-1
+           AS SONABEL                    v AS Koudougou                   2-0
+           Rail Club du Kadiogo          v Racing Club Bobo-Dioulasso     0-0
+           Union Sportive de la Comoé    v Sanmatenga FC                  1-0
+  Sun Apr 3
+           USFRAN de Bobo-Dioulasso      v Union Sportive de Ouagadougou  0-2
+           Étoile Filante de Ouagadougou v AS Faso-Yennenga               4-0
+           Santos FC de Ouagadougou      v ASFB de Bobo-Dioulasso         3-2
+
+▪ Matchday 15
+  Sat Apr 9
+           Sanmatenga FC                 v Rail Club du Kadiogo           0-0
+           Racing Club Bobo-Dioulasso    v Santos FC de Ouagadougou       0-1
+           AS Koudougou                  v Étoile Filante de Ouagadougou  0-0
+           AS Faso-Yennenga              v Jeunesse Club Bobo-Dioulasso   2-1
+           Union Sportive de Ouagadougou v Union Sportive de la Comoé     1-1
+  Sun Apr 10
+           ASFB de Bobo-Dioulasso        v AS SONABEL                     2-0
+           US Forces Armées              v USFRAN de Bobo-Dioulasso       2-0
+
+▪ Matchday 16
+  Sat Apr 16
+           Union Sportive de la Comoé    v Rail Club du Kadiogo           0-0
+           Union Sportive de Ouagadougou v US Forces Armées               0-1
+           USFRAN de Bobo-Dioulasso      v AS Faso-Yennenga               0-1
+           Jeunesse Club Bobo-Dioulasso  v AS Koudougou                   1-1
+           Santos FC de Ouagadougou      v Sanmatenga FC                  3-2
+  Sun Apr 17
+           Étoile Filante de Ouagadougou v ASFB de Bobo-Dioulasso         0-0
+           AS SONABEL                    v Racing Club Bobo-Dioulasso     1-0
+
+▪ Matchday 17
+  Sat Apr 23
+           AS Faso-Yennenga              v Union Sportive de Ouagadougou  0-0
+           Sanmatenga FC                 v AS SONABEL                     0-1
+           Racing Club Bobo-Dioulasso    v Étoile Filante de Ouagadougou  0-2
+           AS Koudougou                  v USFRAN de Bobo-Dioulasso       1-1
+           US Forces Armées              v Union Sportive de la Comoé     3-0
+  Sun Apr 24
+           Rail Club du Kadiogo          v Santos FC de Ouagadougou       2-2
+           ASFB de Bobo-Dioulasso        v Jeunesse Club Bobo-Dioulasso   3-0
+
+▪ Matchday 18
+  Sat Apr 30
+           AS SONABEL                    v Rail Club du Kadiogo           1-5
+           Union Sportive de la Comoé    v Santos FC de Ouagadougou       0-0
+           USFRAN de Bobo-Dioulasso      v ASFB de Bobo-Dioulasso         1-2
+           Étoile Filante de Ouagadougou v Sanmatenga FC                  1-0
+  Sun May 1
+           US Forces Armées              v AS Faso-Yennenga               1-2
+           Union Sportive de Ouagadougou v AS Koudougou                   5-0
+           Jeunesse Club Bobo-Dioulasso  v Racing Club Bobo-Dioulasso     1-3
+
+▪ Matchday 19
+  Fri May 6
+           Santos FC de Ouagadougou      v AS SONABEL                     1-1
+  Sat May 7
+           ASFB de Bobo-Dioulasso        v Union Sportive de Ouagadougou  0-1
+           AS Koudougou                  v US Forces Armées               1-2
+           Sanmatenga FC                 v Jeunesse Club Bobo-Dioulasso   0-1
+           AS Faso-Yennenga              v Union Sportive de la Comoé     2-0
+  Sun May 8
+           Rail Club du Kadiogo          v Étoile Filante de Ouagadougou  1-0
+           Racing Club Bobo-Dioulasso    v USFRAN de Bobo-Dioulasso       0-0
+
+▪ Matchday 20
+  Sat May 14
+           Union Sportive de la Comoé    v AS SONABEL                     2-0
+           AS Faso-Yennenga              v AS Koudougou                   4-1
+           US Forces Armées              v ASFB de Bobo-Dioulasso         2-1
+           USFRAN de Bobo-Dioulasso      v Sanmatenga FC                  3-0
+  Sun May 15
+           Jeunesse Club Bobo-Dioulasso  v Rail Club du Kadiogo           1-4
+           Étoile Filante de Ouagadougou v Santos FC de Ouagadougou       4-2
+           Union Sportive de Ouagadougou v Racing Club Bobo-Dioulasso     0-0
+
+▪ Matchday 21
+  Fri Jun 3
+           AS SONABEL                    v Étoile Filante de Ouagadougou  0-4
+  Sat Jun 4
+           Sanmatenga FC                 v Union Sportive de Ouagadougou  0-0
+           Santos FC de Ouagadougou      v Jeunesse Club Bobo-Dioulasso   5-1
+           Rail Club du Kadiogo          v USFRAN de Bobo-Dioulasso       3-0 [awarded]
+           AS Koudougou                  v Union Sportive de la Comoé     1-1
+           Racing Club Bobo-Dioulasso    v US Forces Armées               1-1
+           ASFB de Bobo-Dioulasso        v AS Faso-Yennenga               0-3
+
+▪ Matchday 22
+  Wed Jun 8
+           Union Sportive de Ouagadougou v Rail Club du Kadiogo           0-0
+           USFRAN de Bobo-Dioulasso      v Santos FC de Ouagadougou       0-0
+           Jeunesse Club Bobo-Dioulasso  v AS SONABEL                     0-1
+           Union Sportive de la Comoé    v Étoile Filante de Ouagadougou  0-1
+           AS Koudougou                  v ASFB de Bobo-Dioulasso         1-1
+           AS Faso-Yennenga              v Racing Club Bobo-Dioulasso     2-1
+           US Forces Armées              v Sanmatenga FC                  5-0
+
+▪ Matchday 23
+  Sat Jun 11
+           Santos FC de Ouagadougou      v Union Sportive de Ouagadougou  2-3
+           Sanmatenga FC                 v AS Faso-Yennenga               1-1
+           Racing Club Bobo-Dioulasso    v AS Koudougou                   2-1
+           AS SONABEL                    v USFRAN de Bobo-Dioulasso       0-3
+  Sun Jun 12
+           Rail Club du Kadiogo          v US Forces Armées               1-1
+           Étoile Filante de Ouagadougou v Jeunesse Club Bobo-Dioulasso   0-0
+           ASFB de Bobo-Dioulasso        v Union Sportive de la Comoé     2-2
+
+▪ Matchday 24
+  Sat Jun 25
+           AS Faso-Yennenga              v Rail Club du Kadiogo           0-1
+           US Forces Armées              v Santos FC de Ouagadougou       3-0
+           Union Sportive de Ouagadougou v AS SONABEL                     3-1
+           USFRAN de Bobo-Dioulasso      v Étoile Filante de Ouagadougou  0-0
+           Union Sportive de la Comoé    v Jeunesse Club Bobo-Dioulasso   0-0
+           ASFB de Bobo-Dioulasso        v Racing Club Bobo-Dioulasso     0-1
+           AS Koudougou                  v Sanmatenga FC                  1-0
+
+▪ Matchday 25
+  Sat Jul 2
+           Étoile Filante de Ouagadougou v Union Sportive de Ouagadougou  0-2
+           AS SONABEL                    v US Forces Armées               1-0
+           Santos FC de Ouagadougou      v AS Faso-Yennenga               1-1
+           Rail Club du Kadiogo          v AS Koudougou                   1-0
+           Sanmatenga FC                 v ASFB de Bobo-Dioulasso         3-1
+           Jeunesse Club Bobo-Dioulasso  v USFRAN de Bobo-Dioulasso       1-1
+           Racing Club Bobo-Dioulasso    v Union Sportive de la Comoé     2-2
+
+▪ Matchday 26
+  Sat Jul 9
+           ASFB de Bobo-Dioulasso        v Rail Club du Kadiogo           0-0
+           AS Koudougou                  v Santos FC de Ouagadougou       0-3
+           AS Faso-Yennenga              v AS SONABEL                     5-1
+           US Forces Armées              v Étoile Filante de Ouagadougou  1-0
+           Union Sportive de Ouagadougou v Jeunesse Club Bobo-Dioulasso   1-1
+           Union Sportive de la Comoé    v USFRAN de Bobo-Dioulasso       0-0
+           Racing Club Bobo-Dioulasso    v Sanmatenga FC                  2-0
