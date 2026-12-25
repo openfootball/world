@@ -1,0 +1,405 @@
+= Algeria | Algerian Ligue Professionnelle 1 2018/2019
+
+# Date       Fri Aug 10 2018 - Sun May 26 2019 (289d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesa/alg2019.html
+
+
+▪ Matchday 1
+  Fri Aug 10 2018
+           CS Constantine        v NA Hussein Dey         1-1
+  Sat Aug 11
+           CR Belouizdad         v AS Aïn M'lila          0-3 [awarded]
+           Olympique Médéa       v MO Béjaïa              2-4
+           JS Kabylie            v JS Saoura              0-0
+           ES Sétif              v USM Bel Abbès          3-0
+           MC Oran               v CA Bordj Bou Arréridj  1-1
+  Mon Aug 13
+           MC Alger              v Paradou AC             1-1
+  Tue Aug 14
+           USM Alger             v DRB Tadjenant          3-1
+
+▪ Matchday 2
+  Fri Aug 17
+           MO Béjaïa             v JS Kabylie             1-1
+           USM Bel Abbès         v Olympique Médéa        1-2
+           JS Saoura             v MC Oran                2-0
+           CA Bordj Bou Arréridj v CS Constantine         0-0
+  Sat Aug 18
+           Paradou AC            v CR Belouizdad          0-0
+  Sat Aug 25
+           AS Aïn M'lila         v ES Sétif               1-0
+           DRB Tadjenant         v MC Alger               0-1
+           NA Hussein Dey        v USM Alger              0-1
+
+▪ Matchday 3
+  Tue Aug 28
+           DRB Tadjenant         v NA Hussein Dey         1-2
+           Olympique Médéa       v AS Aïn M'lila          0-0
+           JS Kabylie            v USM Bel Abbès          3-1
+           CS Constantine        v JS Saoura              1-0
+           MC Oran               v MO Béjaïa              0-0
+  Tue Sep 4
+           CR Belouizdad         v MC Alger               0-0
+           USM Alger             v CA Bordj Bou Arréridj  3-1
+           ES Sétif              v Paradou AC             1-1
+
+▪ Matchday 4
+  Sat Sep 1
+           AS Aïn M'lila         v JS Kabylie             0-0
+           CR Belouizdad         v DRB Tadjenant          2-1
+           Paradou AC            v Olympique Médéa        3-0
+           MO Béjaïa             v CS Constantine         1-0
+           USM Bel Abbès         v MC Oran                3-1
+           CA Bordj Bou Arréridj v NA Hussein Dey         0-0
+           JS Saoura             v USM Alger              3-0
+           MC Alger              v ES Sétif               0-1
+
+▪ Matchday 5
+  Mon Sep 10
+           NA Hussein Dey        v JS Saoura              1-0
+           CS Constantine        v USM Bel Abbès          3-0
+           ES Sétif              v CR Belouizdad          3-2
+           MC Oran               v AS Aïn M'lila          3-1
+  Tue Sep 11
+           DRB Tadjenant         v CA Bordj Bou Arréridj  3-1
+           Olympique Médéa       v MC Alger               1-2
+           JS Kabylie            v Paradou AC             1-0
+  Mon Oct 15
+           USM Alger             v MO Béjaïa              5-1
+
+▪ Matchday 6
+  Fri Sep 14
+           AS Aïn M'lila         v CS Constantine         0-0
+  Sat Sep 15
+           CR Belouizdad         v Olympique Médéa        0-1
+           MO Béjaïa             v NA Hussein Dey         1-2
+           Paradou AC            v MC Oran                3-2
+           JS Saoura             v CA Bordj Bou Arréridj  0-1
+  Sun Sep 16
+           MC Alger              v JS Kabylie             0-5
+  Mon Sep 17
+           ES Sétif              v DRB Tadjenant          1-1
+  Fri Oct 19
+           USM Bel Abbès         v USM Alger              2-2
+
+▪ Matchday 7
+  Thu Sep 20
+           USM Alger             v AS Aïn M'lila          3-0
+  Fri Sep 21
+           JS Kabylie            v CR Belouizdad          2-0
+           CS Constantine        v Paradou AC             2-0
+           CA Bordj Bou Arréridj v MO Béjaïa              1-1
+  Sat Sep 22
+           DRB Tadjenant         v JS Saoura              1-0
+           NA Hussein Dey        v USM Bel Abbès          0-0
+           MC Oran               v MC Alger               4-3
+  Mon Oct 15
+           Olympique Médéa       v ES Sétif               2-2
+
+▪ Matchday 8
+  Thu Sep 27
+           ES Sétif              v JS Kabylie             0-1
+  Fri Sep 28
+           AS Aïn M'lila         v NA Hussein Dey         1-1
+           Olympique Médéa       v DRB Tadjenant          1-1
+  Sat Sep 29
+           CR Belouizdad         v MC Oran                0-1
+           MO Béjaïa             v JS Saoura              0-1
+           Paradou AC            v USM Alger              1-3
+           USM Bel Abbès         v CA Bordj Bou Arréridj  0-0
+  Mon Oct 15
+           MC Alger              v CS Constantine         2-1
+
+▪ Matchday 9
+  Fri Oct 5
+           DRB Tadjenant         v MO Béjaïa              1-2
+           NA Hussein Dey        v Paradou AC             2-1
+           CS Constantine        v CR Belouizdad          1-1
+           CA Bordj Bou Arréridj v AS Aïn M'lila          2-0
+           JS Kabylie            v Olympique Médéa        1-1
+           JS Saoura             v USM Bel Abbès          3-0
+  Sat Oct 6
+           USM Alger             v MC Alger               0-0
+  Sun Oct 7
+           MC Oran               v ES Sétif               0-1
+
+▪ Matchday 10
+  Tue Oct 9
+           AS Aïn M'lila         v JS Saoura              0-0
+           USM Bel Abbès         v MO Béjaïa              2-2
+           JS Kabylie            v DRB Tadjenant          3-2
+  Wed Oct 10
+           CR Belouizdad         v USM Alger              0-1
+  Thu Oct 11
+           Olympique Médéa       v MC Oran                1-1
+           ES Sétif              v CS Constantine         2-0
+           MC Alger              v NA Hussein Dey         2-1
+  Fri Nov 16
+           Paradou AC            v CA Bordj Bou Arréridj  2-0
+
+▪ Matchday 11
+  Fri Oct 19
+           NA Hussein Dey        v CR Belouizdad          0-2
+           MC Oran               v JS Kabylie             0-0
+           JS Saoura             v Paradou AC             2-2
+  Sat Oct 20
+           CS Constantine        v Olympique Médéa        0-0
+           CA Bordj Bou Arréridj v MC Alger               0-1
+           MO Béjaïa             v AS Aïn M'lila          0-0
+  Tue Oct 23
+           DRB Tadjenant         v USM Bel Abbès          0-0
+  Thu Nov 29
+           USM Alger             v ES Sétif               0-1
+
+▪ Matchday 12
+  Tue Oct 30
+           Olympique Médéa       v USM Alger              1-3
+           CR Belouizdad         v CA Bordj Bou Arréridj  1-1
+           MC Oran               v DRB Tadjenant          3-1
+           MC Alger              v JS Saoura              0-0
+           Paradou AC            v MO Béjaïa              3-0
+  Fri Nov 16
+           ES Sétif              v NA Hussein Dey         0-1
+  Sat Nov 17
+           AS Aïn M'lila         v USM Bel Abbès          1-0
+  Mon Nov 19
+           JS Kabylie            v CS Constantine         0-2
+
+▪ Matchday 13
+  Mon Nov 5
+           CA Bordj Bou Arréridj v ES Sétif               1-2
+           NA Hussein Dey        v Olympique Médéa        0-0
+  Tue Nov 6
+           CS Constantine        v MC Oran                0-0
+           DRB Tadjenant         v AS Aïn M'lila          0-0
+           USM Bel Abbès         v Paradou AC             1-1
+           JS Saoura             v CR Belouizdad          2-0
+  Fri Nov 9
+           USM Alger             v JS Kabylie             1-0
+  Sat Nov 17
+           MO Béjaïa             v MC Alger               1-1
+
+▪ Matchday 14
+  Fri Nov 9
+           Olympique Médéa       v CA Bordj Bou Arréridj  1-0
+  Sat Nov 10
+           CR Belouizdad         v MO Béjaïa              4-1
+           CS Constantine        v DRB Tadjenant          3-3
+           ES Sétif              v JS Saoura              0-1
+           Paradou AC            v AS Aïn M'lila          3-0
+  Mon Nov 12
+           MC Oran               v USM Alger              0-0
+  Tue Nov 13
+           JS Kabylie            v NA Hussein Dey         2-1
+           MC Alger              v USM Bel Abbès          0-1
+
+▪ Matchday 15
+  Thu Nov 15
+           USM Alger             v CS Constantine         2-1
+  Wed Nov 21
+           NA Hussein Dey        v MC Oran                1-0
+           AS Aïn M'lila         v MC Alger               1-1
+           JS Saoura             v Olympique Médéa        0-0
+  Thu Nov 22
+           USM Bel Abbès         v CR Belouizdad          1-0
+           DRB Tadjenant         v Paradou AC             1-0
+           MO Béjaïa             v ES Sétif               1-0
+  Fri Nov 23
+           CA Bordj Bou Arréridj v JS Kabylie             1-0
+
+▪ Matchday 16
+  Fri Jan 4 2019
+           NA Hussein Dey        v CS Constantine         0-1
+           AS Aïn M'lila         v CR Belouizdad          1-1
+           MO Béjaïa             v Olympique Médéa        1-1
+           CA Bordj Bou Arréridj v MC Oran                3-1
+           USM Bel Abbès         v ES Sétif               2-0
+           JS Saoura             v JS Kabylie             0-1
+           DRB Tadjenant         v USM Alger              1-0
+  Sat Jan 5
+           Paradou AC            v MC Alger               0-1
+
+▪ Matchday 17
+  Fri Jan 11
+           Olympique Médéa       v USM Bel Abbès          2-0
+           JS Kabylie            v MO Béjaïa              1-0
+           MC Alger              v DRB Tadjenant          4-1
+  Sat Jan 12
+           CR Belouizdad         v Paradou AC             0-0
+  Tue Jan 15
+           CS Constantine        v CA Bordj Bou Arréridj  1-0
+           USM Alger             v NA Hussein Dey         4-1
+  Thu Jan 17
+           MC Alger              v CR Belouizdad          1-1
+  Fri Jan 18
+           CA Bordj Bou Arréridj v USM Alger              1-1
+           MO Béjaïa             v MC Oran                0-3
+           Paradou AC            v ES Sétif               1-0
+  Sat Jan 19
+           AS Aïn M'lila         v Olympique Médéa        0-0
+           USM Bel Abbès         v JS Kabylie             0-2
+  Tue Jan 22
+           MC Oran               v JS Saoura              1-1
+  Wed Jan 30
+           ES Sétif              v AS Aïn M'lila          4-0
+  Thu Jan 31
+           NA Hussein Dey        v DRB Tadjenant          0-0
+  Sat Apr 27
+           JS Saoura             v CS Constantine         3-1
+
+▪ Matchday 19
+  Fri Jan 25
+           MC Oran               v USM Bel Abbès          2-2
+           JS Kabylie            v AS Aïn M'lila          1-1
+  Sat Jan 26
+           Olympique Médéa       v Paradou AC             0-1
+           USM Alger             v JS Saoura              2-0
+  Sun Jan 27
+           NA Hussein Dey        v CA Bordj Bou Arréridj  1-0
+           CS Constantine        v MO Béjaïa              1-0
+  Sat Mar 9
+           ES Sétif              v MC Alger               2-0
+  Tue Apr 9
+           DRB Tadjenant         v CR Belouizdad          0-0
+
+▪ Matchday 20
+  Mon Feb 4
+           AS Aïn M'lila         v MC Oran                0-0
+           USM Bel Abbès         v CS Constantine         0-4
+           Paradou AC            v JS Kabylie             2-0
+  Tue Feb 5
+           CR Belouizdad         v ES Sétif               1-0
+           CA Bordj Bou Arréridj v DRB Tadjenant          1-0
+           MO Béjaïa             v USM Alger              0-0
+           MC Alger              v Olympique Médéa        2-1
+  Thu Feb 7
+           JS Saoura             v NA Hussein Dey         1-0
+
+▪ Matchday 21
+  Fri Feb 8
+           MC Oran               v Paradou AC             0-2
+           CS Constantine        v AS Aïn M'lila          0-0
+  Sat Feb 9
+           Olympique Médéa       v CR Belouizdad          0-1
+           DRB Tadjenant         v ES Sétif               2-0
+           JS Kabylie            v MC Alger               1-1
+           USM Alger             v USM Bel Abbès          1-0
+  Fri Feb 22
+           CA Bordj Bou Arréridj v JS Saoura              2-0
+  Sat Apr 6
+           NA Hussein Dey        v MO Béjaïa              1-0
+
+▪ Matchday 22
+  Tue Feb 12
+           MO Béjaïa             v CA Bordj Bou Arréridj  0-0
+           Paradou AC            v CS Constantine         1-0
+  Wed Feb 13
+           AS Aïn M'lila         v USM Alger              0-0
+           CR Belouizdad         v JS Kabylie             2-1
+           ES Sétif              v Olympique Médéa        1-0
+  Sat Feb 16
+           JS Saoura             v DRB Tadjenant          2-0
+  Tue Apr 9
+           MC Alger              v MC Oran                1-0
+  Wed Apr 10
+           USM Bel Abbès         v NA Hussein Dey         0-0
+
+▪ Matchday 23
+  Sat Mar 2
+           USM Alger             v Paradou AC             1-2
+           JS Kabylie            v ES Sétif               1-0
+           CA Bordj Bou Arréridj v USM Bel Abbès          3-1
+           DRB Tadjenant         v Olympique Médéa        1-0
+           JS Saoura             v MO Béjaïa              0-0
+  Sun Mar 3
+           MC Oran               v CR Belouizdad          1-1
+  Mon Apr 15
+           NA Hussein Dey        v AS Aïn M'lila          1-1
+  Wed May 1
+           CS Constantine        v MC Alger               2-0
+
+▪ Matchday 24
+  Thu Mar 14
+           MC Alger              v USM Alger              3-2
+           MO Béjaïa             v DRB Tadjenant          2-2
+  Sun Mar 17
+           AS Aïn M'lila         v CA Bordj Bou Arréridj  1-0
+           Olympique Médéa       v JS Kabylie             1-0
+           ES Sétif              v MC Oran                4-1
+  Sat Apr 27
+           Paradou AC            v NA Hussein Dey         2-1
+  Sat May 4
+           USM Bel Abbès         v JS Saoura              1-0
+  Mon May 6
+           CR Belouizdad         v CS Constantine         2-1
+
+▪ Matchday 25
+  Mon Apr 1
+           DRB Tadjenant         v JS Kabylie             2-1
+           MO Béjaïa             v USM Bel Abbès          1-0
+           JS Saoura             v AS Aïn M'lila          4-1
+  Tue Apr 2
+           NA Hussein Dey        v MC Alger               1-0
+           CS Constantine        v ES Sétif               1-1
+           MC Oran               v Olympique Médéa        1-0
+  Wed Apr 3
+           USM Alger             v CR Belouizdad          2-3
+  Thu Apr 4
+           CA Bordj Bou Arréridj v Paradou AC             1-0
+
+▪ Matchday 26
+  Sun Apr 21
+           AS Aïn M'lila         v MO Béjaïa              2-1
+           CR Belouizdad         v NA Hussein Dey         2-0
+           ES Sétif              v USM Alger              1-1
+           JS Kabylie            v MC Oran                4-2
+           MC Alger              v CA Bordj Bou Arréridj  0-0
+           Olympique Médéa       v CS Constantine         1-0
+           Paradou AC            v JS Saoura              2-0
+           USM Bel Abbès         v DRB Tadjenant          1-0
+
+▪ Matchday 27
+  Sat May 11
+           NA Hussein Dey        v ES Sétif               0-0
+           CA Bordj Bou Arréridj v CR Belouizdad          0-0
+           CS Constantine        v JS Kabylie             2-0
+           DRB Tadjenant         v MC Oran                0-0
+           JS Saoura             v MC Alger               4-3
+           MO Béjaïa             v Paradou AC             1-0
+           USM Alger             v Olympique Médéa        3-1
+           USM Bel Abbès         v AS Aïn M'lila          1-0
+
+▪ Matchday 28
+  Thu May 16
+           Olympique Médéa       v NA Hussein Dey         1-0
+           AS Aïn M'lila         v DRB Tadjenant          2-0
+           CR Belouizdad         v JS Saoura              1-1
+           ES Sétif              v CA Bordj Bou Arréridj  1-0
+           JS Kabylie            v USM Alger              2-1
+           MC Alger              v MO Béjaïa              0-0
+           MC Oran               v CS Constantine         1-0
+           Paradou AC            v USM Bel Abbès          1-2
+
+▪ Matchday 29
+  Tue May 21
+           AS Aïn M'lila         v Paradou AC             1-0
+           CA Bordj Bou Arréridj v Olympique Médéa        1-0
+           DRB Tadjenant         v CS Constantine         0-0
+           JS Saoura             v ES Sétif               2-1
+           MO Béjaïa             v CR Belouizdad          1-0
+           NA Hussein Dey        v JS Kabylie             1-2
+           USM Alger             v MC Oran                1-1
+           USM Bel Abbès         v MC Alger               2-1
+
+▪ Matchday 30
+  Sun May 26
+           Olympique Médéa       v JS Saoura              0-1
+           CR Belouizdad         v USM Bel Abbès          1-0
+           CS Constantine        v USM Alger              1-3
+           ES Sétif              v MO Béjaïa              2-0
+           JS Kabylie            v CA Bordj Bou Arréridj  2-0
+           MC Alger              v AS Aïn M'lila          4-2
+           MC Oran               v NA Hussein Dey         3-2
+           Paradou AC            v DRB Tadjenant          3-0

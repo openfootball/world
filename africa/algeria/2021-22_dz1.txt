@@ -1,0 +1,476 @@
+= Algeria | Algerian Ligue Professionnelle 1 2021/2022
+
+# Date       Fri Oct 22 2021 - Fri Jun 17 2022 (238d)
+# Teams      18
+# Matches    306
+# Source     https://ng.soccerway.com/algeria/ligue-1-2021-2022/results/
+
+
+▪ Matchday 1
+  Fri Oct 22 2021
+           Constantine   v Oran           0-1
+  Sat Oct 23
+           Arba          v Biskra         0-5
+           Hussein Dey   v USM Alger      1-1
+           Paradou       v ASO Chlef      1-0
+           Tlemcen       v Magra          1-0
+  Tue Nov 2
+           Saoura        v Relizane       6-0
+           ES Sétif      v Chelghoum      1-0
+           MC Alger      v CR Belouizdad  2-1
+           Medea         v Kabylie        0-0
+
+▪ Matchday 2
+  Fri Oct 29
+           ASO Chlef     v Medea          0-1
+           Biskra        v Saoura         2-1
+           Chelghoum     v Hussein Dey    0-1
+           CR Belouizdad v Constantine    1-1
+           Kabylie       v ES Sétif       0-0
+           Magra         v MC Alger       0-0
+           Relizane      v Tlemcen        2-1
+  Sat Oct 30
+           Oran          v Paradou        2-4
+           USM Alger     v Arba           4-0
+
+▪ Matchday 3
+  Sat Nov 6
+           Constantine   v Magra          1-0
+  Sun Nov 7
+           MC Alger      v Tlemcen        2-0
+           Saoura        v USM Alger      1-0
+           Arba          v Chelghoum      0-0
+           Biskra        v Relizane       1-0
+           Hussein Dey   v Kabylie        2-2
+           Medea         v Oran           1-0
+           Paradou       v CR Belouizdad  1-3
+           ES Sétif      v ASO Chlef      0-0
+
+▪ Matchday 4
+  Fri Nov 19
+           Kabylie       v Arba           1-1
+           Oran          v ES Sétif       0-0
+           Chelghoum     v Saoura         0-0
+  Sat Nov 20
+           USM Alger     v Biskra         3-0
+           ASO Chlef     v Hussein Dey    0-0
+           Relizane      v MC Alger       0-0
+           Tlemcen       v Constantine    0-2
+           CR Belouizdad v Medea          2-1
+           Magra         v Paradou        1-3
+
+▪ Matchday 5
+  Thu Nov 25
+           USM Alger     v Relizane       3-1
+           ES Sétif      v CR Belouizdad  2-2
+           Arba          v ASO Chlef      0-0
+           Biskra        v Chelghoum      2-0
+           Constantine   v MC Alger       3-0
+           Hussein Dey   v Oran           2-1
+           Medea         v Magra          3-1
+           Paradou       v Tlemcen        1-0
+  Tue Dec 14
+           Saoura        v Kabylie        1-0
+
+▪ Matchday 6
+  Fri Dec 3
+           Relizane      v Constantine    1-1
+           Tlemcen       v Medea          0-2
+  Sat Dec 4
+           Oran          v Arba           1-1
+           Chelghoum     v USM Alger      0-0
+           CR Belouizdad v Hussein Dey    1-0
+           Magra         v ES Sétif       0-2
+  Tue Jan 11 2022
+           ASO Chlef     v Saoura         2-2
+           Kabylie       v Biskra         1-1
+           MC Alger      v Paradou        1-0
+
+▪ Matchday 7
+  Fri Dec 10 2021
+           Saoura        v Oran           2-0
+           Arba          v CR Belouizdad  1-2
+           Biskra        v ASO Chlef      2-1
+  Sat Dec 11
+           ES Sétif      v Tlemcen        1-0
+           Chelghoum     v Relizane       1-1
+           Hussein Dey   v Magra          0-1
+           Medea         v MC Alger       0-0
+  Thu Feb 3 2022
+           USM Alger     v Kabylie        0-0
+           Paradou       v Constantine    1-1
+
+▪ Matchday 8
+  Fri Dec 17 2021
+           MC Alger      v ES Sétif       2-0
+           Kabylie       v Chelghoum      1-0
+           Oran          v Biskra         2-2
+           ASO Chlef     v USM Alger      2-1
+           Magra         v Arba           1-2
+  Sat Dec 18
+           Constantine   v Medea          1-0
+           Tlemcen       v Hussein Dey    2-2
+           CR Belouizdad v Saoura         1-0
+  Wed Feb 9 2022
+           Relizane      v Paradou        0-2
+
+▪ Matchday 9
+  Fri Dec 24 2021
+           USM Alger     v Oran           0-0
+           Kabylie       v Relizane       3-0
+           Saoura        v Magra          1-0
+           ES Sétif      v Constantine    1-0
+           Arba          v Tlemcen        0-0
+           Biskra        v CR Belouizdad  0-1
+           Chelghoum     v ASO Chlef      1-0
+           Hussein Dey   v MC Alger       1-4
+           Medea         v Paradou        0-1
+
+▪ Matchday 10
+  Tue Dec 28
+           Oran          v Chelghoum      2-2
+           ASO Chlef     v Kabylie        1-1
+           MC Alger      v Arba           1-0
+           Constantine   v Hussein Dey    2-1
+           Paradou       v ES Sétif       1-0
+           Relizane      v Medea          2-1
+           CR Belouizdad v USM Alger      1-0
+           Tlemcen       v Saoura         2-3
+  Wed Dec 29
+           Magra         v Biskra         1-0
+
+▪ Matchday 11
+  Sun Jan 2 2022
+           ES Sétif      v Medea          3-0
+           Saoura        v MC Alger       0-0
+           ASO Chlef     v Relizane       1-0
+           Kabylie       v Oran           1-0
+           Arba          v Constantine    0-1
+           Chelghoum     v CR Belouizdad  0-0
+           Hussein Dey   v Paradou        0-2
+  Mon Jan 3
+           USM Alger     v Magra          4-1
+           Biskra        v Tlemcen        0-0
+
+▪ Matchday 12
+  Fri Jan 7
+           Oran          v ASO Chlef      1-0
+           Constantine   v Saoura         1-0
+           CR Belouizdad v Kabylie        0-1
+           MC Alger      v Biskra         1-1
+           Paradou       v Arba           1-2
+  Sat Jan 8
+           Magra         v Chelghoum      2-0
+           Medea         v Hussein Dey    1-2
+           Relizane      v ES Sétif       0-1
+           Tlemcen       v USM Alger      0-3
+
+▪ Matchday 13
+  Fri Jan 14
+           Oran          v Relizane       1-1
+           Arba          v Medea          4-2
+  Sat Jan 15
+           Hussein Dey   v ES Sétif       0-0
+           Chelghoum     v Tlemcen        3-1
+  Sun Jan 16
+           Saoura        v Paradou        4-1
+           USM Alger     v MC Alger       1-1
+           ASO Chlef     v CR Belouizdad  1-2
+           Biskra        v Constantine    2-0
+           Kabylie       v Magra          3-0
+
+▪ Matchday 14
+  Fri Jan 21
+           MC Alger      v Chelghoum      1-0
+           CR Belouizdad v Oran           3-0
+           ES Sétif      v Arba           3-1
+           Magra         v ASO Chlef      2-0
+           Medea         v Saoura         0-3
+           Paradou       v Biskra         1-0
+           Relizane      v Hussein Dey    2-1
+           Tlemcen       v Kabylie        0-1
+           Constantine   v USM Alger      1-1
+
+▪ Matchday 15
+  Tue Jan 25
+           Saoura        v ES Sétif       1-1
+           Arba          v Hussein Dey    3-1
+           CR Belouizdad v Relizane       2-0
+           ASO Chlef     v Tlemcen        4-0
+           Biskra        v Medea          2-1
+           Chelghoum     v Constantine    1-1
+           Oran          v Magra          2-1
+           USM Alger     v Paradou        2-1
+  Thu Feb 10
+           Kabylie       v MC Alger       0-1
+
+▪ Matchday 16
+  Sat Jan 29
+           MC Alger      v ASO Chlef      1-2
+           ES Sétif      v Biskra         2-0
+           Arba          v Relizane       2-1
+           Hussein Dey   v Saoura         1-2
+           Magra         v CR Belouizdad  1-0
+           Medea         v USM Alger      1-3
+           Paradou       v Chelghoum      6-2
+           Tlemcen       v Oran           1-0
+  Sun Jan 30
+           Constantine   v Kabylie        2-1
+
+▪ Matchday 17
+  Sat Feb 5
+           Oran          v MC Alger       1-0
+           Saoura        v Arba           0-0
+           Relizane      v Magra          1-2
+           Biskra        v Hussein Dey    2-1
+           Chelghoum     v Medea          2-0
+           CR Belouizdad v Tlemcen        3-0
+  Mon Feb 7
+           USM Alger     v ES Sétif       1-0
+           ASO Chlef     v Constantine    1-0
+  Mon Feb 14
+           Kabylie       v Paradou        2-0
+
+▪ Matchday 18
+  Fri Feb 25
+           USM Alger     v Hussein Dey    1-0
+           ASO Chlef     v Paradou        0-0
+           Kabylie       v Medea          1-0
+           Magra         v Tlemcen        1-0
+           Oran          v Constantine    2-1
+           Biskra        v Arba           1-0
+  Wed Mar 9
+           Relizane      v Saoura         1-2
+  Tue Mar 22
+           Chelghoum     v ES Sétif       1-0
+  Wed Mar 23
+           CR Belouizdad v MC Alger       1-0
+
+▪ Matchday 19
+  Tue Mar 1
+           MC Alger      v Magra          2-1
+           Arba          v USM Alger      2-0
+           Hussein Dey   v Chelghoum      2-1
+           Medea         v ASO Chlef      1-2
+           Paradou       v Oran           0-0
+           Tlemcen       v Relizane       0-0
+  Wed Mar 2
+           ES Sétif      v Kabylie        1-1
+  Thu Mar 3
+           Constantine   v CR Belouizdad  1-2
+  Thu Mar 24
+           Saoura        v Biskra         2-0
+
+▪ Matchday 20
+  Sat Mar 5
+           USM Alger     v Saoura         0-0
+           Chelghoum     v Arba           1-1
+           Oran          v Medea          0-1
+           Relizane      v Biskra         1-1
+           Tlemcen       v MC Alger       0-2
+  Sun Mar 6
+           ASO Chlef     v ES Sétif       0-1
+           Kabylie       v Hussein Dey    3-2
+  Mon Mar 7
+           CR Belouizdad v Paradou        2-0
+           Magra         v Constantine    1-1
+
+▪ Matchday 21
+  Fri Mar 11
+           Biskra        v USM Alger      0-0
+  Sat Mar 12
+           Arba          v Kabylie        0-0
+           Hussein Dey   v ASO Chlef      0-2
+  Sun Mar 13
+           Constantine   v Tlemcen        5-0
+           Paradou       v Magra          3-1
+           MC Alger      v Relizane       8-2
+  Thu Apr 7
+           Medea         v CR Belouizdad  0-0
+  Fri Apr 8
+           Saoura        v Chelghoum      5-0
+  Sat Apr 9
+           ES Sétif      v Oran           0-1
+
+▪ Matchday 22
+  Fri Mar 18
+           Chelghoum     v Biskra         3-1
+           Oran          v Hussein Dey    0-0
+           Relizane      v USM Alger      0-0
+  Sat Mar 19
+           ASO Chlef     v Arba           2-0
+           Magra         v Medea          2-0
+           MC Alger      v Constantine    0-0
+           Tlemcen       v Paradou        1-3
+  Tue May 17
+           Kabylie       v Saoura         2-1
+  Wed May 18
+           CR Belouizdad v ES Sétif       1-0
+
+▪ Matchday 23
+  Sat Mar 26
+           USM Alger     v Chelghoum      1-1
+           Arba          v Oran           1-1
+           Constantine   v Relizane       4-0
+           ES Sétif      v Magra          0-2
+           Medea         v Tlemcen        1-0
+  Sun Mar 27
+           Hussein Dey   v CR Belouizdad  3-5
+  Mon Mar 28
+           Biskra        v Kabylie        0-1
+           Paradou       v MC Alger       1-1
+           Saoura        v ASO Chlef      2-2
+
+▪ Matchday 24
+  Thu Mar 31
+           Relizane      v Chelghoum      1-2
+  Fri Apr 1
+           Kabylie       v USM Alger      1-1
+           Magra         v Hussein Dey    1-0
+           MC Alger      v Medea          0-0
+           ASO Chlef     v Biskra         2-0
+           Constantine   v Paradou        1-0
+  Tue May 10
+           CR Belouizdad v Arba           1-1
+  Wed May 25
+           Tlemcen       v ES Sétif       0-1
+  Wed Jun 1
+           Oran          v Saoura         2-1
+
+▪ Matchday 25
+  Tue Apr 12
+           ES Sétif      v MC Alger       2-1
+           Paradou       v Relizane       3-0
+           Saoura        v CR Belouizdad  0-1
+           Arba          v Magra          1-1
+           Hussein Dey   v Tlemcen        3-1
+           Medea         v Constantine    2-1
+  Wed Apr 13
+           Biskra        v Oran           2-2
+           USM Alger     v ASO Chlef      1-1
+           Chelghoum     v Kabylie        1-3
+
+▪ Matchday 26
+  Sat Apr 16
+           Paradou       v Medea          2-1
+           Tlemcen       v Arba           2-1
+  Sun Apr 17
+           ASO Chlef     v Chelghoum      1-0
+           MC Alger      v Hussein Dey    2-0
+           Oran          v USM Alger      2-1
+           Magra         v Saoura         0-0
+           Relizane      v Kabylie        1-4
+  Tue May 31
+           CR Belouizdad v Biskra         2-0
+  Wed Jun 1
+           Constantine   v ES Sétif       1-0
+
+▪ Matchday 27
+  Fri Apr 22
+           Biskra        v Magra          1-0
+           Hussein Dey   v Constantine    1-4
+           Medea         v Relizane       2-0
+  Sat Apr 23
+           Kabylie       v ASO Chlef      0-1
+           Saoura        v Tlemcen        6-0
+           Arba          v MC Alger       1-0
+           Chelghoum     v Oran           0-0
+  Wed Jun 8
+           ES Sétif      v Paradou        0-1
+           USM Alger     v CR Belouizdad  2-0
+
+▪ Matchday 28
+  Fri Apr 29
+           MC Alger      v Saoura         2-0
+           Oran          v Kabylie        0-0
+           Paradou       v Hussein Dey    1-1
+           Constantine   v Arba           1-1
+           CR Belouizdad v Chelghoum      0-1
+           Magra         v USM Alger      1-0
+           Medea         v ES Sétif       1-4
+           Relizane      v ASO Chlef      4-5
+           Tlemcen       v Biskra         0-3
+
+▪ Matchday 29
+  Fri May 6
+           USM Alger     v Tlemcen        2-0
+           Kabylie       v CR Belouizdad  0-0
+           Arba          v Paradou        3-1
+  Sat May 7
+           Biskra        v MC Alger       0-0
+           Saoura        v Constantine    2-0
+           ASO Chlef     v Oran           1-1
+           Chelghoum     v Magra          2-0
+           Hussein Dey   v Medea          0-1
+  Tue May 10
+           ES Sétif      v Relizane       7-0
+
+▪ Matchday 30
+  Fri May 13
+           Magra         v Kabylie        0-1
+           Paradou       v Saoura         1-0
+  Sat May 14
+           Constantine   v Biskra         0-0
+           CR Belouizdad v ASO Chlef      3-1
+           Medea         v Arba           4-3
+           Relizane      v Oran           0-2
+           Tlemcen       v Chelghoum      1-4
+  Sun May 15
+           MC Alger      v USM Alger      0-1
+  Tue Jun 14
+           ES Sétif      v Hussein Dey    5-1
+
+▪ Matchday 31
+  Fri May 20
+           USM Alger     v Constantine    2-0
+           Biskra        v Paradou        1-0
+  Sat May 21
+           Saoura        v Medea          4-1
+           Kabylie       v Tlemcen        2-0
+           ASO Chlef     v Magra          0-0
+           Chelghoum     v MC Alger       2-0
+           Hussein Dey   v Relizane       3-5
+  Sun May 22
+           Oran          v CR Belouizdad  0-0
+           Arba          v ES Sétif       3-1
+
+▪ Matchday 32
+  Fri May 27
+           Constantine   v Chelghoum      3-3
+           Hussein Dey   v Arba           0-1
+           Magra         v Oran           0-0
+           Medea         v Biskra         1-1
+           Paradou       v USM Alger      0-1
+           Relizane      v CR Belouizdad  0-8
+  Sat May 28
+           MC Alger      v Kabylie        0-2
+  Sun May 29
+           ES Sétif      v Saoura         0-0
+           Tlemcen       v ASO Chlef      0-2
+
+▪ Matchday 33
+  Fri Jun 3
+           Chelghoum     v Paradou        3-0
+           CR Belouizdad v Magra          1-2
+           Relizane      v Arba           3-3
+           USM Alger     v Medea          4-0
+  Sun Jun 5
+           Biskra        v ES Sétif       1-1
+           Kabylie       v Constantine    1-3
+           Oran          v Tlemcen        5-0
+           Saoura        v Hussein Dey    5-0
+           ASO Chlef     v MC Alger       1-1
+
+▪ Matchday 34
+  Fri Jun 10
+           Hussein Dey   v Biskra         1-2
+           Magra         v Relizane       4-1
+           MC Alger      v Oran           0-0
+           Medea         v Chelghoum      3-3
+  Sat Jun 11
+           Arba          v Saoura         1-2
+           Constantine   v ASO Chlef      2-0
+           Paradou       v Kabylie        0-0
+           Tlemcen       v CR Belouizdad  0-2
+  Fri Jun 17
+           ES Sétif      v USM Alger      3-1
