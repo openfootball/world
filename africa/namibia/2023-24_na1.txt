@@ -1,0 +1,372 @@
+= Namibia | Premiership 2023/2024
+
+# Date       Sat Sep 16 2023 - Sat Apr 27 2024 (224d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesn/nami2024.html
+
+
+▪ Matchday 1
+  Sat Sep 16 2023
+           Young Brazilians         v Khomas NAMPOL FC          0-2
+           Blue Waters              v Okakarara Young Warriors  3-1
+           Young African FC         v FC Ongos                  0-2
+           African Stars            v Orlando Pirates           3-1
+           Julinho Sporting         v Life Fighters             0-0
+           Okahandja United         v Unam FC                   0-1
+  Sun Sep 17
+           Chula Chula FC           v Mighty Gunners            2-1
+           Tigers FC                v Civics FC                 1-0
+
+▪ Matchday 2
+  Thu Sep 28
+           Tigers FC                v Khomas NAMPOL FC          1-2
+  Fri Sep 29
+           Orlando Pirates          v FC Ongos                  2-1
+           Life Fighters            v Mighty Gunners            1-1
+  Sat Sep 30
+           Unam FC                  v Okakarara Young Warriors  5-1
+           Civics FC                v Young Brazilians          3-2
+           Okahandja United         v Blue Waters               2-1
+           African Stars            v Young African FC          2-0
+  Sat Oct 28
+           Julinho Sporting         v Chula Chula FC            1-0
+
+▪ Matchday 3
+  Sun Oct 1
+           Unam FC                  v Blue Waters               1-2
+           Tigers FC                v Young Brazilians          2-1
+           African Stars            v FC Ongos                  2-3
+           Okahandja United         v Okakarara Young Warriors  2-0
+           Civics FC                v Khomas NAMPOL FC          0-3
+  Sat Oct 28
+           Orlando Pirates          v Young African FC          1-3
+  Sun Oct 29
+           Life Fighters            v Chula Chula FC            1-1
+           Julinho Sporting         v Mighty Gunners            0-0
+
+▪ Matchday 4
+  Fri Oct 6
+           Khomas NAMPOL FC         v Unam FC                   2-1
+  Sat Oct 7
+           Mighty Gunners           v Tigers FC                 2-0
+           Young Brazilians         v Life Fighters             1-0
+           Blue Waters              v Orlando Pirates           1-1
+           Okahandja United         v African Stars             0-4
+           Young African FC         v Okakarara Young Warriors  2-2
+           FC Ongos                 v Julinho Sporting          2-1
+           Chula Chula FC           v Civics FC                 2-0
+
+▪ Matchday 5
+  Sun Oct 8
+           Young Brazilians         v Unam FC                   2-1
+           Blue Waters              v African Stars             0-0
+           FC Ongos                 v Okakarara Young Warriors  3-2
+           Chula Chula FC           v Tigers FC                 1-1
+           Young African FC         v Julinho Sporting          0-0
+           Mighty Gunners           v Civics FC                 0-0
+           Okahandja United         v Orlando Pirates           4-2
+           Khomas NAMPOL FC         v Life Fighters             4-0
+
+▪ Matchday 6
+  Fri Oct 13
+           Unam FC                  v FC Ongos                  0-3
+           Life Fighters            v Young African FC          1-2
+  Sat Oct 14
+           African Stars            v Chula Chula FC            1-1
+           Orlando Pirates          v Mighty Gunners            0-1
+  Fri Oct 20
+           Tigers FC                v Okahandja United          0-0
+  Sat Oct 21
+           Civics FC                v Blue Waters               1-4
+           Okakarara Young Warriors v Khomas NAMPOL FC          1-0
+  Sat Dec 9
+           Julinho Sporting         v Young Brazilians          0-2
+
+▪ Matchday 7
+  Sun Oct 15
+           Orlando Pirates          v Chula Chula FC            0-1
+           Unam FC                  v Young African FC          1-1
+           Life Fighters            v FC Ongos                  0-0
+           African Stars            v Mighty Gunners            1-0
+  Sun Oct 22
+           Tigers FC                v Blue Waters               0-0
+           Civics FC                v Okahandja United          4-2
+           Julinho Sporting         v Khomas NAMPOL FC          0-1
+  Sun Dec 10
+           Okakarara Young Warriors v Young Brazilians          1-2
+
+▪ Matchday 8
+  Fri Nov 3
+           Unam FC                  v Civics FC                 2-0
+  Sat Nov 4
+           Khomas NAMPOL FC         v Okahandja United          4-0
+           Mighty Gunners           v FC Ongos                  2-4
+           Young Brazilians         v Blue Waters               0-1
+           Chula Chula FC           v Young African FC          2-1
+           Okakarara Young Warriors v Orlando Pirates           1-0
+           Julinho Sporting         v African Stars             0-3
+           Life Fighters            v Tigers FC                 0-3
+
+▪ Matchday 9
+  Sun Nov 5
+           Khomas NAMPOL FC         v Blue Waters               1-2
+           Young Brazilians         v Okahandja United          0-0
+           Chula Chula FC           v FC Ongos                  0-1
+           Mighty Gunners           v Young African FC          0-1
+           Julinho Sporting         v Orlando Pirates           0-0
+           Okakarara Young Warriors v African Stars             2-4
+           Unam FC                  v Tigers FC                 0-1
+           Life Fighters            v Civics FC                 0-1
+
+▪ Matchday 10
+  Fri Nov 24
+           FC Ongos                 v Okahandja United          0-2
+           Khomas NAMPOL FC         v Mighty Gunners            1-1
+  Sat Nov 25
+           Civics FC                v Okakarara Young Warriors  1-1
+           Tigers FC                v Julinho Sporting          1-1
+           Young Brazilians         v Chula Chula FC            4-3
+           Young African FC         v Blue Waters               0-0
+           African Stars            v Life Fighters             1-0
+  Wed Nov 29
+           Orlando Pirates          v Unam FC                   1-2
+
+▪ Matchday 11
+  Thu Nov 23
+           Orlando Pirates          v Life Fighters             0-2
+  Sun Nov 26
+           Civics FC                v Julinho Sporting          0-1
+           FC Ongos                 v Blue Waters               2-1
+           Young African FC         v Okahandja United          1-1
+           Young Brazilians         v Mighty Gunners            1-3
+           Khomas NAMPOL FC         v Chula Chula FC            1-0
+           African Stars            v Unam FC                   1-0
+  Thu Dec 7
+           Tigers FC                v Okakarara Young Warriors  1-2
+
+▪ Matchday 12
+  Thu Nov 30
+           FC Ongos                 v Tigers FC                 2-0
+  Sat Dec 2
+           Mighty Gunners           v Okakarara Young Warriors  0-0
+           Okahandja United         v Life Fighters             2-1
+           Blue Waters              v Julinho Sporting          3-1
+           Chula Chula FC           v Unam FC                   1-0
+           African Stars            v Young Brazilians          10-0
+           Young African FC         v Civics FC                 1-0
+  Tue Dec 5
+           Orlando Pirates          v Khomas NAMPOL FC          0-4
+
+▪ Matchday 13
+  Sun Dec 3
+           Blue Waters              v Life Fighters             0-0
+           Okahandja United         v Julinho Sporting          0-3
+           Mighty Gunners           v Unam FC                   0-0
+           Chula Chula FC           v Okakarara Young Warriors  1-0
+           Orlando Pirates          v Young Brazilians          0-4
+           Young African FC         v Tigers FC                 1-1
+           FC Ongos                 v Civics FC                 1-1
+  Fri Dec 8
+           African Stars            v Khomas NAMPOL FC          3-1
+
+▪ Matchday 14
+  Thu Dec 14
+           Orlando Pirates          v Tigers FC                 0-1
+  Fri Dec 15
+           African Stars            v Civics FC                 1-0
+  Sat Dec 16
+           Khomas NAMPOL FC         v FC Ongos                  3-0
+           Mighty Gunners           v Okahandja United          1-1
+           Young Brazilians         v Young African FC          1-1
+           Chula Chula FC           v Blue Waters               0-0
+           Okakarara Young Warriors v Life Fighters             0-1
+           Julinho Sporting         v Unam FC                   0-0
+
+▪ Matchday 15
+  Sun Dec 17
+           Young Brazilians         v FC Ongos                  1-2
+           Mighty Gunners           v Blue Waters               2-1
+           Chula Chula FC           v Okahandja United          1-0
+           African Stars            v Tigers FC                 2-2
+           Okakarara Young Warriors v Julinho Sporting          2-1
+           Orlando Pirates          v Civics FC                 1-0
+           Life Fighters            v Unam FC                   0-1
+           Khomas NAMPOL FC         v Young African FC          1-0
+
+▪ Matchday 16
+  Sat Feb 3 2024
+           Okahandja United         v Chula Chula FC            2-0
+           Blue Waters              v Mighty Gunners            0-2
+           Young African FC         v Young Brazilians          1-0
+           Life Fighters            v Okakarara Young Warriors  1-2
+           Unam FC                  v Julinho Sporting          3-0
+  Fri Mar 1
+           FC Ongos                 v Khomas NAMPOL FC          3-0
+  Sat Mar 2
+           Tigers FC                v Orlando Pirates           0-0
+           Civics FC                v African Stars             0-0
+           Blue Waters              v Chula Chula FC            0-2
+           Okakarara Young Warriors v Unam FC                   0-1
+  Sun Mar 3
+           FC Ongos                 v Young Brazilians          3-0
+           Life Fighters            v Julinho Sporting          1-1
+           Civics FC                v Orlando Pirates           0-0
+           Young African FC         v Khomas NAMPOL FC          2-0
+           Okahandja United         v Mighty Gunners            1-0
+           Tigers FC                v African Stars             0-2
+
+▪ Matchday 18
+  Thu Feb 8
+           Khomas NAMPOL FC         v Orlando Pirates           2-1
+  Fri Feb 9
+           Unam FC                  v Okahandja United          1-1
+  Sat Feb 10
+           Life Fighters            v Blue Waters               0-2
+           Chula Chula FC           v Julinho Sporting          2-3
+           Okakarara Young Warriors v Mighty Gunners            0-2
+           Young Brazilians         v African Stars             0-0
+           Civics FC                v Young African FC          1-2
+  Wed Mar 20
+           Tigers FC                v FC Ongos                  0-1
+
+▪ Matchday 19
+  Sun Feb 11
+           Mighty Gunners           v Julinho Sporting          1-1
+           Okakarara Young Warriors v Chula Chula FC            1-3
+           Young Brazilians         v Orlando Pirates           2-1
+           Tigers FC                v Young African FC          1-1
+           Blue Waters              v Unam FC                   0-0
+           Life Fighters            v Okahandja United          0-1
+           Civics FC                v FC Ongos                  1-1
+           Khomas NAMPOL FC         v African Stars             2-0
+
+▪ Matchday 20
+  Fri Feb 16
+           Unam FC                  v Orlando Pirates           1-2
+           Life Fighters            v African Stars             0-2
+  Sat Feb 17
+           Mighty Gunners           v Khomas NAMPOL FC          3-2
+           Okahandja United         v FC Ongos                  0-2
+           Okakarara Young Warriors v Civics FC                 0-0
+           Julinho Sporting         v Tigers FC                 0-1
+           Blue Waters              v Young African FC          0-0
+           Chula Chula FC           v Young Brazilians          3-0 [awarded]
+
+▪ Matchday 21
+  Sun Feb 18
+           Julinho Sporting         v Civics FC                 1-2
+           Okakarara Young Warriors v Tigers FC                 1-3
+           Chula Chula FC           v Khomas NAMPOL FC          0-0
+           Mighty Gunners           v Young Brazilians          0-1
+           Blue Waters              v FC Ongos                  0-3
+           Okahandja United         v Young African FC          3-1
+           Unam FC                  v African Stars             2-0
+           Life Fighters            v Orlando Pirates           1-2
+
+▪ Matchday 22
+  Fri Mar 8
+           FC Ongos                 v Mighty Gunners            0-1
+  Sat Mar 9
+           African Stars            v Julinho Sporting          3-0
+           Young African FC         v Chula Chula FC            0-0
+           Tigers FC                v Life Fighters             0-3
+           Blue Waters              v Young Brazilians          3-1
+           Okahandja United         v Khomas NAMPOL FC          1-1
+           Orlando Pirates          v Okakarara Young Warriors  0-0
+           Civics FC                v Unam FC                   2-0
+
+▪ Matchday 23
+  Sun Mar 10
+           FC Ongos                 v Chula Chula FC            2-2
+           Okahandja United         v Young Brazilians          3-2
+           Civics FC                v Life Fighters             0-0
+           Blue Waters              v Khomas NAMPOL FC          0-3
+           Orlando Pirates          v Julinho Sporting          2-0
+           Young African FC         v Mighty Gunners            0-0
+           African Stars            v Okakarara Young Warriors  2-1
+           Tigers FC                v Unam FC                   1-0
+
+▪ Matchday 24
+  Fri Mar 15
+           FC Ongos                 v Unam FC                   1-3
+           Mighty Gunners           v Orlando Pirates           2-1
+           Khomas NAMPOL FC         v Okakarara Young Warriors  3-0
+           Young African FC         v Life Fighters             1-0
+  Sat Mar 16
+           Chula Chula FC           v African Stars             0-1
+           Blue Waters              v Civics FC                 2-1
+           Young Brazilians         v Julinho Sporting          1-1
+           Okahandja United         v Tigers FC                 1-1
+
+▪ Matchday 25
+  Sun Mar 17
+           Young Brazilians         v Okakarara Young Warriors  2-1
+           Chula Chula FC           v Orlando Pirates           1-1
+           Khomas NAMPOL FC         v Julinho Sporting          3-2
+           Blue Waters              v Tigers FC                 0-2
+           Mighty Gunners           v African Stars             1-0
+           Young African FC         v Unam FC                   0-1
+           Okahandja United         v Civics FC                 1-1
+           FC Ongos                 v Life Fighters             1-0
+
+▪ Matchday 26
+  Sat Apr 27
+           Civics FC                v Tigers FC                 1-2
+           FC Ongos                 v Young African FC          2-0
+           Khomas NAMPOL FC         v Young Brazilians          5-4
+           Unam FC                  v Life Fighters             2-0
+           Blue Waters              v Okahandja United          2-2
+           Julinho Sporting         v Okakarara Young Warriors  0-0
+           Mighty Gunners           v Chula Chula FC            1-1
+           Orlando Pirates          v African Stars             0-2
+
+▪ Matchday 27
+  Fri Apr 5
+           Unam FC                  v Khomas NAMPOL FC          1-1
+           African Stars            v Okahandja United          3-2
+  Sat Apr 6
+           Life Fighters            v Young Brazilians          1-0
+           Orlando Pirates          v Blue Waters               0-3
+  Fri Apr 12
+           Tigers FC                v Mighty Gunners            2-2
+  Sat Apr 13
+           Civics FC                v Chula Chula FC            1-0
+           Okakarara Young Warriors v FC Ongos                  1-2
+           Julinho Sporting         v Young African FC          0-1
+
+▪ Matchday 28
+  Sun Apr 7
+           Unam FC                  v Young Brazilians          2-0
+           Life Fighters            v Khomas NAMPOL FC          0-4
+           African Stars            v Blue Waters               1-1
+           Orlando Pirates          v Okahandja United          1-1
+  Sun Apr 14
+           Tigers FC                v Chula Chula FC            0-1
+           Civics FC                v Mighty Gunners            0-0
+           Okakarara Young Warriors v Young African FC          1-0
+           Julinho Sporting         v FC Ongos                  1-1
+
+▪ Matchday 29
+  Thu Apr 18
+           Khomas NAMPOL FC         v Tigers FC                 1-2
+           FC Ongos                 v Orlando Pirates           0-0
+  Fri Apr 19
+           Unam FC                  v Chula Chula FC            2-2
+           Mighty Gunners           v Life Fighters             1-1
+           Young African FC         v African Stars             1-3
+  Sat Apr 20
+           Young Brazilians         v Civics FC                 0-0
+           Julinho Sporting         v Okahandja United          1-0
+           Okakarara Young Warriors v Blue Waters               1-0
+
+▪ Matchday 30
+  Sun Apr 21
+           Okakarara Young Warriors v Okahandja United          1-2
+           Young Brazilians         v Tigers FC                 1-0
+           Julinho Sporting         v Blue Waters               1-0
+           Unam FC                  v Mighty Gunners            2-0
+           Chula Chula FC           v Life Fighters             3-1
+           FC Ongos                 v African Stars             0-0
+           Young African FC         v Orlando Pirates           0-1
+           Khomas NAMPOL FC         v Civics FC                 1-1

@@ -1,0 +1,362 @@
+= Namibia | Premiership 2014/2015
+
+# Date       Sat Oct 11 2014 - Sat May 09 2015 (210d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesn/nami2015.html
+# Left out   Tura Magic v United Stars FC  2014-12-06 (abandoned)
+# Left out   Mighty Gunners v Black Africa  2015-03-07 (abandoned)
+
+
+▪ Matchday 1
+  Sat Oct 11 2014
+           United Stars FC  v Rebels FC         2-1
+           Julinho Sporting v Tigers FC         1-1
+           Eleven Arrows    v Civics FC         0-0
+           Blue Waters      v Citizens FC       1-0
+           Benfica          v Unam FC           1-2
+           Touch and Go     v Black Africa      0-1
+           Mighty Gunners   v African Stars     1-1
+           Orlando Pirates  v Tura Magic        2-1
+
+▪ Matchday 2
+  Sun Oct 12
+           United Stars FC  v Tigers FC         1-1
+           Julinho Sporting v Rebels FC         0-0
+           Eleven Arrows    v Citizens FC       0-0
+           Blue Waters      v Civics FC         2-2
+           Touch and Go     v Unam FC           0-1
+           Benfica          v Black Africa      0-1
+           Mighty Gunners   v Tura Magic        1-2
+  Wed Dec 10
+           Orlando Pirates  v African Stars     1-0
+
+▪ Matchday 3
+  Sat Oct 18
+           Blue Waters      v Tigers FC         0-2
+           Eleven Arrows    v Rebels FC         3-1
+           Julinho Sporting v Unam FC           0-1
+           United Stars FC  v Black Africa      1-2
+           Mighty Gunners   v Civics FC         1-2
+           Orlando Pirates  v Citizens FC       1-3
+           Touch and Go     v Tura Magic        0-2
+           Benfica          v African Stars     0-4
+
+▪ Matchday 4
+  Sun Oct 19
+           Eleven Arrows    v Tigers FC         2-3
+           Blue Waters      v Rebels FC         2-1
+           United Stars FC  v Unam FC           0-1
+           Julinho Sporting v Black Africa      0-0
+           Orlando Pirates  v Civics FC         1-3
+           Mighty Gunners   v Citizens FC       3-0
+           Touch and Go     v African Stars     0-3
+           Benfica          v Tura Magic        1-2
+
+▪ Matchday 5
+  Wed Oct 29
+           African Stars    v Tura Magic        2-0
+  Fri Oct 31
+           Black Africa     v Unam FC           2-1
+  Sat Nov 1
+           Citizens FC      v Civics FC         1-0
+           Rebels FC        v Tigers FC         0-4
+           Orlando Pirates  v Mighty Gunners    1-0
+           Blue Waters      v Eleven Arrows     3-0
+           Julinho Sporting v United Stars FC   0-1
+           Touch and Go     v Benfica           2-2
+
+▪ Matchday 6
+  Sat Nov 8
+           Black Africa     v Mighty Gunners    1-0
+           Unam FC          v Orlando Pirates   2-3
+           Rebels FC        v Touch and Go      1-1
+           Tigers FC        v Benfica           4-1
+  Sat Nov 15
+           Tura Magic       v Eleven Arrows     0-0
+           African Stars    v Blue Waters       3-0
+           Civics FC        v United Stars FC   1-2
+           Citizens FC      v Julinho Sporting  3-1
+
+▪ Matchday 7
+  Sun Nov 9
+           Black Africa     v Orlando Pirates   2-2
+           Unam FC          v Mighty Gunners    3-1
+           Rebels FC        v Benfica           0-1
+           Tigers FC        v Touch and Go      0-1
+  Sun Nov 16
+           Tura Magic       v Blue Waters       1-1
+           African Stars    v Eleven Arrows     2-1
+           Civics FC        v Julinho Sporting  2-1
+           Citizens FC      v United Stars FC   1-0
+
+▪ Matchday 8
+  Wed Nov 19
+           Civics FC        v Rebels FC         1-1
+  Fri Nov 21
+           Citizens FC      v Tigers FC         1-2
+  Sat Nov 22
+           Black Africa     v African Stars     0-0
+           Unam FC          v Tura Magic        2-3
+           Benfica          v Mighty Gunners    0-2
+           Touch and Go     v Orlando Pirates   0-1
+           Blue Waters      v Julinho Sporting  2-0
+           Eleven Arrows    v United Stars FC   1-2
+
+▪ Matchday 9
+  Sun Nov 23
+           Civics FC        v Tigers FC         0-0
+           Citizens FC      v Rebels FC         0-1
+           Black Africa     v Tura Magic        1-1
+           Unam FC          v African Stars     1-2
+           Benfica          v Orlando Pirates   0-3
+           Touch and Go     v Mighty Gunners    1-3
+           Blue Waters      v United Stars FC   4-0
+           Eleven Arrows    v Julinho Sporting  0-1
+
+▪ Matchday 10
+  Wed Jan 21 2015
+           Tigers FC        v Black Africa      2-0
+  Fri Jan 23
+           Rebels FC        v Unam FC           0-2
+  Sat Jan 24
+           Tura Magic       v Civics FC         0-0
+           African Stars    v Citizens FC       1-0
+           Julinho Sporting v Touch and Go      1-1
+           United Stars FC  v Benfica           2-0
+           Orlando Pirates  v Eleven Arrows     0-1
+           Mighty Gunners   v Blue Waters       1-0
+
+▪ Matchday 11
+  Sun Jan 25
+           Tigers FC        v Unam FC           1-0
+           Rebels FC        v Black Africa      1-2
+           Tura Magic       v Citizens FC       1-1
+           African Stars    v Civics FC         1-0
+           Julinho Sporting v Benfica           1-0
+           United Stars FC  v Touch and Go      4-1
+           Orlando Pirates  v Blue Waters       1-2
+           Mighty Gunners   v Eleven Arrows     2-2
+
+▪ Matchday 12
+  Fri Dec 5 2014
+           Orlando Pirates  v Rebels FC         1-1
+  Sat Dec 6
+           Mighty Gunners   v Tigers FC         2-0
+           African Stars    v Julinho Sporting  3-0
+           Blue Waters      v Black Africa      0-0
+           Eleven Arrows    v Unam FC           2-2
+           Benfica          v Civics FC         1-1
+           Touch and Go     v Citizens FC       2-4
+  Sat Jan 17 2015
+           Tura Magic       v United Stars FC   4-1
+
+▪ Matchday 13
+  Sun Dec 7 2014
+           Mighty Gunners   v Rebels FC         1-0
+           Orlando Pirates  v Tigers FC         3-2
+           African Stars    v United Stars FC   2-1
+           Tura Magic       v Julinho Sporting  7-0
+           Eleven Arrows    v Black Africa      1-1
+           Blue Waters      v Unam FC           0-1
+           Benfica          v Citizens FC       0-3
+           Touch and Go     v Civics FC         0-1
+
+▪ Matchday 14
+  Wed Dec 10
+           Citizens FC      v Black Africa      2-2
+  Fri Dec 12
+           Civics FC        v Unam FC           1-1
+  Sat Dec 13
+           Julinho Sporting v Mighty Gunners    4-0
+           United Stars FC  v Orlando Pirates   1-0
+           Touch and Go     v Eleven Arrows     2-3
+           Benfica          v Blue Waters       0-2
+           Rebels FC        v Tura Magic        3-4
+           Tigers FC        v African Stars     0-1
+
+▪ Matchday 15
+  Sun Dec 14
+           Civics FC        v Black Africa      2-1
+           Citizens FC      v Unam FC           0-0
+           Touch and Go     v Blue Waters       2-2
+           Benfica          v Eleven Arrows     1-1
+           Julinho Sporting v Orlando Pirates   2-1
+           United Stars FC  v Mighty Gunners    1-2
+           Tigers FC        v Tura Magic        0-0
+           Rebels FC        v African Stars     2-1
+
+▪ Matchday 16
+  Sat Feb 7 2015
+           Civics FC        v Eleven Arrows     1-2
+           Citizens FC      v Blue Waters       2-2
+           Black Africa     v Touch and Go      3-2
+           Unam FC          v Benfica           1-1
+  Sat Feb 14
+           Rebels FC        v United Stars FC   0-1
+           Tigers FC        v Julinho Sporting  6-0
+           Tura Magic       v Orlando Pirates   1-2
+           African Stars    v Mighty Gunners    3-0
+
+▪ Matchday 17
+  Sun Feb 8
+           Unam FC          v Touch and Go      0-3
+           Black Africa     v Benfica           4-1
+           Civics FC        v Blue Waters       1-1
+           Citizens FC      v Eleven Arrows     2-1
+  Sun Feb 15
+           Rebels FC        v Julinho Sporting  2-0
+           Tigers FC        v United Stars FC   1-1
+           African Stars    v Orlando Pirates   3-1
+           Tura Magic       v Mighty Gunners    2-2
+
+▪ Matchday 18
+  Fri Feb 20
+           Civics FC        v Orlando Pirates   0-1
+  Sat Feb 21
+           Tura Magic       v Touch and Go      3-0
+           Rebels FC        v Eleven Arrows     0-2
+           African Stars    v Benfica           2-0
+           Unam FC          v Julinho Sporting  1-1
+           Citizens FC      v Mighty Gunners    1-1
+           Black Africa     v United Stars FC   3-2
+           Tigers FC        v Blue Waters       1-2
+
+▪ Matchday 19
+  Wed Feb 18
+           Citizens FC      v Orlando Pirates   0-1
+  Sun Feb 22
+           Black Africa     v Julinho Sporting  3-0
+           Unam FC          v United Stars FC   3-2
+           African Stars    v Touch and Go      2-0
+           Rebels FC        v Blue Waters       0-1
+           Tigers FC        v Eleven Arrows     2-1
+           Tura Magic       v Benfica           1-0
+           Civics FC        v Mighty Gunners    2-0
+
+▪ Matchday 20
+  Sat Mar 7
+           Orlando Pirates  v Unam FC           0-0
+           Benfica          v Tigers FC         0-1
+           Touch and Go     v Rebels FC         3-1
+           United Stars FC  v Civics FC         0-1
+           Julinho Sporting v Citizens FC       2-1
+           Blue Waters      v African Stars     1-1
+           Eleven Arrows    v Tura Magic        2-3
+  Sun Apr 5
+           Mighty Gunners   v Black Africa      0-2
+
+▪ Matchday 21
+  Sun Mar 8
+           Mighty Gunners   v Unam FC           3-1
+           Benfica          v Rebels FC         0-1
+           Touch and Go     v Tigers FC         0-3
+           Julinho Sporting v Civics FC         0-3
+           United Stars FC  v Citizens FC       1-2
+           Eleven Arrows    v African Stars     1-1
+           Blue Waters      v Tura Magic        1-0
+  Thu Apr 2
+           Orlando Pirates  v Black Africa      0-2
+
+▪ Matchday 22
+  Sat Mar 14
+           Rebels FC        v Civics FC         0-4
+           Tigers FC        v Citizens FC       0-0
+           United Stars FC  v Eleven Arrows     1-0
+           Mighty Gunners   v Benfica           4-2
+           Julinho Sporting v Blue Waters       4-2
+           Orlando Pirates  v Touch and Go      2-0
+  Wed Apr 8
+           African Stars    v Black Africa      0-0
+           Tura Magic       v Unam FC           4-0
+
+▪ Matchday 23
+  Sun Mar 15
+           Julinho Sporting v Eleven Arrows     2-4
+           United Stars FC  v Blue Waters       0-0
+           Mighty Gunners   v Touch and Go      1-1
+           Rebels FC        v Citizens FC       1-1
+           Tigers FC        v Civics FC         2-1
+           Orlando Pirates  v Benfica           1-1
+           African Stars    v Unam FC           1-0
+           Tura Magic       v Black Africa      0-2
+
+▪ Matchday 24
+  Sat Apr 11
+           Black Africa     v Tigers FC         0-1
+           Unam FC          v Rebels FC         4-0
+           Touch and Go     v Julinho Sporting  3-1
+           Benfica          v United Stars FC   0-1
+           Eleven Arrows    v Orlando Pirates   1-3
+           Blue Waters      v Mighty Gunners    1-0
+           Civics FC        v Tura Magic        0-0
+           Citizens FC      v African Stars     0-2
+
+▪ Matchday 25
+  Sun Apr 12
+           Black Africa     v Rebels FC         3-0
+           Unam FC          v Tigers FC         0-0
+           Touch and Go     v United Stars FC   3-1
+           Benfica          v Julinho Sporting  0-2
+           Eleven Arrows    v Mighty Gunners    3-1
+           Blue Waters      v Orlando Pirates   3-1
+           Civics FC        v African Stars     1-0
+           Citizens FC      v Tura Magic        0-1
+
+▪ Matchday 26
+  Thu Apr 16
+           Rebels FC        v Orlando Pirates   0-1
+  Sat Apr 18
+           Tigers FC        v Mighty Gunners    0-2
+           United Stars FC  v Tura Magic        0-2
+           Julinho Sporting v African Stars     0-1
+           Unam FC          v Eleven Arrows     1-1
+           Black Africa     v Blue Waters       1-1
+           Civics FC        v Benfica           2-0
+           Citizens FC      v Touch and Go      1-1
+
+▪ Matchday 27
+  Sun Apr 19
+           Rebels FC        v Mighty Gunners    1-1
+           Tigers FC        v Orlando Pirates   1-0
+           Julinho Sporting v Tura Magic        0-2
+           United Stars FC  v African Stars     0-2
+           Unam FC          v Blue Waters       2-4
+           Black Africa     v Eleven Arrows     4-1
+           Civics FC        v Touch and Go      0-2
+           Citizens FC      v Benfica           0-3
+
+▪ Matchday 28
+  Wed Apr 29
+           Tura Magic       v Rebels FC         2-0
+  Fri May 1
+           Citizens FC      v Black Africa      0-2
+  Sat May 2
+           Orlando Pirates  v United Stars FC   1-1
+           Civics FC        v Unam FC           1-1
+           African Stars    v Tigers FC         1-2
+           Blue Waters      v Benfica           3-1
+           Eleven Arrows    v Touch and Go      0-2
+           Mighty Gunners   v Julinho Sporting  1-2
+
+▪ Matchday 29
+  Sun May 3
+           Orlando Pirates  v Julinho Sporting  3-1
+           Civics FC        v Black Africa      0-0
+           African Stars    v Rebels FC         4-0
+           Tura Magic       v Tigers FC         2-1
+           Citizens FC      v Unam FC           1-1
+           Eleven Arrows    v Benfica           1-2
+           Blue Waters      v Touch and Go      2-2
+           Mighty Gunners   v United Stars FC   3-1
+
+▪ Matchday 30
+  Sat May 9
+           Benfica          v Touch and Go      1-3
+           Civics FC        v Citizens FC       1-3
+           Eleven Arrows    v Blue Waters       2-0
+           Mighty Gunners   v Orlando Pirates   1-2
+           Tigers FC        v Rebels FC         2-1
+           Tura Magic       v African Stars     2-3
+           Unam FC          v Black Africa      0-6
+           United Stars FC  v Julinho Sporting  0-1
