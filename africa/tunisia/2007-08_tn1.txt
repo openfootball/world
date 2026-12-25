@@ -1,0 +1,306 @@
+= Tunisia | Tunisian Ligue Professionnelle 1 2007/2008
+
+# Date       Sat Aug 11 2007 - Thu May 22 2008 (285d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablest/tun08.html
+# Left out   Espérance Sportive de Tunis v Stade Gabésien  2007-10-13 (abandoned)
+# Left out   Club Sportif de Hammam-Lif v Club Athlétique Bizertin  2007-10-13 (abandoned)
+# Left out   Avenir Sportif de La Marsa v El-Gawafel de Gafsa  2007-10-13 (abandoned)
+# Left out   Olympique de Béja v Espérance Sportive de Zarzis  2007-12-30 (abandoned)
+
+
+▪ Matchday 1
+  Sat Aug 11 2007
+           Étoile Sportive du Sahel     v Espérance Sportive de Zarzis  4-0
+  Sun Aug 12
+           Olympique de Béja            v Espérance Sportive de Tunis   2-0
+           Club Athlétique Bizertin     v Stade Tunisien Tunis          2-1
+           Union Sportive Monastirienne v El-Gawafel de Gafsa           1-0
+           Club Sportif de Hammam-Lif   v Stade Gabésien                1-0
+           Club Africain                v Jendouba Sport                0-0
+           Club Sportif Sfaxien         v Avenir Sportif de La Marsa    1-1
+
+▪ Matchday 2
+  Sat Aug 25
+           Stade Tunisien Tunis         v Club Africain                 0-1
+  Sun Aug 26
+           Espérance Sportive de Zarzis v Olympique de Béja             1-0
+           Espérance Sportive de Tunis  v Club Sportif Sfaxien          0-0
+           El-Gawafel de Gafsa          v Club Sportif de Hammam-Lif    1-0
+           Stade Gabésien               v Club Athlétique Bizertin      2-2
+           Jendouba Sport               v Étoile Sportive du Sahel      1-2
+           Avenir Sportif de La Marsa   v Union Sportive Monastirienne  4-1
+
+▪ Matchday 3
+  Sat Sep 1
+           Club Africain                v Stade Gabésien                3-2
+  Sun Sep 2
+           Olympique de Béja            v Club Sportif de Hammam-Lif    1-0
+           Stade Tunisien Tunis         v El-Gawafel de Gafsa           0-4
+           Jendouba Sport               v Avenir Sportif de La Marsa    1-1
+  Tue Sep 11
+           Club Sportif Sfaxien         v Union Sportive Monastirienne  4-1
+  Wed Sep 12
+           Étoile Sportive du Sahel     v Club Athlétique Bizertin      1-0
+           Espérance Sportive de Zarzis v Espérance Sportive de Tunis   1-1
+
+▪ Matchday 4
+  Sat Sep 15
+           Club Athlétique Bizertin     v Club Africain                 1-2
+  Sun Sep 16
+           Club Sportif de Hammam-Lif   v Étoile Sportive du Sahel      1-3
+           El-Gawafel de Gafsa          v Stade Gabésien                3-1
+           Avenir Sportif de La Marsa   v Stade Tunisien Tunis          2-2
+           Union Sportive Monastirienne v Olympique de Béja             2-1
+           Espérance Sportive de Tunis  v Jendouba Sport                2-0
+           Club Sportif Sfaxien         v Espérance Sportive de Zarzis  1-0
+
+▪ Matchday 5
+  Sat Sep 22
+           Stade Tunisien Tunis         v Espérance Sportive de Tunis   0-4
+  Sun Sep 23
+           Club Africain                v Club Sportif de Hammam-Lif    2-0
+           Stade Gabésien               v Avenir Sportif de La Marsa    2-1
+           Jendouba Sport               v Espérance Sportive de Zarzis  2-0
+           Club Athlétique Bizertin     v El-Gawafel de Gafsa           3-1
+  Thu Sep 27
+           Étoile Sportive du Sahel     v Union Sportive Monastirienne  1-1
+  Sat Sep 29
+           Olympique de Béja            v Club Sportif Sfaxien          0-1
+
+▪ Matchday 6
+  Sat Oct 13
+           Espérance Sportive de Zarzis v Stade Tunisien Tunis          1-2
+           Club Sportif Sfaxien         v Étoile Sportive du Sahel      0-2
+           Union Sportive Monastirienne v Club Africain                 2-1
+           Olympique de Béja            v Jendouba Sport                0-0
+  Wed Oct 17
+           Club Sportif de Hammam-Lif   v Club Athlétique Bizertin      0-1
+           Avenir Sportif de La Marsa   v El-Gawafel de Gafsa           1-0
+  Wed Oct 24
+           Espérance Sportive de Tunis  v Stade Gabésien                1-0
+
+▪ Matchday 7
+  Sat Oct 20
+           Stade Tunisien Tunis         v Jendouba Sport                1-2
+           Étoile Sportive du Sahel     v Olympique de Béja             2-0
+  Sun Oct 21
+           Stade Gabésien               v Espérance Sportive de Zarzis  0-0
+           Club Athlétique Bizertin     v Union Sportive Monastirienne  1-2
+           El-Gawafel de Gafsa          v Espérance Sportive de Tunis   0-2
+           Club Africain                v Club Sportif Sfaxien          1-1
+           Club Sportif de Hammam-Lif   v Avenir Sportif de La Marsa    1-1
+
+▪ Matchday 8
+  Sat Oct 27
+           Club Sportif Sfaxien         v Club Athlétique Bizertin      2-3
+  Sun Oct 28
+           Jendouba Sport               v Stade Gabésien                1-0
+           Espérance Sportive de Zarzis v El-Gawafel de Gafsa           1-2
+           Espérance Sportive de Tunis  v Avenir Sportif de La Marsa    2-2
+           Union Sportive Monastirienne v Club Sportif de Hammam-Lif    2-1
+           Olympique de Béja            v Club Africain                 1-1
+  Wed Oct 31
+           Étoile Sportive du Sahel     v Stade Tunisien Tunis          0-1
+
+▪ Matchday 9
+  Sun Nov 11
+           Club Athlétique Bizertin     v Olympique de Béja             1-1
+           Stade Gabésien               v Stade Tunisien Tunis          0-1
+           El-Gawafel de Gafsa          v Jendouba Sport                4-1
+           Avenir Sportif de La Marsa   v Espérance Sportive de Zarzis  1-0
+           Club Sportif de Hammam-Lif   v Club Sportif Sfaxien          2-3
+           Union Sportive Monastirienne v Espérance Sportive de Tunis   0-0
+  Thu Nov 15
+           Club Africain                v Étoile Sportive du Sahel      0-0
+
+▪ Matchday 10
+  Sat Nov 24
+           Stade Tunisien Tunis         v Union Sportive Monastirienne  2-1
+  Sun Nov 25
+           Olympique de Béja            v El-Gawafel de Gafsa           1-3
+           Jendouba Sport               v Club Sportif de Hammam-Lif    0-1
+           Espérance Sportive de Zarzis v Club Athlétique Bizertin      1-1
+           Étoile Sportive du Sahel     v Avenir Sportif de La Marsa    2-1
+           Club Africain                v Espérance Sportive de Tunis   1-0
+  Wed Nov 28
+           Club Sportif Sfaxien         v Stade Gabésien                2-1
+
+▪ Matchday 11
+  Sat Dec 1
+           Stade Tunisien Tunis         v Club Sportif Sfaxien          2-1
+  Sun Dec 2
+           Stade Gabésien               v Olympique de Béja             0-0
+           Avenir Sportif de La Marsa   v Club Africain                 0-2
+           Espérance Sportive de Tunis  v Club Athlétique Bizertin      1-2
+           Espérance Sportive de Zarzis v Club Sportif de Hammam-Lif    1-3
+           Jendouba Sport               v Union Sportive Monastirienne  1-0
+  Wed Jan 2 2008
+           El-Gawafel de Gafsa          v Étoile Sportive du Sahel      0-2
+
+▪ Matchday 12
+  Sat Dec 8 2007
+           Club Sportif de Hammam-Lif   v Espérance Sportive de Tunis   0-3
+  Sun Dec 9
+           Club Sportif Sfaxien         v Jendouba Sport                2-2
+           Union Sportive Monastirienne v Espérance Sportive de Zarzis  2-0
+           Club Athlétique Bizertin     v Avenir Sportif de La Marsa    0-1
+           Club Africain                v El-Gawafel de Gafsa           1-0
+           Olympique de Béja            v Stade Tunisien Tunis          1-2
+  Wed Mar 5 2008
+           Étoile Sportive du Sahel     v Stade Gabésien                4-1
+
+▪ Matchday 13
+  Sat Dec 15 2007
+           Espérance Sportive de Zarzis v Club Africain                 0-0
+  Sun Dec 16
+           Jendouba Sport               v Club Athlétique Bizertin      1-1
+           Stade Gabésien               v Union Sportive Monastirienne  1-1
+           El-Gawafel de Gafsa          v Club Sportif Sfaxien          1-1
+           Avenir Sportif de La Marsa   v Olympique de Béja             1-0
+           Stade Tunisien Tunis         v Club Sportif de Hammam-Lif    1-1
+  Sun Mar 9 2008
+           Espérance Sportive de Tunis  v Étoile Sportive du Sahel      0-2
+
+▪ Matchday 14
+  Sat Dec 22 2007
+           Stade Tunisien Tunis         v Club Athlétique Bizertin      1-1
+  Sun Dec 23
+           Espérance Sportive de Tunis  v Olympique de Béja             2-1
+           El-Gawafel de Gafsa          v Union Sportive Monastirienne  2-1
+           Stade Gabésien               v Club Sportif de Hammam-Lif    1-0
+           Jendouba Sport               v Club Africain                 0-3
+           Avenir Sportif de La Marsa   v Club Sportif Sfaxien          0-2
+           Espérance Sportive de Zarzis v Étoile Sportive du Sahel      0-0
+
+▪ Matchday 15
+  Sat Dec 29
+           Club Sportif Sfaxien         v Espérance Sportive de Tunis   0-2 [awarded]
+           Étoile Sportive du Sahel     v Jendouba Sport                3-1
+  Sun Dec 30
+           Club Africain                v Stade Tunisien Tunis          2-0
+           Club Sportif de Hammam-Lif   v El-Gawafel de Gafsa           2-1
+           Union Sportive Monastirienne v Avenir Sportif de La Marsa    1-2
+  Sat Jan 5 2008
+           Club Athlétique Bizertin     v Stade Gabésien                1-0
+  Sun Jan 6
+           Olympique de Béja            v Espérance Sportive de Zarzis  0-0
+
+▪ Matchday 16
+  Sat Feb 16
+           Club Athlétique Bizertin     v Étoile Sportive du Sahel      0-2
+           Espérance Sportive de Tunis  v Espérance Sportive de Zarzis  1-0
+  Sun Feb 17
+           Club Sportif de Hammam-Lif   v Olympique de Béja             0-0
+           El-Gawafel de Gafsa          v Stade Tunisien Tunis          0-1
+           Avenir Sportif de La Marsa   v Jendouba Sport                1-1
+           Union Sportive Monastirienne v Club Sportif Sfaxien          1-0
+  Thu Feb 21
+           Stade Gabésien               v Club Africain                 0-2
+
+▪ Matchday 17
+  Sat Feb 23
+           Stade Tunisien Tunis         v Avenir Sportif de La Marsa    1-0
+  Sun Feb 24
+           Olympique de Béja            v Union Sportive Monastirienne  2-1
+           Club Africain                v Club Athlétique Bizertin      2-0
+           Stade Gabésien               v El-Gawafel de Gafsa           2-1
+           Jendouba Sport               v Espérance Sportive de Tunis   0-1
+  Wed Feb 27
+           Étoile Sportive du Sahel     v Club Sportif de Hammam-Lif    1-0
+           Espérance Sportive de Zarzis v Club Sportif Sfaxien          1-1
+
+▪ Matchday 18
+  Sun Mar 2
+           Espérance Sportive de Tunis  v Stade Tunisien Tunis          4-1
+           Avenir Sportif de La Marsa   v Stade Gabésien                0-1
+           Espérance Sportive de Zarzis v Jendouba Sport                0-0
+           El-Gawafel de Gafsa          v Club Athlétique Bizertin      4-0
+           Union Sportive Monastirienne v Étoile Sportive du Sahel      0-0
+           Club Sportif Sfaxien         v Olympique de Béja             1-1
+  Wed Mar 5
+           Club Sportif de Hammam-Lif   v Club Africain                 0-1
+
+▪ Matchday 19
+  Sat Mar 8
+           Stade Tunisien Tunis         v Espérance Sportive de Zarzis  0-0
+  Wed Mar 12
+           Stade Gabésien               v Espérance Sportive de Tunis   0-1
+           Club Athlétique Bizertin     v Club Sportif de Hammam-Lif    0-1
+           El-Gawafel de Gafsa          v Avenir Sportif de La Marsa    2-1
+           Étoile Sportive du Sahel     v Club Sportif Sfaxien          1-0
+           Club Africain                v Union Sportive Monastirienne  1-0
+           Jendouba Sport               v Olympique de Béja             0-1
+
+▪ Matchday 20
+  Sun Mar 16
+           Jendouba Sport               v Stade Tunisien Tunis          0-1
+           Olympique de Béja            v Étoile Sportive du Sahel      0-2
+           Espérance Sportive de Zarzis v Stade Gabésien                0-0
+           Union Sportive Monastirienne v Club Athlétique Bizertin      0-0
+           Espérance Sportive de Tunis  v El-Gawafel de Gafsa           2-0
+           Club Sportif Sfaxien         v Club Africain                 0-1
+           Avenir Sportif de La Marsa   v Club Sportif de Hammam-Lif    0-2
+
+▪ Matchday 21
+  Sun Mar 23
+           Stade Gabésien               v Jendouba Sport                3-1
+           El-Gawafel de Gafsa          v Espérance Sportive de Zarzis  2-1
+           Club Sportif de Hammam-Lif   v Union Sportive Monastirienne  2-1
+  Wed Apr 16
+           Club Athlétique Bizertin     v Club Sportif Sfaxien          1-2
+           Stade Tunisien Tunis         v Étoile Sportive du Sahel      0-1
+           Avenir Sportif de La Marsa   v Espérance Sportive de Tunis   2-1
+           Club Africain                v Olympique de Béja             1-0
+
+▪ Matchday 22
+  Sat Apr 19
+           Stade Tunisien Tunis         v Stade Gabésien                0-0
+  Sun Apr 20
+           Olympique de Béja            v Club Athlétique Bizertin      1-0
+           Jendouba Sport               v El-Gawafel de Gafsa           2-1
+           Espérance Sportive de Zarzis v Avenir Sportif de La Marsa    2-1
+           Club Sportif Sfaxien         v Club Sportif de Hammam-Lif    1-1
+           Espérance Sportive de Tunis  v Union Sportive Monastirienne  4-0
+           Étoile Sportive du Sahel     v Club Africain                 2-2
+
+▪ Matchday 23
+  Thu May 1
+           Union Sportive Monastirienne v Stade Tunisien Tunis          2-0
+           El-Gawafel de Gafsa          v Olympique de Béja             0-1
+           Club Sportif de Hammam-Lif   v Jendouba Sport                0-0
+           Club Athlétique Bizertin     v Espérance Sportive de Zarzis  1-0
+           Avenir Sportif de La Marsa   v Étoile Sportive du Sahel      0-2
+           Espérance Sportive de Tunis  v Club Africain                 0-1
+           Stade Gabésien               v Club Sportif Sfaxien          0-0
+
+▪ Matchday 24
+  Sun May 4
+           Club Sportif Sfaxien         v Stade Tunisien Tunis          2-2
+           Olympique de Béja            v Stade Gabésien                5-2
+           Club Africain                v Avenir Sportif de La Marsa    1-0
+           Club Athlétique Bizertin     v Espérance Sportive de Tunis   1-0
+           Club Sportif de Hammam-Lif   v Espérance Sportive de Zarzis  3-1
+           Union Sportive Monastirienne v Jendouba Sport                0-0
+           Étoile Sportive du Sahel     v El-Gawafel de Gafsa           0-0
+
+▪ Matchday 25
+  Sun May 18
+           Espérance Sportive de Tunis  v Club Sportif de Hammam-Lif    2-1
+           Jendouba Sport               v Club Sportif Sfaxien          1-0
+           Espérance Sportive de Zarzis v Union Sportive Monastirienne  0-1
+           Avenir Sportif de La Marsa   v Club Athlétique Bizertin      1-0
+           El-Gawafel de Gafsa          v Club Africain                 2-3
+           Stade Tunisien Tunis         v Olympique de Béja             2-1
+           Stade Gabésien               v Étoile Sportive du Sahel      0-0
+
+▪ Matchday 26
+  Thu May 22
+           Club Africain                v Espérance Sportive de Zarzis  2-1
+           Club Athlétique Bizertin     v Jendouba Sport                2-0
+           Union Sportive Monastirienne v Stade Gabésien                3-2
+           Club Sportif Sfaxien         v El-Gawafel de Gafsa           0-1
+           Olympique de Béja            v Avenir Sportif de La Marsa    0-1
+           Club Sportif de Hammam-Lif   v Stade Tunisien Tunis          1-0
+           Étoile Sportive du Sahel     v Espérance Sportive de Tunis   1-0

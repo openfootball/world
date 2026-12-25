@@ -1,0 +1,221 @@
+= Tunisia | Tunisian Ligue Professionnelle 1 1999/2000
+
+# Date       Sun Aug 15 1999 - Sat Jun 03 2000 (293d)
+# Teams      12
+# Matches    132
+# Source     https://www.rsssf.org/tablest/tun00.html
+
+
+▪ Matchday 1
+  Sun Aug 15 1999
+           Jeunesse Sportive Kairouanaise v Olympique de Béja               3-1
+           Espérance Sportive de Zarzis   v Union Sportive Monastirienne    1-1
+           CO Transports                  v Espérance Sportive de Tunis     0-2
+           Club Africain                  v Stade Tunisien Tunis            5-1
+           Étoile Sportive du Sahel       v Club Athlétique Bizertin        3-0
+  Wed Aug 18
+           Avenir Sportif de La Marsa     v Club Sportif Sfaxien            2-2
+
+▪ Matchday 2
+  Sun Aug 22
+           Club Sportif Sfaxien           v CO Transports                   1-0
+           Olympique de Béja              v Avenir Sportif de La Marsa      2-0
+           Union Sportive Monastirienne   v Étoile Sportive du Sahel        0-3
+           Stade Tunisien Tunis           v Espérance Sportive de Zarzis    4-2
+           Club Athlétique Bizertin       v Club Africain                   2-0
+  Wed Aug 25
+           Espérance Sportive de Tunis    v Jeunesse Sportive Kairouanaise  4-0
+
+▪ Matchday 3
+  Sat Aug 28
+           Club Africain                  v Union Sportive Monastirienne    3-0
+  Sun Aug 29
+           CO Transports                  v Jeunesse Sportive Kairouanaise  1-0
+           Olympique de Béja              v Club Sportif Sfaxien            1-0
+           Avenir Sportif de La Marsa     v Espérance Sportive de Tunis     1-4
+           Espérance Sportive de Zarzis   v Étoile Sportive du Sahel        1-2
+           Club Athlétique Bizertin       v Stade Tunisien Tunis            3-0
+
+▪ Matchday 4
+  Sun Sep 5
+           Jeunesse Sportive Kairouanaise v Avenir Sportif de La Marsa      0-0
+           CO Transports                  v Olympique de Béja               0-1
+           Union Sportive Monastirienne   v Stade Tunisien Tunis            0-3
+           Espérance Sportive de Zarzis   v Club Athlétique Bizertin        2-2
+  Thu Sep 9
+           Espérance Sportive de Tunis    v Club Sportif Sfaxien            2-0
+           Étoile Sportive du Sahel       v Club Africain                   1-0
+
+▪ Matchday 5
+  Sat Sep 11
+           Avenir Sportif de La Marsa     v CO Transports                   2-0
+  Sun Sep 12
+           Club Sportif Sfaxien           v Jeunesse Sportive Kairouanaise  1-0
+           Stade Tunisien Tunis           v Étoile Sportive du Sahel        0-3
+           Club Africain                  v Espérance Sportive de Zarzis    1-0
+           Club Athlétique Bizertin       v Union Sportive Monastirienne    4-0
+  Mon Sep 13
+           Espérance Sportive de Tunis    v Olympique de Béja               2-0
+
+▪ Matchday 6
+  Mon Sep 20
+           Avenir Sportif de La Marsa     v Club Africain                   0-2
+           CO Transports                  v Espérance Sportive de Zarzis    1-2
+           Olympique de Béja              v Club Athlétique Bizertin        0-0
+  Wed Sep 22
+           Espérance Sportive de Tunis    v Union Sportive Monastirienne    2-0
+           Jeunesse Sportive Kairouanaise v Étoile Sportive du Sahel        1-0
+           Club Sportif Sfaxien           v Stade Tunisien Tunis            2-0
+
+▪ Matchday 7
+  Sun Sep 26
+           Stade Tunisien Tunis           v Jeunesse Sportive Kairouanaise  0-0
+           Espérance Sportive de Zarzis   v Avenir Sportif de La Marsa      1-0
+           Union Sportive Monastirienne   v CO Transports                   0-1
+           Club Athlétique Bizertin       v Espérance Sportive de Tunis     0-2
+  Wed Sep 29
+           Club Africain                  v Club Sportif Sfaxien            1-1
+  Sat Nov 6
+           Étoile Sportive du Sahel       v Olympique de Béja               1-0
+
+▪ Matchday 8
+  Sat Oct 2
+           Avenir Sportif de La Marsa     v Union Sportive Monastirienne    0-1
+  Sun Oct 3
+           Jeunesse Sportive Kairouanaise v Club Africain                   0-0
+           Club Sportif Sfaxien           v Espérance Sportive de Zarzis    0-0
+           CO Transports                  v Club Athlétique Bizertin        2-1
+           Espérance Sportive de Tunis    v Étoile Sportive du Sahel        3-1
+  Wed Oct 6
+           Stade Tunisien Tunis           v Olympique de Béja               1-0
+
+▪ Matchday 9
+  Wed Oct 20
+           Espérance Sportive de Zarzis   v Jeunesse Sportive Kairouanaise  1-1
+           Union Sportive Monastirienne   v Club Sportif Sfaxien            1-2
+           Club Athlétique Bizertin       v Avenir Sportif de La Marsa      1-1
+  Sat Nov 27
+           Club Africain                  v Olympique de Béja               3-0
+  Sun Dec 5
+           Étoile Sportive du Sahel       v CO Transports                   2-1
+           Stade Tunisien Tunis           v Espérance Sportive de Tunis     1-4
+
+▪ Matchday 10
+  Sun Nov 21
+           Jeunesse Sportive Kairouanaise v Union Sportive Monastirienne    3-1
+           Club Sportif Sfaxien           v Club Athlétique Bizertin        1-0
+           Avenir Sportif de La Marsa     v Étoile Sportive du Sahel        0-2
+           CO Transports                  v Stade Tunisien Tunis            0-1
+           Olympique de Béja              v Espérance Sportive de Zarzis    5-0
+  Sat Dec 18
+           Espérance Sportive de Tunis    v Club Africain                   4-0
+
+▪ Matchday 11
+  Sat Dec 11
+           Étoile Sportive du Sahel       v Club Sportif Sfaxien            3-1
+           Club Africain                  v CO Transports                   0-0
+  Sun Dec 12
+           Club Athlétique Bizertin       v Jeunesse Sportive Kairouanaise  2-2
+           Stade Tunisien Tunis           v Avenir Sportif de La Marsa      3-1
+           Union Sportive Monastirienne   v Olympique de Béja               2-1
+  Wed Dec 22
+           Espérance Sportive de Zarzis   v Espérance Sportive de Tunis     0-1
+
+▪ Matchday 12
+  Sun Dec 26
+           Olympique de Béja              v Jeunesse Sportive Kairouanaise  0-0
+           Espérance Sportive de Tunis    v CO Transports                   2-0
+           Club Sportif Sfaxien           v Avenir Sportif de La Marsa      2-2
+           Club Athlétique Bizertin       v Étoile Sportive du Sahel        1-2
+           Union Sportive Monastirienne   v Espérance Sportive de Zarzis    3-0
+           Stade Tunisien Tunis           v Club Africain                   0-1
+
+▪ Matchday 13
+  Tue Dec 28
+           Jeunesse Sportive Kairouanaise v Espérance Sportive de Tunis     0-0
+           CO Transports                  v Club Sportif Sfaxien            1-0
+           Avenir Sportif de La Marsa     v Olympique de Béja               1-2
+           Étoile Sportive du Sahel       v Union Sportive Monastirienne    4-0
+           Espérance Sportive de Zarzis   v Stade Tunisien Tunis            1-1
+           Club Africain                  v Club Athlétique Bizertin        1-1
+
+▪ Matchday 14
+  Wed Mar 1 2000
+           Jeunesse Sportive Kairouanaise v CO Transports                   0-0
+           Club Sportif Sfaxien           v Olympique de Béja               1-0
+           Espérance Sportive de Tunis    v Avenir Sportif de La Marsa      5-0
+           Étoile Sportive du Sahel       v Espérance Sportive de Zarzis    1-0
+           Stade Tunisien Tunis           v Club Athlétique Bizertin        2-0
+           Union Sportive Monastirienne   v Club Africain                   0-1
+
+▪ Matchday 15
+  Sun Mar 5
+           Avenir Sportif de La Marsa     v Jeunesse Sportive Kairouanaise  0-1
+           Club Sportif Sfaxien           v Espérance Sportive de Tunis     0-4
+           Olympique de Béja              v CO Transports                   1-0
+           Club Africain                  v Étoile Sportive du Sahel        0-1
+           Stade Tunisien Tunis           v Union Sportive Monastirienne    1-1
+           Club Athlétique Bizertin       v Espérance Sportive de Zarzis    0-0
+
+▪ Matchday 16
+  Sun Mar 19
+           Jeunesse Sportive Kairouanaise v Club Sportif Sfaxien            0-1
+           CO Transports                  v Avenir Sportif de La Marsa      2-5
+           Olympique de Béja              v Espérance Sportive de Tunis     2-3
+           Étoile Sportive du Sahel       v Stade Tunisien Tunis            3-0
+           Espérance Sportive de Zarzis   v Club Africain                   2-1
+           Union Sportive Monastirienne   v Club Athlétique Bizertin        2-1
+
+▪ Matchday 17
+  Wed Apr 26
+           Étoile Sportive du Sahel       v Jeunesse Sportive Kairouanaise  5-0
+           Stade Tunisien Tunis           v Club Sportif Sfaxien            0-1
+           Club Africain                  v Avenir Sportif de La Marsa      0-0
+           Espérance Sportive de Zarzis   v CO Transports                   1-0
+           Union Sportive Monastirienne   v Espérance Sportive de Tunis     0-4
+           Club Athlétique Bizertin       v Olympique de Béja               0-2
+
+▪ Matchday 18
+  Sun Apr 30
+           Jeunesse Sportive Kairouanaise v Stade Tunisien Tunis            2-0
+           Club Sportif Sfaxien           v Club Africain                   2-0
+           Avenir Sportif de La Marsa     v Espérance Sportive de Zarzis    2-0
+           CO Transports                  v Union Sportive Monastirienne    1-2
+           Espérance Sportive de Tunis    v Club Athlétique Bizertin        1-0
+           Olympique de Béja              v Étoile Sportive du Sahel        1-2
+
+▪ Matchday 19
+  Thu May 11
+           Club Africain                  v Jeunesse Sportive Kairouanaise  0-2
+           Espérance Sportive de Zarzis   v Club Sportif Sfaxien            1-1
+           Union Sportive Monastirienne   v Avenir Sportif de La Marsa      1-1
+           Club Athlétique Bizertin       v CO Transports                   2-1
+           Étoile Sportive du Sahel       v Espérance Sportive de Tunis     0-0
+           Olympique de Béja              v Stade Tunisien Tunis            0-4
+
+▪ Matchday 20
+  Sun May 14
+           Jeunesse Sportive Kairouanaise v Espérance Sportive de Zarzis    3-0
+           Club Sportif Sfaxien           v Union Sportive Monastirienne    2-2
+           Avenir Sportif de La Marsa     v Club Athlétique Bizertin        2-2
+           CO Transports                  v Étoile Sportive du Sahel        3-1
+           Espérance Sportive de Tunis    v Stade Tunisien Tunis            1-0
+           Olympique de Béja              v Club Africain                   0-0
+
+▪ Matchday 21
+  Sun May 21
+           Union Sportive Monastirienne   v Jeunesse Sportive Kairouanaise  1-0
+           Club Athlétique Bizertin       v Club Sportif Sfaxien            1-1
+           Étoile Sportive du Sahel       v Avenir Sportif de La Marsa      4-0
+           Stade Tunisien Tunis           v CO Transports                   0-1
+           Club Africain                  v Espérance Sportive de Tunis     1-2
+           Espérance Sportive de Zarzis   v Olympique de Béja               1-0
+
+▪ Matchday 22
+  Sat Jun 3
+           Jeunesse Sportive Kairouanaise v Club Athlétique Bizertin        0-1
+           Club Sportif Sfaxien           v Étoile Sportive du Sahel        1-1
+           Avenir Sportif de La Marsa     v Stade Tunisien Tunis            1-3
+           CO Transports                  v Club Africain                   2-0
+           Espérance Sportive de Tunis    v Espérance Sportive de Zarzis    1-1
+           Olympique de Béja              v Union Sportive Monastirienne    2-2
