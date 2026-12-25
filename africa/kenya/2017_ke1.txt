@@ -1,0 +1,399 @@
+= Kenya | Kenyan Premier League 2017
+
+# Date       Sat Mar 11 2017 - Sat Nov 18 2017 (252d)
+# Teams      18
+# Matches    306
+# Source     https://ng.soccerway.com/kenya/premier-league-2017/results/
+
+
+  Sat Mar 11 2017
+           Bandari FC Mombasa         v Mount Kenya United Nairobi  1-0
+           Tusker FC                  v Nzoia Sugar Bungoma         2-5
+  Sun Mar 12
+           Kariobangi Sharks Nairobi  v Gor Mahia Nairobi           1-3
+           Sony Sugar                 v Chemelil Sugar Nyando       0-2
+           Zoo FC Kericho             v Posta Rangers Nairobi       0-1
+           Mathare Utd.               v Thika Utd.                  3-2
+  Sat Mar 18
+           Chemelil Sugar Nyando      v Kakamega Homeboyz Kakamega  1-1
+           Gor Mahia Nairobi          v Zoo FC Kericho              1-0
+           Nzoia Sugar Bungoma        v Mathare Utd.                0-0
+           Posta Rangers Nairobi      v Bandari FC Mombasa          0-0
+  Sun Mar 19
+           Mount Kenya United Nairobi v AFC Leopards SC             0-3
+           Sofapaka Nairobi           v Sony Sugar                  0-1
+           Muhoroni                   v Kariobangi Sharks Nairobi   1-0
+           Thika Utd.                 v Tusker FC                   2-0
+  Sun Mar 26
+           Kakamega Homeboyz Kakamega v Muhoroni                    2-0 [awarded]
+           Western Stima Kakamega     v Sofapaka Nairobi            1-3
+  Sat Apr 1
+           AFC Leopards SC            v Nzoia Sugar Bungoma         2-1
+           Bandari FC Mombasa         v Muhoroni                    3-0
+           Kakamega Homeboyz Kakamega v Posta Rangers Nairobi       1-1
+           Kariobangi Sharks Nairobi  v Ulinzi Stars Thika          0-1
+  Sun Apr 2
+           Mathare Utd.               v Sofapaka Nairobi            1-2
+           Sony Sugar                 v Thika Utd.                  1-0
+           Tusker FC                  v Chemelil Sugar Nyando       1-0
+           Western Stima Kakamega     v Gor Mahia Nairobi           2-1
+           Zoo FC Kericho             v Mount Kenya United Nairobi  0-2
+  Wed Apr 5
+           AFC Leopards SC            v Ulinzi Stars Thika          0-0
+  Sat Apr 8
+           Gor Mahia Nairobi          v Kakamega Homeboyz Kakamega  1-0
+           Muhoroni                   v Mathare Utd.                0-0
+           Mount Kenya United Nairobi v Sony Sugar                  0-0
+  Sun Apr 9
+           Thika Utd.                 v Zoo FC Kericho              1-0
+           Ulinzi Stars Thika         v Bandari FC Mombasa          2-1
+           Chemelil Sugar Nyando      v AFC Leopards SC             2-0
+           Nzoia Sugar Bungoma        v Kariobangi Sharks Nairobi   0-2
+           Posta Rangers Nairobi      v Western Stima Kakamega      1-0
+           Sofapaka Nairobi           v Tusker FC                   2-2
+  Sat Apr 15
+           Sony Sugar                 v Gor Mahia Nairobi           1-2
+           Tusker FC                  v Ulinzi Stars Thika          1-1
+  Sun Apr 16
+           AFC Leopards SC            v Muhoroni                    1-0
+           Kakamega Homeboyz Kakamega v Nzoia Sugar Bungoma         1-2
+           Western Stima Kakamega     v Chemelil Sugar Nyando       0-0
+           Zoo FC Kericho             v Sofapaka Nairobi            0-3
+           Bandari FC Mombasa         v Thika Utd.                  3-0
+  Mon Apr 17
+           Mathare Utd.               v Posta Rangers Nairobi       0-1
+           Kariobangi Sharks Nairobi  v Mount Kenya United Nairobi  1-0
+  Wed Apr 19
+           Ulinzi Stars Thika         v Western Stima Kakamega      1-1
+  Fri Apr 21
+           Chemelil Sugar Nyando      v Bandari FC Mombasa          1-0
+  Sat Apr 22
+           Gor Mahia Nairobi          v Tusker FC                   0-0
+           Mount Kenya United Nairobi v Western Stima Kakamega      2-0
+           Muhoroni                   v Sony Sugar                  2-0
+           Nzoia Sugar Bungoma        v Zoo FC Kericho              1-1
+           Sofapaka Nairobi           v Kakamega Homeboyz Kakamega  0-0
+           Posta Rangers Nairobi      v Kariobangi Sharks Nairobi   1-0
+  Sun Apr 23
+           Thika Utd.                 v AFC Leopards SC             1-2
+           Ulinzi Stars Thika         v Mathare Utd.                5-1
+  Tue Apr 25
+           Zoo FC Kericho             v Muhoroni                    1-1
+  Wed Apr 26
+           AFC Leopards SC            v Sofapaka Nairobi            0-1
+           Bandari FC Mombasa         v Gor Mahia Nairobi           1-2
+           Kakamega Homeboyz Kakamega v Ulinzi Stars Thika          1-0
+           Mathare Utd.               v Chemelil Sugar Nyando       0-0
+           Sony Sugar                 v Posta Rangers Nairobi       0-1
+           Tusker FC                  v Mount Kenya United Nairobi  2-1
+           Western Stima Kakamega     v Nzoia Sugar Bungoma         0-2
+           Kariobangi Sharks Nairobi  v Thika Utd.                  1-0
+  Sat Apr 29
+           Chemelil Sugar Nyando      v Kariobangi Sharks Nairobi   1-1
+           Muhoroni                   v Tusker FC                   0-1
+           Nzoia Sugar Bungoma        v Sony Sugar                  1-1
+           Posta Rangers Nairobi      v AFC Leopards SC             1-1
+  Sun Apr 30
+           Thika Utd.                 v Western Stima Kakamega      1-1
+           Ulinzi Stars Thika         v Zoo FC Kericho              1-2
+           Gor Mahia Nairobi          v Mathare Utd.                0-1
+  Mon May 1
+           Mount Kenya United Nairobi v Kakamega Homeboyz Kakamega  0-0
+           Sofapaka Nairobi           v Bandari FC Mombasa          1-1
+  Fri May 5
+           Kariobangi Sharks Nairobi  v Sony Sugar                  2-0
+           Nzoia Sugar Bungoma        v Mount Kenya United Nairobi  1-1
+           Mathare Utd.               v Bandari FC Mombasa          0-1
+  Sat May 6
+           Posta Rangers Nairobi      v Sofapaka Nairobi            1-0
+           Tusker FC                  v Kakamega Homeboyz Kakamega  1-0
+  Sun May 7
+           AFC Leopards SC            v Gor Mahia Nairobi           0-3
+           Thika Utd.                 v Ulinzi Stars Thika          2-3
+           Western Stima Kakamega     v Zoo FC Kericho              0-2
+           Chemelil Sugar Nyando      v Muhoroni                    0-0
+  Tue May 9
+           Mathare Utd.               v Kariobangi Sharks Nairobi   1-2
+  Wed May 10
+           Gor Mahia Nairobi          v Chemelil Sugar Nyando       2-0
+           Bandari FC Mombasa         v Nzoia Sugar Bungoma         2-1
+           Kakamega Homeboyz Kakamega v Western Stima Kakamega      1-0
+           Mount Kenya United Nairobi v Thika Utd.                  2-1
+           Sofapaka Nairobi           v Ulinzi Stars Thika          0-1
+           Sony Sugar                 v AFC Leopards SC             1-0
+           Zoo FC Kericho             v Tusker FC                   2-0 [awarded]
+           Muhoroni                   v Posta Rangers Nairobi       1-1
+  Sat May 13
+           Kariobangi Sharks Nairobi  v Bandari FC Mombasa          1-0
+           Ulinzi Stars Thika         v Muhoroni                    2-1
+           Western Stima Kakamega     v Mathare Utd.                3-2
+           Chemelil Sugar Nyando      v Sofapaka Nairobi            0-1
+  Sun May 14
+           AFC Leopards SC            v Zoo FC Kericho              1-1
+           Nzoia Sugar Bungoma        v Gor Mahia Nairobi           0-1
+           Posta Rangers Nairobi      v Mount Kenya United Nairobi  0-0
+           Thika Utd.                 v Kakamega Homeboyz Kakamega  0-0
+           Tusker FC                  v Sony Sugar                  2-1
+  Sat May 20
+           Kakamega Homeboyz Kakamega v AFC Leopards SC             1-0
+           Mathare Utd.               v Tusker FC                   0-2
+           Sofapaka Nairobi           v Kariobangi Sharks Nairobi   0-0
+           Zoo FC Kericho             v Bandari FC Mombasa          3-2
+           Muhoroni                   v Nzoia Sugar Bungoma         0-3
+  Sun May 21
+           Gor Mahia Nairobi          v Thika Utd.                  1-1
+           Mount Kenya United Nairobi v Chemelil Sugar Nyando       2-1
+           Sony Sugar                 v Western Stima Kakamega      2-0
+           Ulinzi Stars Thika         v Posta Rangers Nairobi       1-0
+  Sat May 27
+           Bandari FC Mombasa         v Kakamega Homeboyz Kakamega  0-0
+           Chemelil Sugar Nyando      v Ulinzi Stars Thika          2-1
+           Nzoia Sugar Bungoma        v Sofapaka Nairobi            1-1
+           Thika Utd.                 v Muhoroni                    1-1
+  Sun May 28
+           Mount Kenya United Nairobi v Mathare Utd.                2-1
+           Posta Rangers Nairobi      v Gor Mahia Nairobi           1-1
+           Tusker FC                  v AFC Leopards SC             1-0
+           Western Stima Kakamega     v Kariobangi Sharks Nairobi   1-1
+           Zoo FC Kericho             v Sony Sugar                  1-1
+  Sat Jun 17
+           Chemelil Sugar Nyando      v Nzoia Sugar Bungoma         2-1
+           AFC Leopards SC            v Mathare Utd.                0-0
+           Thika Utd.                 v Posta Rangers Nairobi       2-2
+  Sun Jun 18
+           Bandari FC Mombasa         v Western Stima Kakamega      0-0
+           Kakamega Homeboyz Kakamega v Zoo FC Kericho              3-3
+           Kariobangi Sharks Nairobi  v Tusker FC                   0-0
+           Sofapaka Nairobi           v Gor Mahia Nairobi           2-0
+           Ulinzi Stars Thika         v Sony Sugar                  1-1
+  Sat Jul 1
+           AFC Leopards SC            v Kariobangi Sharks Nairobi   0-2
+           Mount Kenya United Nairobi v Sofapaka Nairobi            2-1
+           Nzoia Sugar Bungoma        v Thika Utd.                  0-0
+           Western Stima Kakamega     v Muhoroni                    1-2
+  Sun Jul 2
+           Gor Mahia Nairobi          v Ulinzi Stars Thika          2-2
+           Posta Rangers Nairobi      v Chemelil Sugar Nyando       1-1
+           Sony Sugar                 v Kakamega Homeboyz Kakamega  0-1
+           Tusker FC                  v Bandari FC Mombasa          0-1
+           Zoo FC Kericho             v Mathare Utd.                0-0
+  Fri Jul 14
+           Posta Rangers Nairobi      v Nzoia Sugar Bungoma         2-1
+           Western Stima Kakamega     v Tusker FC                   1-0
+  Sat Jul 15
+           Mathare Utd.               v Sony Sugar                  0-0
+           Bandari FC Mombasa         v AFC Leopards SC             0-1
+           Kariobangi Sharks Nairobi  v Kakamega Homeboyz Kakamega  0-0
+           Thika Utd.                 v Sofapaka Nairobi            0-0
+           Mount Kenya United Nairobi v Ulinzi Stars Thika          1-2
+  Sun Jul 16
+           Zoo FC Kericho             v Chemelil Sugar Nyando       2-0
+  Fri Jul 28
+           Sony Sugar                 v Bandari FC Mombasa          0-1
+  Sat Jul 29
+           AFC Leopards SC            v Western Stima Kakamega      0-1
+           Chemelil Sugar Nyando      v Thika Utd.                  0-0
+           Kakamega Homeboyz Kakamega v Mathare Utd.                1-1
+           Ulinzi Stars Thika         v Nzoia Sugar Bungoma         1-2
+           Sofapaka Nairobi           v Muhoroni                    1-1
+  Sun Jul 30
+           Gor Mahia Nairobi          v Mount Kenya United Nairobi  2-0
+           Tusker FC                  v Posta Rangers Nairobi       1-1
+           Kariobangi Sharks Nairobi  v Zoo FC Kericho              1-1
+  Wed Aug 2
+           Mount Kenya United Nairobi v Gor Mahia Nairobi           0-1
+           Thika Utd.                 v Chemelil Sugar Nyando       1-0
+           Bandari FC Mombasa         v Sony Sugar                  0-0
+           Mathare Utd.               v Kakamega Homeboyz Kakamega  1-0
+           Muhoroni                   v Sofapaka Nairobi            2-3
+           Nzoia Sugar Bungoma        v Ulinzi Stars Thika          1-0
+           Western Stima Kakamega     v AFC Leopards SC             1-1
+           Zoo FC Kericho             v Kariobangi Sharks Nairobi   3-2
+           Posta Rangers Nairobi      v Tusker FC                   1-0
+  Sat Aug 5
+           Gor Mahia Nairobi          v Muhoroni                    2-0
+           Kakamega Homeboyz Kakamega v Kariobangi Sharks Nairobi   2-1
+  Sun Aug 6
+           AFC Leopards SC            v Bandari FC Mombasa          0-1
+           Nzoia Sugar Bungoma        v Posta Rangers Nairobi       1-0
+           Sony Sugar                 v Mathare Utd.                1-1
+           Tusker FC                  v Western Stima Kakamega      2-1
+           Sofapaka Nairobi           v Thika Utd.                  3-0
+           Chemelil Sugar Nyando      v Zoo FC Kericho              1-1
+           Ulinzi Stars Thika         v Mount Kenya United Nairobi  0-1
+  Sat Aug 19
+           Chemelil Sugar Nyando      v Posta Rangers Nairobi       1-1
+           Mathare Utd.               v Zoo FC Kericho              6-0
+           Muhoroni                   v Gor Mahia Nairobi           1-2
+           Sofapaka Nairobi           v Mount Kenya United Nairobi  5-2
+           Thika Utd.                 v Nzoia Sugar Bungoma         1-0
+  Tue Aug 22
+           Ulinzi Stars Thika         v Chemelil Sugar Nyando       1-0
+  Wed Aug 23
+           Gor Mahia Nairobi          v Posta Rangers Nairobi       1-0
+           Kakamega Homeboyz Kakamega v Bandari FC Mombasa          1-0
+           Kariobangi Sharks Nairobi  v Western Stima Kakamega      1-0
+           Mathare Utd.               v Mount Kenya United Nairobi  1-1
+           Muhoroni                   v Thika Utd.                  2-0
+           Sony Sugar                 v Zoo FC Kericho              2-1
+           Sofapaka Nairobi           v Nzoia Sugar Bungoma         3-1
+  Thu Aug 24
+           AFC Leopards SC            v Tusker FC                   1-0
+  Sat Aug 26
+           Mount Kenya United Nairobi v Nzoia Sugar Bungoma         0-1
+           Muhoroni                   v Chemelil Sugar Nyando       0-1
+           Sofapaka Nairobi           v Posta Rangers Nairobi       1-1
+  Sun Aug 27
+           Bandari FC Mombasa         v Mathare Utd.                2-2
+           Gor Mahia Nairobi          v AFC Leopards SC             1-1
+           Kakamega Homeboyz Kakamega v Tusker FC                   1-1
+           Sony Sugar                 v Kariobangi Sharks Nairobi   0-0
+           Zoo FC Kericho             v Western Stima Kakamega      4-2
+  Sat Sep 2
+           Muhoroni                   v Western Stima Kakamega      0-1
+           Nzoia Sugar Bungoma        v Chemelil Sugar Nyando       0-0
+  Wed Sep 6
+           Kakamega Homeboyz Kakamega v Sony Sugar                  1-0
+  Sat Sep 9
+           Mathare Utd.               v Western Stima Kakamega      2-1
+           Bandari FC Mombasa         v Kariobangi Sharks Nairobi   0-1
+           Gor Mahia Nairobi          v Nzoia Sugar Bungoma         4-0
+           Kakamega Homeboyz Kakamega v Thika Utd.                  2-1
+           Muhoroni                   v Ulinzi Stars Thika          0-0
+           Mount Kenya United Nairobi v Posta Rangers Nairobi       2-0
+  Sun Sep 10
+           Sofapaka Nairobi           v Chemelil Sugar Nyando       4-1
+           Sony Sugar                 v Tusker FC                   2-0
+           Zoo FC Kericho             v AFC Leopards SC             1-3
+  Wed Sep 13
+           Tusker FC                  v Zoo FC Kericho              2-1
+           Ulinzi Stars Thika         v Sofapaka Nairobi            2-1
+           Thika Utd.                 v Mount Kenya United Nairobi  2-2
+           Kariobangi Sharks Nairobi  v Mathare Utd.                3-0
+           Nzoia Sugar Bungoma        v Bandari FC Mombasa          3-0
+           Western Stima Kakamega     v Kakamega Homeboyz Kakamega  0-0
+           AFC Leopards SC            v Sony Sugar                  0-1
+           Posta Rangers Nairobi      v Muhoroni                    0-0
+  Thu Sep 14
+           Chemelil Sugar Nyando      v Gor Mahia Nairobi           0-3
+  Sat Sep 16
+           Kariobangi Sharks Nairobi  v Sofapaka Nairobi            0-0
+  Sun Sep 17
+           Thika Utd.                 v Gor Mahia Nairobi           0-0
+           Bandari FC Mombasa         v Zoo FC Kericho              3-0
+           Chemelil Sugar Nyando      v Mount Kenya United Nairobi  2-0
+           AFC Leopards SC            v Kakamega Homeboyz Kakamega  0-0
+           Nzoia Sugar Bungoma        v Muhoroni                    3-1
+           Tusker FC                  v Mathare Utd.                1-0
+           Posta Rangers Nairobi      v Ulinzi Stars Thika          0-0
+           Western Stima Kakamega     v Sony Sugar                  1-2
+  Wed Sep 20
+           Bandari FC Mombasa         v Tusker FC                   0-3
+           Kariobangi Sharks Nairobi  v Posta Rangers Nairobi       2-2
+           AFC Leopards SC            v Thika Utd.                  2-0
+           Muhoroni                   v Mount Kenya United Nairobi  1-1
+  Sat Sep 23
+           Mathare Utd.               v Ulinzi Stars Thika          0-1
+           Kakamega Homeboyz Kakamega v Sofapaka Nairobi            2-1
+           Tusker FC                  v Gor Mahia Nairobi           0-2
+           Posta Rangers Nairobi      v Thika Utd.                  1-1
+  Sun Sep 24
+           Bandari FC Mombasa         v Chemelil Sugar Nyando       0-1
+  Wed Sep 27
+           Gor Mahia Nairobi          v Sofapaka Nairobi            2-1
+           Mathare Utd.               v AFC Leopards SC             0-0
+           Ulinzi Stars Thika         v Thika Utd.                  0-0
+  Sat Sep 30
+           Gor Mahia Nairobi          v Bandari FC Mombasa          3-1
+           Nzoia Sugar Bungoma        v Western Stima Kakamega      0-0
+  Sun Oct 1
+           Thika Utd.                 v Kariobangi Sharks Nairobi   1-0
+           Sofapaka Nairobi           v AFC Leopards SC             2-0
+           Ulinzi Stars Thika         v Kakamega Homeboyz Kakamega  0-1
+           Posta Rangers Nairobi      v Sony Sugar                  0-0
+           Chemelil Sugar Nyando      v Mathare Utd.                1-1
+  Sat Oct 7
+           Kariobangi Sharks Nairobi  v AFC Leopards SC             0-0
+           Mount Kenya United Nairobi v Muhoroni                    3-4
+           Sony Sugar                 v Ulinzi Stars Thika          1-1
+           Western Stima Kakamega     v Bandari FC Mombasa          2-1
+           Zoo FC Kericho             v Kakamega Homeboyz Kakamega  1-0
+  Wed Oct 11
+           Tusker FC                  v Kariobangi Sharks Nairobi   0-0
+           Western Stima Kakamega     v Mount Kenya United Nairobi  1-1
+           Zoo FC Kericho             v Nzoia Sugar Bungoma         2-2
+  Sat Oct 14
+           Bandari FC Mombasa         v Sofapaka Nairobi            1-2
+           Kariobangi Sharks Nairobi  v Chemelil Sugar Nyando       2-2
+           AFC Leopards SC            v Posta Rangers Nairobi       0-2
+           Mathare Utd.               v Gor Mahia Nairobi           1-0
+           Zoo FC Kericho             v Ulinzi Stars Thika          0-0
+  Sun Oct 15
+           Kakamega Homeboyz Kakamega v Mount Kenya United Nairobi  1-2
+           Sony Sugar                 v Nzoia Sugar Bungoma         2-2
+           Tusker FC                  v Muhoroni                    4-0
+           Western Stima Kakamega     v Thika Utd.                  1-1
+  Tue Oct 17
+           Gor Mahia Nairobi          v Kariobangi Sharks Nairobi   3-1
+           Ulinzi Stars Thika         v AFC Leopards SC             0-1
+  Wed Oct 18
+           Mount Kenya United Nairobi v Tusker FC                   0-1
+  Thu Oct 19
+           Muhoroni                   v Zoo FC Kericho              1-1
+  Sat Oct 21
+           Nzoia Sugar Bungoma        v Tusker FC                   1-2
+           Ulinzi Stars Thika         v Gor Mahia Nairobi           0-1
+  Sun Oct 22
+           Mount Kenya United Nairobi v Bandari FC Mombasa          0-1
+           Muhoroni                   v Kakamega Homeboyz Kakamega  0-3
+           Sofapaka Nairobi           v Western Stima Kakamega      1-3
+           Thika Utd.                 v Mathare Utd.                1-1
+  Mon Oct 23
+           Posta Rangers Nairobi      v Zoo FC Kericho              1-0
+  Tue Oct 24
+           Chemelil Sugar Nyando      v Sony Sugar                  2-2
+  Wed Nov 1
+           Mount Kenya United Nairobi v Zoo FC Kericho              1-1
+           Sofapaka Nairobi           v Mathare Utd.                0-0
+           Gor Mahia Nairobi          v Western Stima Kakamega      2-1
+           Chemelil Sugar Nyando      v Tusker FC                   1-1
+           Nzoia Sugar Bungoma        v AFC Leopards SC             2-0
+           Ulinzi Stars Thika         v Kariobangi Sharks Nairobi   1-1
+           Posta Rangers Nairobi      v Kakamega Homeboyz Kakamega  1-0
+           Thika Utd.                 v Sony Sugar                  1-0
+           Muhoroni                   v Bandari FC Mombasa          2-6
+  Sat Nov 4
+           Kakamega Homeboyz Kakamega v Chemelil Sugar Nyando       2-2
+           Kariobangi Sharks Nairobi  v Muhoroni                    7-0
+  Sun Nov 5
+           AFC Leopards SC            v Mount Kenya United Nairobi  1-0
+           Bandari FC Mombasa         v Posta Rangers Nairobi       0-0
+           Sony Sugar                 v Sofapaka Nairobi            1-0
+           Tusker FC                  v Thika Utd.                  0-1
+           Western Stima Kakamega     v Ulinzi Stars Thika          2-2
+           Zoo FC Kericho             v Gor Mahia Nairobi           1-1
+           Mathare Utd.               v Nzoia Sugar Bungoma         1-0
+  Sat Nov 11
+           Tusker FC                  v Sofapaka Nairobi            0-1
+           Bandari FC Mombasa         v Ulinzi Stars Thika          1-0
+           Kakamega Homeboyz Kakamega v Gor Mahia Nairobi           0-1
+           Kariobangi Sharks Nairobi  v Nzoia Sugar Bungoma         4-1
+           Sony Sugar                 v Mount Kenya United Nairobi  0-1
+           Western Stima Kakamega     v Posta Rangers Nairobi       1-0
+           Mathare Utd.               v Muhoroni                    2-1
+  Sun Nov 12
+           AFC Leopards SC            v Chemelil Sugar Nyando       1-0
+  Tue Nov 14
+           Sony Sugar                 v Muhoroni                    5-1
+  Wed Nov 15
+           Zoo FC Kericho             v Thika Utd.                  2-1
+  Sat Nov 18
+           Chemelil Sugar Nyando      v Western Stima Kakamega      0-1
+           Gor Mahia Nairobi          v Sony Sugar                  2-2
+           Mount Kenya United Nairobi v Kariobangi Sharks Nairobi   1-2
+           Muhoroni                   v AFC Leopards SC             1-4
+           Nzoia Sugar Bungoma        v Kakamega Homeboyz Kakamega  1-1
+           Posta Rangers Nairobi      v Mathare Utd.                2-2
+           Sofapaka Nairobi           v Zoo FC Kericho              2-1
+           Thika Utd.                 v Bandari FC Mombasa          1-0
+           Ulinzi Stars Thika         v Tusker FC                   4-0
