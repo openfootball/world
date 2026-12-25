@@ -1,0 +1,365 @@
+= Algeria | Algerian Ligue Professionnelle 1 2013/2014
+
+# Date       Sat Aug 24 2013 - Sat May 24 2014 (273d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesa/alg2014.html
+
+
+▪ Matchday 1
+  Sat Aug 24 2013
+           CR Belouizdad         v RC Arbaâ               1-0
+           MC Oran               v ASO Chlef              1-0
+           CRB Aïn Fakroun       v ES Sétif               0-1
+           USM Alger             v MO Béjaïa              4-1
+           MC El Eulma           v JS Kabylie             3-4
+           CS Constantine        v CA Bordj Bou Arréridj  0-0
+           JS Saoura             v USM El Harrach         3-1
+           JSM Béjaïa            v MC Alger               0-1
+
+▪ Matchday 2
+  Sat Aug 31
+           USM El Harrach        v CS Constantine         1-2
+           CA Bordj Bou Arréridj v MC El Eulma            0-0
+           JS Kabylie            v USM Alger              0-0
+           MC Alger              v CRB Aïn Fakroun        3-2
+           ASO Chlef             v CR Belouizdad          2-1
+           RC Arbaâ              v JSM Béjaïa             1-1
+           MO Béjaïa             v JS Saoura              1-1
+  Fri Sep 6
+           ES Sétif              v MC Oran                1-1
+
+▪ Matchday 3
+  Tue Sep 3
+           CR Belouizdad         v ES Sétif               1-2
+           MC Oran               v MC Alger               1-1
+           CRB Aïn Fakroun       v JS Kabylie             0-1
+           USM Alger             v CA Bordj Bou Arréridj  1-3
+           MC El Eulma           v JS Saoura              1-2
+           CS Constantine        v MO Béjaïa              2-1
+           RC Arbaâ              v USM El Harrach         2-1
+           JSM Béjaïa            v ASO Chlef              1-1
+
+▪ Matchday 4
+  Fri Sep 13
+           USM El Harrach        v USM Alger              1-2
+  Sat Sep 14
+           CA Bordj Bou Arréridj v CRB Aïn Fakroun        0-0
+           JS Kabylie            v MC Oran                2-0
+           MC Alger              v CR Belouizdad          2-1
+           ASO Chlef             v RC Arbaâ               2-0
+           JS Saoura             v CS Constantine         0-3
+           MO Béjaïa             v MC El Eulma            1-2
+  Tue Sep 24
+           ES Sétif              v JSM Béjaïa             5-0
+
+▪ Matchday 5
+  Fri Sep 20
+           CR Belouizdad         v JS Kabylie             1-0
+  Sat Sep 21
+           MC Oran               v CS Constantine         0-0
+           CRB Aïn Fakroun       v JS Saoura              0-0
+           USM Alger             v MC Alger               1-0
+           MC El Eulma           v USM El Harrach         0-0
+           RC Arbaâ              v MO Béjaïa              1-0
+           JSM Béjaïa            v CA Bordj Bou Arréridj  1-1
+  Tue Oct 1
+           ASO Chlef             v ES Sétif               0-1
+
+▪ Matchday 6
+  Fri Sep 27
+           MO Béjaïa             v CRB Aïn Fakroun        1-0
+  Sat Sep 28
+           USM El Harrach        v MC Oran                2-0
+           CA Bordj Bou Arréridj v CR Belouizdad          1-1
+           JS Kabylie            v JSM Béjaïa             1-0
+           MC Alger              v ASO Chlef              0-0
+           ES Sétif              v RC Arbaâ               0-1
+           CS Constantine        v MC El Eulma            0-0
+           JS Saoura             v USM Alger              0-0
+
+▪ Matchday 7
+  Fri Oct 4
+           USM Alger             v CS Constantine         1-1
+  Sat Oct 5
+           CR Belouizdad         v JS Saoura              2-1
+           MC Oran               v MO Béjaïa              2-0
+           CRB Aïn Fakroun       v USM El Harrach         0-3 [awarded]
+           ES Sétif              v MC Alger               2-1
+           RC Arbaâ              v CA Bordj Bou Arréridj  2-0
+           JSM Béjaïa            v MC El Eulma            1-1
+           ASO Chlef             v JS Kabylie             1-1
+
+▪ Matchday 8
+  Sat Oct 19
+           JS Saoura             v MC Oran                3-1
+           USM El Harrach        v JSM Béjaïa             3-0
+           CA Bordj Bou Arréridj v ASO Chlef              1-3
+           JS Kabylie            v ES Sétif               1-1
+           MC Alger              v RC Arbaâ               2-0
+           MC El Eulma           v USM Alger              1-0
+           CS Constantine        v CRB Aïn Fakroun        2-1
+           MO Béjaïa             v CR Belouizdad          1-0
+
+▪ Matchday 9
+  Fri Oct 25
+           JSM Béjaïa            v MO Béjaïa              0-0
+  Sat Oct 26
+           CR Belouizdad         v USM El Harrach         2-1
+           MC Oran               v CA Bordj Bou Arréridj  3-2
+           CRB Aïn Fakroun       v MC El Eulma            1-0
+           MC Alger              v JS Kabylie             1-0
+           ES Sétif              v CS Constantine         1-1
+           ASO Chlef             v USM Alger              0-0
+           RC Arbaâ              v JS Saoura              2-1
+
+▪ Matchday 10
+  Fri Nov 1
+           MC El Eulma           v MC Oran                2-1
+  Sat Nov 2
+           USM El Harrach        v ASO Chlef              0-0
+           CA Bordj Bou Arréridj v MC Alger               1-0
+           JS Kabylie            v RC Arbaâ               1-0
+           USM Alger             v CRB Aïn Fakroun        1-0
+           CS Constantine        v CR Belouizdad          1-0
+           JS Saoura             v JSM Béjaïa             2-0
+           MO Béjaïa             v ES Sétif               2-0
+
+▪ Matchday 11
+  Fri Nov 8
+           MC Alger              v USM El Harrach         0-1
+  Sat Nov 9
+           CR Belouizdad         v MC El Eulma            1-1
+           MC Oran               v USM Alger              0-1
+           JS Kabylie            v CA Bordj Bou Arréridj  2-0
+           ES Sétif              v JS Saoura              1-0
+           ASO Chlef             v MO Béjaïa              2-0
+           RC Arbaâ              v CS Constantine         1-0
+           JSM Béjaïa            v CRB Aïn Fakroun        1-1
+
+▪ Matchday 12
+  Fri Nov 22
+           USM Alger             v CR Belouizdad          2-0
+  Sat Nov 23
+           USM El Harrach        v JS Kabylie             0-0
+           CA Bordj Bou Arréridj v ES Sétif               1-1
+           CRB Aïn Fakroun       v MC Oran                0-1
+           MC El Eulma           v RC Arbaâ               2-1
+           CS Constantine        v JSM Béjaïa             1-1
+           JS Saoura             v ASO Chlef              0-1
+           MO Béjaïa             v MC Alger               1-0
+
+▪ Matchday 13
+  Fri Nov 29
+           ES Sétif              v MC El Eulma            0-0
+  Sat Nov 30
+           CR Belouizdad         v CRB Aïn Fakroun        0-0
+           CA Bordj Bou Arréridj v USM El Harrach         0-0
+           JS Kabylie            v MO Béjaïa              0-0
+           MC Alger              v JS Saoura              3-0
+           ASO Chlef             v CS Constantine         3-0
+           RC Arbaâ              v USM Alger              0-1
+           JSM Béjaïa            v MC Oran                1-0
+
+▪ Matchday 14
+  Fri Dec 13
+           CRB Aïn Fakroun       v RC Arbaâ               1-0
+  Sat Dec 14
+           USM El Harrach        v ES Sétif               0-2
+           MC Oran               v CR Belouizdad          1-0
+           USM Alger             v JSM Béjaïa             1-0
+           MC El Eulma           v ASO Chlef              2-1
+           CS Constantine        v MC Alger               0-1
+           JS Saoura             v JS Kabylie             1-1
+           MO Béjaïa             v CA Bordj Bou Arréridj  3-0
+
+▪ Matchday 15
+  Fri Dec 27
+           JS Kabylie            v CS Constantine         1-2
+  Sat Dec 28
+           USM El Harrach        v MO Béjaïa              2-0
+           CA Bordj Bou Arréridj v JS Saoura              0-3
+           MC Alger              v MC El Eulma            0-0
+           ES Sétif              v USM Alger              1-1
+           ASO Chlef             v CRB Aïn Fakroun        0-0
+           RC Arbaâ              v MC Oran                1-1
+           JSM Béjaïa            v CR Belouizdad          1-0
+
+▪ Matchday 16
+  Fri Jan 17 2014
+           ASO Chlef             v MC Oran                2-0
+  Sat Jan 18
+           RC Arbaâ              v CR Belouizdad          3-2
+           ES Sétif              v CRB Aïn Fakroun        1-0
+           MO Béjaïa             v USM Alger              0-3 [awarded]
+           JS Kabylie            v MC El Eulma            2-0
+           CA Bordj Bou Arréridj v CS Constantine         0-1
+           USM El Harrach        v JS Saoura              1-0
+           MC Alger              v JSM Béjaïa             2-1
+
+▪ Matchday 17
+  Fri Jan 31
+           MC El Eulma           v CA Bordj Bou Arréridj  1-0
+  Sat Feb 1
+           CS Constantine        v USM El Harrach         1-1
+           USM Alger             v JS Kabylie             3-2
+           CRB Aïn Fakroun       v MC Alger               1-0
+           CR Belouizdad         v ASO Chlef              1-0
+           JSM Béjaïa            v RC Arbaâ               0-1
+           JS Saoura             v MO Béjaïa              2-1
+           MC Oran               v ES Sétif               0-1
+
+▪ Matchday 18
+  Fri Feb 7
+           ES Sétif              v CR Belouizdad          1-0
+  Sat Feb 8
+           ASO Chlef             v JSM Béjaïa             2-1
+           CA Bordj Bou Arréridj v USM Alger              0-0
+           JS Kabylie            v CRB Aïn Fakroun        1-0
+           JS Saoura             v MC El Eulma            3-2
+           MC Alger              v MC Oran                2-0
+           MO Béjaïa             v CS Constantine         2-0
+           USM El Harrach        v RC Arbaâ               2-1
+
+▪ Matchday 19
+  Fri Feb 14
+           CRB Aïn Fakroun       v CA Bordj Bou Arréridj  2-0
+           CR Belouizdad         v MC Alger               0-1
+           CS Constantine        v JS Saoura              1-1
+           MC Oran               v JS Kabylie             0-0
+  Sat Feb 15
+           JSM Béjaïa            v ES Sétif               0-2
+           MC El Eulma           v MO Béjaïa              2-0
+           RC Arbaâ              v ASO Chlef              0-0
+           USM Alger             v USM El Harrach         2-1
+
+▪ Matchday 20
+  Sat Feb 22
+           CA Bordj Bou Arréridj v JSM Béjaïa             3-1
+           CS Constantine        v MC Oran                2-1
+           ES Sétif              v ASO Chlef              1-0
+           JS Kabylie            v CR Belouizdad          3-1
+           JS Saoura             v CRB Aïn Fakroun        2-1
+           MC Alger              v USM Alger              0-3
+           MO Béjaïa             v RC Arbaâ               2-0
+           USM El Harrach        v MC El Eulma            2-2
+
+▪ Matchday 21
+  Thu Feb 27
+           RC Arbaâ              v ES Sétif               1-0
+  Fri Feb 28
+           MC El Eulma           v CS Constantine         4-0
+  Sat Mar 1
+           CRB Aïn Fakroun       v MO Béjaïa              2-1
+           ASO Chlef             v MC Alger               0-1
+           CR Belouizdad         v CA Bordj Bou Arréridj  2-0
+           JSM Béjaïa            v JS Kabylie             2-1
+           MC Oran               v USM El Harrach         1-1
+           USM Alger             v JS Saoura              1-0
+
+▪ Matchday 22
+  Wed Mar 5
+           MC Alger              v ES Sétif               1-1
+  Fri Mar 7
+           CS Constantine        v USM Alger              1-2
+  Sat Mar 8
+           CA Bordj Bou Arréridj v RC Arbaâ               1-3
+           JS Kabylie            v ASO Chlef              1-0
+           JS Saoura             v CR Belouizdad          1-0
+           MC El Eulma           v JSM Béjaïa             2-1
+           MO Béjaïa             v MC Oran                1-0
+           USM El Harrach        v CRB Aïn Fakroun        1-0
+
+▪ Matchday 23
+  Sat Mar 15
+           CRB Aïn Fakroun       v CS Constantine         0-2
+           ASO Chlef             v CA Bordj Bou Arréridj  1-0
+           CR Belouizdad         v MO Béjaïa              1-0
+           ES Sétif              v JS Kabylie             0-2
+           MC Oran               v JS Saoura              4-1
+           RC Arbaâ              v MC Alger               0-0
+           USM Alger             v MC El Eulma            2-1
+  Tue Mar 25
+           JSM Béjaïa            v USM El Harrach         1-2
+
+▪ Matchday 24
+  Tue Mar 18
+           CS Constantine        v ES Sétif               2-1
+  Sat Mar 22
+           CA Bordj Bou Arréridj v MC Oran                3-1
+           JS Kabylie            v MC Alger               3-0
+           JS Saoura             v RC Arbaâ               1-1
+           MC El Eulma           v CRB Aïn Fakroun        3-1
+           MO Béjaïa             v JSM Béjaïa             0-1
+           USM Alger             v ASO Chlef              2-0
+           USM El Harrach        v CR Belouizdad          1-0
+
+▪ Matchday 25
+  Fri Apr 25
+           MC Alger              v CA Bordj Bou Arréridj  1-0
+           RC Arbaâ              v JS Kabylie             4-3
+  Sat Apr 26
+           CRB Aïn Fakroun       v USM Alger              0-2
+           ASO Chlef             v USM El Harrach         0-1
+           CR Belouizdad         v CS Constantine         2-1
+           ES Sétif              v MO Béjaïa              3-2
+           JSM Béjaïa            v JS Saoura              1-4
+           MC Oran               v MC El Eulma            1-0
+
+▪ Matchday 26
+  Sat May 3
+           CRB Aïn Fakroun       v JSM Béjaïa             0-1
+           CS Constantine        v RC Arbaâ               1-1
+           JS Saoura             v ES Sétif               0-3
+           MC El Eulma           v CR Belouizdad          1-0
+           MO Béjaïa             v ASO Chlef              0-0
+           USM Alger             v MC Oran                5-2
+  Tue May 6
+           CA Bordj Bou Arréridj v JS Kabylie             0-1
+           USM El Harrach        v MC Alger               1-0
+
+▪ Matchday 27
+  Sat May 10
+           JS Kabylie            v USM El Harrach         2-0
+           ES Sétif              v CA Bordj Bou Arréridj  4-3
+           MC Oran               v CRB Aïn Fakroun        3-1
+           CR Belouizdad         v USM Alger              2-2
+           RC Arbaâ              v MC El Eulma            1-1
+           JSM Béjaïa            v CS Constantine         3-1
+           ASO Chlef             v JS Saoura              1-1
+           MC Alger              v MO Béjaïa              2-2
+
+▪ Matchday 28
+  Tue May 13
+           CRB Aïn Fakroun       v CR Belouizdad          0-2
+           CS Constantine        v ASO Chlef              1-1
+           JS Saoura             v MC Alger               2-0
+           MC El Eulma           v ES Sétif               2-1
+           MC Oran               v JSM Béjaïa             3-1
+           MO Béjaïa             v JS Kabylie             1-1
+           USM Alger             v RC Arbaâ               2-1
+           USM El Harrach        v CA Bordj Bou Arréridj  2-2
+
+▪ Matchday 29
+  Sat May 17
+           ASO Chlef             v MC El Eulma            2-1
+           CA Bordj Bou Arréridj v MO Béjaïa              1-3
+           CR Belouizdad         v MC Oran                2-2
+           JS Kabylie            v JS Saoura              2-0
+           JSM Béjaïa            v USM Alger              1-2
+           MC Alger              v CS Constantine         1-0
+           RC Arbaâ              v CRB Aïn Fakroun        2-1
+  Tue May 20
+           ES Sétif              v USM El Harrach         0-1
+
+▪ Matchday 30
+  Thu May 22
+           USM Alger             v ES Sétif               2-2
+  Sat May 24
+           CRB Aïn Fakroun       v ASO Chlef              1-4
+           CR Belouizdad         v JSM Béjaïa             0-1
+           CS Constantine        v JS Kabylie             0-0
+           JS Saoura             v CA Bordj Bou Arréridj  4-0
+           MC El Eulma           v MC Alger               1-0
+           MC Oran               v RC Arbaâ               2-2
+           MO Béjaïa             v USM El Harrach         2-1
