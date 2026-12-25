@@ -1,0 +1,215 @@
+= Togo | Championnat National 2019/2020
+
+# Date       Sun Oct 06 2019 - Sun Mar 08 2020 (154d)
+# Teams      14
+# Matches    140
+# Source     https://www.rsssf.org/tablest/togo2020.html
+
+
+▪ Matchday 1
+  Sun Oct 6 2019
+           Unisport                         v AC Sèmassi FC                     1-0
+           Sara Sport FC Bafilo             v US Koroki Métété de Tchamba       1-0
+           Gomido FC de Kpalimé             v Ifodjè                            2-0
+           AC Barracuda                     v OTR                               1-2
+           Anges FC de Notsè                v ASC Kara                          1-1
+  Sun Oct 13
+           Gbohloé-su des Lacs              v Maranatha FC de Fiokpo            3-0
+           Association Sportive de la Kozah v Dynamic Togolais FC               0-0
+
+▪ Matchday 2
+  Sat Oct 26
+           AC Sèmassi FC                    v Gbohloé-su des Lacs               1-0
+           Ifodjè                           v AC Barracuda                      0-0
+           Maranatha FC de Fiokpo           v Sara Sport FC Bafilo              1-1
+           Dynamic Togolais FC              v Anges FC de Notsè                 3-1
+           OTR                              v Unisport                          0-1
+           US Koroki Métété de Tchamba      v Association Sportive de la Kozah  1-1
+  Wed Nov 27
+           ASC Kara                         v Gomido FC de Kpalimé              1-0
+
+▪ Matchday 3
+  Sun Nov 3
+           Association Sportive de la Kozah v Maranatha FC de Fiokpo            1-0
+           Sara Sport FC Bafilo             v AC Sèmassi FC                     0-0
+           Unisport                         v Ifodjè                            1-0
+           US Koroki Métété de Tchamba      v Dynamic Togolais FC               0-0
+           Gbohloé-su des Lacs              v OTR                               0-0
+           Gomido FC de Kpalimé             v Anges FC de Notsè                 2-0
+  Wed Dec 11
+           AC Barracuda                     v ASC Kara                          1-1
+
+▪ Matchday 4
+  Sun Nov 10
+           Ifodjè                           v Gbohloé-su des Lacs               1-0
+           ASC Kara                         v Unisport                          2-2
+           Anges FC de Notsè                v AC Barracuda                      2-0
+           AC Sèmassi FC                    v Association Sportive de la Kozah  0-0
+           Maranatha FC de Fiokpo           v US Koroki Métété de Tchamba       0-0
+           Dynamic Togolais FC              v Gomido FC de Kpalimé              1-0
+           OTR                              v Sara Sport FC Bafilo              0-1
+
+▪ Matchday 5
+  Sun Nov 17
+           Sara Sport FC Bafilo             v Ifodjè                            0-0
+           Gbohloé-su des Lacs              v ASC Kara                          2-1
+           Association Sportive de la Kozah v OTR                               0-0
+           Unisport                         v Anges FC de Notsè                 0-0
+           Maranatha FC de Fiokpo           v Dynamic Togolais FC               1-0
+           US Koroki Métété de Tchamba      v AC Sèmassi FC                     0-3 [awarded]
+           AC Barracuda                     v Gomido FC de Kpalimé              3-1
+
+▪ Matchday 6
+  Sun Nov 24
+           Ifodjè                           v Association Sportive de la Kozah  0-1
+           Anges FC de Notsè                v Gbohloé-su des Lacs               0-1
+           ASC Kara                         v Sara Sport FC Bafilo              2-1
+           AC Sèmassi FC                    v Maranatha FC de Fiokpo            0-1
+           Gomido FC de Kpalimé             v Unisport                          0-1
+           Dynamic Togolais FC              v AC Barracuda                      2-2
+           OTR                              v US Koroki Métété de Tchamba       1-0
+
+▪ Matchday 7
+  Sat Nov 30
+           Unisport                         v AC Barracuda                      1-1
+  Sun Dec 1
+           AC Sèmassi FC                    v Dynamic Togolais FC               0-0
+           Association Sportive de la Kozah v ASC Kara                          1-0
+           Sara Sport FC Bafilo             v Anges FC de Notsè                 0-1
+           Gbohloé-su des Lacs              v Gomido FC de Kpalimé              0-0
+           US Koroki Métété de Tchamba      v Ifodjè                            0-3 [awarded]
+           Maranatha FC de Fiokpo           v OTR                               1-0
+
+▪ Matchday 8
+  Sun Dec 8
+           Ifodjè                           v Maranatha FC de Fiokpo            2-1
+           Anges FC de Notsè                v Association Sportive de la Kozah  1-0
+           ASC Kara                         v US Koroki Métété de Tchamba       2-0
+           AC Barracuda                     v Gbohloé-su des Lacs               1-1
+           Gomido FC de Kpalimé             v Sara Sport FC Bafilo              0-1
+           Dynamic Togolais FC              v Unisport                          0-1
+  Wed Dec 18
+           OTR                              v AC Sèmassi FC                     1-0
+
+▪ Matchday 9
+  Sun Dec 15
+           OTR                              v Dynamic Togolais FC               2-1
+           Gbohloé-su des Lacs              v Unisport                          1-0
+           Maranatha FC de Fiokpo           v ASC Kara                          0-4
+           US Koroki Métété de Tchamba      v Anges FC de Notsè                 1-0
+           AC Sèmassi FC                    v Ifodjè                            1-1
+           Sara Sport FC Bafilo             v AC Barracuda                      1-0
+           Association Sportive de la Kozah v Gomido FC de Kpalimé              1-0
+
+▪ Matchday 10
+  Sun Dec 22
+           Dynamic Togolais FC              v Gbohloé-su des Lacs               3-1
+           AC Barracuda                     v Association Sportive de la Kozah  1-2
+           Unisport                         v Sara Sport FC Bafilo              2-0
+           ASC Kara                         v AC Sèmassi FC                     0-0
+           Ifodjè                           v OTR                               0-1
+           Gomido FC de Kpalimé             v US Koroki Métété de Tchamba       1-1
+           Anges FC de Notsè                v Maranatha FC de Fiokpo            0-0
+
+▪ Matchday 11
+  Sun Dec 29
+           AC Sèmassi FC                    v Anges FC de Notsè                 1-1
+           Ifodjè                           v Dynamic Togolais FC               0-0
+           Association Sportive de la Kozah v Unisport                          3-0 [awarded]
+           Maranatha FC de Fiokpo           v Gomido FC de Kpalimé              0-0
+           Sara Sport FC Bafilo             v Gbohloé-su des Lacs               0-0
+           US Koroki Métété de Tchamba      v AC Barracuda                      0-0
+           OTR                              v ASC Kara                          1-0
+
+▪ Matchday 12
+  Sun Jan 5 2020
+           Unisport                         v US Koroki Métété de Tchamba       2-1
+           Anges FC de Notsè                v OTR                               1-0
+           Gbohloé-su des Lacs              v Association Sportive de la Kozah  1-1
+           ASC Kara                         v Ifodjè                            0-0
+           Sara Sport FC Bafilo             v Dynamic Togolais FC               1-2
+           Gomido FC de Kpalimé             v AC Sèmassi FC                     1-0
+           AC Barracuda                     v Maranatha FC de Fiokpo            2-1
+
+▪ Matchday 13
+  Sun Jan 12
+           Association Sportive de la Kozah v Sara Sport FC Bafilo              1-0
+           Maranatha FC de Fiokpo           v Unisport                          1-1
+           US Koroki Métété de Tchamba      v Gbohloé-su des Lacs               1-0
+           Ifodjè                           v Anges FC de Notsè                 0-1
+           Dynamic Togolais FC              v ASC Kara                          3-1
+           OTR                              v Gomido FC de Kpalimé              2-0
+  Wed Jan 15
+           AC Sèmassi FC                    v AC Barracuda                      0-0
+
+▪ Matchday 14
+  Sat Feb 1
+           OTR                              v AC Barracuda                      1-2
+  Sun Feb 2
+           AC Sèmassi FC                    v Unisport                          2-0
+           US Koroki Métété de Tchamba      v Sara Sport FC Bafilo              1-0
+           Ifodjè                           v Gomido FC de Kpalimé              0-1
+           ASC Kara                         v Anges FC de Notsè                 1-0
+           Maranatha FC de Fiokpo           v Gbohloé-su des Lacs               0-2
+           Dynamic Togolais FC              v Association Sportive de la Kozah  0-1
+
+▪ Matchday 15
+  Sun Feb 9
+           Association Sportive de la Kozah v US Koroki Métété de Tchamba       4-1
+           Unisport                         v OTR                               1-0
+           Gomido FC de Kpalimé             v ASC Kara                          1-0
+           Sara Sport FC Bafilo             v Maranatha FC de Fiokpo            2-0
+           Anges FC de Notsè                v Dynamic Togolais FC               0-2
+           AC Barracuda                     v Ifodjè                            0-0
+           Gbohloé-su des Lacs              v AC Sèmassi FC                     2-1
+
+▪ Matchday 16
+  Wed Feb 19
+           Anges FC de Notsè                v Gomido FC de Kpalimé              0-0
+           ASC Kara                         v AC Barracuda                      1-0
+           Dynamic Togolais FC              v US Koroki Métété de Tchamba       3-0
+           Ifodjè                           v Unisport                          4-2
+           Maranatha FC de Fiokpo           v Association Sportive de la Kozah  0-1
+           OTR                              v Gbohloé-su des Lacs               0-0
+           AC Sèmassi FC                    v Sara Sport FC Bafilo              3-3
+
+▪ Matchday 17
+  Wed Feb 26
+           Association Sportive de la Kozah v AC Sèmassi FC                     1-1
+           Gbohloé-su des Lacs              v Ifodjè                            2-1
+           Gomido FC de Kpalimé             v Dynamic Togolais FC               1-0
+           US Koroki Métété de Tchamba      v Maranatha FC de Fiokpo            2-0
+           Sara Sport FC Bafilo             v OTR                               2-1
+           AC Barracuda                     v Anges FC de Notsè                 2-1
+           Unisport                         v ASC Kara                          0-0
+
+▪ Matchday 18
+  Sun Mar 1
+           OTR                              v Association Sportive de la Kozah  2-0
+           Dynamic Togolais FC              v Maranatha FC de Fiokpo            1-0
+           Anges FC de Notsè                v Unisport                          0-0
+           Gomido FC de Kpalimé             v AC Barracuda                      0-0
+           Ifodjè                           v Sara Sport FC Bafilo              1-0
+           AC Sèmassi FC                    v US Koroki Métété de Tchamba       2-1
+           ASC Kara                         v Gbohloé-su des Lacs               3-1
+
+▪ Matchday 19
+  Wed Mar 4
+           Maranatha FC de Fiokpo           v AC Sèmassi FC                     1-1
+           US Koroki Métété de Tchamba      v OTR                               0-0
+           AC Barracuda                     v Dynamic Togolais FC               2-0
+           Association Sportive de la Kozah v Ifodjè                            2-1
+           Sara Sport FC Bafilo             v ASC Kara                          1-0
+           Gbohloé-su des Lacs              v Anges FC de Notsè                 1-1
+           Unisport                         v Gomido FC de Kpalimé              2-1
+
+▪ Matchday 20
+  Sat Mar 7
+           AC Barracuda                     v Unisport                          3-1
+  Sun Mar 8
+           OTR                              v Maranatha FC de Fiokpo            1-1
+           Gomido FC de Kpalimé             v Gbohloé-su des Lacs               1-0
+           ASC Kara                         v Association Sportive de la Kozah  2-1
+           Anges FC de Notsè                v Sara Sport FC Bafilo              1-1
+           Ifodjè                           v US Koroki Métété de Tchamba       1-0
+           Dynamic Togolais FC              v AC Sèmassi FC                     0-3

@@ -1,0 +1,342 @@
+= Togo | Championnat National 2003/2004
+
+# Date       Sat Aug 23 2003 - Wed Jul 28 2004 (340d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablest/togo03.html
+
+
+▪ Matchday 1
+  Sat Aug 23 2003
+           Dynamic Togolais FC                  v Kakadlé                               2-1
+  Sun Aug 24
+           OC Agaza de Lomé                     v Doumbé                                1-0
+           Association Sportive Douanes de Lomé v Ifodjè                                1-1
+           Etoile Filante de Lomé               v Gomido FC de Kpalimé                  0-0
+           Abou Ossé FC                         v Togo Télécom FC                       0-1
+           AC Sèmassi FC                        v AC Merlan                             0-0
+           Maranatha FC de Fiokpo               v AC Barracuda                          1-1
+  Tue Oct 7
+           Association Sportive de la Kozah     v Sara Sport FC Bafilo                  3-0
+
+▪ Matchday 2
+  Sun Aug 31
+           Sara Sport FC Bafilo                 v Dynamic Togolais FC                   0-2
+           AC Barracuda                         v Association Sportive Douanes de Lomé  3-0 [awarded]
+           Doumbé                               v Maranatha FC de Fiokpo                0-1
+           Kakadlé                              v AC Sèmassi FC                         2-1
+           AC Merlan                            v Etoile Filante de Lomé                0-1
+           Togo Télécom FC                      v OC Agaza de Lomé                      0-1
+  Mon Sep 1
+           Ifodjè                               v Association Sportive de la Kozah      1-0
+  Tue Oct 7
+           Gomido FC de Kpalimé                 v Abou Ossé FC                          3-0
+
+▪ Matchday 3
+  Sat Sep 6
+           Togo Télécom FC                      v Doumbé                                2-0
+           Kakadlé                              v Sara Sport FC Bafilo                  1-1
+           AC Merlan                            v Gomido FC de Kpalimé                  2-1
+           Maranatha FC de Fiokpo               v Association Sportive Douanes de Lomé  0-2
+           Etoile Filante de Lomé               v AC Sèmassi FC                         0-0
+           AC Barracuda                         v Ifodjè                                2-1
+           Association Sportive de la Kozah     v Dynamic Togolais FC                   0-3 [awarded]
+  Mon Sep 8
+           Abou Ossé FC                         v OC Agaza de Lomé                      2-2
+
+▪ Matchday 4
+  Sun Sep 14
+           OC Agaza de Lomé                     v Gomido FC de Kpalimé                  0-2
+           Etoile Filante de Lomé               v Kakadlé                               0-0
+           Association Sportive Douanes de Lomé v Doumbé                                0-1
+           AC Sèmassi FC                        v Sara Sport FC Bafilo                  1-0
+           Dynamic Togolais FC                  v Ifodjè                                0-0
+           Abou Ossé FC                         v AC Merlan                             1-2
+           Association Sportive de la Kozah     v AC Barracuda                          1-0
+           Maranatha FC de Fiokpo               v Togo Télécom FC                       1-0
+
+▪ Matchday 5
+  Sun Sep 21
+           AC Barracuda                         v Dynamic Togolais FC                   2-0
+           AC Merlan                            v OC Agaza de Lomé                      1-1
+           Gomido FC de Kpalimé                 v Maranatha FC de Fiokpo                0-3
+           Ifodjè                               v AC Sèmassi FC                         1-2
+           Association Sportive Douanes de Lomé v Togo Télécom FC                       3-0
+           Kakadlé                              v Abou Ossé FC                          2-1
+           Doumbé                               v Association Sportive de la Kozah      0-0
+           Sara Sport FC Bafilo                 v Etoile Filante de Lomé                1-2
+           Association Sportive Douanes de Lomé v Abou Ossé FC                          2-0
+           Etoile Filante de Lomé               v Association Sportive de la Kozah      3-1
+           Maranatha FC de Fiokpo               v OC Agaza de Lomé                      1-0
+           Togo Télécom FC                      v Ifodjè                                0-2
+           Sara Sport FC Bafilo                 v Gomido FC de Kpalimé                  0-2
+           Doumbé                               v AC Barracuda                          0-1
+           AC Sèmassi FC                        v Dynamic Togolais FC                   1-1
+           Kakadlé                              v AC Merlan                             0-0
+           OC Agaza de Lomé                     v Kakadlé                               1-2
+           Association Sportive Douanes de Lomé v Gomido FC de Kpalimé                  2-0
+           Etoile Filante de Lomé               v Ifodjè                                5-1
+           Dynamic Togolais FC                  v Doumbé                                2-0
+           Maranatha FC de Fiokpo               v AC Merlan                             1-1
+           Association Sportive de la Kozah     v Togo Télécom FC                       1-1
+           Abou Ossé FC                         v Sara Sport FC Bafilo                  3-2
+           AC Sèmassi FC                        v AC Barracuda                          2-0
+
+▪ Matchday 8
+  Sun Oct 12
+           Association Sportive Douanes de Lomé v AC Merlan                             2-1
+           Dynamic Togolais FC                  v Togo Télécom FC                       2-1
+           Maranatha FC de Fiokpo               v Kakadlé                               2-1
+           Sara Sport FC Bafilo                 v OC Agaza de Lomé                      1-1
+           AC Barracuda                         v Etoile Filante de Lomé                0-0
+           Doumbé                               v AC Sèmassi FC                         0-0
+           Ifodjè                               v Abou Ossé FC                          2-0
+           Gomido FC de Kpalimé                 v Association Sportive de la Kozah      0-1
+
+▪ Matchday 9
+  Sun Oct 19
+           Abou Ossé FC                         v Maranatha FC de Fiokpo                0-2
+           Dynamic Togolais FC                  v Etoile Filante de Lomé                2-2
+           AC Barracuda                         v Togo Télécom FC                       1-0
+           Association Sportive de la Kozah     v AC Sèmassi FC                         1-0
+           Gomido FC de Kpalimé                 v Kakadlé                               2-0
+           AC Merlan                            v Sara Sport FC Bafilo                  3-0
+           OC Agaza de Lomé                     v Association Sportive Douanes de Lomé  1-1
+           Ifodjè                               v Doumbé                                0-0
+
+▪ Matchday 10
+  Sun Oct 26
+           OC Agaza de Lomé                     v Ifodjè                                3-0
+           Association Sportive Douanes de Lomé v Kakadlé                               2-0
+           Etoile Filante de Lomé               v Doumbé                                4-1
+           Dynamic Togolais FC                  v Gomido FC de Kpalimé                  1-0
+           Association Sportive de la Kozah     v AC Merlan                             4-1
+           Togo Télécom FC                      v AC Sèmassi FC                         0-0
+           AC Barracuda                         v Abou Ossé FC                          2-1
+           Maranatha FC de Fiokpo               v Sara Sport FC Bafilo                  3-0 [awarded]
+
+▪ Matchday 11
+  Sun Nov 2
+           Sara Sport FC Bafilo                 v Association Sportive Douanes de Lomé  0-0
+           Kakadlé                              v Association Sportive de la Kozah      2-1
+           Ifodjè                               v Maranatha FC de Fiokpo                0-2
+           Doumbé                               v Abou Ossé FC                          0-1
+           Etoile Filante de Lomé               v Togo Télécom FC                       1-1
+           OC Agaza de Lomé                     v AC Barracuda                          2-1
+           Dynamic Togolais FC                  v AC Merlan                             2-0
+           Gomido FC de Kpalimé                 v AC Sèmassi FC                         1-0
+
+▪ Matchday 12
+  Sun Nov 9
+           Maranatha FC de Fiokpo               v AC Sèmassi FC                         0-1
+           AC Barracuda                         v Gomido FC de Kpalimé                  1-1
+           Dynamic Togolais FC                  v OC Agaza de Lomé                      2-1
+           Sara Sport FC Bafilo                 v Togo Télécom FC                       1-1
+           Kakadlé                              v Doumbé                                3-0
+           AC Merlan                            v Ifodjè                                1-2
+           Association Sportive Douanes de Lomé v Etoile Filante de Lomé                1-0
+           Association Sportive de la Kozah     v Abou Ossé FC                          3-0 [awarded]
+           Association Sportive Douanes de Lomé v AC Sèmassi FC                         0-0
+           Abou Ossé FC                         v Etoile Filante de Lomé                3-0
+           AC Barracuda                         v Sara Sport FC Bafilo                  1-1
+           Togo Télécom FC                      v Kakadlé                               1-1
+           OC Agaza de Lomé                     v Association Sportive de la Kozah      1-2
+           Ifodjè                               v Gomido FC de Kpalimé                  1-2
+           Doumbé                               v AC Merlan                             0-0
+           Maranatha FC de Fiokpo               v Dynamic Togolais FC                   1-2
+
+▪ Matchday 14
+  Sun Nov 30
+           Dynamic Togolais FC                  v Abou Ossé FC                          3-1
+           Etoile Filante de Lomé               v Maranatha FC de Fiokpo                1-0
+           AC Merlan                            v AC Barracuda                          1-1
+           Gomido FC de Kpalimé                 v Togo Télécom FC                       2-1
+           Sara Sport FC Bafilo                 v Doumbé                                2-1
+           Association Sportive de la Kozah     v Association Sportive Douanes de Lomé  0-0
+           Kakadlé                              v Ifodjè                                3-0
+           AC Sèmassi FC                        v OC Agaza de Lomé                      2-1
+
+▪ Matchday 15
+  Sat Dec 6
+           Togo Télécom FC                      v AC Merlan                             0-0
+           AC Barracuda                         v Kakadlé                               2-0
+  Sun Dec 7
+           Association Sportive Douanes de Lomé v Dynamic Togolais FC                   0-0
+           Maranatha FC de Fiokpo               v Association Sportive de la Kozah      0-0
+           OC Agaza de Lomé                     v Etoile Filante de Lomé                2-3
+           Ifodjè                               v Sara Sport FC Bafilo                  0-3
+           Doumbé                               v Gomido FC de Kpalimé                  2-0
+           Abou Ossé FC                         v AC Sèmassi FC                         1-0
+
+▪ Matchday 16
+  Wed Jan 28 2004
+           Kakadlé                              v Dynamic Togolais FC                   1-1
+           Doumbé                               v OC Agaza de Lomé                      1-1
+           Ifodjè                               v Association Sportive Douanes de Lomé  1-1
+           Gomido FC de Kpalimé                 v Etoile Filante de Lomé                1-1
+           Togo Télécom FC                      v Abou Ossé FC                          5-1
+           AC Merlan                            v AC Sèmassi FC                         0-0
+           AC Barracuda                         v Maranatha FC de Fiokpo                0-0
+           Sara Sport FC Bafilo                 v Association Sportive de la Kozah      0-1
+
+▪ Matchday 17
+  Sun Feb 1
+           Association Sportive Douanes de Lomé v AC Barracuda                          2-1
+           Maranatha FC de Fiokpo               v Doumbé                                1-0
+           AC Sèmassi FC                        v Kakadlé                               1-0
+           Etoile Filante de Lomé               v AC Merlan                             1-1
+           OC Agaza de Lomé                     v Togo Télécom FC                       1-0
+           Association Sportive de la Kozah     v Ifodjè                                1-0
+           Abou Ossé FC                         v Gomido FC de Kpalimé                  2-0
+  Wed Mar 31
+           Dynamic Togolais FC                  v Sara Sport FC Bafilo                  3-1
+
+▪ Matchday 18
+  Thu Feb 5
+           Doumbé                               v Togo Télécom FC                       2-0
+           Sara Sport FC Bafilo                 v Kakadlé                               0-1
+           Gomido FC de Kpalimé                 v AC Merlan                             1-1
+           Association Sportive Douanes de Lomé v Maranatha FC de Fiokpo                0-1
+           AC Sèmassi FC                        v Etoile Filante de Lomé                1-0
+           Ifodjè                               v AC Barracuda                          0-1
+           Dynamic Togolais FC                  v Association Sportive de la Kozah      1-0
+           OC Agaza de Lomé                     v Abou Ossé FC                          3-1
+
+▪ Matchday 19
+  Sun Feb 8
+           Gomido FC de Kpalimé                 v OC Agaza de Lomé                      0-2
+           Kakadlé                              v Etoile Filante de Lomé                1-0
+           Doumbé                               v Association Sportive Douanes de Lomé  1-1
+           Sara Sport FC Bafilo                 v AC Sèmassi FC                         1-1
+           Ifodjè                               v Dynamic Togolais FC                   1-0
+           AC Merlan                            v Abou Ossé FC                          1-1
+           AC Barracuda                         v Association Sportive de la Kozah      1-0
+           Togo Télécom FC                      v Maranatha FC de Fiokpo                2-0
+
+▪ Matchday 20
+  Sun Jan 18
+           Dynamic Togolais FC                  v AC Barracuda                          1-2
+           OC Agaza de Lomé                     v AC Merlan                             1-1
+           Maranatha FC de Fiokpo               v Gomido FC de Kpalimé                  3-0 [awarded]
+           AC Sèmassi FC                        v Ifodjè                                1-1
+           Togo Télécom FC                      v Association Sportive Douanes de Lomé  1-1
+           Abou Ossé FC                         v Kakadlé                               0-1
+           Association Sportive de la Kozah     v Doumbé                                2-0
+           Etoile Filante de Lomé               v Sara Sport FC Bafilo                  1-0
+
+▪ Matchday 21
+  Sun Feb 22
+           Abou Ossé FC                         v Association Sportive Douanes de Lomé  0-1
+           Association Sportive de la Kozah     v Etoile Filante de Lomé                0-1
+           OC Agaza de Lomé                     v Maranatha FC de Fiokpo                0-1
+           Ifodjè                               v Togo Télécom FC                       0-1
+           Gomido FC de Kpalimé                 v Sara Sport FC Bafilo                  3-0
+           AC Barracuda                         v Doumbé                                1-0
+           Dynamic Togolais FC                  v AC Sèmassi FC                         0-0
+           AC Merlan                            v Kakadlé                               2-0
+
+▪ Matchday 22
+  Sun Feb 29
+           Kakadlé                              v OC Agaza de Lomé                      2-1
+           Gomido FC de Kpalimé                 v Association Sportive Douanes de Lomé  2-0
+           Ifodjè                               v Etoile Filante de Lomé                0-1
+           AC Merlan                            v Maranatha FC de Fiokpo                1-1
+           Togo Télécom FC                      v Association Sportive de la Kozah      1-4
+           Sara Sport FC Bafilo                 v Abou Ossé FC                          1-0
+           AC Barracuda                         v AC Sèmassi FC                         0-1
+  Thu Apr 8
+           Doumbé                               v Dynamic Togolais FC                   0-0
+
+▪ Matchday 23
+  Sun Mar 14
+           Kakadlé                              v Maranatha FC de Fiokpo                2-1
+           OC Agaza de Lomé                     v Sara Sport FC Bafilo                  2-0
+           Etoile Filante de Lomé               v AC Barracuda                          3-1
+           AC Sèmassi FC                        v Doumbé                                2-1
+           Abou Ossé FC                         v Ifodjè                                2-0
+           Association Sportive de la Kozah     v Gomido FC de Kpalimé                  1-0
+  Wed Apr 14
+           AC Merlan                            v Association Sportive Douanes de Lomé  3-2
+           Togo Télécom FC                      v Dynamic Togolais FC                   1-2
+
+▪ Matchday 24
+  Sun Mar 28
+           Maranatha FC de Fiokpo               v Abou Ossé FC                          4-0
+           Togo Télécom FC                      v AC Barracuda                          0-1
+           AC Sèmassi FC                        v Association Sportive de la Kozah      2-1
+           Kakadlé                              v Gomido FC de Kpalimé                  1-0
+           Sara Sport FC Bafilo                 v AC Merlan                             0-1
+           Association Sportive Douanes de Lomé v OC Agaza de Lomé                      2-1
+           Doumbé                               v Ifodjè                                1-0
+           Etoile Filante de Lomé               v Dynamic Togolais FC                   0-3 [awarded]
+
+▪ Matchday 25
+  Sun Apr 4
+           Ifodjè                               v OC Agaza de Lomé                      0-1
+           Gomido FC de Kpalimé                 v Dynamic Togolais FC                   1-0
+           AC Merlan                            v Association Sportive de la Kozah      0-1
+           AC Sèmassi FC                        v Togo Télécom FC                       1-1
+           Abou Ossé FC                         v AC Barracuda                          0-0
+           Sara Sport FC Bafilo                 v Maranatha FC de Fiokpo                0-0
+  Wed Apr 28
+           Kakadlé                              v Association Sportive Douanes de Lomé  0-1
+           Doumbé                               v Etoile Filante de Lomé                3-0 [awarded]
+
+▪ Matchday 26
+  Sun Apr 11
+           Association Sportive de la Kozah     v Kakadlé                               0-0
+           Maranatha FC de Fiokpo               v Ifodjè                                0-0
+           AC Barracuda                         v OC Agaza de Lomé                      1-1
+           AC Merlan                            v Dynamic Togolais FC                   1-0
+           AC Sèmassi FC                        v Gomido FC de Kpalimé                  1-0
+           Abou Ossé FC                         v Doumbé                                0-0
+           Togo Télécom FC                      v Etoile Filante de Lomé                3-0 [awarded]
+  Wed May 12
+           Association Sportive Douanes de Lomé v Sara Sport FC Bafilo                  0-1
+
+▪ Matchday 27
+  Sat Apr 24
+           AC Sèmassi FC                        v Maranatha FC de Fiokpo                0-3 [awarded]
+           Gomido FC de Kpalimé                 v AC Barracuda                          3-2
+           OC Agaza de Lomé                     v Dynamic Togolais FC                   1-2
+           Togo Télécom FC                      v Sara Sport FC Bafilo                  1-1
+           Doumbé                               v Kakadlé                               2-1
+           Ifodjè                               v AC Merlan                             0-1
+           Abou Ossé FC                         v Association Sportive de la Kozah      2-0
+           Etoile Filante de Lomé               v Association Sportive Douanes de Lomé  0-3 [awarded]
+
+▪ Matchday 28
+  Sun May 2
+           Etoile Filante de Lomé               v Abou Ossé FC                          0-3 [awarded]
+           Sara Sport FC Bafilo                 v AC Barracuda                          1-1
+           Association Sportive de la Kozah     v OC Agaza de Lomé                      2-1
+           Gomido FC de Kpalimé                 v Ifodjè                                1-0
+           AC Merlan                            v Doumbé                                1-1
+           Dynamic Togolais FC                  v Maranatha FC de Fiokpo                0-0
+  Wed May 5
+           AC Sèmassi FC                        v Association Sportive Douanes de Lomé  1-1
+           Kakadlé                              v Togo Télécom FC                       3-0
+
+▪ Matchday 29
+  Wed Jul 21
+           Abou Ossé FC                         v Dynamic Togolais FC                   0-2
+           Maranatha FC de Fiokpo               v Etoile Filante de Lomé                3-0 [awarded]
+           AC Barracuda                         v AC Merlan                             0-0
+           Togo Télécom FC                      v Gomido FC de Kpalimé                  0-1
+           Association Sportive Douanes de Lomé v Association Sportive de la Kozah      0-0
+           OC Agaza de Lomé                     v AC Sèmassi FC                         2-1
+  Thu Jul 22
+           Doumbé                               v Sara Sport FC Bafilo                  1-0
+  Sat Jul 24
+           Ifodjè                               v Kakadlé                               0-2
+
+▪ Matchday 30
+  Wed Jul 28
+           AC Merlan                            v Togo Télécom FC                       1-2
+           Kakadlé                              v AC Barracuda                          3-1
+           Dynamic Togolais FC                  v Association Sportive Douanes de Lomé  1-0
+           Association Sportive de la Kozah     v Maranatha FC de Fiokpo                1-1
+           Etoile Filante de Lomé               v OC Agaza de Lomé                      0-3 [awarded]
+           Sara Sport FC Bafilo                 v Ifodjè                                1-1
+           Gomido FC de Kpalimé                 v Doumbé                                0-0
+           AC Sèmassi FC                        v Abou Ossé FC                          2-1

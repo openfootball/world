@@ -1,0 +1,219 @@
+= Togo | Championnat National 2014
+
+# Date       Sat May 03 2014 - Sun Nov 02 2014 (183d)
+# Teams      12
+# Matches    132
+# Source     https://www.rsssf.org/tablest/togo2014.html
+# Left out   Maranatha FC de Fiokpo v Gbikinti FC  2014-05-10 (abandoned)
+# Left out   OC Agaza de Lomé v Dynamic Togolais FC  2014-06-01 (abandoned)
+
+
+▪ Matchday 1
+  Sat May 3 2014
+           Anges FC de Notsè                    v Maranatha FC de Fiokpo                1-0
+  Sun May 4
+           Association Sportive Douanes de Lomé v AC Barracuda                          1-0
+           OC Agaza de Lomé                     v Gomido FC de Kpalimé                  5-1
+           Unisport                             v AC Sèmassi FC                         0-1
+           Gbikinti FC                          v Dynamic Togolais FC                   1-0
+           Foadan FC de Dapaong                 v Association Sportive de la Kozah      1-0
+
+▪ Matchday 2
+  Sat May 10
+           Association Sportive de la Kozah     v Dynamic Togolais FC                   2-0
+           AC Barracuda                         v Anges FC de Notsè                     0-1
+           AC Sèmassi FC                        v Association Sportive Douanes de Lomé  1-0
+           Gomido FC de Kpalimé                 v Unisport                              4-1
+           Foadan FC de Dapaong                 v OC Agaza de Lomé                      1-0
+  Sun Jun 15
+           Maranatha FC de Fiokpo               v Gbikinti FC                           3-1
+
+▪ Matchday 3
+  Wed May 14
+           Dynamic Togolais FC                  v Maranatha FC de Fiokpo                1-3
+           Association Sportive de la Kozah     v OC Agaza de Lomé                      2-0
+           Association Sportive Douanes de Lomé v Gomido FC de Kpalimé                  5-1
+           Anges FC de Notsè                    v AC Sèmassi FC                         0-0
+           Unisport                             v Foadan FC de Dapaong                  0-0
+           Gbikinti FC                          v AC Barracuda                          0-1
+
+▪ Matchday 4
+  Sun May 18
+           Maranatha FC de Fiokpo               v Association Sportive de la Kozah      1-0
+           Gomido FC de Kpalimé                 v Anges FC de Notsè                     1-1
+           AC Barracuda                         v Dynamic Togolais FC                   2-1
+           Foadan FC de Dapaong                 v Association Sportive Douanes de Lomé  2-1
+           AC Sèmassi FC                        v Gbikinti FC                           3-0
+           OC Agaza de Lomé                     v Unisport                              0-1
+
+▪ Matchday 5
+  Wed May 21
+           Dynamic Togolais FC                  v AC Sèmassi FC                         1-1
+           Association Sportive Douanes de Lomé v OC Agaza de Lomé                      1-2
+           Maranatha FC de Fiokpo               v AC Barracuda                          2-3
+           Gbikinti FC                          v Gomido FC de Kpalimé                  2-0
+           Anges FC de Notsè                    v Foadan FC de Dapaong                  1-0
+           Unisport                             v Association Sportive de la Kozah      0-0
+
+▪ Matchday 6
+  Sat May 24
+           Unisport                             v Association Sportive Douanes de Lomé  0-0
+  Sun May 25
+           AC Sèmassi FC                        v Maranatha FC de Fiokpo                5-0
+           OC Agaza de Lomé                     v Anges FC de Notsè                     0-0
+           Gomido FC de Kpalimé                 v Dynamic Togolais FC                   1-1
+           Association Sportive de la Kozah     v AC Barracuda                          1-1
+           Foadan FC de Dapaong                 v Gbikinti FC                           2-2
+
+▪ Matchday 7
+  Wed May 28
+           Dynamic Togolais FC                  v Foadan FC de Dapaong                  0-0
+           Gomido FC de Kpalimé                 v Maranatha FC de Fiokpo                0-0
+           Association Sportive de la Kozah     v Association Sportive Douanes de Lomé  1-0
+           Anges FC de Notsè                    v Unisport                              1-1
+           AC Barracuda                         v AC Sèmassi FC                         0-0
+           Gbikinti FC                          v OC Agaza de Lomé                      1-1
+
+▪ Matchday 8
+  Sat May 31
+           AC Sèmassi FC                        v Association Sportive de la Kozah      0-1
+  Sun Jun 1
+           Foadan FC de Dapaong                 v Maranatha FC de Fiokpo                2-0
+           Gomido FC de Kpalimé                 v AC Barracuda                          0-1
+           Association Sportive Douanes de Lomé v Anges FC de Notsè                     1-2
+           Unisport                             v Gbikinti FC                           2-1
+  Mon Jun 2
+           OC Agaza de Lomé                     v Dynamic Togolais FC                   0-0
+
+▪ Matchday 9
+  Wed Jun 4
+           AC Sèmassi FC                        v Gomido FC de Kpalimé                  1-0
+           Gbikinti FC                          v Association Sportive Douanes de Lomé  0-1
+           Anges FC de Notsè                    v Association Sportive de la Kozah      1-0
+  Thu Jun 5
+           Maranatha FC de Fiokpo               v OC Agaza de Lomé                      2-0
+           Dynamic Togolais FC                  v Unisport                              1-0
+  Sun Jun 15
+           AC Barracuda                         v Foadan FC de Dapaong                  0-0
+
+▪ Matchday 10
+  Sun Jun 8
+           Foadan FC de Dapaong                 v AC Sèmassi FC                         1-1
+           Association Sportive Douanes de Lomé v Dynamic Togolais FC                   1-2
+           Unisport                             v Maranatha FC de Fiokpo                0-0
+           OC Agaza de Lomé                     v AC Barracuda                          1-0
+           Anges FC de Notsè                    v Gbikinti FC                           0-0
+  Mon Jun 9
+           Association Sportive de la Kozah     v Gomido FC de Kpalimé                  1-0
+
+▪ Matchday 11
+  Wed Jun 11
+           AC Sèmassi FC                        v OC Agaza de Lomé                      0-0
+           Dynamic Togolais FC                  v Anges FC de Notsè                     0-1
+           Maranatha FC de Fiokpo               v Association Sportive Douanes de Lomé  1-0
+           AC Barracuda                         v Unisport                              2-1
+  Thu Jun 12
+           Gomido FC de Kpalimé                 v Foadan FC de Dapaong                  1-1
+           Gbikinti FC                          v Association Sportive de la Kozah      2-0
+
+▪ Matchday 12
+  Sun Sep 7
+           Maranatha FC de Fiokpo               v Anges FC de Notsè                     0-1
+           AC Barracuda                         v Association Sportive Douanes de Lomé  1-0
+           Gomido FC de Kpalimé                 v OC Agaza de Lomé                      2-1
+           AC Sèmassi FC                        v Unisport                              0-0
+           Association Sportive de la Kozah     v Foadan FC de Dapaong                  2-0
+  Sun Sep 14
+           Dynamic Togolais FC                  v Gbikinti FC                           3-0
+
+▪ Matchday 13
+  Sat Jul 19
+           OC Agaza de Lomé                     v Foadan FC de Dapaong                  1-0
+           Dynamic Togolais FC                  v Association Sportive de la Kozah      3-1
+           Association Sportive Douanes de Lomé v AC Sèmassi FC                         1-1
+           Anges FC de Notsè                    v AC Barracuda                          0-1
+           Unisport                             v Gomido FC de Kpalimé                  0-1
+           Gbikinti FC                          v Maranatha FC de Fiokpo                3-1
+
+▪ Matchday 14
+  Sat Jul 26
+           Gomido FC de Kpalimé                 v Association Sportive Douanes de Lomé  2-1
+           AC Sèmassi FC                        v Anges FC de Notsè                     0-0
+           OC Agaza de Lomé                     v Association Sportive de la Kozah      1-0
+           Maranatha FC de Fiokpo               v Dynamic Togolais FC                   1-0
+           AC Barracuda                         v Gbikinti FC                           1-0
+           Foadan FC de Dapaong                 v Unisport                              0-3 [awarded]
+
+▪ Matchday 15
+  Sun Aug 3
+           Unisport                             v OC Agaza de Lomé                      1-0
+           Association Sportive de la Kozah     v Maranatha FC de Fiokpo                1-1
+           Dynamic Togolais FC                  v AC Barracuda                          0-1
+           Anges FC de Notsè                    v Gomido FC de Kpalimé                  3-0 [awarded]
+           Association Sportive Douanes de Lomé v Foadan FC de Dapaong                  0-1
+           Gbikinti FC                          v AC Sèmassi FC                         2-3
+
+▪ Matchday 16
+  Sat Aug 9
+           AC Barracuda                         v Maranatha FC de Fiokpo                1-0
+  Sun Aug 10
+           Association Sportive de la Kozah     v Unisport                              0-0
+           OC Agaza de Lomé                     v Association Sportive Douanes de Lomé  1-1
+           AC Sèmassi FC                        v Dynamic Togolais FC                   1-0
+           Foadan FC de Dapaong                 v Anges FC de Notsè                     2-1
+           Gomido FC de Kpalimé                 v Gbikinti FC                           4-2
+
+▪ Matchday 17
+  Sun Sep 21
+           Association Sportive Douanes de Lomé v Unisport                              3-0
+           Maranatha FC de Fiokpo               v AC Sèmassi FC                         1-3
+           Anges FC de Notsè                    v OC Agaza de Lomé                      0-0
+           Dynamic Togolais FC                  v Gomido FC de Kpalimé                  3-1
+           AC Barracuda                         v Association Sportive de la Kozah      1-1
+           Gbikinti FC                          v Foadan FC de Dapaong                  3-1
+
+▪ Matchday 18
+  Sat Aug 16
+           Unisport                             v Anges FC de Notsè                     1-2
+  Sun Aug 17
+           OC Agaza de Lomé                     v Gbikinti FC                           1-0
+           Foadan FC de Dapaong                 v Dynamic Togolais FC                   1-2
+           Gomido FC de Kpalimé                 v Maranatha FC de Fiokpo                2-1
+           AC Sèmassi FC                        v AC Barracuda                          1-0
+           Association Sportive Douanes de Lomé v Association Sportive de la Kozah      2-0
+
+▪ Matchday 19
+  Sun Aug 24
+           Anges FC de Notsè                    v Association Sportive Douanes de Lomé  1-0
+           Association Sportive de la Kozah     v AC Sèmassi FC                         0-1
+           AC Barracuda                         v Gomido FC de Kpalimé                  0-0
+           Gbikinti FC                          v Unisport                              0-0
+           Dynamic Togolais FC                  v OC Agaza de Lomé                      2-2
+           Maranatha FC de Fiokpo               v Foadan FC de Dapaong                  1-0
+
+▪ Matchday 20
+  Sat Aug 30
+           Gomido FC de Kpalimé                 v AC Sèmassi FC                         0-0
+           Association Sportive Douanes de Lomé v Gbikinti FC                           0-3
+           Association Sportive de la Kozah     v Anges FC de Notsè                     2-0
+           OC Agaza de Lomé                     v Maranatha FC de Fiokpo                0-1
+           Unisport                             v Dynamic Togolais FC                   0-0
+           Foadan FC de Dapaong                 v AC Barracuda                          0-0
+
+▪ Matchday 21
+  Sun Oct 5
+           AC Sèmassi FC                        v Foadan FC de Dapaong                  0-3 [awarded]
+           Dynamic Togolais FC                  v Association Sportive Douanes de Lomé  4-1
+           Maranatha FC de Fiokpo               v Unisport                              0-2
+           AC Barracuda                         v OC Agaza de Lomé                      1-1
+           Gbikinti FC                          v Anges FC de Notsè                     1-0
+           Gomido FC de Kpalimé                 v Association Sportive de la Kozah      0-0
+
+▪ Matchday 22
+  Sun Nov 2
+           OC Agaza de Lomé                     v AC Sèmassi FC                         0-1
+           Anges FC de Notsè                    v Dynamic Togolais FC                   0-3 [awarded]
+           Association Sportive Douanes de Lomé v Maranatha FC de Fiokpo                0-3 [awarded]
+           Unisport                             v AC Barracuda                          1-0
+           Foadan FC de Dapaong                 v Gomido FC de Kpalimé                  3-0 [awarded]
+           Association Sportive de la Kozah     v Gbikinti FC                           0-3 [awarded]
