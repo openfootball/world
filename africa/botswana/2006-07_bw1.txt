@@ -1,0 +1,395 @@
+= Botswana | Premier League 2006/2007
+
+# Date       Sat Sep 16 2006 - Sun Jun 10 2007 (267d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesb/bots07.html
+# Left out   Nico United v Comets FC  2006-11-18 (abandoned)
+# Left out   ECCO City Greens v Centre Chiefs  2006-12-02 (abandoned)
+# Left out   Extension Gunners v Uniao Flamengo Santos  2006-12-17 (cancelled)
+# Left out   Gaborone United v Satmos  2007-01-27 (cancelled)
+
+
+▪ Matchday 1
+  Sat Sep 16 2006
+           Extension Gunners         v Centre Chiefs              0-2
+           ECCO City Greens          v Notwane FC                 3-2
+           Prisons XI                v TASC                       0-0
+           Nico United               v Uniao Flamengo Santos      2-2
+           Police XI                 v Gaborone United            2-2
+           Comets FC                 v Township Rollers           1-1
+  Sun Sep 17
+           Botswana Meat Commission  v Botswana Defence Force XI  0-1
+           Satmos                    v TAFIC                      1-1
+
+▪ Matchday 2
+  Sat Sep 23
+           TASC                      v Satmos                     2-1
+           Notwane FC                v Comets FC                  3-1
+           Botswana Defence Force XI v ECCO City Greens           2-2
+  Sun Sep 24
+           Uniao Flamengo Santos     v Police XI                  1-1
+           TAFIC                     v Nico United                0-3
+           Centre Chiefs             v Prisons XI                 0-0
+           Gaborone United           v Botswana Meat Commission   0-0
+  Wed Nov 29
+           Township Rollers          v Extension Gunners          4-1
+
+▪ Matchday 3
+  Sun Oct 1
+           Prisons XI                v Township Rollers           0-2
+           Satmos                    v Centre Chiefs              2-4
+           TAFIC                     v Police XI                  0-0
+           Botswana Meat Commission  v ECCO City Greens           2-3
+           Gaborone United           v Uniao Flamengo Santos      1-1
+  Mon Oct 2
+           TASC                      v Nico United                1-0
+           Extension Gunners         v Notwane FC                 0-0
+           Comets FC                 v Botswana Defence Force XI  1-2
+
+▪ Matchday 4
+  Sun Oct 8
+           Police XI                 v Prisons XI                 3-1
+           TASC                      v Extension Gunners          1-2
+           ECCO City Greens          v TAFIC                      1-3
+           Township Rollers          v Satmos                     1-1
+  Wed Dec 13
+           Notwane FC                v Gaborone United            0-1
+
+▪ Matchday 5
+  Sat Oct 14
+           Botswana Meat Commission  v Extension Gunners          0-0
+           Satmos                    v Notwane FC                 1-2
+           ECCO City Greens          v Comets FC                  2-0
+           Police XI                 v TASC                       2-1
+           Uniao Flamengo Santos     v TAFIC                      0-2
+           Centre Chiefs             v Nico United                5-1
+  Sun Oct 15
+           Township Rollers          v Botswana Defence Force XI  0-1
+
+▪ Matchday 6
+  Sat Oct 21
+           Township Rollers          v Police XI                  1-2
+           Notwane FC                v Nico United                0-0
+           Botswana Meat Commission  v Prisons XI                 1-1
+           ECCO City Greens          v Extension Gunners          1-0
+  Sun Oct 22
+           TASC                      v TAFIC                      0-1
+           Comets FC                 v Gaborone United            2-2
+           Centre Chiefs             v Uniao Flamengo Santos      1-3
+           Botswana Defence Force XI v Satmos                     1-1
+
+▪ Matchday 7
+  Sat Oct 28
+           Satmos                    v Botswana Meat Commission   1-2
+           Prisons XI                v ECCO City Greens           0-2
+           Extension Gunners         v Comets FC                  0-0
+           TAFIC                     v Centre Chiefs              0-1
+           Gaborone United           v Township Rollers           1-3
+           Uniao Flamengo Santos     v TASC                       0-1
+  Sun Oct 29
+           Nico United               v Botswana Defence Force XI  2-0
+           Police XI                 v Notwane FC                 0-0
+
+▪ Matchday 8
+  Sat Nov 4
+           Botswana Meat Commission  v Nico United                1-0
+           Botswana Defence Force XI v Police XI                  2-1
+           TASC                      v Centre Chiefs              1-2
+           Township Rollers          v TAFIC                      4-2
+  Sun Nov 5
+           Gaborone United           v Extension Gunners          0-1
+           Comets FC                 v Prisons XI                 0-1
+           ECCO City Greens          v Satmos                     1-0
+           Notwane FC                v Uniao Flamengo Santos      6-2
+
+▪ Matchday 9
+  Sat Nov 11
+           Satmos                    v Comets FC                  1-1
+           Prisons XI                v Extension Gunners          2-3
+           Uniao Flamengo Santos     v Botswana Defence Force XI  1-2
+           TASC                      v Township Rollers           0-2
+           Police XI                 v Botswana Meat Commission   0-2
+  Sun Nov 12
+           Nico United               v ECCO City Greens           1-4
+           TAFIC                     v Notwane FC                 1-6
+           Centre Chiefs             v Gaborone United            2-1
+
+▪ Matchday 10
+  Sat Nov 18
+           Police XI                 v ECCO City Greens           2-5
+           Notwane FC                v TASC                       5-2
+           Extension Gunners         v Satmos                     2-1
+           Botswana Defence Force XI v TAFIC                      1-2
+  Sun Nov 19
+           Prisons XI                v Gaborone United            0-1
+           Botswana Meat Commission  v Uniao Flamengo Santos      1-0
+           Township Rollers          v Centre Chiefs              2-3
+  Sun Jan 28 2007
+           Nico United               v Comets FC                  0-0
+
+▪ Matchday 11
+  Sat Nov 25 2006
+           Satmos                    v Prisons XI                 1-1
+           Uniao Flamengo Santos     v Township Rollers           0-0
+           TAFIC                     v Botswana Meat Commission   0-0
+           Centre Chiefs             v Notwane FC                 2-0
+           Extension Gunners         v Nico United                2-2
+  Sun Nov 26
+           Comets FC                 v Police XI                  1-1
+           TASC                      v ECCO City Greens           1-2
+           Gaborone United           v Botswana Defence Force XI  0-1
+
+▪ Matchday 12
+  Sat Dec 2
+           Comets FC                 v TASC                       2-1
+           Satmos                    v Uniao Flamengo Santos      2-1
+           Prisons XI                v Nico United                2-2
+           Police XI                 v Extension Gunners          0-0
+  Sun Dec 3
+           Botswana Defence Force XI v Notwane FC                 0-0
+           Township Rollers          v Botswana Meat Commission   0-1
+           TAFIC                     v Gaborone United            0-0
+  Sat Jan 27 2007
+           ECCO City Greens          v Centre Chiefs              3-2
+
+▪ Matchday 13
+  Sat Dec 9 2006
+           Gaborone United           v ECCO City Greens           1-4
+           Botswana Meat Commission  v TASC                       4-0
+           Prisons XI                v TAFIC                      1-2
+           Nico United               v Satmos                     3-1
+  Sun Dec 10
+           Centre Chiefs             v Botswana Defence Force XI  3-1
+           Uniao Flamengo Santos     v Comets FC                  2-1
+           Notwane FC                v Township Rollers           4-2
+
+▪ Matchday 14
+  Sat Dec 16
+           Nico United               v Gaborone United            1-2
+           Centre Chiefs             v Botswana Meat Commission   0-0
+           Notwane FC                v Prisons XI                 0-2
+           TAFIC                     v Comets FC                  1-1
+  Sun Dec 17
+           Satmos                    v Police XI                  1-0
+  Sat Jan 13 2007
+           TASC                      v Botswana Defence Force XI  1-1
+  Sun Jan 28
+           Extension Gunners         v Uniao Flamengo Santos      1-2
+
+▪ Matchday 15
+  Sat Jan 13
+           Extension Gunners         v TAFIC                      2-2
+           Comets FC                 v Centre Chiefs              0-3
+           ECCO City Greens          v Township Rollers           0-0
+           Nico United               v Police XI                  2-0
+  Sun Jan 14
+           Uniao Flamengo Santos     v Prisons XI                 0-1
+           Notwane FC                v Botswana Meat Commission   1-0
+  Fri Jan 19
+           Police XI                 v Centre Chiefs              1-1
+  Sat Jan 20
+           Botswana Meat Commission  v Comets FC                  1-0
+           TASC                      v Gaborone United            4-3
+           Uniao Flamengo Santos     v ECCO City Greens           1-5
+           Botswana Defence Force XI v Extension Gunners          2-1
+  Sun Jan 21
+           Township Rollers          v Nico United                1-1
+  Sun Jan 28
+           Botswana Defence Force XI v Prisons XI                 1-0
+
+▪ Matchday 16
+  Fri Feb 2
+           Centre Chiefs             v Comets FC                  1-2
+  Sat Feb 3
+           Prisons XI                v Uniao Flamengo Santos      0-2
+           Township Rollers          v ECCO City Greens           3-0
+           Satmos                    v Gaborone United            1-4
+           TAFIC                     v Extension Gunners          1-2
+           Botswana Defence Force XI v TASC                       3-1
+           Police XI                 v Nico United                6-2
+  Tue Apr 17
+           Botswana Meat Commission  v Notwane FC                 2-2
+
+▪ Matchday 17
+  Sat Feb 10
+           ECCO City Greens          v Uniao Flamengo Santos      0-3
+           Nico United               v Township Rollers           1-1
+           Comets FC                 v TAFIC                      1-1
+  Sun Feb 11
+           Prisons XI                v Botswana Defence Force XI  0-1
+           Gaborone United           v TASC                       2-1
+
+▪ Matchday 18
+  Sat Feb 17
+           Uniao Flamengo Santos     v Extension Gunners          2-1
+           Police XI                 v Satmos                     2-1
+           Botswana Meat Commission  v Centre Chiefs              0-1
+           Gaborone United           v Nico United                1-0
+           Botswana Defence Force XI v Centre Chiefs              1-1
+           Comets FC                 v Botswana Meat Commission   0-2
+
+▪ Matchday 19
+  Sat Feb 24
+           Satmos                    v Nico United                1-1
+           Comets FC                 v Uniao Flamengo Santos      2-0
+           ECCO City Greens          v Gaborone United            2-1
+  Sun Feb 25
+           Extension Gunners         v Police XI                  1-2
+           Township Rollers          v Notwane FC                 1-1
+           TAFIC                     v Prisons XI                 2-1
+
+▪ Matchday 20
+  Sat Mar 3
+           Gaborone United           v TAFIC                      3-2
+           Botswana Meat Commission  v Township Rollers           2-0
+           Notwane FC                v Botswana Defence Force XI  1-1
+           Nico United               v Prisons XI                 3-2
+           Uniao Flamengo Santos     v Satmos                     2-0
+           TASC                      v Comets FC                  2-2
+  Sun Mar 4
+           Centre Chiefs             v ECCO City Greens           1-4
+
+▪ Matchday 21
+  Fri Mar 9
+           Prisons XI                v Satmos                     1-1
+  Sat Mar 10
+           ECCO City Greens          v TASC                       1-0
+           Police XI                 v Comets FC                  2-0
+           Nico United               v Extension Gunners          1-1
+           Botswana Defence Force XI v Gaborone United            4-0
+  Sun Mar 11
+           Township Rollers          v Uniao Flamengo Santos      0-3
+
+▪ Matchday 22
+  Fri Mar 16
+           Police XI                 v ECCO City Greens           4-2
+  Sat Mar 17
+           Centre Chiefs             v Township Rollers           2-2
+           TASC                      v Notwane FC                 2-1
+           Satmos                    v Extension Gunners          1-0
+           Comets FC                 v Nico United                1-0
+  Sun Mar 18
+           Uniao Flamengo Santos     v Botswana Meat Commission   3-1
+           TAFIC                     v Botswana Defence Force XI  0-1
+           Gaborone United           v Prisons XI                 2-1
+
+▪ Matchday 23
+  Sat Mar 31
+           Notwane FC                v TAFIC                      2-0
+           Township Rollers          v TASC                       0-0
+           Comets FC                 v Satmos                     2-0
+           Botswana Defence Force XI v Uniao Flamengo Santos      3-0
+  Sun Apr 1
+           ECCO City Greens          v Nico United                3-1
+           Extension Gunners         v Prisons XI                 1-0
+
+▪ Matchday 24
+  Thu Apr 5
+           Extension Gunners         v Gaborone United            0-2
+  Sat Apr 7
+           Nico United               v Botswana Meat Commission   0-0
+           TAFIC                     v Township Rollers           2-3
+           Centre Chiefs             v TASC                       2-1
+           Police XI                 v Botswana Defence Force XI  1-0
+  Sun Apr 8
+           Satmos                    v ECCO City Greens           0-2
+           Prisons XI                v Comets FC                  2-2
+
+▪ Matchday 25
+  Fri Apr 13
+           Comets FC                 v Extension Gunners          0-2
+  Sat Apr 14
+           Botswana Defence Force XI v Nico United                2-0
+           TASC                      v Uniao Flamengo Santos      1-1
+           ECCO City Greens          v Prisons XI                 1-1
+           Police XI                 v TAFIC                      2-3
+
+▪ Matchday 26
+  Fri Apr 20
+           Uniao Flamengo Santos     v Centre Chiefs              0-3
+  Sat Apr 21
+           TAFIC                     v TASC                       0-1
+           Nico United               v Notwane FC                 1-3
+           Extension Gunners         v ECCO City Greens           1-2
+           Township Rollers          v Police XI                  0-2
+           Prisons XI                v Botswana Meat Commission   1-1
+  Sun Apr 22
+           Satmos                    v Botswana Defence Force XI  1-5
+           Gaborone United           v Comets FC                  3-2
+
+▪ Matchday 27
+  Fri Apr 27
+           Extension Gunners         v Botswana Meat Commission   1-1
+  Sat Apr 28
+           Nico United               v Centre Chiefs              3-1
+           TAFIC                     v Uniao Flamengo Santos      1-0
+           Comets FC                 v ECCO City Greens           0-3
+           Notwane FC                v Satmos                     2-1
+  Sun Apr 29
+           TASC                      v Police XI                  1-1
+  Tue May 1
+           Gaborone United           v Centre Chiefs              2-1
+
+▪ Matchday 28
+  Sat May 5
+           Centre Chiefs             v Police XI                  4-0
+           Satmos                    v Township Rollers           1-3
+           TAFIC                     v ECCO City Greens           2-0
+           Extension Gunners         v TASC                       1-2
+  Sun May 6
+           Gaborone United           v Notwane FC                 0-3
+
+▪ Matchday 29
+  Fri May 11
+           Township Rollers          v Gaborone United            3-0
+  Sat May 12
+           Centre Chiefs             v TAFIC                      4-3
+           Botswana Meat Commission  v Satmos                     0-1
+           Extension Gunners         v Botswana Defence Force XI  1-1
+           Uniao Flamengo Santos     v Notwane FC                 2-1
+           TASC                      v Nico United                1-2
+  Sun May 13
+           Gaborone United           v Satmos                     1-0
+           Botswana Meat Commission  v TAFIC                      2-1
+           Prisons XI                v Police XI                  2-4
+  Wed May 16
+           Notwane FC                v Centre Chiefs              1-2
+  Thu May 17
+           Botswana Defence Force XI v Township Rollers           0-2
+  Sat May 19
+           Centre Chiefs             v Satmos                     9-0
+           Uniao Flamengo Santos     v Gaborone United            0-2
+           ECCO City Greens          v Botswana Meat Commission   4-1
+  Sun May 20
+           TASC                      v Botswana Meat Commission   1-1
+           Township Rollers          v Prisons XI                 0-2
+           Botswana Defence Force XI v Comets FC                  1-0
+           Notwane FC                v Extension Gunners          1-1
+
+▪ Matchday 30
+  Thu May 24
+           Centre Chiefs             v Extension Gunners          3-2
+  Fri May 25
+           Township Rollers          v Comets FC                  0-1
+  Sat May 26
+           Notwane FC                v ECCO City Greens           1-2
+           Uniao Flamengo Santos     v Nico United                0-1
+           Botswana Defence Force XI v Botswana Meat Commission   1-1
+           TAFIC                     v Satmos                     3-0
+           Gaborone United           v Police XI                  1-1
+  Sun May 27
+           TASC                      v Prisons XI                 2-0
+           Notwane FC                v Police XI                  0-0
+           Police XI                 v Uniao Flamengo Santos      4-3
+           ECCO City Greens          v Botswana Defence Force XI  1-1
+           Notwane FC                v Prisons XI                 1-2
+           Satmos                    v TASC                       0-5
+  Sat Jun 9
+           Botswana Meat Commission  v Gaborone United            1-2
+           Nico United               v TAFIC                      2-2
+           Comets FC                 v Notwane FC                 2-0
+           Township Rollers          v Extension Gunners          2-1
+  Sun Jun 10
+           Prisons XI                v Centre Chiefs              0-6
+           Botswana Meat Commission  v Police XI                  2-1

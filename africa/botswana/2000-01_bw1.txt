@@ -1,0 +1,222 @@
+= Botswana | Premier League 2000/2001
+
+# Date       Fri Oct 27 2000 - Sun May 27 2001 (212d)
+# Teams      12
+# Matches    132
+# Source     https://www.rsssf.org/tablesb/bots01.html
+# Left out   Township Rollers v Police XI  2000-11-19 (postponed)
+# Left out   Notwane FC v Comets FC  2000-12-05 (postponed)
+# Left out   Mogoditshane Fighters v Extension Gunners  2000-12-09 (postponed)
+
+
+▪ Matchday 1
+  Fri Oct 27 2000
+           Notwane FC                v Mogoditshane Fighters      2-0
+  Sat Oct 28
+           TAFIC                     v TASC                       3-0
+           Police XI                 v Township Rollers           3-1
+           Extension Gunners         v Satmos                     1-1
+           Comets FC                 v Botswana Defence Force XI  2-1
+  Sun Oct 29
+           Centre Chiefs             v Botswana Meat Commission   2-0
+
+▪ Matchday 2
+  Sat Nov 4
+           Comets FC                 v Extension Gunners          2-0
+           Satmos                    v Centre Chiefs              2-4
+           Botswana Meat Commission  v TAFIC                      0-0
+  Sun Nov 5
+           Botswana Defence Force XI v Notwane FC                 2-1
+           Township Rollers          v Mogoditshane Fighters      0-7
+           Police XI                 v TASC                       1-2
+
+▪ Matchday 3
+  Sat Nov 11
+           TAFIC                     v Police XI                  1-1
+           Satmos                    v Comets FC                  0-3
+           Centre Chiefs             v Mogoditshane Fighters      2-4
+           Notwane FC                v Township Rollers           1-2
+  Sun Nov 12
+           TASC                      v Botswana Meat Commission   3-0
+           Extension Gunners         v Botswana Defence Force XI  0-2
+  Wed Nov 15
+           Police XI                 v Botswana Meat Commission   5-2
+
+▪ Matchday 4
+  Sat Nov 18
+           Botswana Defence Force XI v Satmos                     0-0
+           TASC                      v Comets FC                  1-1
+           Centre Chiefs             v TAFIC                      3-1
+           Extension Gunners         v Notwane FC                 4-1
+  Sun Nov 19
+           Mogoditshane Fighters     v Botswana Meat Commission   2-1
+
+▪ Matchday 5
+  Sat Nov 25
+           Notwane FC                v TASC                       1-1
+           Extension Gunners         v Centre Chiefs              1-2
+           TAFIC                     v Township Rollers           1-2
+           Police XI                 v Mogoditshane Fighters      1-2
+  Sun Nov 26
+           Botswana Meat Commission  v Comets FC                  0-2
+
+▪ Matchday 6
+  Sat Dec 2
+           Township Rollers          v Centre Chiefs              1-1
+           TAFIC                     v Extension Gunners          2-1
+           Satmos                    v Police XI                  5-3
+  Tue Dec 5
+           TASC                      v Mogoditshane Fighters      3-5
+           Botswana Defence Force XI v Botswana Meat Commission   1-2
+
+▪ Matchday 7
+  Sat Dec 9
+           Botswana Meat Commission  v Township Rollers           1-1
+           Comets FC                 v TAFIC                      3-0
+  Sun Dec 10
+           Botswana Defence Force XI v TASC                       2-1
+  Wed Dec 13
+           Centre Chiefs             v Notwane FC                 0-1
+
+▪ Matchday 8
+  Wed Nov 1
+           Botswana Defence Force XI v Mogoditshane Fighters      2-0
+  Sat Dec 16
+           Township Rollers          v Satmos                     1-1
+           Police XI                 v Centre Chiefs              2-1
+           TAFIC                     v Botswana Defence Force XI  2-2
+           Extension Gunners         v TASC                       0-2
+  Sun Dec 17
+           Comets FC                 v Notwane FC                 2-1
+
+▪ Matchday 9
+  Sat Jan 13 2001
+           Mogoditshane Fighters     v TAFIC                      0-2
+           Extension Gunners         v Police XI                  0-1
+           TASC                      v Centre Chiefs              2-3
+           Comets FC                 v Township Rollers           1-1
+           Satmos                    v Botswana Meat Commission   2-2
+
+▪ Matchday 10
+  Sat Jan 20
+           Mogoditshane Fighters     v Satmos                     2-1
+           Comets FC                 v Centre Chiefs              1-3
+           TAFIC                     v Notwane FC                 1-1
+           Botswana Defence Force XI v Police XI                  2-1
+  Sun Jan 21
+           Township Rollers          v Extension Gunners          3-0
+           Notwane FC                v Botswana Meat Commission   1-0
+
+▪ Matchday 11
+  Sat Feb 3
+           Botswana Defence Force XI v Centre Chiefs              4-1
+           Comets FC                 v Mogoditshane Fighters      1-1
+           Township Rollers          v TASC                       2-3
+           Satmos                    v TAFIC                      3-2
+  Sun Feb 4
+           Extension Gunners         v Botswana Meat Commission   0-0
+           Police XI                 v Notwane FC                 6-1
+
+▪ Matchday 12
+  Sun Feb 11
+           Botswana Defence Force XI v Township Rollers           5-2
+           Police XI                 v Comets FC                  1-0
+           Notwane FC                v Satmos                     4-3
+           Mogoditshane Fighters     v Extension Gunners          2-1
+
+▪ Matchday 13
+  Wed Feb 14
+           Township Rollers          v Notwane FC                 3-2
+  Sat Feb 17
+           Police XI                 v TAFIC                      3-3
+           Comets FC                 v Satmos                     4-2
+  Sun Feb 18
+           Botswana Defence Force XI v Extension Gunners          0-0
+
+▪ Matchday 14
+  Fri Feb 23
+           Mogoditshane Fighters     v Notwane FC                 2-1
+  Sun Feb 25
+           Botswana Meat Commission  v Police XI                  0-5
+           Comets FC                 v TAFIC                      1-2
+           TASC                      v Centre Chiefs              2-1
+           Botswana Defence Force XI v Township Rollers           1-1
+           Satmos                    v Extension Gunners          0-5
+           TASC                      v Satmos                     5-1
+           Township Rollers          v Satmos                     2-2
+           Extension Gunners         v Botswana Meat Commission   4-1
+           TASC                      v Notwane FC                 1-0
+           Notwane FC                v Centre Chiefs              3-2
+  Sat Mar 24
+           Notwane FC                v Extension Gunners          1-1
+           Botswana Defence Force XI v Satmos                     1-0
+           TAFIC                     v Botswana Meat Commission   4-1
+           Comets FC                 v TASC                       0-1
+  Sun Mar 25
+           Mogoditshane Fighters     v Township Rollers           3-1
+           Police XI                 v Centre Chiefs              1-0
+  Sun Apr 1
+           Extension Gunners         v TAFIC                      1-2
+           Comets FC                 v Botswana Meat Commission   0-1
+           TASC                      v Police XI                  1-1
+           Notwane FC                v Botswana Defence Force XI  0-1
+  Sat Apr 7
+           TAFIC                     v Centre Chiefs              1-2
+           Botswana Meat Commission  v Mogoditshane Fighters      0-1
+  Sun Apr 8
+           TASC                      v Satmos                     1-0
+           Township Rollers          v Comets FC                  2-1
+  Sat Apr 14
+           Township Rollers          v TAFIC                      4-2
+           Comets FC                 v Centre Chiefs              3-1
+  Sun Apr 15
+           Police XI                 v Satmos                     4-1
+           Botswana Defence Force XI v Botswana Meat Commission   2-1
+  Sat Apr 21
+           Botswana Defence Force XI v TAFIC                      0-1
+           Botswana Meat Commission  v Satmos                     2-2
+           Extension Gunners         v Police XI                  1-3
+  Sun Apr 22
+           Notwane FC                v Comets FC                  3-1
+  Wed Apr 25
+           Extension Gunners         v Mogoditshane Fighters      1-1
+  Sat Apr 28
+           Notwane FC                v TAFIC                      1-1
+           Botswana Defence Force XI v Comets FC                  2-1
+           Police XI                 v Township Rollers           3-1
+           Centre Chiefs             v Mogoditshane Fighters      4-1
+           TASC                      v Botswana Meat Commission   5-2
+  Tue May 1
+           Centre Chiefs             v Botswana Defence Force XI  0-0
+           Comets FC                 v Mogoditshane Fighters      1-0
+  Sat May 5
+           TASC                      v Botswana Defence Force XI  1-2
+           Police XI                 v Mogoditshane Fighters      0-0
+           Botswana Meat Commission  v Notwane FC                 4-2
+  Sun May 6
+           Centre Chiefs             v Extension Gunners          2-1
+           TAFIC                     v Satmos                     4-1
+  Sat May 12
+           TASC                      v Extension Gunners          1-0
+           Township Rollers          v Botswana Meat Commission   2-1
+           Police XI                 v Comets FC                  3-1
+           Mogoditshane Fighters     v Satmos                     3-0
+  Thu May 17
+           Botswana Defence Force XI v Mogoditshane Fighters      2-4
+  Sat May 19
+           Centre Chiefs             v Satmos                     2-1
+           TASC                      v Township Rollers           2-0
+  Sun May 20
+           TAFIC                     v Mogoditshane Fighters      2-3
+           Extension Gunners         v Comets FC                  1-0
+           Notwane FC                v Police XI                  1-2
+  Thu May 24
+           Centre Chiefs             v Botswana Meat Commission   3-1
+           TASC                      v TAFIC                      1-4
+           Extension Gunners         v Township Rollers           1-0
+  Sat May 26
+           Centre Chiefs             v Township Rollers           3-3
+  Sun May 27
+           Mogoditshane Fighters     v TASC                       1-0
+           Botswana Defence Force XI v Police XI                  2-1
+           Satmos                    v Notwane FC                 2-7

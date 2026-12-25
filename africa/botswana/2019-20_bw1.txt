@@ -1,0 +1,260 @@
+= Botswana | Premier League 2019/2020
+
+# Date       Sat Aug 31 2019 - Sun Mar 01 2020 (183d)
+# Teams      16
+# Matches    160
+# Source     https://www.rsssf.org/tablesb/bots2020.html
+
+
+▪ Matchday 1
+  Sat Aug 31 2019
+           Security Systems XI       v Morupule Wanderers         1-0
+           Extension Gunners         v Township Rollers           2-3
+           Prisons XI                v BR Highlanders             2-1
+           Gilport Lions             v Gaborone United            0-3
+  Sun Sep 1
+           Molepolole City Stars     v Jwaneng Galaxy             1-5
+           Botswana Defence Force XI v Miscellaneous              1-0
+           Notwane FC                v Police XI                  0-2
+           TAFIC                     v Orapa United               0-1
+
+▪ Matchday 2
+  Fri Sep 13
+           Molepolole City Stars     v TAFIC                      0-0
+           Notwane FC                v Security Systems XI        0-1
+  Sat Sep 14
+           Jwaneng Galaxy            v Morupule Wanderers         1-1
+           Miscellaneous             v Gaborone United            1-1
+           Gilport Lions             v Extension Gunners          2-1
+           Police XI                 v BR Highlanders             1-2
+           Township Rollers          v Orapa United               3-1
+           Botswana Defence Force XI v Prisons XI                 2-2
+
+▪ Matchday 3
+  Tue Sep 17
+           BR Highlanders            v Security Systems XI        1-2
+           Township Rollers          v Molepolole City Stars      0-0
+  Wed Sep 18
+           Morupule Wanderers        v Notwane FC                 2-0
+           Orapa United              v Gilport Lions              2-2
+           Gaborone United           v Botswana Defence Force XI  1-1
+           TAFIC                     v Prisons XI                 1-2
+           Jwaneng Galaxy            v Police XI                  1-1
+           Extension Gunners         v Miscellaneous              1-0
+
+▪ Matchday 4
+  Sat Sep 21
+           Miscellaneous             v Molepolole City Stars      1-2
+           Prisons XI                v Orapa United               2-2
+           Gaborone United           v TAFIC                      2-1
+           Notwane FC                v Jwaneng Galaxy             0-1
+           BR Highlanders            v Gilport Lions              1-0
+  Sun Sep 22
+           Botswana Defence Force XI v Morupule Wanderers         2-0
+           Police XI                 v Extension Gunners          2-1
+           Security Systems XI       v Township Rollers           2-1
+
+▪ Matchday 5
+  Wed Oct 2
+           Gilport Lions             v Security Systems XI        1-2
+           Orapa United              v Police XI                  1-0
+           Notwane FC                v BR Highlanders             0-1
+           Molepolole City Stars     v Gaborone United            0-0
+  Thu Oct 3
+           Morupule Wanderers        v Township Rollers           1-4
+           TAFIC                     v Miscellaneous              2-1
+           Extension Gunners         v Prisons XI                 1-3
+           Botswana Defence Force XI v Jwaneng Galaxy             1-2
+
+▪ Matchday 6
+  Thu Oct 17
+           Police XI                 v Miscellaneous              0-2
+  Fri Oct 18
+           Jwaneng Galaxy            v BR Highlanders             1-1
+           Molepolole City Stars     v Orapa United               0-1
+  Sat Oct 19
+           Township Rollers          v Gilport Lions              3-1
+           Security Systems XI       v Prisons XI                 5-0
+           Morupule Wanderers        v Extension Gunners          0-1
+           Gaborone United           v Notwane FC                 0-0
+           TAFIC                     v Botswana Defence Force XI  1-3
+
+▪ Matchday 8
+  Tue Oct 29
+           BR Highlanders            v Molepolole City Stars      3-1
+           Gaborone United           v Police XI                  0-0
+  Wed Oct 30
+           Gilport Lions             v TAFIC                      2-3
+           Miscellaneous             v Morupule Wanderers         1-3
+           Botswana Defence Force XI v Notwane FC                 1-1
+           Jwaneng Galaxy            v Extension Gunners          0-0
+           Prisons XI                v Township Rollers           0-5
+           Orapa United              v Security Systems XI        0-0
+
+▪ Matchday 9
+  Sat Nov 2
+           Botswana Defence Force XI v Extension Gunners          0-1
+           TAFIC                     v BR Highlanders             1-1
+           Township Rollers          v Notwane FC                 2-1
+           Gilport Lions             v Jwaneng Galaxy             1-4
+           Miscellaneous             v Orapa United               0-6
+  Sun Nov 3
+           Gaborone United           v Prisons XI                 1-0
+           Security Systems XI       v Police XI                  1-0
+           Morupule Wanderers        v Molepolole City Stars      1-1
+
+▪ Matchday 10
+  Wed Nov 6
+           Orapa United              v Morupule Wanderers         2-0
+           Jwaneng Galaxy            v Gaborone United            3-1
+           Prisons XI                v Miscellaneous              1-1
+           Notwane FC                v Gilport Lions              1-0
+  Thu Nov 7
+           Police XI                 v Township Rollers           0-0
+           BR Highlanders            v Botswana Defence Force XI  0-1
+           Extension Gunners         v TAFIC                      5-1
+           Security Systems XI       v Molepolole City Stars      3-1
+
+▪ Matchday 11
+  Tue Nov 26
+           Morupule Wanderers        v BR Highlanders             0-2
+           Molepolole City Stars     v Gilport Lions              1-2
+  Wed Nov 27
+           Extension Gunners         v Gaborone United            2-2
+           Miscellaneous             v Security Systems XI        1-1
+           Orapa United              v Notwane FC                 1-1
+  Thu Nov 28
+           Police XI                 v Prisons XI                 2-0
+  Sat Dec 21
+           Botswana Defence Force XI v Township Rollers           1-1
+  Wed Feb 12 2020
+           TAFIC                     v Jwaneng Galaxy             1-1
+
+▪ Matchday 12
+  Sat Nov 30 2019
+           Security Systems XI       v Jwaneng Galaxy             0-2
+           Township Rollers          v Miscellaneous              3-0
+           BR Highlanders            v Extension Gunners          4-1
+           Gaborone United           v Orapa United               0-1
+  Sun Dec 1
+           Molepolole City Stars     v Botswana Defence Force XI  1-0
+           Gilport Lions             v Police XI                  0-2
+  Tue Dec 3
+           BR Highlanders            v Gaborone United            2-6
+           Township Rollers          v Jwaneng Galaxy             3-2
+           Extension Gunners         v Security Systems XI        0-2
+           Notwane FC                v Miscellaneous              3-1
+  Wed Dec 4
+           Police XI                 v TAFIC                      0-0
+           Orapa United              v Botswana Defence Force XI  2-0
+           Molepolole City Stars     v Prisons XI                 0-1
+  Thu Dec 5
+           Morupule Wanderers        v Gilport Lions              0-2
+  Sat Dec 21
+           TAFIC                     v Notwane FC                 2-2
+  Sun Dec 22
+           Prisons XI                v Morupule Wanderers         0-0
+
+▪ Matchday 13
+  Tue Dec 10
+           Extension Gunners         v Orapa United               1-3
+           Morupule Wanderers        v TAFIC                      1-1
+  Wed Dec 11
+           Miscellaneous             v Gilport Lions              0-2
+           Security Systems XI       v Gaborone United            1-2
+           Botswana Defence Force XI v Police XI                  2-2
+           Jwaneng Galaxy            v Prisons XI                 3-0
+  Thu Dec 12
+           BR Highlanders            v Township Rollers           0-0
+           Notwane FC                v Molepolole City Stars      2-1
+
+▪ Matchday 14
+  Sat Dec 14
+           Police XI                 v Morupule Wanderers         1-1
+           Orapa United              v Jwaneng Galaxy             2-0
+           TAFIC                     v Security Systems XI        0-1
+  Sun Dec 15
+           Molepolole City Stars     v Extension Gunners          0-3
+           Miscellaneous             v BR Highlanders             3-5
+           Prisons XI                v Notwane FC                 2-0
+           Township Rollers          v Gaborone United            0-3
+  Wed Feb 12 2020
+           Gilport Lions             v Botswana Defence Force XI  0-2
+
+▪ Matchday 15
+  Tue Dec 17 2019
+           Security Systems XI       v Botswana Defence Force XI  1-1
+  Wed Dec 18
+           Police XI                 v Molepolole City Stars      0-1
+           Jwaneng Galaxy            v Miscellaneous              2-0
+           Prisons XI                v Gilport Lions              0-0
+           Extension Gunners         v Notwane FC                 2-4
+  Thu Dec 19
+           BR Highlanders            v Orapa United               0-2
+           Gaborone United           v Morupule Wanderers         0-1
+  Wed Feb 19 2020
+           Township Rollers          v TAFIC                      4-1
+
+▪ Matchday 16
+  Sat Jan 11
+           Extension Gunners         v Police XI                  1-4
+           Molepolole City Stars     v Security Systems XI        0-0
+           Orapa United              v Prisons XI                 0-1
+           Morupule Wanderers        v Miscellaneous              3-0
+           Botswana Defence Force XI v TAFIC                      5-1
+  Sun Jan 12
+           Gilport Lions             v BR Highlanders             0-1
+           Notwane FC                v Township Rollers           1-3
+           Gaborone United           v Jwaneng Galaxy             1-3
+
+▪ Matchday 17
+  Fri Jan 17
+           Miscellaneous             v Prisons XI                 0-1
+           Security Systems XI       v Gilport Lions              1-1
+  Sat Jan 18
+           Notwane FC                v Gaborone United            0-2
+           BR Highlanders            v Morupule Wanderers         2-0
+           Botswana Defence Force XI v Orapa United               0-4
+           Jwaneng Galaxy            v Molepolole City Stars      1-0
+           TAFIC                     v Extension Gunners          0-2
+  Sun Jan 19
+           Township Rollers          v Police XI                  7-0
+
+▪ Matchday 18
+  Sat Feb 1
+           Molepolole City Stars     v Miscellaneous              2-3
+           Extension Gunners         v Botswana Defence Force XI  1-4
+           Orapa United              v Gaborone United            0-2
+           BR Highlanders            v Jwaneng Galaxy             0-4
+           Police XI                 v Notwane FC                 2-3
+           Prisons XI                v TAFIC                      2-1
+           Gilport Lions             v Township Rollers           2-1
+  Sun Feb 2
+           Morupule Wanderers        v Security Systems XI        3-3
+
+▪ Matchday 19
+  Fri Feb 14
+           Orapa United              v Molepolole City Stars      2-0
+           Notwane FC                v Morupule Wanderers         2-0
+  Sat Feb 15
+           Gaborone United           v Miscellaneous              2-0
+           Extension Gunners         v BR Highlanders             1-1
+           Police XI                 v Botswana Defence Force XI  0-0
+  Sun Feb 16
+           Jwaneng Galaxy            v Security Systems XI        0-1
+           TAFIC                     v Gilport Lions              2-0
+           Township Rollers          v Prisons XI                 1-0
+
+▪ Matchday 20
+  Thu Feb 27
+           Botswana Defence Force XI v Gilport Lions              0-1
+  Fri Feb 28
+           Notwane FC                v Orapa United               1-0
+           Miscellaneous             v TAFIC                      1-2
+  Sat Feb 29
+           Morupule Wanderers        v Jwaneng Galaxy             0-1
+           BR Highlanders            v Police XI                  0-1
+           Prisons XI                v Molepolole City Stars      2-1
+           Security Systems XI       v Extension Gunners          1-3
+  Sun Mar 1
+           Gaborone United           v Township Rollers           2-1

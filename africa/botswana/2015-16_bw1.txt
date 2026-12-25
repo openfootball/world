@@ -1,0 +1,404 @@
+= Botswana | Premier League 2015/2016
+
+# Date       Fri Aug 07 2015 - Sun May 08 2016 (275d)
+# Teams      16
+# Matches    241
+# Stages     Premier League (240)  Championship Playoff (1)
+# Source     https://www.rsssf.org/tablesb/bots2016.html
+
+
+▪ Premier League, Matchday 1
+  Fri Aug 7 2015
+           Motlakase Power Dynamos   v Miscellaneous              1-1
+           Orapa United              v Satmos                     1-0
+  Sat Aug 8
+           Centre Chiefs             v BR Highlanders             5-0
+           Green Lovers              v Nico United                3-2
+           Police XI                 v Jwaneng Galaxy             2-1
+           Sankoyo Bush Bucks        v Extension Gunners          1-2
+           Township Rollers          v Botswana Defence Force XI  4-1
+  Sun Aug 9
+           Gilport Lions             v Gaborone United            0-2
+
+▪ Premier League, Matchday 2
+  Fri Aug 14
+           Jwaneng Galaxy            v Green Lovers               5-2
+           Miscellaneous             v Sankoyo Bush Bucks         4-3
+  Sat Aug 15
+           Botswana Defence Force XI v Orapa United               2-0
+           BR Highlanders            v Police XI                  0-0
+           Gaborone United           v Satmos                     1-1
+           Nico United               v Township Rollers           0-1
+  Sun Aug 16
+           Centre Chiefs             v Motlakase Power Dynamos    3-0
+           Extension Gunners         v Gilport Lions              2-0
+
+▪ Premier League, Matchday 3
+  Fri Aug 21
+           Orapa United              v Gaborone United            2-1
+           Gilport Lions             v Miscellaneous              0-1
+           Township Rollers          v Jwaneng Galaxy             1-1
+  Sat Aug 22
+           Satmos                    v Extension Gunners          0-3
+           Police XI                 v Motlakase Power Dynamos    4-0
+           Green Lovers              v BR Highlanders             0-2
+           Sankoyo Bush Bucks        v Centre Chiefs              2-1
+  Sun Aug 23
+           Botswana Defence Force XI v Nico United                2-1
+
+▪ Premier League, Matchday 4
+  Thu Aug 27
+           Police XI                 v Sankoyo Bush Bucks         3-2
+  Fri Aug 28
+           Nico United               v Orapa United               1-1
+           Jwaneng Galaxy            v Botswana Defence Force XI  0-3
+           Centre Chiefs             v Gilport Lions              0-0
+           BR Highlanders            v Township Rollers           1-1
+  Sat Aug 29
+           Miscellaneous             v Satmos                     3-1
+           Extension Gunners         v Gaborone United            2-1
+  Sun Aug 30
+           Motlakase Power Dynamos   v Green Lovers               2-4
+
+▪ Premier League, Matchday 5
+  Sun Sep 6
+           Green Lovers              v Sankoyo Bush Bucks         4-3
+  Tue Sep 8
+           Nico United               v Jwaneng Galaxy             3-0
+           Botswana Defence Force XI v BR Highlanders             1-1
+           Orapa United              v Extension Gunners          3-1
+  Wed Sep 9
+           Satmos                    v Centre Chiefs              0-1
+           Gilport Lions             v Police XI                  1-4
+  Tue Sep 15
+           Gaborone United           v Miscellaneous              1-0
+  Wed Sep 16
+           Township Rollers          v Motlakase Power Dynamos    4-0
+
+▪ Premier League, Matchday 6
+  Fri Sep 11
+           Miscellaneous             v Extension Gunners          0-0
+  Sat Sep 12
+           BR Highlanders            v Nico United                0-0
+           Centre Chiefs             v Gaborone United            1-1
+           Motlakase Power Dynamos   v Botswana Defence Force XI  0-2
+           Police XI                 v Satmos                     1-0
+           Sankoyo Bush Bucks        v Township Rollers           0-1
+  Sun Sep 13
+           Jwaneng Galaxy            v Orapa United               1-1
+           Green Lovers              v Gilport Lions              1-3
+
+▪ Premier League, Matchday 7
+  Fri Sep 18
+           Satmos                    v Green Lovers               0-2 [awarded]
+           Orapa United              v Miscellaneous              1-0
+  Sat Sep 19
+           Jwaneng Galaxy            v BR Highlanders             0-0
+           Botswana Defence Force XI v Sankoyo Bush Bucks         0-0
+           Gaborone United           v Police XI                  1-0
+           Township Rollers          v Gilport Lions              1-0
+           Extension Gunners         v Centre Chiefs              0-1
+  Sun Sep 20
+           Nico United               v Motlakase Power Dynamos    1-0
+
+▪ Premier League, Matchday 8
+  Fri Sep 25
+           Green Lovers              v Gaborone United            0-1
+  Sat Sep 26
+           Police XI                 v Extension Gunners          1-0
+           Sankoyo Bush Bucks        v Nico United                1-0
+           BR Highlanders            v Orapa United               1-2
+           Centre Chiefs             v Miscellaneous              2-2
+           Motlakase Power Dynamos   v Jwaneng Galaxy             1-1
+  Sun Sep 27
+           Township Rollers          v Satmos                     9-1
+           Gilport Lions             v Botswana Defence Force XI  0-1
+
+▪ Premier League, Matchday 9
+  Thu Oct 1
+           BR Highlanders            v Motlakase Power Dynamos    0-0
+  Fri Oct 2
+           Orapa United              v Centre Chiefs              0-0
+  Sat Oct 3
+           Jwaneng Galaxy            v Sankoyo Bush Bucks         2-0
+           Nico United               v Gilport Lions              1-1
+           Miscellaneous             v Police XI                  1-0
+           Botswana Defence Force XI v Satmos                     1-0
+           Extension Gunners         v Green Lovers               0-1
+           Gaborone United           v Township Rollers           0-0
+
+▪ Premier League, Matchday 10
+  Fri Oct 16
+           Motlakase Power Dynamos   v Sankoyo Bush Bucks         1-2
+           Nico United               v Gaborone United            4-0
+  Sat Oct 17
+           Centre Chiefs             v Green Lovers               1-0
+           Jwaneng Galaxy            v Satmos                     3-2
+           Extension Gunners         v Botswana Defence Force XI  0-2
+           BR Highlanders            v Gilport Lions              1-3
+           Orapa United              v Police XI                  2-0
+           Miscellaneous             v Township Rollers           0-2
+
+▪ Premier League, Matchday 11
+  Tue Oct 20
+           Botswana Defence Force XI v Gaborone United            1-0
+           Sankoyo Bush Bucks        v BR Highlanders             1-0
+           Motlakase Power Dynamos   v Orapa United               1-1
+           Gilport Lions             v Jwaneng Galaxy             3-1
+  Wed Oct 21
+           Green Lovers              v Miscellaneous              1-2
+           Police XI                 v Centre Chiefs              1-2
+           Satmos                    v Nico United                0-2
+           Township Rollers          v Extension Gunners          2-1
+
+▪ Premier League, Matchday 12
+  Sat Oct 24
+           Gaborone United           v Jwaneng Galaxy             2-1
+           Gilport Lions             v Motlakase Power Dynamos    5-0
+           Green Lovers              v Police XI                  2-1
+           Nico United               v Extension Gunners          3-1
+           Sankoyo Bush Bucks        v Orapa United               0-1
+  Sun Oct 25
+           Botswana Defence Force XI v Miscellaneous              1-3
+           Satmos                    v BR Highlanders             2-2
+           Township Rollers          v Centre Chiefs              3-2
+
+▪ Premier League, Matchday 13
+  Fri Nov 6
+           Motlakase Power Dynamos   v Satmos                     1-1
+           Orapa United              v Green Lovers               4-0
+           Centre Chiefs             v Botswana Defence Force XI  3-0
+  Sat Nov 7
+           BR Highlanders            v Gaborone United            0-1
+           Police XI                 v Township Rollers           0-1
+           Jwaneng Galaxy            v Extension Gunners          1-0
+           Sankoyo Bush Bucks        v Gilport Lions              2-1
+           Miscellaneous             v Nico United                0-4
+
+▪ Premier League, Matchday 14
+  Fri Nov 27
+           Extension Gunners         v BR Highlanders             5-0
+           Gilport Lions             v Orapa United               1-3
+  Sat Nov 28
+           Jwaneng Galaxy            v Miscellaneous              1-2
+           Nico United               v Centre Chiefs              1-1
+           Township Rollers          v Green Lovers               6-1
+           Botswana Defence Force XI v Police XI                  0-1
+  Sun Nov 29
+           Satmos                    v Sankoyo Bush Bucks         0-0
+  Wed Dec 2
+           Gaborone United           v Motlakase Power Dynamos    0-1
+
+▪ Premier League, Matchday 15
+  Fri Dec 4
+           Gilport Lions             v Satmos                     1-0
+           Centre Chiefs             v Jwaneng Galaxy             2-1
+           BR Highlanders            v Miscellaneous              0-4
+  Sat Dec 5
+           Police XI                 v Nico United                1-0
+           Sankoyo Bush Bucks        v Gaborone United            0-3
+           Green Lovers              v Botswana Defence Force XI  1-2
+           Motlakase Power Dynamos   v Extension Gunners          0-2
+  Sun Dec 6
+           Orapa United              v Township Rollers           0-0
+
+▪ Premier League, Matchday 16
+  Fri Dec 11
+           BR Highlanders            v Centre Chiefs              0-4
+  Sat Dec 12
+           Botswana Defence Force XI v Township Rollers           1-1
+           Extension Gunners         v Sankoyo Bush Bucks         2-2
+           Gaborone United           v Gilport Lions              0-0
+           Jwaneng Galaxy            v Police XI                  2-0
+           Miscellaneous             v Motlakase Power Dynamos    0-1
+           Nico United               v Green Lovers               0-0
+  Sun Dec 13
+           Satmos                    v Orapa United               0-5
+
+▪ Premier League, Matchday 17
+  Fri Dec 18
+           Motlakase Power Dynamos   v Centre Chiefs              1-4
+           Orapa United              v Botswana Defence Force XI  1-0
+           Township Rollers          v Nico United                5-0
+  Sat Dec 19
+           Satmos                    v Gaborone United            2-2
+           Green Lovers              v Jwaneng Galaxy             0-4
+           Sankoyo Bush Bucks        v Miscellaneous              0-0
+           Gilport Lions             v Extension Gunners          2-2
+  Sun Dec 20
+           Police XI                 v BR Highlanders             0-0
+
+▪ Premier League, Matchday 18
+  Fri Jan 15 2016
+           Miscellaneous             v Gilport Lions              2-0
+  Sat Jan 16
+           BR Highlanders            v Green Lovers               3-3
+           Extension Gunners         v Satmos                     3-1
+           Gaborone United           v Orapa United               0-1
+           Nico United               v Botswana Defence Force XI  0-1
+           Motlakase Power Dynamos   v Police XI                  1-2
+           Centre Chiefs             v Sankoyo Bush Bucks         1-1
+  Sun Jan 17
+           Jwaneng Galaxy            v Township Rollers           0-0
+
+▪ Premier League, Matchday 19
+  Fri Jan 22
+           Orapa United              v Nico United                3-0
+           Green Lovers              v Motlakase Power Dynamos    0-2
+           Botswana Defence Force XI v Jwaneng Galaxy             0-3
+  Sat Jan 23
+           Township Rollers          v BR Highlanders             1-2
+           Satmos                    v Miscellaneous              1-1
+           Sankoyo Bush Bucks        v Police XI                  2-1
+           Gaborone United           v Extension Gunners          1-1
+  Sun Jan 24
+           Gilport Lions             v Centre Chiefs              1-1
+
+▪ Premier League, Matchday 20
+  Fri Jan 29
+           Motlakase Power Dynamos   v Township Rollers           1-2
+  Sat Jan 30
+           BR Highlanders            v Botswana Defence Force XI  0-2
+           Jwaneng Galaxy            v Nico United                1-0
+           Extension Gunners         v Orapa United               1-1
+           Sankoyo Bush Bucks        v Green Lovers               0-0
+           Miscellaneous             v Gaborone United            1-3
+           Centre Chiefs             v Satmos                     6-1
+  Sun Jan 31
+           Police XI                 v Gilport Lions              2-1
+
+▪ Premier League, Matchday 21
+  Fri Feb 5
+           Gaborone United           v Centre Chiefs              0-2
+  Sat Feb 6
+           Township Rollers          v Sankoyo Bush Bucks         4-0
+           Botswana Defence Force XI v Motlakase Power Dynamos    7-1
+           Nico United               v BR Highlanders             1-1
+           Extension Gunners         v Miscellaneous              3-0
+           Orapa United              v Jwaneng Galaxy             0-0
+  Sun Feb 7
+           Gilport Lions             v Green Lovers               2-1
+           Satmos                    v Police XI                  1-2
+
+▪ Premier League, Matchday 22
+  Fri Feb 12
+           Miscellaneous             v Orapa United               0-2
+  Sat Feb 13
+           Police XI                 v Gaborone United            0-1
+           Motlakase Power Dynamos   v Nico United                2-1
+           Sankoyo Bush Bucks        v Botswana Defence Force XI  1-3
+           Green Lovers              v Satmos                     1-0
+           Centre Chiefs             v Extension Gunners          3-0
+  Sun Feb 14
+           BR Highlanders            v Jwaneng Galaxy             2-2
+           Gilport Lions             v Township Rollers           2-0 [awarded]
+
+▪ Premier League, Matchday 23
+  Thu Feb 25
+           Botswana Defence Force XI v Gilport Lions              0-1
+  Fri Feb 26
+           Miscellaneous             v Centre Chiefs              3-4
+  Sat Feb 27
+           Extension Gunners         v Police XI                  0-3
+           Nico United               v Sankoyo Bush Bucks         2-1
+           Satmos                    v Township Rollers           0-5
+           Jwaneng Galaxy            v Motlakase Power Dynamos    5-0
+           Gaborone United           v Green Lovers               1-0
+  Tue Mar 15
+           Orapa United              v BR Highlanders             3-0
+
+▪ Premier League, Matchday 24
+  Fri Mar 4
+           Green Lovers              v Extension Gunners          1-3
+           Centre Chiefs             v Orapa United               1-0
+  Sat Mar 5
+           Sankoyo Bush Bucks        v Jwaneng Galaxy             2-1
+           Township Rollers          v Gaborone United            0-1
+           Satmos                    v Botswana Defence Force XI  1-4
+           Motlakase Power Dynamos   v BR Highlanders             2-1
+           Police XI                 v Miscellaneous              1-2
+  Sun Mar 6
+           Gilport Lions             v Nico United                1-2
+
+▪ Premier League, Matchday 25
+  Fri Mar 18
+           Orapa United              v Motlakase Power Dynamos    3-0
+           BR Highlanders            v Sankoyo Bush Bucks         3-3
+  Sat Mar 19
+           Extension Gunners         v Township Rollers           0-2
+           Nico United               v Satmos                     2-0 [awarded]
+           Jwaneng Galaxy            v Gilport Lions              1-0
+           Gaborone United           v Botswana Defence Force XI  1-2
+           Miscellaneous             v Green Lovers               5-1
+           Centre Chiefs             v Police XI                  1-1
+
+▪ Premier League, Matchday 26
+  Fri Apr 1
+           Botswana Defence Force XI v Extension Gunners          0-0
+           Green Lovers              v Centre Chiefs              1-2
+  Sat Apr 2
+           Gaborone United           v Nico United                1-0
+           Gilport Lions             v BR Highlanders             1-1
+           Sankoyo Bush Bucks        v Motlakase Power Dynamos    2-4
+           Satmos                    v Jwaneng Galaxy             0-6
+           Township Rollers          v Miscellaneous              0-2 [awarded]
+  Sun Apr 3
+           Police XI                 v Orapa United               0-0
+
+▪ Premier League, Matchday 27
+  Fri Apr 8
+           Orapa United              v Sankoyo Bush Bucks         2-2
+  Sat Apr 9
+           Jwaneng Galaxy            v Gaborone United            1-2
+           Police XI                 v Green Lovers               0-2
+           BR Highlanders            v Satmos                     0-1
+           Motlakase Power Dynamos   v Gilport Lions              0-1
+           Centre Chiefs             v Township Rollers           2-0 [awarded]
+  Sun Apr 10
+           Extension Gunners         v Nico United                5-0
+  Wed Apr 13
+           Miscellaneous             v Botswana Defence Force XI  2-1
+
+▪ Premier League, Matchday 28
+  Fri Apr 15
+           Gilport Lions             v Sankoyo Bush Bucks         0-1
+  Sat Apr 16
+           Botswana Defence Force XI v Centre Chiefs              1-1
+           Extension Gunners         v Jwaneng Galaxy             1-2
+           Satmos                    v Motlakase Power Dynamos    3-5
+           Township Rollers          v Police XI                  1-0
+           Green Lovers              v Orapa United               1-5
+  Sun Apr 17
+           Gaborone United           v BR Highlanders             1-0
+           Nico United               v Miscellaneous              0-0
+
+▪ Premier League, Matchday 29
+  Fri Apr 29
+           BR Highlanders            v Extension Gunners          1-1
+  Sat Apr 30
+           Centre Chiefs             v Nico United                3-1
+           Green Lovers              v Township Rollers           0-1
+           Orapa United              v Gilport Lions              0-1
+           Motlakase Power Dynamos   v Gaborone United            1-1
+           Miscellaneous             v Jwaneng Galaxy             2-2
+  Sun May 1
+           Police XI                 v Botswana Defence Force XI  2-3
+  Mon May 2
+           Sankoyo Bush Bucks        v Satmos                     4-1
+
+▪ Premier League, Matchday 30
+  Fri May 6
+           Gaborone United           v Sankoyo Bush Bucks         1-0
+  Sat May 7
+           Township Rollers          v Orapa United               2-0
+           Botswana Defence Force XI v Green Lovers               0-2
+           Nico United               v Police XI                  2-2
+           Extension Gunners         v Motlakase Power Dynamos    2-0
+           Jwaneng Galaxy            v Centre Chiefs              0-0
+           Miscellaneous             v BR Highlanders             0-0
+  Sun May 8
+           Satmos                    v Gilport Lions              1-9
+
+▪ Championship Playoff
+  Tue Aug 11 2015
+           Centre Chiefs             v Township Rollers           1-5
