@@ -1,0 +1,534 @@
+= Cameroon | Elite One 2014
+
+# Date       Sat Feb 01 2014 - Sun Nov 30 2014 (302d)
+# Teams      19
+# Matches    342
+# Source     https://www.rsssf.org/tablesk/kam2014.html
+
+
+▪ Matchday 1
+  Sat Feb 1 2014
+           Les Astres FC de Douala          v Unisport FC du Haut Nkam Bafang   0-1
+  Sun Feb 2
+           UMS de Loum                      v Sable FC de Batié                 1-0 [awarded]
+           Bamboutos FC de Mbouda           v Coton Sport FC Garoua             0-0
+           Union Sportive de Douala         v Scorpion FC de Bé                 3-0
+           APEJES Football Academy Mfou     v Douala Athletic Club Douala       2-0
+           Canon Sportif de Yaoundé         v Cosmos FA Bafia                   0-2
+           Panthère du Ndé Bangangté        v Tonnerre Kalara Club de Yaoundé   3-0
+           Njalla Quan Sports Academy Limbé v Renaissance FC de Ngoumou         1-0
+           Fovu Club Baham                  v New Star FC CNIC UIC Douala       0-1
+
+▪ Matchday 2
+  Wed Feb 5
+           Unisport FC du Haut Nkam Bafang  v APEJES Football Academy Mfou      1-0
+           Douala Athletic Club Douala      v Union Sportive de Douala          1-1
+           Tonnerre Kalara Club de Yaoundé  v Scorpion FC de Bé                 0-0
+           Renaissance FC de Ngoumou        v Panthère du Ndé Bangangté         0-2
+           Njalla Quan Sports Academy Limbé v Bamboutos FC de Mbouda            1-0
+           Sable FC de Batié                v Coton Sport FC Garoua             0-0
+           New Star FC CNIC UIC Douala      v UMS de Loum                       3-0
+           Fovu Club Baham                  v Cosmos FA Bafia                   2-0
+  Wed Feb 26
+           YOSA Bamenda                     v Canon Sportif de Yaoundé          1-0
+
+▪ Matchday 3
+  Wed Feb 12
+           APEJES Football Academy Mfou     v New Star FC CNIC UIC Douala       1-0
+           Bamboutos FC de Mbouda           v Panthère du Ndé Bangangté         2-1
+           Canon Sportif de Yaoundé         v Sable FC de Batié                 1-2
+           Cosmos FA Bafia                  v Douala Athletic Club Douala       2-1
+           Coton Sport FC Garoua            v Fovu Club Baham                   2-1
+           Les Astres FC de Douala          v Tonnerre Kalara Club de Yaoundé   2-1
+           Scorpion FC de Bé                v Njalla Quan Sports Academy Limbé  1-0
+           UMS de Loum                      v Renaissance FC de Ngoumou         1-0
+           YOSA Bamenda                     v Unisport FC du Haut Nkam Bafang   0-0
+
+▪ Matchday 4
+  Sun Feb 16
+           Coton Sport FC Garoua            v Njalla Quan Sports Academy Limbé  3-0
+           Panthère du Ndé Bangangté        v UMS de Loum                       2-0
+           Renaissance FC de Ngoumou        v APEJES Football Academy Mfou      2-1
+           Scorpion FC de Bé                v Fovu Club Baham                   0-2
+           Tonnerre Kalara Club de Yaoundé  v Douala Athletic Club Douala       0-1
+           Unisport FC du Haut Nkam Bafang  v Bamboutos FC de Mbouda            1-0
+  Wed Feb 19
+           New Star FC CNIC UIC Douala      v Canon Sportif de Yaoundé          1-2
+  Thu Feb 20
+           Cosmos FA Bafia                  v Les Astres FC de Douala           1-2
+           Union Sportive de Douala         v YOSA Bamenda                      0-1
+
+▪ Matchday 5
+  Sun Feb 23
+           APEJES Football Academy Mfou     v Les Astres FC de Douala           1-0
+           Canon Sportif de Yaoundé         v Unisport FC du Haut Nkam Bafang   0-1
+           Fovu Club Baham                  v Renaissance FC de Ngoumou         0-0
+           Njalla Quan Sports Academy Limbé v Tonnerre Kalara Club de Yaoundé   1-2
+           Panthère du Ndé Bangangté        v New Star FC CNIC UIC Douala       1-0
+           Sable FC de Batié                v Cosmos FA Bafia                   1-1
+           UMS de Loum                      v YOSA Bamenda                      1-0
+           Union Sportive de Douala         v Bamboutos FC de Mbouda            1-1
+  Mon Feb 24
+           Douala Athletic Club Douala      v Coton Sport FC Garoua             [awarded]
+
+▪ Matchday 6
+  Sat Mar 1
+           APEJES Football Academy Mfou     v Fovu Club Baham                   2-0
+  Sun Mar 2
+           Bamboutos FC de Mbouda           v Renaissance FC de Ngoumou         1-0
+           Sable FC de Batié                v Panthère du Ndé Bangangté         1-0
+           Tonnerre Kalara Club de Yaoundé  v Canon Sportif de Yaoundé          2-0
+           UMS de Loum                      v Douala Athletic Club Douala       2-1
+           Unisport FC du Haut Nkam Bafang  v Njalla Quan Sports Academy Limbé  0-0
+           YOSA Bamenda                     v Cosmos FA Bafia                   1-1
+  Thu Mar 13
+           New Star FC CNIC UIC Douala      v Union Sportive de Douala          0-3
+  Thu Mar 27
+           Les Astres FC de Douala          v Scorpion FC de Bé                 5-2
+
+▪ Matchday 7
+  Wed Mar 5
+           Bamboutos FC de Mbouda           v Tonnerre Kalara Club de Yaoundé   2-1
+           Canon Sportif de Yaoundé         v UMS de Loum                       0-1
+           Cosmos FA Bafia                  v Njalla Quan Sports Academy Limbé  0-1
+           Douala Athletic Club Douala      v Scorpion FC de Bé                 0-2
+           Panthère du Ndé Bangangté        v YOSA Bamenda                      2-0
+           Renaissance FC de Ngoumou        v Sable FC de Batié                 0-1
+           Unisport FC du Haut Nkam Bafang  v Union Sportive de Douala          1-1
+  Thu Mar 13
+           Coton Sport FC Garoua            v APEJES Football Academy Mfou      0-1
+           Fovu Club Baham                  v Les Astres FC de Douala           3-2
+
+▪ Matchday 8
+  Sun Mar 9
+           Cosmos FA Bafia                  v Bamboutos FC de Mbouda            1-0
+           Njalla Quan Sports Academy Limbé v Douala Athletic Club Douala       1-2
+           Renaissance FC de Ngoumou        v Canon Sportif de Yaoundé          3-1
+           Sable FC de Batié                v Fovu Club Baham                   0-0
+           YOSA Bamenda                     v New Star FC CNIC UIC Douala       0-2
+  Mon Mar 10
+           Scorpion FC de Bé                v APEJES Football Academy Mfou      1-2
+  Thu Mar 20
+           Union Sportive de Douala         v Panthère du Ndé Bangangté         0-2
+  Thu Apr 3
+           Coton Sport FC Garoua            v Unisport FC du Haut Nkam Bafang   3-0
+  Wed Apr 16
+           Les Astres FC de Douala          v UMS de Loum                       1-2
+
+▪ Matchday 9
+  Sat Mar 15
+           Unisport FC du Haut Nkam Bafang  v Sable FC de Batié                 1-0
+  Sun Mar 16
+           Fovu Club Baham                  v Douala Athletic Club Douala       3-1
+           Les Astres FC de Douala          v Canon Sportif de Yaoundé          1-0
+           New Star FC CNIC UIC Douala      v Renaissance FC de Ngoumou         4-0
+           Scorpion FC de Bé                v Bamboutos FC de Mbouda            0-2
+           Tonnerre Kalara Club de Yaoundé  v YOSA Bamenda                      0-1
+           UMS de Loum                      v Union Sportive de Douala          0-2
+  Mon Mar 17
+           APEJES Football Academy Mfou     v Cosmos FA Bafia                   0-2
+           Panthère du Ndé Bangangté        v Coton Sport FC Garoua             1-1
+
+▪ Matchday 10
+  Sun Mar 23
+           Bamboutos FC de Mbouda           v Les Astres FC de Douala           0-0
+           Canon Sportif de Yaoundé         v Fovu Club Baham                   1-0
+           Cosmos FA Bafia                  v Scorpion FC de Bé                 2-3
+           Douala Athletic Club Douala      v Unisport FC du Haut Nkam Bafang   0-1
+           Njalla Quan Sports Academy Limbé v New Star FC CNIC UIC Douala       0-0
+           UMS de Loum                      v Tonnerre Kalara Club de Yaoundé   1-0
+           Union Sportive de Douala         v APEJES Football Academy Mfou      3-0
+           YOSA Bamenda                     v Sable FC de Batié                 2-2
+  Wed May 14
+           Renaissance FC de Ngoumou        v Coton Sport FC Garoua             1-2
+
+▪ Matchday 11
+  Sun Mar 30
+           Bamboutos FC de Mbouda           v YOSA Bamenda                      0-0
+           Cosmos FA Bafia                  v Panthère du Ndé Bangangté         2-1
+           Douala Athletic Club Douala      v Canon Sportif de Yaoundé          0-1
+           Fovu Club Baham                  v Unisport FC du Haut Nkam Bafang   1-0
+           New Star FC CNIC UIC Douala      v Scorpion FC de Bé                 4-1
+           Renaissance FC de Ngoumou        v Les Astres FC de Douala           0-1
+           Sable FC de Batié                v Njalla Quan Sports Academy Limbé  1-1
+           Tonnerre Kalara Club de Yaoundé  v Union Sportive de Douala          1-0
+  Sun Apr 6
+           Coton Sport FC Garoua            v UMS de Loum                       0-0
+
+▪ Matchday 12
+  Wed Apr 2
+           Les Astres FC de Douala          v Douala Athletic Club Douala       2-0
+           Union Sportive de Douala         v Fovu Club Baham                   0-1
+           APEJES Football Academy Mfou     v Tonnerre Kalara Club de Yaoundé   2-1
+           Panthère du Ndé Bangangté        v Njalla Quan Sports Academy Limbé  0-0
+           YOSA Bamenda                     v Renaissance FC de Ngoumou         0-1
+           Sable FC de Batié                v Bamboutos FC de Mbouda            0-1
+  Thu Apr 10
+           Scorpion FC de Bé                v UMS de Loum                       1-0
+  Sun Apr 20
+           Unisport FC du Haut Nkam Bafang  v Cosmos FA Bafia                   1-1
+  Sun Jul 20
+           Coton Sport FC Garoua            v New Star FC CNIC UIC Douala       1-0
+
+▪ Matchday 13
+  Sun Apr 6
+           APEJES Football Academy Mfou     v Canon Sportif de Yaoundé          1-1
+           Douala Athletic Club Douala      v Sable FC de Batié                 2-1
+           Fovu Club Baham                  v YOSA Bamenda                      0-0
+           New Star FC CNIC UIC Douala      v Tonnerre Kalara Club de Yaoundé   3-2
+           Njalla Quan Sports Academy Limbé v Union Sportive de Douala          2-1
+           Panthère du Ndé Bangangté        v Les Astres FC de Douala           0-1
+           Renaissance FC de Ngoumou        v Cosmos FA Bafia                   0-2
+  Sun Apr 13
+           Scorpion FC de Bé                v Coton Sport FC Garoua             0-3
+  Sun Apr 20
+           UMS de Loum                      v Bamboutos FC de Mbouda            1-0
+
+▪ Matchday 14
+  Sun Apr 13
+           APEJES Football Academy Mfou     v YOSA Bamenda                      2-2
+           Bamboutos FC de Mbouda           v New Star FC CNIC UIC Douala       1-0
+           Cosmos FA Bafia                  v Tonnerre Kalara Club de Yaoundé   2-1
+           Douala Athletic Club Douala      v Panthère du Ndé Bangangté         1-0
+           Njalla Quan Sports Academy Limbé v Fovu Club Baham                   0-1
+           Sable FC de Batié                v Union Sportive de Douala          0-0
+           Unisport FC du Haut Nkam Bafang  v Renaissance FC de Ngoumou         1-0
+  Thu Apr 17
+           Canon Sportif de Yaoundé         v Scorpion FC de Bé                 0-2
+  Fri May 2
+           Les Astres FC de Douala          v Coton Sport FC Garoua             0-3
+
+▪ Matchday 15
+  Sat Apr 19
+           Sable FC de Batié                v Scorpion FC de Bé                 1-1
+  Wed Apr 23
+           Fovu Club Baham                  v Bamboutos FC de Mbouda            0-1
+           New Star FC CNIC UIC Douala      v Douala Athletic Club Douala       2-1
+           Panthère du Ndé Bangangté        v APEJES Football Academy Mfou      1-0
+           Tonnerre Kalara Club de Yaoundé  v Unisport FC du Haut Nkam Bafang   0-1
+           UMS de Loum                      v Njalla Quan Sports Academy Limbé  1-0
+           YOSA Bamenda                     v Les Astres FC de Douala           1-1
+  Thu Apr 24
+           Union Sportive de Douala         v Cosmos FA Bafia                   1-2
+  Thu Jul 31
+           Coton Sport FC Garoua            v Canon Sportif de Yaoundé          1-0
+
+▪ Matchday 16
+  Sun Apr 27
+           Bamboutos FC de Mbouda           v APEJES Football Academy Mfou      2-3
+           Canon Sportif de Yaoundé         v Union Sportive de Douala          2-3
+           Fovu Club Baham                  v UMS de Loum                       1-1
+           Les Astres FC de Douala          v Sable FC de Batié                 5-0
+           New Star FC CNIC UIC Douala      v Unisport FC du Haut Nkam Bafang   1-2
+           Njalla Quan Sports Academy Limbé v YOSA Bamenda                      0-0
+           Renaissance FC de Ngoumou        v Douala Athletic Club Douala       0-4
+  Tue Apr 29
+           Scorpion FC de Bé                v Panthère du Ndé Bangangté         3-2
+  Sun Jun 1
+           Coton Sport FC Garoua            v Tonnerre Kalara Club de Yaoundé   1-0
+
+▪ Matchday 17
+  Sun May 4
+           APEJES Football Academy Mfou     v Njalla Quan Sports Academy Limbé  1-1
+           Bamboutos FC de Mbouda           v Canon Sportif de Yaoundé          1-0
+           Cosmos FA Bafia                  v New Star FC CNIC UIC Douala       0-0
+           Panthère du Ndé Bangangté        v Fovu Club Baham                   0-0
+           Scorpion FC de Bé                v Renaissance FC de Ngoumou         1-3
+           Tonnerre Kalara Club de Yaoundé  v Sable FC de Batié                 3-0
+           Unisport FC du Haut Nkam Bafang  v UMS de Loum                       2-1
+  Mon May 5
+           YOSA Bamenda                     v Coton Sport FC Garoua             0-0
+  Wed May 7
+           Union Sportive de Douala         v Les Astres FC de Douala           3-1
+
+▪ Matchday 18
+  Sun May 11
+           Canon Sportif de Yaoundé         v Njalla Quan Sports Academy Limbé  1-0
+           Douala Athletic Club Douala      v Bamboutos FC de Mbouda            1-2
+           Les Astres FC de Douala          v New Star FC CNIC UIC Douala       0-3
+           Sable FC de Batié                v APEJES Football Academy Mfou      1-2
+           Tonnerre Kalara Club de Yaoundé  v Renaissance FC de Ngoumou         0-2
+           UMS de Loum                      v Cosmos FA Bafia                   0-1
+           Unisport FC du Haut Nkam Bafang  v Panthère du Ndé Bangangté         1-1
+           YOSA Bamenda                     v Scorpion FC de Bé                 0-1
+  Sun Aug 3
+           Coton Sport FC Garoua            v Union Sportive de Douala          2-1
+
+▪ Matchday 19
+  Sat May 17
+           Douala Athletic Club Douala      v YOSA Bamenda                      1-1
+           Renaissance FC de Ngoumou        v Union Sportive de Douala          0-2
+  Sun May 18
+           APEJES Football Academy Mfou     v UMS de Loum                       2-0
+           Canon Sportif de Yaoundé         v Panthère du Ndé Bangangté         2-1
+           Cosmos FA Bafia                  v Coton Sport FC Garoua             1-3
+           Fovu Club Baham                  v Tonnerre Kalara Club de Yaoundé   1-0
+           New Star FC CNIC UIC Douala      v Sable FC de Batié                 1-0
+           Njalla Quan Sports Academy Limbé v Les Astres FC de Douala           0-0
+           Scorpion FC de Bé                v Unisport FC du Haut Nkam Bafang   1-0
+
+▪ Matchday 20
+  Wed May 21
+           Scorpion FC de Bé                v Union Sportive de Douala          0-1
+  Thu May 22
+           Tonnerre Kalara Club de Yaoundé  v Panthère du Ndé Bangangté         0-0
+           Renaissance FC de Ngoumou        v Njalla Quan Sports Academy Limbé  0-1
+  Sun May 25
+           Cosmos FA Bafia                  v Canon Sportif de Yaoundé          2-0
+           Douala Athletic Club Douala      v APEJES Football Academy Mfou      0-1
+           New Star FC CNIC UIC Douala      v Fovu Club Baham                   0-0
+           Sable FC de Batié                v UMS de Loum                       1-0
+           Unisport FC du Haut Nkam Bafang  v Les Astres FC de Douala           2-0
+  Thu Aug 14
+           Coton Sport FC Garoua            v Bamboutos FC de Mbouda            1-0
+
+▪ Matchday 21
+  Thu May 29
+           APEJES Football Academy Mfou     v Unisport FC du Haut Nkam Bafang   1-1
+           Bamboutos FC de Mbouda           v Njalla Quan Sports Academy Limbé  2-0
+           Canon Sportif de Yaoundé         v YOSA Bamenda                      2-2
+           Cosmos FA Bafia                  v Fovu Club Baham                   0-0
+           Coton Sport FC Garoua            v Sable FC de Batié                 6-2
+           Panthère du Ndé Bangangté        v Renaissance FC de Ngoumou         2-0
+           Scorpion FC de Bé                v Tonnerre Kalara Club de Yaoundé   1-2
+           UMS de Loum                      v New Star FC CNIC UIC Douala       1-0
+           Union Sportive de Douala         v Douala Athletic Club Douala       0-0
+
+▪ Matchday 22
+  Sun Jun 1
+           Douala Athletic Club Douala      v Cosmos FA Bafia                   1-2
+           New Star FC CNIC UIC Douala      v APEJES Football Academy Mfou      1-4
+           Panthère du Ndé Bangangté        v Bamboutos FC de Mbouda            0-0
+           Unisport FC du Haut Nkam Bafang  v YOSA Bamenda                      1-0
+  Tue Jun 3
+           Njalla Quan Sports Academy Limbé v Scorpion FC de Bé                 2-0
+           Sable FC de Batié                v Canon Sportif de Yaoundé          0-1
+  Thu Jun 5
+           Tonnerre Kalara Club de Yaoundé  v Les Astres FC de Douala           1-2
+           Renaissance FC de Ngoumou        v UMS de Loum                       1-0
+  Fri Aug 29
+           Fovu Club Baham                  v Coton Sport FC Garoua             1-2
+
+▪ Matchday 23
+  Fri Jun 6
+           Fovu Club Baham                  v Scorpion FC de Bé                 0-0
+  Sun Jun 8
+           Douala Athletic Club Douala      v Tonnerre Kalara Club de Yaoundé   1-2
+           Les Astres FC de Douala          v Cosmos FA Bafia                   2-3
+           YOSA Bamenda                     v Union Sportive de Douala          0-0
+           UMS de Loum                      v Panthère du Ndé Bangangté         0-0
+  Mon Jun 9
+           Canon Sportif de Yaoundé         v New Star FC CNIC UIC Douala       0-1
+           APEJES Football Academy Mfou     v Renaissance FC de Ngoumou         2-1
+  Sun Jul 27
+           Bamboutos FC de Mbouda           v Unisport FC du Haut Nkam Bafang   1-0
+  Sun Sep 14
+           Njalla Quan Sports Academy Limbé v Coton Sport FC Garoua             1-1
+
+▪ Matchday 24
+  Sun Aug 10
+           Les Astres FC de Douala          v APEJES Football Academy Mfou      0-0
+           Unisport FC du Haut Nkam Bafang  v Canon Sportif de Yaoundé          0-1
+           New Star FC CNIC UIC Douala      v Panthère du Ndé Bangangté         0-0
+           Cosmos FA Bafia                  v Sable FC de Batié                 0-0
+           YOSA Bamenda                     v UMS de Loum                       1-0
+           Bamboutos FC de Mbouda           v Union Sportive de Douala          1-2
+  Mon Aug 11
+           Renaissance FC de Ngoumou        v Fovu Club Baham                   0-0
+           Tonnerre Kalara Club de Yaoundé  v Njalla Quan Sports Academy Limbé  4-1
+  Fri Sep 5
+           Coton Sport FC Garoua            v Douala Athletic Club Douala       3-2
+
+▪ Matchday 25
+  Wed Aug 13
+           Panthère du Ndé Bangangté        v Sable FC de Batié                 1-1
+           Douala Athletic Club Douala      v UMS de Loum                       0-1
+           Union Sportive de Douala         v New Star FC CNIC UIC Douala       1-2
+  Thu Aug 14
+           Fovu Club Baham                  v APEJES Football Academy Mfou      2-0
+           Njalla Quan Sports Academy Limbé v Unisport FC du Haut Nkam Bafang   3-0
+           Cosmos FA Bafia                  v YOSA Bamenda                      1-1
+           Canon Sportif de Yaoundé         v Tonnerre Kalara Club de Yaoundé   2-0
+           Scorpion FC de Bé                v Les Astres FC de Douala           0-0
+  Wed Aug 27
+           Renaissance FC de Ngoumou        v Bamboutos FC de Mbouda            0-1
+
+▪ Matchday 26
+  Sun Aug 17
+           Tonnerre Kalara Club de Yaoundé  v Bamboutos FC de Mbouda            2-1
+           Njalla Quan Sports Academy Limbé v Cosmos FA Bafia                   1-2
+           YOSA Bamenda                     v Panthère du Ndé Bangangté         1-0
+           Sable FC de Batié                v Renaissance FC de Ngoumou         0-3
+           Union Sportive de Douala         v Unisport FC du Haut Nkam Bafang   1-1
+  Mon Aug 18
+           UMS de Loum                      v Canon Sportif de Yaoundé          2-0
+  Tue Aug 19
+           Les Astres FC de Douala          v Fovu Club Baham                   2-0
+  Mon Sep 8
+           Scorpion FC de Bé                v Douala Athletic Club Douala       3-2
+  Sun Oct 5
+           APEJES Football Academy Mfou     v Coton Sport FC Garoua             1-2
+
+▪ Matchday 27
+  Sun Aug 31
+           Bamboutos FC de Mbouda           v Cosmos FA Bafia                   0-1
+           Douala Athletic Club Douala      v Njalla Quan Sports Academy Limbé  0-0
+           Canon Sportif de Yaoundé         v Renaissance FC de Ngoumou         1-2
+           New Star FC CNIC UIC Douala      v YOSA Bamenda                      0-1
+           APEJES Football Academy Mfou     v Scorpion FC de Bé                 4-0
+           Panthère du Ndé Bangangté        v Union Sportive de Douala          0-0
+           UMS de Loum                      v Les Astres FC de Douala           2-1
+  Mon Sep 1
+           Fovu Club Baham                  v Sable FC de Batié                 0-0
+  Thu Oct 16
+           Unisport FC du Haut Nkam Bafang  v Coton Sport FC Garoua             0-0
+
+▪ Matchday 28
+  Wed Sep 3
+           Bamboutos FC de Mbouda           v Scorpion FC de Bé                 2-0
+  Sun Sep 7
+           Sable FC de Batié                v Unisport FC du Haut Nkam Bafang   0-2
+           Canon Sportif de Yaoundé         v Les Astres FC de Douala           3-1
+           Renaissance FC de Ngoumou        v New Star FC CNIC UIC Douala       0-1
+           YOSA Bamenda                     v Tonnerre Kalara Club de Yaoundé   1-0
+           Union Sportive de Douala         v UMS de Loum                       1-0
+           Cosmos FA Bafia                  v APEJES Football Academy Mfou      1-1
+  Mon Sep 8
+           Coton Sport FC Garoua            v Panthère du Ndé Bangangté         2-0
+  Wed Sep 24
+           Douala Athletic Club Douala      v Fovu Club Baham                   1-1
+
+▪ Matchday 29
+  Thu Sep 11
+           Fovu Club Baham                  v Canon Sportif de Yaoundé          0-2
+           New Star FC CNIC UIC Douala      v Njalla Quan Sports Academy Limbé  2-1
+           Tonnerre Kalara Club de Yaoundé  v UMS de Loum                       1-0
+           APEJES Football Academy Mfou     v Union Sportive de Douala          1-0
+           Sable FC de Batié                v YOSA Bamenda                      2-2
+  Fri Sep 12
+           Les Astres FC de Douala          v Bamboutos FC de Mbouda            2-1
+  Sun Sep 14
+           Scorpion FC de Bé                v Cosmos FA Bafia                   1-2
+           Unisport FC du Haut Nkam Bafang  v Douala Athletic Club Douala       2-1
+  Sun Oct 12
+           Coton Sport FC Garoua            v Renaissance FC de Ngoumou         3-0
+
+▪ Matchday 30
+  Wed Sep 17
+           YOSA Bamenda                     v Bamboutos FC de Mbouda            0-0
+           Panthère du Ndé Bangangté        v Cosmos FA Bafia                   3-1
+           Canon Sportif de Yaoundé         v Douala Athletic Club Douala       1-1
+           Unisport FC du Haut Nkam Bafang  v Fovu Club Baham                   1-1
+           Scorpion FC de Bé                v New Star FC CNIC UIC Douala       0-1
+           Les Astres FC de Douala          v Renaissance FC de Ngoumou         1-0
+           Njalla Quan Sports Academy Limbé v Sable FC de Batié                 0-0
+           Union Sportive de Douala         v Tonnerre Kalara Club de Yaoundé   3-1
+  Thu Nov 6
+           UMS de Loum                      v Coton Sport FC Garoua             1-0
+
+▪ Matchday 31
+  Sun Sep 21
+           Douala Athletic Club Douala      v Les Astres FC de Douala           1-2
+           Fovu Club Baham                  v Union Sportive de Douala          2-1
+           Tonnerre Kalara Club de Yaoundé  v APEJES Football Academy Mfou      3-0
+           Njalla Quan Sports Academy Limbé v Panthère du Ndé Bangangté         0-1
+           Renaissance FC de Ngoumou        v YOSA Bamenda                      2-0
+           Bamboutos FC de Mbouda           v Sable FC de Batié                 2-1
+           Cosmos FA Bafia                  v Unisport FC du Haut Nkam Bafang   0-1
+  Mon Sep 22
+           UMS de Loum                      v Scorpion FC de Bé                 4-1
+  Sun Nov 16
+           New Star FC CNIC UIC Douala      v Coton Sport FC Garoua             1-0
+
+▪ Matchday 32
+  Sun Sep 28
+           Canon Sportif de Yaoundé         v APEJES Football Academy Mfou      2-3
+           Sable FC de Batié                v Douala Athletic Club Douala       1-1
+           YOSA Bamenda                     v Fovu Club Baham                   1-0
+           Tonnerre Kalara Club de Yaoundé  v New Star FC CNIC UIC Douala       0-0
+           Union Sportive de Douala         v Njalla Quan Sports Academy Limbé  2-1
+           Les Astres FC de Douala          v Panthère du Ndé Bangangté         2-0
+           Cosmos FA Bafia                  v Renaissance FC de Ngoumou         1-1
+           Bamboutos FC de Mbouda           v UMS de Loum                       3-1
+  Wed Oct 8
+           Coton Sport FC Garoua            v Scorpion FC de Bé                 3-0
+
+▪ Matchday 33
+  Sat Oct 4
+           Union Sportive de Douala         v Sable FC de Batié                 0-0
+  Sun Oct 5
+           New Star FC CNIC UIC Douala      v Bamboutos FC de Mbouda            3-0
+           Tonnerre Kalara Club de Yaoundé  v Cosmos FA Bafia                   0-1
+           Panthère du Ndé Bangangté        v Douala Athletic Club Douala       1-0
+           Fovu Club Baham                  v Njalla Quan Sports Academy Limbé  1-1
+           Renaissance FC de Ngoumou        v Unisport FC du Haut Nkam Bafang   0-2
+           Scorpion FC de Bé                v Canon Sportif de Yaoundé          1-1
+  Sat Oct 25
+           Coton Sport FC Garoua            v Les Astres FC de Douala           2-1
+  Thu Nov 6
+           YOSA Bamenda                     v APEJES Football Academy Mfou      0-0
+
+▪ Matchday 34
+  Wed Oct 8
+           Les Astres FC de Douala          v YOSA Bamenda                      3-1
+           Douala Athletic Club Douala      v New Star FC CNIC UIC Douala       0-2
+           Cosmos FA Bafia                  v Union Sportive de Douala          1-0
+           Unisport FC du Haut Nkam Bafang  v Tonnerre Kalara Club de Yaoundé   0-0
+           Njalla Quan Sports Academy Limbé v UMS de Loum                       0-1
+           APEJES Football Academy Mfou     v Panthère du Ndé Bangangté         1-1
+           Bamboutos FC de Mbouda           v Fovu Club Baham                   1-1
+  Sun Oct 19
+           Canon Sportif de Yaoundé         v Coton Sport FC Garoua             0-1
+  Thu Oct 30
+           Scorpion FC de Bé                v Sable FC de Batié                 2-0
+
+▪ Matchday 35
+  Sun Oct 12
+           Sable FC de Batié                v Les Astres FC de Douala           0-1
+           UMS de Loum                      v Fovu Club Baham                   2-1
+           Unisport FC du Haut Nkam Bafang  v New Star FC CNIC UIC Douala       1-0
+           YOSA Bamenda                     v Njalla Quan Sports Academy Limbé  1-0
+           Panthère du Ndé Bangangté        v Scorpion FC de Bé                 2-1
+           Union Sportive de Douala         v Canon Sportif de Yaoundé          1-1
+  Thu Oct 16
+           APEJES Football Academy Mfou     v Bamboutos FC de Mbouda            1-0
+  Tue Oct 28
+           Tonnerre Kalara Club de Yaoundé  v Coton Sport FC Garoua             0-0
+           Douala Athletic Club Douala      v Renaissance FC de Ngoumou         0-4
+
+▪ Matchday 36
+  Wed Nov 19
+           Renaissance FC de Ngoumou        v Scorpion FC de Bé                 4-1
+           Njalla Quan Sports Academy Limbé v APEJES Football Academy Mfou      3-0
+           Canon Sportif de Yaoundé         v Bamboutos FC de Mbouda            2-0
+           New Star FC CNIC UIC Douala      v Cosmos FA Bafia                   0-2
+           Fovu Club Baham                  v Panthère du Ndé Bangangté         2-1
+           Sable FC de Batié                v Tonnerre Kalara Club de Yaoundé   1-4
+           UMS de Loum                      v Unisport FC du Haut Nkam Bafang   1-0
+           Coton Sport FC Garoua            v YOSA Bamenda                      1-1
+           Les Astres FC de Douala          v Union Sportive de Douala          2-2
+
+▪ Matchday 37
+  Mon Nov 24
+           Scorpion FC de Bé                v YOSA Bamenda                      3-1
+  Wed Nov 26
+           Union Sportive de Douala         v Coton Sport FC Garoua             1-2
+           Njalla Quan Sports Academy Limbé v Canon Sportif de Yaoundé          1-1
+           Bamboutos FC de Mbouda           v Douala Athletic Club Douala       3-2
+           New Star FC CNIC UIC Douala      v Les Astres FC de Douala           0-1
+           APEJES Football Academy Mfou     v Sable FC de Batié                 1-2
+           Renaissance FC de Ngoumou        v Tonnerre Kalara Club de Yaoundé   2-4
+           Cosmos FA Bafia                  v UMS de Loum                       2-0
+           Panthère du Ndé Bangangté        v Unisport FC du Haut Nkam Bafang   0-2
+
+▪ Matchday 38
+  Sun Nov 30
+           YOSA Bamenda                     v Douala Athletic Club Douala       1-1
+           Union Sportive de Douala         v Renaissance FC de Ngoumou         1-4
+           UMS de Loum                      v APEJES Football Academy Mfou      3-1
+           Panthère du Ndé Bangangté        v Canon Sportif de Yaoundé          1-2
+           Coton Sport FC Garoua            v Cosmos FA Bafia                   3-0
+           Tonnerre Kalara Club de Yaoundé  v Fovu Club Baham                   1-2
+           Sable FC de Batié                v New Star FC CNIC UIC Douala       1-0
+           Les Astres FC de Douala          v Njalla Quan Sports Academy Limbé  0-1
+           Unisport FC du Haut Nkam Bafang  v Scorpion FC de Bé                 1-1
