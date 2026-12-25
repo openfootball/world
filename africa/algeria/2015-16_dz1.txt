@@ -1,0 +1,380 @@
+= Algeria | Algerian Ligue Professionnelle 1 2015/2016
+
+# Date       Thu Aug 13 2015 - Fri May 27 2016 (288d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesa/alg2016.html
+
+
+▪ Matchday 1
+  Thu Aug 13 2015
+           MC Alger       v CR Belouizdad   0-0
+  Fri Aug 14
+           USM El Harrach v JS Saoura       1-1
+  Sat Aug 15
+           ASM Oran       v USM Blida       0-0
+           DRB Tadjenant  v RC Relizane     2-1
+           ES Sétif       v MC Oran         1-1
+           NA Hussein Dey v USM Alger       2-1
+           RC Arbaâ       v MO Béjaïa       0-2
+           JS Kabylie     v CS Constantine  0-1
+
+▪ Matchday 2
+  Sat Aug 15
+           USM Alger      v ES Sétif        2-1
+  Sat Aug 22
+           RC Relizane    v MC Alger        1-2
+           ASM Oran       v NA Hussein Dey  2-1
+           CR Belouizdad  v RC Arbaâ        3-1
+           CS Constantine v MC Oran         2-1
+           MO Béjaïa      v JS Kabylie      0-0
+           USM Blida      v USM El Harrach  0-1
+           JS Saoura      v DRB Tadjenant   1-0
+
+▪ Matchday 3
+  Thu Aug 27
+           NA Hussein Dey v CR Belouizdad   0-3
+  Fri Aug 28
+           USM El Harrach v ASM Oran        1-0
+  Sat Aug 29
+           DRB Tadjenant  v USM Blida       2-1
+           RC Arbaâ       v RC Relizane     0-1
+           ES Sétif       v CS Constantine  2-1
+           JS Kabylie     v USM Alger       0-1
+           MC Alger       v JS Saoura       0-0
+           MC Oran        v MO Béjaïa       3-3
+
+▪ Matchday 4
+  Thu Sep 10
+           USM El Harrach v NA Hussein Dey  2-0
+  Sat Sep 12
+           ASM Oran       v DRB Tadjenant   0-1
+           MO Béjaïa      v CS Constantine  0-0
+           CR Belouizdad  v JS Kabylie      1-1
+           USM Blida      v MC Alger        1-0
+           JS Saoura      v RC Arbaâ        1-1
+  Tue Sep 15
+           RC Relizane    v ES Sétif        1-1
+           USM Alger      v MC Oran         3-2
+
+▪ Matchday 5
+  Thu Sep 17
+           MC Alger       v ASM Oran        2-0
+  Fri Sep 18
+           RC Arbaâ       v USM Blida       1-1
+  Sat Sep 19
+           DRB Tadjenant  v USM El Harrach  0-0
+           CS Constantine v USM Alger       0-2
+           MC Oran        v CR Belouizdad   3-3
+           ES Sétif       v MO Béjaïa       0-0
+           JS Kabylie     v RC Relizane     1-0
+           NA Hussein Dey v JS Saoura       2-2
+
+▪ Matchday 6
+  Mon Sep 28
+           DRB Tadjenant  v JS Kabylie      1-1
+           ASM Oran       v RC Arbaâ        2-0
+           RC Relizane    v MC Oran         1-1
+           USM Blida      v NA Hussein Dey  0-0
+           CR Belouizdad  v CS Constantine  2-0
+           USM El Harrach v MC Alger        0-1
+           JS Saoura      v ES Sétif        1-1
+  Mon Oct 12
+           USM Alger      v MO Béjaïa       3-2
+
+▪ Matchday 7
+  Fri Oct 2
+           MC Oran        v ASM Oran        3-2
+           MO Béjaïa      v CR Belouizdad   1-0
+           CS Constantine v USM El Harrach  2-0
+           ES Sétif       v USM Blida       0-0
+           JS Kabylie     v JS Saoura       2-1
+           NA Hussein Dey v RC Relizane     0-0
+  Sun Oct 4
+           MC Alger       v DRB Tadjenant   2-3
+  Tue Oct 20
+           RC Arbaâ       v USM Alger       1-2
+
+▪ Matchday 8
+  Fri Oct 16
+           ASM Oran       v ES Sétif        0-2
+           USM El Harrach v RC Arbaâ        3-1
+           MC Alger       v JS Kabylie      3-1
+  Sat Oct 17
+           CR Belouizdad  v USM Alger       1-2
+           DRB Tadjenant  v NA Hussein Dey  1-1
+           RC Relizane    v MO Béjaïa       1-0
+           USM Blida      v MC Oran         2-1
+           JS Saoura      v CS Constantine  4-1
+
+▪ Matchday 9
+  Fri Oct 23
+           ES Sétif       v CR Belouizdad   1-0
+           CS Constantine v USM Blida       1-1
+           MO Béjaïa      v ASM Oran        2-0
+  Sat Oct 24
+           RC Arbaâ       v DRB Tadjenant   2-2
+           JS Kabylie     v USM El Harrach  4-2
+           MC Oran        v JS Saoura       2-2
+           NA Hussein Dey v MC Alger        2-1
+           USM Alger      v RC Relizane     2-2
+
+▪ Matchday 10
+  Tue Oct 27
+           DRB Tadjenant  v ES Sétif        1-0
+           USM Blida      v MO Béjaïa       0-0
+  Thu Oct 29
+           MC Alger       v RC Arbaâ        3-3
+  Fri Oct 30
+           ASM Oran       v CS Constantine  4-0
+           NA Hussein Dey v JS Kabylie      2-1
+           RC Relizane    v CR Belouizdad   0-1
+           USM El Harrach v MC Oran         1-1
+  Tue Nov 24
+           JS Saoura      v USM Alger       1-1
+
+▪ Matchday 11
+  Fri Nov 6
+           RC Arbaâ       v NA Hussein Dey  3-1
+           CR Belouizdad  v ASM Oran        3-1
+           CS Constantine v RC Relizane     1-1
+           JS Kabylie     v USM Blida       0-0
+           MC Oran        v DRB Tadjenant   2-0
+           ES Sétif       v USM El Harrach  0-1
+           MO Béjaïa      v JS Saoura       2-1
+  Tue Dec 22
+           USM Alger      v MC Alger        0-0
+
+▪ Matchday 12
+  Thu Nov 19
+           USM El Harrach v MO Béjaïa       2-0
+  Fri Nov 20
+           ASM Oran       v USM Alger       0-2
+           RC Arbaâ       v JS Kabylie      1-1
+           NA Hussein Dey v ES Sétif        1-0
+           JS Saoura      v RC Relizane     2-0
+  Sat Nov 21
+           DRB Tadjenant  v CS Constantine  1-0
+           USM Blida      v CR Belouizdad   1-1
+           MC Alger       v MC Oran         1-0
+
+▪ Matchday 13
+  Fri Nov 27
+           ES Sétif       v RC Arbaâ        1-0
+           MO Béjaïa      v DRB Tadjenant   2-1
+  Sat Nov 28
+           RC Relizane    v USM Blida       5-1
+           CR Belouizdad  v JS Saoura       2-0
+           CS Constantine v MC Alger        1-1
+           JS Kabylie     v ASM Oran        2-0
+           MC Oran        v NA Hussein Dey  1-0
+           USM Alger      v USM El Harrach  2-1
+
+▪ Matchday 14
+  Thu Dec 10
+           NA Hussein Dey v CS Constantine  1-0
+  Fri Dec 11
+           USM Blida      v JS Saoura       2-1
+           USM El Harrach v CR Belouizdad   1-1
+  Sat Dec 12
+           ASM Oran       v RC Relizane     2-1
+           DRB Tadjenant  v USM Alger       1-2
+           JS Kabylie     v ES Sétif        0-0
+           RC Arbaâ       v MC Oran         2-3
+           MC Alger       v MO Béjaïa       1-0
+
+▪ Matchday 15
+  Fri Dec 25
+           RC Relizane    v USM El Harrach  1-1
+           MO Béjaïa      v NA Hussein Dey  3-1
+           JS Saoura      v ASM Oran        4-0
+  Sat Dec 26
+           CR Belouizdad  v DRB Tadjenant   3-0
+           CS Constantine v RC Arbaâ        1-0
+           ES Sétif       v MC Alger        0-0
+           MC Oran        v JS Kabylie      2-0
+           USM Alger      v USM Blida       3-0
+
+▪ Matchday 16
+  Thu Jan 14 2016
+           USM Alger      v NA Hussein Dey  1-1
+           RC Relizane    v DRB Tadjenant   0-3
+           MC Oran        v ES Sétif        1-2
+           JS Saoura      v USM El Harrach  0-0
+  Sat Jan 16
+           CR Belouizdad  v MC Alger        1-0
+           USM Blida      v ASM Oran        1-0
+           CS Constantine v JS Kabylie      0-1
+           MO Béjaïa      v RC Arbaâ        2-1
+
+▪ Matchday 17
+  Fri Jan 22
+           DRB Tadjenant  v JS Saoura       0-0
+           MC Oran        v CS Constantine  1-1
+  Sat Jan 23
+           NA Hussein Dey v ASM Oran        1-1
+           RC Arbaâ       v CR Belouizdad   0-0
+           USM El Harrach v USM Blida       2-0
+           ES Sétif       v USM Alger       1-1
+           JS Kabylie     v MO Béjaïa       1-1
+           MC Alger       v RC Relizane     1-0
+
+▪ Matchday 18
+  Fri Jan 29
+           ASM Oran       v USM El Harrach  1-0
+           CS Constantine v ES Sétif        1-0
+  Sat Jan 30
+           RC Relizane    v RC Arbaâ        3-1
+           USM Blida      v DRB Tadjenant   1-1
+           CR Belouizdad  v NA Hussein Dey  1-1
+           MO Béjaïa      v MC Oran         1-0
+           USM Alger      v JS Kabylie      2-0
+           JS Saoura      v MC Alger        2-1
+
+▪ Matchday 19
+  Fri Feb 5
+           JS Kabylie     v CR Belouizdad   1-0
+           CS Constantine v MO Béjaïa       1-0
+           ES Sétif       v RC Relizane     0-0
+           MC Alger       v USM Blida       0-0
+  Sat Feb 6
+           DRB Tadjenant  v ASM Oran        2-1
+           RC Arbaâ       v JS Saoura       0-1
+           MC Oran        v USM Alger       2-1
+           NA Hussein Dey v USM El Harrach  3-0
+
+▪ Matchday 20
+  Tue Feb 9
+           MO Béjaïa      v ES Sétif        0-0
+  Fri Feb 12
+           ASM Oran       v MC Alger        0-0
+           CR Belouizdad  v MC Oran         2-2
+           JS Saoura      v NA Hussein Dey  4-0
+           USM Alger      v CS Constantine  1-1
+  Sat Feb 13
+           USM Blida      v RC Arbaâ        1-1
+           RC Relizane    v JS Kabylie      1-0
+           USM El Harrach v DRB Tadjenant   1-1
+
+▪ Matchday 21
+  Tue Feb 23
+           MO Béjaïa      v USM Alger       0-1
+  Fri Feb 26
+           ES Sétif       v JS Saoura       3-0
+           MC Alger       v USM El Harrach  0-0
+  Sat Feb 27
+           CS Constantine v CR Belouizdad   2-1
+           JS Kabylie     v DRB Tadjenant   1-1
+           MC Oran        v RC Relizane     1-1
+           NA Hussein Dey v USM Blida       2-0
+           RC Arbaâ       v ASM Oran        2-1
+
+▪ Matchday 22
+  Sat Mar 5
+           ASM Oran       v MC Oran         0-3
+           CR Belouizdad  v MO Béjaïa       1-3
+           USM El Harrach v CS Constantine  1-0
+  Tue Mar 8
+           USM Blida      v ES Sétif        2-1
+  Sat Mar 12
+           DRB Tadjenant  v MC Alger        0-0
+           RC Relizane    v NA Hussein Dey  1-3
+           USM Alger      v RC Arbaâ        4-0
+           JS Saoura      v JS Kabylie      3-0
+
+▪ Matchday 23
+  Fri Mar 18
+           USM Alger      v CR Belouizdad   2-0
+  Sat Mar 19
+           JS Kabylie     v MC Alger        2-1
+           NA Hussein Dey v DRB Tadjenant   2-2
+           RC Arbaâ       v USM El Harrach  3-1
+  Fri Mar 25
+           CS Constantine v JS Saoura       1-1
+  Sat Mar 26
+           MC Oran        v USM Blida       0-0
+           ES Sétif       v ASM Oran        3-1
+           MO Béjaïa      v RC Relizane     1-1
+
+▪ Matchday 24
+  Fri Apr 1
+           DRB Tadjenant  v RC Arbaâ        2-1
+           MC Alger       v NA Hussein Dey  0-0
+           RC Relizane    v USM Alger       3-0
+  Sat Apr 2
+           JS Saoura      v MC Oran         0-0
+           USM Blida      v CS Constantine  0-0
+           ASM Oran       v MO Béjaïa       1-5
+           USM El Harrach v JS Kabylie      0-1
+           CR Belouizdad  v ES Sétif        1-0
+
+▪ Matchday 25
+  Sat Apr 9
+           USM Alger      v JS Saoura       1-2
+           RC Arbaâ       v MC Alger        3-1
+           JS Kabylie     v NA Hussein Dey  1-0
+           CR Belouizdad  v RC Relizane     3-3
+  Fri Apr 15
+           ES Sétif       v DRB Tadjenant   1-0
+           MO Béjaïa      v USM Blida       1-1
+           CS Constantine v ASM Oran        2-0
+           MC Oran        v USM El Harrach  2-0
+
+▪ Matchday 26
+  Fri Apr 22
+           MC Alger       v USM Alger       2-2
+           NA Hussein Dey v RC Arbaâ        3-0
+  Sat Apr 23
+           ASM Oran       v CR Belouizdad   1-3
+           RC Relizane    v CS Constantine  2-2
+           USM Blida      v JS Kabylie      0-2
+           DRB Tadjenant  v MC Oran         2-0
+           USM El Harrach v ES Sétif        1-0
+           JS Saoura      v MO Béjaïa       1-0
+
+▪ Matchday 27
+  Tue Apr 26
+           ES Sétif       v NA Hussein Dey  3-0
+           MC Oran        v MC Alger        0-0
+  Fri Apr 29
+           CR Belouizdad  v USM Blida       1-1
+  Sat Apr 30
+           MO Béjaïa      v USM El Harrach  0-0
+           USM Alger      v ASM Oran        3-0
+           JS Kabylie     v RC Arbaâ        2-1
+           RC Relizane    v JS Saoura       1-0
+           CS Constantine v DRB Tadjenant   1-0
+
+▪ Matchday 28
+  Fri May 13
+           RC Arbaâ       v ES Sétif        0-3
+           DRB Tadjenant  v MO Béjaïa       1-0
+           USM Blida      v RC Relizane     1-0
+           MC Alger       v CS Constantine  3-0
+           ASM Oran       v JS Kabylie      0-1
+           NA Hussein Dey v MC Oran         1-0
+           USM El Harrach v USM Alger       3-0
+  Mon May 16
+           JS Saoura      v CR Belouizdad   0-0
+
+▪ Matchday 29
+  Fri May 20
+           CS Constantine v NA Hussein Dey  1-0
+           JS Saoura      v USM Blida       2-1
+           CR Belouizdad  v USM El Harrach  1-1
+           RC Relizane    v ASM Oran        3-1
+           USM Alger      v DRB Tadjenant   2-1
+           ES Sétif       v JS Kabylie      2-0
+           MC Oran        v RC Arbaâ        2-1
+           MO Béjaïa      v MC Alger        2-0
+
+▪ Matchday 30
+  Fri May 27
+           USM El Harrach v RC Relizane     1-1
+           NA Hussein Dey v MO Béjaïa       0-0
+           ASM Oran       v JS Saoura       0-1
+           DRB Tadjenant  v CR Belouizdad   0-1
+           RC Arbaâ       v CS Constantine  1-2
+           MC Alger       v ES Sétif        2-2
+           JS Kabylie     v MC Oran         0-0
+           USM Blida      v USM Alger       1-0
