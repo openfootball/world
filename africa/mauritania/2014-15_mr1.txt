@@ -1,0 +1,293 @@
+= Mauritania | Ligue 1 2014/2015
+
+# Date       Sat Oct 25 2014 - Wed May 20 2015 (207d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesm/maur2015.html
+
+
+▪ Matchday 1
+  Sat Oct 25 2014
+           ASAC Concorde                 v ASC Corpus Police Nouakchott   2-1
+           ASC Nasr Zem Zem Nouakchott   v ASC Tidjikja                   0-0
+           ASC Ittihad Assaba            v FC Ksar                        0-0
+           ASC SNIM Nouadhibou           v ASC Kédia Zouérat              3-1
+           ASC Itihad Sélibaby           v ADK Moderne Kaédi              0-1
+           ASC Guemeul                   v FC Nouadhibou ASJN             1-0
+  Sun Oct 26
+           AS Armée Nationale Nouakchott v ASC Tevragh-Zeïna Nouakchott   3-2
+
+▪ Matchday 2
+  Sat Nov 1
+           FC Ksar                       v ASC Nasr Zem Zem Nouakchott    5-1
+           ASC Tevragh-Zeïna Nouakchott  v ASC Guemeul                    1-0
+           ASC Kédia Zouérat             v ASAC Concorde                  1-2
+           FC Nouadhibou ASJN            v ASC Ittihad Assaba             0-0
+           ADK Moderne Kaédi             v AS Armée Nationale Nouakchott  1-3
+  Sun Nov 2
+           ASC Corpus Police Nouakchott  v ASC Itihad Sélibaby            3-1
+           ASC Tidjikja                  v ASC SNIM Nouadhibou            0-1
+
+▪ Matchday 3
+  Sat Nov 8
+           AS Armée Nationale Nouakchott v ASC Corpus Police Nouakchott   0-1
+           ASAC Concorde                 v ASC Tidjikja                   1-0
+           ASC SNIM Nouadhibou           v FC Ksar                        1-0
+           ASC Guemeul                   v ASC Ittihad Assaba             0-1
+           ASC Itihad Sélibaby           v ASC Kédia Zouérat              1-1
+  Sun Nov 9
+           ASC Tevragh-Zeïna Nouakchott  v ADK Moderne Kaédi              1-0
+           ASC Nasr Zem Zem Nouakchott   v FC Nouadhibou ASJN             1-3
+
+▪ Matchday 4
+  Sat Nov 15
+           ASC Ittihad Assaba            v ASC Nasr Zem Zem Nouakchott    1-0
+           ASC Kédia Zouérat             v AS Armée Nationale Nouakchott  0-2
+           FC Nouadhibou ASJN            v ASC SNIM Nouadhibou            0-0
+           ADK Moderne Kaédi             v ASC Guemeul                    0-2
+           ASC Corpus Police Nouakchott  v ASC Tevragh-Zeïna Nouakchott   0-5
+           ASC Tidjikja                  v ASC Itihad Sélibaby            3-2
+  Sun Nov 16
+           FC Ksar                       v ASAC Concorde                  1-1
+
+▪ Matchday 5
+  Sat Nov 22
+           ASC Nasr Zem Zem Nouakchott   v ASC Guemeul                    1-1
+           ASC SNIM Nouadhibou           v ASC Ittihad Assaba             4-2
+           ADK Moderne Kaédi             v ASC Corpus Police Nouakchott   1-1
+           ASC Itihad Sélibaby           v FC Ksar                        0-6
+           ASC Tevragh-Zeïna Nouakchott  v ASC Kédia Zouérat              3-1
+           ASAC Concorde                 v FC Nouadhibou ASJN             1-0
+  Sun Nov 23
+           AS Armée Nationale Nouakchott v ASC Tidjikja                   1-1
+
+▪ Matchday 6
+  Sat Dec 6
+           ASC Tidjikja                  v ASC Tevragh-Zeïna Nouakchott   0-2
+           ASC Ittihad Assaba            v ASAC Concorde                  0-2
+           ASC Kédia Zouérat             v ADK Moderne Kaédi              2-0
+           FC Ksar                       v AS Armée Nationale Nouakchott  1-0
+           FC Nouadhibou ASJN            v ASC Itihad Sélibaby            3-0
+  Sun Dec 7
+           ASC Nasr Zem Zem Nouakchott   v ASC SNIM Nouadhibou            0-2
+           ASC Corpus Police Nouakchott  v ASC Guemeul                    4-1
+
+▪ Matchday 7
+  Sat Dec 13
+           AS Armée Nationale Nouakchott v FC Nouadhibou ASJN             2-0
+           ASC Tevragh-Zeïna Nouakchott  v FC Ksar                        1-1
+           ADK Moderne Kaédi             v ASC Tidjikja                   1-1
+           ASC Itihad Sélibaby           v ASC Ittihad Assaba             2-0
+           ASC Guemeul                   v ASC SNIM Nouadhibou            0-0
+  Sun Dec 14
+           ASAC Concorde                 v ASC Nasr Zem Zem Nouakchott    0-0
+           ASC Corpus Police Nouakchott  v ASC Kédia Zouérat              1-1
+
+▪ Matchday 8
+  Sat Dec 20
+           ASC Ittihad Assaba            v AS Armée Nationale Nouakchott  0-0
+           ASC Kédia Zouérat             v ASC Guemeul                    1-0
+           ASC SNIM Nouadhibou           v ASAC Concorde                  0-1
+           ASC Tidjikja                  v ASC Corpus Police Nouakchott   2-1
+           ASC Nasr Zem Zem Nouakchott   v ASC Itihad Sélibaby            1-0
+  Sun Dec 21
+           FC Nouadhibou ASJN            v ASC Tevragh-Zeïna Nouakchott   0-0
+           FC Ksar                       v ADK Moderne Kaédi              4-1
+
+▪ Matchday 9
+  Sat Dec 27
+           ASC Kédia Zouérat             v ASC Tidjikja                   0-1
+           ADK Moderne Kaédi             v FC Nouadhibou ASJN             0-1
+           ASC Itihad Sélibaby           v ASC SNIM Nouadhibou            0-4
+           ASC Guemeul                   v ASAC Concorde                  0-0
+           ASC Tevragh-Zeïna Nouakchott  v ASC Ittihad Assaba             3-0
+           ASC Corpus Police Nouakchott  v FC Ksar                        1-2
+  Sun Dec 28
+           AS Armée Nationale Nouakchott v ASC Nasr Zem Zem Nouakchott    1-1
+
+▪ Matchday 10
+  Sat Jan 10 2015
+           FC Ksar                       v ASC Kédia Zouérat              8-0
+           ASC Tidjikja                  v ASC Guemeul                    1-1
+           ASC Ittihad Assaba            v ADK Moderne Kaédi              0-0
+           ASC SNIM Nouadhibou           v AS Armée Nationale Nouakchott  2-0
+  Sun Jan 11
+           FC Nouadhibou ASJN            v ASC Corpus Police Nouakchott   3-1
+           ASC Nasr Zem Zem Nouakchott   v ASC Tevragh-Zeïna Nouakchott   0-1
+           ASAC Concorde                 v ASC Itihad Sélibaby            7-0
+
+▪ Matchday 11
+  Sat Jan 17
+           ASC Corpus Police Nouakchott  v ASC Ittihad Assaba             2-3
+           ASC Tevragh-Zeïna Nouakchott  v ASC SNIM Nouadhibou            2-0
+           ASC Kédia Zouérat             v FC Nouadhibou ASJN             0-0
+           ADK Moderne Kaédi             v ASC Nasr Zem Zem Nouakchott    0-1
+           ASC Guemeul                   v ASC Itihad Sélibaby            1-1
+  Sun Jan 18
+           ASC Tidjikja                  v FC Ksar                        1-0
+           AS Armée Nationale Nouakchott v ASAC Concorde                  1-1
+
+▪ Matchday 12
+  Fri Jan 23
+           ASC Nasr Zem Zem Nouakchott   v ASC Corpus Police Nouakchott   3-2
+           ASAC Concorde                 v ASC Tevragh-Zeïna Nouakchott   0-0
+           ASC Itihad Sélibaby           v AS Armée Nationale Nouakchott  1-2
+           ASC SNIM Nouadhibou           v ADK Moderne Kaédi              4-1
+           ASC Ittihad Assaba            v ASC Kédia Zouérat              0-0
+  Sat Jan 24
+           FC Nouadhibou ASJN            v ASC Tidjikja                   0-2
+           FC Ksar                       v ASC Guemeul                    1-1
+
+▪ Matchday 13
+  Tue Feb 10
+           ASC Guemeul                   v AS Armée Nationale Nouakchott  1-1
+           ASC Kédia Zouérat             v ASC Nasr Zem Zem Nouakchott    2-0
+           ASC Tevragh-Zeïna Nouakchott  v ASC Itihad Sélibaby            5-1
+           FC Ksar                       v FC Nouadhibou ASJN             1-0
+           ADK Moderne Kaédi             v ASAC Concorde                  1-2
+  Wed Feb 11
+           ASC Tidjikja                  v ASC Ittihad Assaba             1-2
+           ASC Corpus Police Nouakchott  v ASC SNIM Nouadhibou            1-3
+
+▪ Matchday 14
+  Sat Feb 14
+           FC Ksar                       v ASC Ittihad Assaba             1-0
+           ASC Kédia Zouérat             v ASC SNIM Nouadhibou            1-3
+           ADK Moderne Kaédi             v ASC Itihad Sélibaby            2-0
+           FC Nouadhibou ASJN            v ASC Guemeul                    2-0
+           ASC Tevragh-Zeïna Nouakchott  v AS Armée Nationale Nouakchott  2-2
+  Sun Feb 15
+           ASC Corpus Police Nouakchott  v ASAC Concorde                  0-0
+           ASC Tidjikja                  v ASC Nasr Zem Zem Nouakchott    0-2
+
+▪ Matchday 15
+  Sat Feb 28
+           ASC Guemeul                   v ASC Tevragh-Zeïna Nouakchott   0-1
+           ASAC Concorde                 v ASC Kédia Zouérat              3-1
+           ASC Ittihad Assaba            v FC Nouadhibou ASJN             0-2
+           AS Armée Nationale Nouakchott v ADK Moderne Kaédi              0-1
+           ASC Itihad Sélibaby           v ASC Corpus Police Nouakchott   0-2
+           ASC SNIM Nouadhibou           v ASC Tidjikja                   5-2
+  Sun Mar 1
+           ASC Nasr Zem Zem Nouakchott   v FC Ksar                        0-2
+
+▪ Matchday 16
+  Sat Mar 7
+           FC Ksar                       v ASC SNIM Nouadhibou            0-0
+           ASC Ittihad Assaba            v ASC Guemeul                    0-2
+           ASC Kédia Zouérat             v ASC Itihad Sélibaby            5-0
+           ADK Moderne Kaédi             v ASC Tevragh-Zeïna Nouakchott   1-4
+           FC Nouadhibou ASJN            v ASC Nasr Zem Zem Nouakchott    3-1
+           ASC Tidjikja                  v ASAC Concorde                  3-1
+  Sun Mar 8
+           ASC Corpus Police Nouakchott  v AS Armée Nationale Nouakchott  1-1
+
+▪ Matchday 17
+  Sat Mar 14
+           ASC Nasr Zem Zem Nouakchott   v ASC Ittihad Assaba             0-0
+           ASC SNIM Nouadhibou           v FC Nouadhibou ASJN             1-1
+           ASC Guemeul                   v ADK Moderne Kaédi              3-1
+           ASC Itihad Sélibaby           v ASC Tidjikja                   0-1
+           ASAC Concorde                 v FC Ksar                        1-4
+  Sun Mar 15
+           AS Armée Nationale Nouakchott v ASC Kédia Zouérat              0-0
+           ASC Tevragh-Zeïna Nouakchott  v ASC Corpus Police Nouakchott   2-1
+
+▪ Matchday 18
+  Fri Mar 20
+           ASC Tidjikja                  v AS Armée Nationale Nouakchott  2-2
+           FC Ksar                       v ASC Itihad Sélibaby            4-1
+           ASC Kédia Zouérat             v ASC Tevragh-Zeïna Nouakchott   0-1
+           ASC Ittihad Assaba            v ASC SNIM Nouadhibou            1-2
+           FC Nouadhibou ASJN            v ASAC Concorde                  1-0
+  Sat Mar 21
+           ASC Guemeul                   v ASC Nasr Zem Zem Nouakchott    1-1
+           ASC Corpus Police Nouakchott  v ADK Moderne Kaédi              2-1
+
+▪ Matchday 19
+  Sat Apr 4
+           ASC SNIM Nouadhibou           v ASC Nasr Zem Zem Nouakchott    1-0
+           ADK Moderne Kaédi             v ASC Kédia Zouérat              2-2
+           ASC Itihad Sélibaby           v FC Nouadhibou ASJN             0-5
+           ASC Guemeul                   v ASC Corpus Police Nouakchott   2-0
+           ASC Tevragh-Zeïna Nouakchott  v ASC Tidjikja                   1-1
+  Sun Apr 5
+           ASAC Concorde                 v ASC Ittihad Assaba             3-0
+           AS Armée Nationale Nouakchott v FC Ksar                        0-3
+
+▪ Matchday 20
+  Sat Apr 18
+           ASC Kédia Zouérat             v ASC Corpus Police Nouakchott   2-0
+           ASC Ittihad Assaba            v ASC Itihad Sélibaby            2-0
+           ASC SNIM Nouadhibou           v ASC Guemeul                    2-1
+           ASC Nasr Zem Zem Nouakchott   v ASAC Concorde                  0-4
+           ASC Tidjikja                  v ADK Moderne Kaédi              6-2
+  Sun Apr 19
+           FC Nouadhibou ASJN            v AS Armée Nationale Nouakchott  1-0
+           FC Ksar                       v ASC Tevragh-Zeïna Nouakchott   2-2
+
+▪ Matchday 21
+  Thu Apr 23
+           AS Armée Nationale Nouakchott v ASC Ittihad Assaba             1-2
+           ASAC Concorde                 v ASC SNIM Nouadhibou            2-1
+           ASC Guemeul                   v ASC Kédia Zouérat              1-1
+           ASC Itihad Sélibaby           v ASC Nasr Zem Zem Nouakchott    0-0
+           ADK Moderne Kaédi             v FC Ksar                        0-3
+  Fri Apr 24
+           ASC Tevragh-Zeïna Nouakchott  v FC Nouadhibou ASJN             2-0
+           ASC Corpus Police Nouakchott  v ASC Tidjikja                   2-0
+
+▪ Matchday 22
+  Tue Apr 28
+           FC Nouadhibou ASJN            v ADK Moderne Kaédi              6-0
+           ASC SNIM Nouadhibou           v ASC Itihad Sélibaby            6-0
+           ASC Ittihad Assaba            v ASC Tevragh-Zeïna Nouakchott   0-3
+           FC Ksar                       v ASC Corpus Police Nouakchott   2-0
+           ASC Nasr Zem Zem Nouakchott   v AS Armée Nationale Nouakchott  3-0
+  Wed Apr 29
+           ASC Tidjikja                  v ASC Kédia Zouérat              4-1
+           ASAC Concorde                 v ASC Guemeul                    3-0
+
+▪ Matchday 23
+  Mon May 4
+           ASC Kédia Zouérat             v FC Ksar                        0-0
+           ASC Guemeul                   v ASC Tidjikja                   0-1
+           ADK Moderne Kaédi             v ASC Ittihad Assaba             2-0
+           ASC Corpus Police Nouakchott  v FC Nouadhibou ASJN             3-5
+           ASC Tevragh-Zeïna Nouakchott  v ASC Nasr Zem Zem Nouakchott    3-0
+  Tue May 5
+           ASC Itihad Sélibaby           v ASAC Concorde                  2-5
+           AS Armée Nationale Nouakchott v ASC SNIM Nouadhibou            1-5
+
+▪ Matchday 24
+  Sun May 10
+           ASC Ittihad Assaba            v ASC Corpus Police Nouakchott   2-1
+           FC Nouadhibou ASJN            v ASC Kédia Zouérat              6-0
+           ASC Nasr Zem Zem Nouakchott   v ADK Moderne Kaédi              2-0
+           ASC Itihad Sélibaby           v ASC Guemeul                    0-3
+           FC Ksar                       v ASC Tidjikja                   2-1
+  Mon May 11
+           ASC SNIM Nouadhibou           v ASC Tevragh-Zeïna Nouakchott   1-0
+           ASAC Concorde                 v AS Armée Nationale Nouakchott  0-1
+
+▪ Matchday 25
+  Fri May 15
+           ASC Corpus Police Nouakchott  v ASC Nasr Zem Zem Nouakchott    0-0
+           ASC Tevragh-Zeïna Nouakchott  v ASAC Concorde                  1-0
+           ADK Moderne Kaédi             v ASC SNIM Nouadhibou            0-2
+           ASC Kédia Zouérat             v ASC Ittihad Assaba             2-1
+           ASC Guemeul                   v FC Ksar                        0-1
+  Sat May 16
+           AS Armée Nationale Nouakchott v ASC Itihad Sélibaby            9-1
+           ASC Tidjikja                  v FC Nouadhibou ASJN             1-2
+
+▪ Matchday 26
+  Tue May 19
+           AS Armée Nationale Nouakchott v ASC Guemeul                    2-1
+           ASC Itihad Sélibaby           v ASC Tevragh-Zeïna Nouakchott   0-4
+           FC Nouadhibou ASJN            v FC Ksar                        0-0
+           ASAC Concorde                 v ADK Moderne Kaédi              6-1
+           ASC Ittihad Assaba            v ASC Tidjikja                   0-1
+  Wed May 20
+           ASC SNIM Nouadhibou           v ASC Corpus Police Nouakchott   1-1
+           ASC Nasr Zem Zem Nouakchott   v ASC Kédia Zouérat              0-1
