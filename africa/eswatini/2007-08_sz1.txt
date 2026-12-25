@@ -1,0 +1,249 @@
+= Eswatini | Premier League of Eswatini 2007/2008
+
+# Date       Sat Sep 29 2007 - Tue May 20 2008 (234d)
+# Teams      12
+# Matches    132
+# Source     https://www.rsssf.org/tabless/swaz08.html
+# Left out   Mbabane Swallows v Mbabane Midas City  2007-11-24 (abandoned)
+# Left out   Mbabane Swallows v Young Buffaloes  2008-01-16 (cancelled)
+# Left out   Mbabane Highlanders v Illovo FC  2008-02-15 (abandoned)
+# Left out   Mhlambanyatsi Rovers v Manzini Wanderers  2008-03-22 (abandoned)
+
+
+▪ Matchday 1
+  Sat Sep 29 2007
+           Manzini Wanderers      v Royal Leopards          1-1
+           Mbabane Highlanders    v Mbabane Swallows        1-0
+  Sun Sep 30
+           Young Buffaloes        v Illovo FC               3-0
+           Mhlambanyatsi Rovers   v Eleven Men In Flight    0-0
+           Mbabane Midas City     v Manzini Sundowns        2-1
+           Umbelebele/Jomo Cosmos v Green Mamba FC          1-0
+
+▪ Matchday 2
+  Sat Oct 13
+           Eleven Men In Flight   v Mbabane Highlanders     1-3
+           Mbabane Swallows       v Royal Leopards          4-0
+           Young Buffaloes        v Umbelebele/Jomo Cosmos  1-0
+  Sun Oct 14
+           Green Mamba FC         v Manzini Sundowns        0-1
+           Mbabane Midas City     v Illovo FC               4-2
+  Wed Oct 31
+           Manzini Wanderers      v Mhlambanyatsi Rovers    3-1
+
+▪ Matchday 3
+  Sat Oct 20
+           Mbabane Swallows       v Manzini Wanderers       2-1
+           Eleven Men In Flight   v Royal Leopards          1-1
+           Umbelebele/Jomo Cosmos v Mbabane Midas City      1-3
+  Sun Oct 21
+           Illovo FC              v Mbabane Highlanders     1-0
+           Mhlambanyatsi Rovers   v Manzini Sundowns        1-0
+           Green Mamba FC         v Young Buffaloes         0-0
+
+▪ Matchday 4
+  Sat Nov 3
+           Mhlambanyatsi Rovers   v Illovo FC               0-0
+           Royal Leopards         v Umbelebele/Jomo Cosmos  2-1
+           Manzini Sundowns       v Eleven Men In Flight    0-0
+  Sun Nov 4
+           Mbabane Highlanders    v Young Buffaloes         3-1
+           Mbabane Midas City     v Manzini Wanderers       0-1
+  Wed Dec 12
+           Mbabane Swallows       v Green Mamba FC          1-1
+
+▪ Matchday 5
+  Sat Nov 10
+           Illovo FC              v Manzini Sundowns        1-1
+           Mhlambanyatsi Rovers   v Green Mamba FC          1-2
+           Mbabane Highlanders    v Royal Leopards          2-1
+  Sun Nov 11
+           Manzini Wanderers      v Eleven Men In Flight    1-2
+           Umbelebele/Jomo Cosmos v Mbabane Swallows        0-1
+           Young Buffaloes        v Mbabane Midas City      1-0
+
+▪ Matchday 6
+  Fri Nov 23
+           Green Mamba FC         v Illovo FC               5-3
+  Sat Nov 24
+           Manzini Sundowns       v Mbabane Highlanders     0-2
+           Umbelebele/Jomo Cosmos v Manzini Wanderers       0-1
+  Sun Nov 25
+           Eleven Men In Flight   v Young Buffaloes         0-1
+           Royal Leopards         v Mhlambanyatsi Rovers    2-1
+  Wed Dec 19
+           Mbabane Swallows       v Mbabane Midas City      0-1
+
+▪ Matchday 7
+  Sat Dec 1
+           Young Buffaloes        v Manzini Sundowns        2-0
+           Royal Leopards         v Mbabane Midas City      3-1
+           Mbabane Highlanders    v Mhlambanyatsi Rovers    4-1
+           Eleven Men In Flight   v Umbelebele/Jomo Cosmos  1-0
+  Sun Dec 2
+           Manzini Wanderers      v Green Mamba FC          3-1
+  Wed Jan 9 2008
+           Illovo FC              v Mbabane Swallows        1-2
+
+▪ Matchday 8
+  Sat Dec 8 2007
+           Green Mamba FC         v Royal Leopards          1-3
+           Manzini Sundowns       v Manzini Wanderers       1-2
+           Illovo FC              v Eleven Men In Flight    2-2
+  Sun Dec 9
+           Mhlambanyatsi Rovers   v Mbabane Midas City      0-0
+           Umbelebele/Jomo Cosmos v Mbabane Highlanders     0-0
+  Tue May 20 2008
+           Mbabane Swallows       v Young Buffaloes         1-3
+
+▪ Matchday 9
+  Sat Dec 15 2007
+           Mhlambanyatsi Rovers   v Mbabane Swallows        1-1
+           Mbabane Highlanders    v Green Mamba FC          0-0
+           Young Buffaloes        v Royal Leopards          1-1
+  Sun Dec 16
+           Illovo FC              v Manzini Wanderers       0-1
+           Mbabane Midas City     v Eleven Men In Flight    1-1
+           Manzini Sundowns       v Umbelebele/Jomo Cosmos  1-1
+
+▪ Matchday 10
+  Sat Jan 5 2008
+           Royal Leopards         v Illovo FC               5-0
+           Young Buffaloes        v Manzini Wanderers       1-1
+           Mbabane Highlanders    v Mbabane Midas City      1-1
+           Manzini Sundowns       v Mbabane Swallows        2-3
+  Sun Jan 6
+           Green Mamba FC         v Eleven Men In Flight    1-0
+           Umbelebele/Jomo Cosmos v Mhlambanyatsi Rovers    2-1
+
+▪ Matchday 11
+  Fri Jan 11
+           Manzini Sundowns       v Royal Leopards          3-1
+  Sat Jan 12
+           Manzini Wanderers      v Mbabane Highlanders     0-1
+           Mbabane Midas City     v Green Mamba FC          0-2
+           Mhlambanyatsi Rovers   v Young Buffaloes         1-1
+  Sun Jan 13
+           Eleven Men In Flight   v Mbabane Swallows        1-0
+           Illovo FC              v Umbelebele/Jomo Cosmos  1-1
+
+▪ Matchday 12
+  Fri Jan 18
+           Manzini Sundowns       v Illovo FC               1-0
+  Sat Jan 19
+           Mbabane Highlanders    v Royal Leopards          1-0
+           Manzini Wanderers      v Eleven Men In Flight    0-2
+           Mbabane Swallows       v Umbelebele/Jomo Cosmos  1-1
+           Mbabane Midas City     v Young Buffaloes         2-1
+  Sun Jan 20
+           Green Mamba FC         v Mhlambanyatsi Rovers    0-0
+
+▪ Matchday 13
+  Fri Jan 25
+           Young Buffaloes        v Mbabane Swallows        2-0
+  Sat Jan 26
+           Illovo FC              v Mhlambanyatsi Rovers    3-1
+           Royal Leopards         v Eleven Men In Flight    2-0
+           Manzini Sundowns       v Mbabane Midas City      1-0
+  Sun Jan 27
+           Green Mamba FC         v Manzini Wanderers       1-0
+           Mbabane Highlanders    v Umbelebele/Jomo Cosmos  0-0
+
+▪ Matchday 14
+  Sat Feb 16
+           Manzini Sundowns       v Green Mamba FC          0-1
+           Mbabane Swallows       v Eleven Men In Flight    1-0
+           Manzini Wanderers      v Mbabane Midas City      2-2
+           Young Buffaloes        v Mhlambanyatsi Rovers    0-2
+  Wed Feb 20
+           Umbelebele/Jomo Cosmos v Royal Leopards          0-0
+  Tue Mar 11
+           Mbabane Highlanders    v Illovo FC               1-0
+
+▪ Matchday 15
+  Sat Mar 1
+           Manzini Sundowns       v Mhlambanyatsi Rovers    2-1
+           Green Mamba FC         v Mbabane Swallows        4-0
+           Mbabane Midas City     v Mbabane Highlanders     1-5
+           Eleven Men In Flight   v Illovo FC               2-0
+  Sun Mar 2
+           Umbelebele/Jomo Cosmos v Young Buffaloes         0-3
+  Thu Apr 17
+           Royal Leopards         v Manzini Wanderers       3-0
+
+▪ Matchday 16
+  Wed Mar 19
+           Manzini Sundowns       v Young Buffaloes         0-1
+           Eleven Men In Flight   v Green Mamba FC          0-0
+  Fri Mar 21
+           Mbabane Swallows       v Mbabane Highlanders     2-1
+  Sat Mar 22
+           Illovo FC              v Royal Leopards          0-3
+  Mon Mar 24
+           Mbabane Midas City     v Umbelebele/Jomo Cosmos  2-7
+  Wed Apr 9
+           Mhlambanyatsi Rovers   v Manzini Wanderers       1-1
+
+▪ Matchday 17
+  Wed Apr 2
+           Young Buffaloes        v Eleven Men In Flight    2-0
+           Umbelebele/Jomo Cosmos v Manzini Sundowns        0-2
+  Thu Apr 3
+           Mbabane Swallows       v Mhlambanyatsi Rovers    2-2
+           Mbabane Midas City     v Royal Leopards          0-3
+  Fri Apr 4
+           Illovo FC              v Green Mamba FC          0-2
+           Mbabane Highlanders    v Manzini Wanderers       0-0
+
+▪ Matchday 18
+  Sat Apr 12
+           Manzini Wanderers      v Umbelebele/Jomo Cosmos  2-0
+           Mhlambanyatsi Rovers   v Eleven Men In Flight    1-0
+           Illovo FC              v Mbabane Midas City      1-0
+  Wed Apr 16
+           Green Mamba FC         v Mbabane Highlanders     1-1
+  Thu Apr 17
+           Mbabane Swallows       v Manzini Sundowns        1-1
+  Wed Apr 30
+           Royal Leopards         v Young Buffaloes         1-1
+
+▪ Matchday 19
+  Fri Apr 18
+           Mbabane Midas City     v Mhlambanyatsi Rovers    0-3
+  Sat Apr 19
+           Umbelebele/Jomo Cosmos v Illovo FC               0-1
+           Mbabane Highlanders    v Eleven Men In Flight    1-1
+           Young Buffaloes        v Green Mamba FC          0-1
+  Sun Apr 20
+           Royal Leopards         v Mbabane Swallows        1-0
+           Manzini Wanderers      v Manzini Sundowns        0-1
+
+▪ Matchday 20
+  Fri Apr 25
+           Green Mamba FC         v Mbabane Midas City      1-0
+           Mbabane Highlanders    v Manzini Sundowns        1-1
+           Mhlambanyatsi Rovers   v Royal Leopards          0-2
+  Sat Apr 26
+           Mbabane Swallows       v Illovo FC               3-1
+           Manzini Wanderers      v Young Buffaloes         1-1
+           Umbelebele/Jomo Cosmos v Eleven Men In Flight    1-0
+
+▪ Matchday 21
+  Sat May 3
+           Manzini Wanderers      v Mbabane Swallows        1-2
+  Sun May 4
+           Green Mamba FC         v Umbelebele/Jomo Cosmos  2-0
+           Eleven Men In Flight   v Mbabane Midas City      1-0
+           Mhlambanyatsi Rovers   v Mbabane Highlanders     0-3
+           Illovo FC              v Young Buffaloes         0-4
+           Royal Leopards         v Manzini Sundowns        3-1
+
+▪ Matchday 22
+  Sat May 10
+           Eleven Men In Flight   v Manzini Sundowns        0-1
+           Manzini Wanderers      v Illovo FC               2-1
+           Mbabane Midas City     v Mbabane Swallows        3-3
+           Mhlambanyatsi Rovers   v Umbelebele/Jomo Cosmos  0-2
+  Sun May 18
+           Royal Leopards         v Green Mamba FC          1-0
+           Young Buffaloes        v Mbabane Highlanders     0-0

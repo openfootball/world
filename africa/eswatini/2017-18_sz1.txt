@@ -1,0 +1,300 @@
+= Eswatini | Premier League of Eswatini 2017/2018
+
+# Date       Fri Sep 08 2017 - Sun May 13 2018 (247d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tabless/swaz2018.html
+
+
+▪ Matchday 1
+  Fri Sep 8 2017
+           Royal Leopards      v Mhlume Peacemakers   0-2
+           Moneni Pirates      v Nsingizini Hotspurs  1-0
+  Sat Sep 9
+           Mbabane Midas City  v Malanti Chiefs       2-3
+           Green Mamba FC      v Tambuti              1-0
+  Sun Sep 10
+           Manzini Sundowns    v Red Lions            4-0
+           Mbabane Highlanders v Manzini Wanderers    4-1
+           Mbabane Swallows    v Young Buffaloes      1-1
+
+▪ Matchday 2
+  Fri Sep 15
+           Mbabane Midas City  v Young Buffaloes      1-2
+  Sat Sep 16
+           Manzini Sundowns    v Moneni Pirates       2-2
+           Nsingizini Hotspurs v Mbabane Highlanders  2-1
+           Green Mamba FC      v Royal Leopards       1-1
+           Tambuti             v Mbabane Swallows     2-3
+  Sun Sep 17
+           Mhlume Peacemakers  v Red Lions            1-1
+           Malanti Chiefs      v Manzini Wanderers    1-4
+
+▪ Matchday 3
+  Sat Sep 23
+           Malanti Chiefs      v Royal Leopards       2-2
+           Manzini Wanderers   v Mbabane Swallows     0-1
+           Mhlume Peacemakers  v Manzini Sundowns     1-1
+           Mbabane Highlanders v Mbabane Midas City   3-2
+           Moneni Pirates      v Young Buffaloes      1-2
+           Nsingizini Hotspurs v Green Mamba FC       1-0
+  Sun Sep 24
+           Tambuti             v Red Lions            2-1
+
+▪ Matchday 4
+  Tue Sep 26
+           Moneni Pirates      v Royal Leopards       0-3
+  Wed Sep 27
+           Manzini Wanderers   v Young Buffaloes      2-2
+           Mhlume Peacemakers  v Green Mamba FC       2-1
+           Mbabane Swallows    v Manzini Sundowns     2-1
+  Thu Sep 28
+           Malanti Chiefs      v Red Lions            3-1
+           Nsingizini Hotspurs v Mbabane Midas City   3-2
+  Wed Oct 25
+           Mbabane Highlanders v Tambuti              1-1
+
+▪ Matchday 5
+  Sat Sep 30
+           Malanti Chiefs      v Manzini Sundowns     2-1
+           Mhlume Peacemakers  v Nsingizini Hotspurs  1-0
+           Red Lions           v Young Buffaloes      0-1
+           Tambuti             v Royal Leopards       1-5
+  Sun Oct 1
+           Green Mamba FC      v Manzini Wanderers    5-1
+           Mbabane Highlanders v Mbabane Swallows     0-1
+           Mbabane Midas City  v Moneni Pirates       0-1
+
+▪ Matchday 6
+  Mon Oct 9
+           Mbabane Midas City  v Manzini Sundowns     0-1
+  Tue Oct 10
+           Nsingizini Hotspurs v Young Buffaloes      0-1
+           Malanti Chiefs      v Green Mamba FC       0-2
+  Wed Oct 11
+           Mbabane Swallows    v Mhlume Peacemakers   0-0
+           Red Lions           v Moneni Pirates       0-1
+           Tambuti             v Manzini Wanderers    0-1
+           Mbabane Highlanders v Royal Leopards       1-0
+
+▪ Matchday 7
+  Sat Oct 14
+           Mbabane Highlanders v Malanti Chiefs       0-2
+           Mbabane Swallows    v Mbabane Midas City   4-0
+           Moneni Pirates      v Manzini Wanderers    1-2
+           Red Lions           v Nsingizini Hotspurs  1-2
+  Sun Oct 15
+           Royal Leopards      v Manzini Sundowns     0-0
+           Tambuti             v Mhlume Peacemakers   1-2
+           Young Buffaloes     v Green Mamba FC       1-0
+
+▪ Matchday 8
+  Wed Oct 18
+           Green Mamba FC      v Mbabane Swallows     0-2
+           Manzini Sundowns    v Young Buffaloes      1-1
+           Manzini Wanderers   v Royal Leopards       0-0
+           Mbabane Highlanders v Red Lions            2-0
+  Thu Oct 19
+           Mhlume Peacemakers  v Mbabane Midas City   2-0
+           Moneni Pirates      v Malanti Chiefs       1-1
+           Tambuti             v Nsingizini Hotspurs  3-0
+
+▪ Matchday 9
+  Sun Oct 22
+           Manzini Wanderers   v Manzini Sundowns     1-1
+           Mhlume Peacemakers  v Mbabane Highlanders  0-0
+           Mbabane Swallows    v Red Lions            3-1
+           Moneni Pirates      v Green Mamba FC       2-2
+           Royal Leopards      v Mbabane Midas City   1-0
+           Nsingizini Hotspurs v Malanti Chiefs       1-1
+           Young Buffaloes     v Tambuti              3-0
+
+▪ Matchday 10
+  Sat Oct 28
+           Green Mamba FC      v Mbabane Highlanders  3-0
+           Manzini Sundowns    v Nsingizini Hotspurs  2-1
+           Mhlume Peacemakers  v Manzini Wanderers    0-1
+           Mbabane Swallows    v Moneni Pirates       2-0
+           Mbabane Midas City  v Red Lions            0-2
+           Tambuti             v Malanti Chiefs       1-0
+           Young Buffaloes     v Royal Leopards       0-0
+
+▪ Matchday 11
+  Tue Oct 31
+           Malanti Chiefs      v Mhlume Peacemakers   2-0
+           Manzini Sundowns    v Green Mamba FC       1-1
+           Nsingizini Hotspurs v Mbabane Swallows     0-2
+           Young Buffaloes     v Mbabane Highlanders  4-0
+  Wed Nov 1
+           Manzini Wanderers   v Mbabane Midas City   2-0
+           Moneni Pirates      v Tambuti              2-0
+           Royal Leopards      v Red Lions            0-0
+
+▪ Matchday 12
+  Sat Nov 4
+           Manzini Wanderers   v Nsingizini Hotspurs  3-1
+           Mhlume Peacemakers  v Moneni Pirates       2-1
+           Red Lions           v Green Mamba FC       0-2
+           Royal Leopards      v Mbabane Swallows     0-2
+  Sun Nov 5
+           Mbabane Highlanders v Manzini Sundowns     1-0
+           Tambuti             v Mbabane Midas City   2-0
+           Young Buffaloes     v Malanti Chiefs       5-1
+
+▪ Matchday 13
+  Fri Nov 17
+           Manzini Sundowns    v Tambuti              1-1
+  Sat Nov 18
+           Green Mamba FC      v Mbabane Midas City   4-1
+           Red Lions           v Manzini Wanderers    0-2
+           Royal Leopards      v Nsingizini Hotspurs  4-0
+           Young Buffaloes     v Mhlume Peacemakers   2-0
+  Sun Nov 19
+           Moneni Pirates      v Mbabane Highlanders  0-0
+           Mbabane Swallows    v Malanti Chiefs       1-1
+
+▪ Matchday 14
+  Sat Nov 25
+           Mhlume Peacemakers  v Royal Leopards       1-1
+           Red Lions           v Manzini Sundowns     2-3
+           Tambuti             v Green Mamba FC       1-2
+           Malanti Chiefs      v Mbabane Midas City   1-0
+  Sun Nov 26
+           Young Buffaloes     v Mbabane Swallows     1-1
+           Manzini Wanderers   v Mbabane Highlanders  1-0
+           Nsingizini Hotspurs v Moneni Pirates       1-1
+
+▪ Matchday 15
+  Wed Nov 29
+           Manzini Sundowns    v Manzini Wanderers    1-0
+           Malanti Chiefs      v Nsingizini Hotspurs  1-3
+           Tambuti             v Young Buffaloes      0-1
+           Red Lions           v Mbabane Swallows     0-2
+           Mbabane Highlanders v Mhlume Peacemakers   0-0
+           Green Mamba FC      v Moneni Pirates       1-1
+  Thu Nov 30
+           Mbabane Midas City  v Royal Leopards       0-1
+
+▪ Matchday 16
+  Sat Dec 2
+           Young Buffaloes     v Nsingizini Hotspurs  1-0
+           Green Mamba FC      v Malanti Chiefs       3-2
+           Manzini Wanderers   v Tambuti              0-2
+           Moneni Pirates      v Red Lions            1-1
+  Sun Dec 3
+           Royal Leopards      v Mbabane Highlanders  1-2
+           Mhlume Peacemakers  v Mbabane Swallows     1-1
+           Manzini Sundowns    v Mbabane Midas City   3-0
+
+▪ Matchday 17
+  Tue Dec 19
+           Tambuti             v Mbabane Highlanders  0-0
+           Green Mamba FC      v Mhlume Peacemakers   1-0
+  Wed Dec 20
+           Mbabane Midas City  v Nsingizini Hotspurs  0-1
+           Manzini Sundowns    v Mbabane Swallows     0-1
+           Young Buffaloes     v Manzini Wanderers    0-1
+           Red Lions           v Malanti Chiefs       1-2
+           Royal Leopards      v Moneni Pirates       1-1
+
+▪ Matchday 18
+  Sat Dec 23
+           Nsingizini Hotspurs v Mhlume Peacemakers   0-1
+           Manzini Wanderers   v Green Mamba FC       0-3
+           Young Buffaloes     v Red Lions            2-1
+           Manzini Sundowns    v Malanti Chiefs       0-1
+           Mbabane Swallows    v Mbabane Highlanders  3-2
+           Moneni Pirates      v Mbabane Midas City   1-1
+           Royal Leopards      v Tambuti              3-1
+
+▪ Matchday 19
+  Sat Jan 27 2018
+           Moneni Pirates      v Mhlume Peacemakers   1-1
+           Green Mamba FC      v Red Lions            2-0
+           Malanti Chiefs      v Young Buffaloes      0-3
+           Mbabane Midas City  v Tambuti              1-1
+  Sun Jan 28
+           Nsingizini Hotspurs v Manzini Wanderers    1-0
+           Manzini Sundowns    v Mbabane Highlanders  0-0
+           Mbabane Swallows    v Royal Leopards       2-1
+
+▪ Matchday 20
+  Tue Jan 30
+           Red Lions           v Tambuti              2-0
+           Young Buffaloes     v Moneni Pirates       0-1
+  Wed Jan 31
+           Mbabane Midas City  v Mbabane Highlanders  0-6
+           Mbabane Swallows    v Manzini Wanderers    0-0
+           Royal Leopards      v Malanti Chiefs       1-0
+  Thu Feb 1
+           Green Mamba FC      v Nsingizini Hotspurs  2-0
+  Thu Feb 8
+           Manzini Sundowns    v Mhlume Peacemakers   1-1
+
+▪ Matchday 21
+  Thu Feb 15
+           Mbabane Midas City  v Mbabane Swallows     0-3
+           Green Mamba FC      v Young Buffaloes      0-2
+  Sat Feb 17
+           Nsingizini Hotspurs v Red Lions            1-2
+           Manzini Sundowns    v Royal Leopards       0-2
+           Manzini Wanderers   v Moneni Pirates       2-0
+           Malanti Chiefs      v Mbabane Highlanders  1-1
+  Sun Feb 18
+           Mhlume Peacemakers  v Tambuti              3-2
+
+▪ Matchday 22
+  Thu Mar 1
+           Royal Leopards      v Young Buffaloes      0-0
+           Moneni Pirates      v Mbabane Swallows     1-1
+  Sat Mar 3
+           Nsingizini Hotspurs v Manzini Sundowns     1-2
+           Red Lions           v Mbabane Midas City   1-2
+  Sun Mar 4
+           Malanti Chiefs      v Tambuti              1-2
+           Manzini Wanderers   v Mhlume Peacemakers   2-2
+           Mbabane Highlanders v Green Mamba FC       3-1
+
+▪ Matchday 23
+  Mon Apr 2
+           Red Lions           v Mbabane Highlanders  0-3
+           Royal Leopards      v Manzini Wanderers    0-1
+           Tambuti             v Nsingizini Hotspurs  2-1
+           Young Buffaloes     v Manzini Sundowns     0-0
+           Moneni Pirates      v Malanti Chiefs       1-2
+           Mbabane Swallows    v Green Mamba FC       0-0
+           Mbabane Midas City  v Mhlume Peacemakers   2-0
+
+▪ Matchday 24
+  Sun Apr 22
+           Mbabane Midas City  v Green Mamba FC       0-3
+           Red Lions           v Manzini Wanderers    2-2
+           Mbabane Highlanders v Moneni Pirates       2-0
+           Nsingizini Hotspurs v Royal Leopards       2-2
+  Wed Apr 25
+           Tambuti             v Manzini Sundowns     0-0
+           Malanti Chiefs      v Mbabane Swallows     1-4
+           Mhlume Peacemakers  v Young Buffaloes      1-2
+
+▪ Matchday 25
+  Sat Apr 28
+           Malanti Chiefs      v Mhlume Peacemakers   2-1
+           Green Mamba FC      v Manzini Sundowns     3-2
+           Tambuti             v Moneni Pirates       1-2
+  Sun Apr 29
+           Red Lions           v Royal Leopards       0-3
+           Mbabane Highlanders v Young Buffaloes      1-3
+           Mbabane Midas City  v Manzini Wanderers    1-4
+           Mbabane Swallows    v Nsingizini Hotspurs  5-1
+
+▪ Matchday 26
+  Fri May 11
+           Moneni Pirates      v Manzini Sundowns     0-3
+           Royal Leopards      v Green Mamba FC       1-2
+  Sat May 12
+           Red Lions           v Mhlume Peacemakers   1-1
+           Mbabane Swallows    v Tambuti              0-0
+           Young Buffaloes     v Mbabane Midas City   5-0
+  Sun May 13
+           Mbabane Highlanders v Nsingizini Hotspurs  4-1
+           Manzini Wanderers   v Malanti Chiefs       1-2
