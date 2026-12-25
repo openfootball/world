@@ -1,0 +1,233 @@
+= Mauritius | Mauritian Super League 2002
+
+# Date       Sat Mar 23 2002 - Sun Nov 17 2002 (239d)
+# Teams      12
+# Matches    132
+# Source     https://www.rsssf.org/tablesm/mauri02.html
+# Left out   Curepipe Starlight SC v Olympique de Moka  2002-04-21 (cancelled)
+
+
+▪ Matchday 1
+  Sat Mar 23 2002
+           Olympique de Moka           v AS Quatre-Bornes             3-1
+  Sun Mar 24
+           AS Port-Louis 2000          v AS Rivière du Rempart        4-1
+           AS Vacoas-Phoenix           v Pamplemousses SC             4-0
+           Faucon Flacq SC             v Grand Port United Mahébourg  1-0
+           Savanne SC                  v Curepipe Starlight SC        2-1
+           Maurice Espoir              v US Beau-Bassin/Rose Hill     2-3
+
+▪ Matchday 2
+  Sat Apr 6
+           Faucon Flacq SC             v AS Quatre-Bornes             3-0
+  Sun Apr 7
+           Pamplemousses SC            v Curepipe Starlight SC        1-4
+           Grand Port United Mahébourg v AS Rivière du Rempart        0-1
+  Wed Apr 10
+           US Beau-Bassin/Rose Hill    v AS Vacoas-Phoenix            3-0
+           Olympique de Moka           v Savanne SC                   2-1
+           AS Port-Louis 2000          v Maurice Espoir               4-1
+
+▪ Matchday 3
+  Sat Apr 13
+           Pamplemousses SC            v Faucon Flacq SC              1-2
+           Savanne SC                  v AS Rivière du Rempart        0-5
+  Sun Apr 14
+           Maurice Espoir              v Olympique de Moka            4-1
+           Curepipe Starlight SC       v AS Vacoas-Phoenix            0-0
+           AS Port-Louis 2000          v AS Quatre-Bornes             3-0
+           Grand Port United Mahébourg v US Beau-Bassin/Rose Hill     0-4
+
+▪ Matchday 4
+  Sat Apr 20
+           Maurice Espoir              v Pamplemousses SC             1-1
+  Sun Apr 21
+           Faucon Flacq SC             v AS Port-Louis 2000           0-1
+           AS Rivière du Rempart       v US Beau-Bassin/Rose Hill     3-2
+           AS Quatre-Bornes            v Grand Port United Mahébourg  1-4
+           Savanne SC                  v AS Vacoas-Phoenix            3-2
+  Sun May 5
+           Curepipe Starlight SC       v Olympique de Moka            1-0
+
+▪ Matchday 5
+  Sat Apr 27
+           AS Port-Louis 2000          v Savanne SC                   5-0
+           Maurice Espoir              v AS Quatre-Bornes             1-2
+           Curepipe Starlight SC       v Faucon Flacq SC              0-2
+           Olympique de Moka           v Grand Port United Mahébourg  2-1
+  Wed May 8
+           US Beau-Bassin/Rose Hill    v Pamplemousses SC             7-3
+           AS Vacoas-Phoenix           v AS Rivière du Rempart        1-4
+
+▪ Matchday 6
+  Sun May 5
+           Savanne SC                  v AS Quatre-Bornes             2-1
+  Sat May 11
+           US Beau-Bassin/Rose Hill    v Curepipe Starlight SC        3-0
+  Sun May 12
+           Faucon Flacq SC             v AS Rivière du Rempart        0-1
+           Grand Port United Mahébourg v Maurice Espoir               2-0
+           Olympique de Moka           v Pamplemousses SC             5-1
+           AS Vacoas-Phoenix           v AS Port-Louis 2000           3-4
+
+▪ Matchday 7
+  Sat May 18
+           Grand Port United Mahébourg v Pamplemousses SC             2-0
+  Sun May 19
+           US Beau-Bassin/Rose Hill    v AS Port-Louis 2000           2-1
+           Faucon Flacq SC             v Savanne SC                   4-2
+           Curepipe Starlight SC       v Maurice Espoir               1-0
+           Olympique de Moka           v AS Rivière du Rempart        2-1
+           AS Vacoas-Phoenix           v AS Quatre-Bornes             3-1
+
+▪ Matchday 8
+  Sat May 25
+           AS Quatre-Bornes            v Curepipe Starlight SC        1-0
+  Sun May 26
+           Faucon Flacq SC             v US Beau-Bassin/Rose Hill     0-0
+           AS Port-Louis 2000          v Grand Port United Mahébourg  3-2
+           AS Rivière du Rempart       v Pamplemousses SC             2-0
+           Maurice Espoir              v Savanne SC                   2-1
+           AS Vacoas-Phoenix           v Olympique de Moka            1-1
+
+▪ Matchday 9
+  Sat Jun 8
+           Curepipe Starlight SC       v AS Rivière du Rempart        1-1
+           Maurice Espoir              v AS Vacoas-Phoenix            2-0
+  Sun Jun 9
+           AS Port-Louis 2000          v Pamplemousses SC             4-0
+           US Beau-Bassin/Rose Hill    v AS Quatre-Bornes             3-0
+           Faucon Flacq SC             v Olympique de Moka            3-0
+           Savanne SC                  v Grand Port United Mahébourg  1-0
+
+▪ Matchday 10
+  Sat Jun 15
+           Curepipe Starlight SC       v AS Port-Louis 2000           1-2
+  Sun Jun 16
+           AS Vacoas-Phoenix           v Grand Port United Mahébourg  3-0
+           AS Rivière du Rempart       v AS Quatre-Bornes             0-1
+           Savanne SC                  v Pamplemousses SC             1-0
+           Olympique de Moka           v US Beau-Bassin/Rose Hill     1-4
+           Faucon Flacq SC             v Maurice Espoir               0-0
+
+▪ Matchday 11
+  Sun Jun 23
+           Faucon Flacq SC             v AS Vacoas-Phoenix            2-1
+           US Beau-Bassin/Rose Hill    v Savanne SC                   1-0
+           Olympique de Moka           v AS Port-Louis 2000           1-3
+           Pamplemousses SC            v AS Quatre-Bornes             1-2
+           Grand Port United Mahébourg v Curepipe Starlight SC        1-1
+           AS Rivière du Rempart       v Maurice Espoir               0-1
+
+▪ Matchday 12
+  Sat Jul 6
+           AS Rivière du Rempart       v Faucon Flacq SC              0-0
+           AS Port-Louis 2000          v AS Vacoas-Phoenix            4-2
+           US Beau-Bassin/Rose Hill    v Maurice Espoir               1-1
+           Savanne SC                  v AS Quatre-Bornes             3-2
+           Olympique de Moka           v Curepipe Starlight SC        1-0
+           Grand Port United Mahébourg v Pamplemousses SC             0-0
+
+▪ Matchday 13
+  Sat Jul 13
+           Curepipe Starlight SC       v Pamplemousses SC             2-2
+  Sun Jul 14
+           AS Quatre-Bornes            v AS Port-Louis 2000           0-3
+           AS Vacoas-Phoenix           v Olympique de Moka            4-2
+           Faucon Flacq SC             v Savanne SC                   1-2
+           Grand Port United Mahébourg v Maurice Espoir               1-0
+           US Beau-Bassin/Rose Hill    v AS Rivière du Rempart        1-0
+
+▪ Matchday 14
+  Fri Sep 20
+           AS Quatre-Bornes            v Maurice Espoir               1-3
+  Sat Sep 21
+           Olympique de Moka           v AS Rivière du Rempart        1-3
+           Savanne SC                  v AS Port-Louis 2000           0-1
+  Sun Sep 22
+           Grand Port United Mahébourg v AS Vacoas-Phoenix            0-0
+           Faucon Flacq SC             v Pamplemousses SC             0-0
+           Curepipe Starlight SC       v US Beau-Bassin/Rose Hill     1-3
+
+▪ Matchday 15
+  Sat Sep 28
+           AS Vacoas-Phoenix           v Savanne SC                   2-0
+           Pamplemousses SC            v Maurice Espoir               0-2
+  Sun Sep 29
+           AS Port-Louis 2000          v Curepipe Starlight SC        3-0
+           Grand Port United Mahébourg v Olympique de Moka            1-0
+           US Beau-Bassin/Rose Hill    v Faucon Flacq SC              1-1
+           AS Quatre-Bornes            v AS Rivière du Rempart        3-3
+
+▪ Matchday 16
+  Sun Oct 6
+           AS Rivière du Rempart       v Curepipe Starlight SC        0-0
+           AS Port-Louis 2000          v Maurice Espoir               1-0
+           AS Quatre-Bornes            v US Beau-Bassin/Rose Hill     0-8
+  Mon Oct 7
+           AS Vacoas-Phoenix           v Faucon Flacq SC              2-2
+           Olympique de Moka           v Pamplemousses SC             1-7
+           Grand Port United Mahébourg v Savanne SC                   1-1
+
+▪ Matchday 17
+  Sun Oct 13
+           AS Rivière du Rempart       v AS Vacoas-Phoenix            0-0
+           Curepipe Starlight SC       v Savanne SC                   2-1
+  Wed Oct 16
+           Pamplemousses SC            v US Beau-Bassin/Rose Hill     2-2
+           Maurice Espoir              v Olympique de Moka            0-2
+           AS Port-Louis 2000          v Grand Port United Mahébourg  4-1
+  Thu Oct 17
+           AS Quatre-Bornes            v Faucon Flacq SC              0-1
+
+▪ Matchday 18
+  Sat Oct 19
+           AS Rivière du Rempart       v Grand Port United Mahébourg  2-0
+           Maurice Espoir              v Savanne SC                   0-0
+           AS Port-Louis 2000          v Pamplemousses SC             7-0
+  Sun Oct 20
+           Faucon Flacq SC             v Curepipe Starlight SC        4-2
+           AS Quatre-Bornes            v AS Vacoas-Phoenix            1-1
+           US Beau-Bassin/Rose Hill    v Olympique de Moka            2-0
+
+▪ Matchday 19
+  Sat Oct 26
+           Maurice Espoir              v AS Vacoas-Phoenix            0-0
+           Pamplemousses SC            v AS Quatre-Bornes             1-2
+           Curepipe Starlight SC       v Grand Port United Mahébourg  0-1
+  Sun Oct 27
+           AS Rivière du Rempart       v AS Port-Louis 2000           1-3
+           Savanne SC                  v US Beau-Bassin/Rose Hill     1-2
+           Faucon Flacq SC             v Olympique de Moka            8-0
+
+▪ Matchday 20
+  Sat Nov 2
+           Curepipe Starlight SC       v Maurice Espoir               2-1
+           Savanne SC                  v AS Rivière du Rempart        0-2
+  Sun Nov 3
+           AS Quatre-Bornes            v Olympique de Moka            2-2
+           US Beau-Bassin/Rose Hill    v Grand Port United Mahébourg  4-0
+           Pamplemousses SC            v AS Vacoas-Phoenix            0-3
+           AS Port-Louis 2000          v Faucon Flacq SC              1-1
+
+▪ Matchday 21
+  Wed Oct 30
+           Maurice Espoir              v AS Rivière du Rempart        1-2
+  Sat Nov 9
+           Grand Port United Mahébourg v Faucon Flacq SC              2-2
+           Pamplemousses SC            v Savanne SC                   0-5
+  Sun Nov 10
+           US Beau-Bassin/Rose Hill    v AS Vacoas-Phoenix            2-1
+           AS Quatre-Bornes            v Curepipe Starlight SC        0-1
+           Olympique de Moka           v AS Port-Louis 2000           0-4
+
+▪ Matchday 22
+  Wed Nov 6
+           Pamplemousses SC            v AS Rivière du Rempart        1-2
+  Sat Nov 16
+           Faucon Flacq SC             v Maurice Espoir               0-1
+           AS Vacoas-Phoenix           v Curepipe Starlight SC        1-3
+           AS Quatre-Bornes            v Grand Port United Mahébourg  1-1
+           Olympique de Moka           v Savanne SC                   2-4
+  Sun Nov 17
+           AS Port-Louis 2000          v US Beau-Bassin/Rose Hill     6-0

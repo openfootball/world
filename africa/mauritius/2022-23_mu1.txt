@@ -1,0 +1,192 @@
+= Mauritius | Mauritian Super League 2022/2023
+
+# Date       Fri Oct 28 2022 - Sat Apr 15 2023 (169d)
+# Teams      10
+# Matches    90
+# Source     https://www.rsssf.org/tablesm/mauri2023.html
+
+
+▪ Matchday 1
+  Fri Oct 28 2022
+           Cercle de Joachim SC                   v Roche-Bois Bolton City                  1-0
+  Sat Oct 29
+           Grande Rivière Sud Est Wanderers SC    v Savanne SC                              5-0
+           Entente Boulet Rouge-Riche Mare Rovers v La Cure Sylvester SC                    1-2
+  Sun Oct 30
+           Petite Rivière Noire FC                v AS Port-Louis 2000                      1-3
+           Pamplemousses SC                       v AS Vacoas-Phoenix                       1-1
+
+▪ Matchday 2
+  Fri Nov 4
+           AS Port-Louis 2000                     v Grande Rivière Sud Est Wanderers SC     1-1
+  Sat Nov 5
+           AS Vacoas-Phoenix                      v Cercle de Joachim SC                    1-1
+           Roche-Bois Bolton City                 v Savanne SC                              0-0
+  Sun Nov 6
+           La Cure Sylvester SC                   v Pamplemousses SC                        1-1
+           Entente Boulet Rouge-Riche Mare Rovers v Petite Rivière Noire FC                 3-4
+
+▪ Matchday 3
+  Fri Nov 11
+           Savanne SC                             v AS Vacoas-Phoenix                       0-2
+  Sat Nov 12
+           Cercle de Joachim SC                   v AS Port-Louis 2000                      2-2
+           La Cure Sylvester SC                   v Grande Rivière Sud Est Wanderers SC     0-2
+  Sun Nov 13
+           Entente Boulet Rouge-Riche Mare Rovers v Pamplemousses SC                        0-4
+           Petite Rivière Noire FC                v Roche-Bois Bolton City                  1-1
+
+▪ Matchday 4
+  Fri Nov 18
+           La Cure Sylvester SC                   v Cercle de Joachim SC                    0-3
+  Sat Nov 19
+           Petite Rivière Noire FC                v Pamplemousses SC                        0-2
+           Grande Rivière Sud Est Wanderers SC    v Entente Boulet Rouge-Riche Mare Rovers  1-0
+  Sun Nov 20
+           Savanne SC                             v AS Port-Louis 2000                      0-6
+           Roche-Bois Bolton City                 v AS Vacoas-Phoenix                       2-0
+
+▪ Matchday 5
+  Fri Nov 25
+           Savanne SC                             v Pamplemousses SC                        1-1
+  Sat Nov 26
+           AS Vacoas-Phoenix                      v Petite Rivière Noire FC                 3-0
+           AS Port-Louis 2000                     v Entente Boulet Rouge-Riche Mare Rovers  3-0
+  Sun Nov 27
+           Roche-Bois Bolton City                 v La Cure Sylvester SC                    1-2
+           Grande Rivière Sud Est Wanderers SC    v Cercle de Joachim SC                    1-0
+
+▪ Matchday 6
+  Fri Dec 2
+           AS Port-Louis 2000                     v Roche-Bois Bolton City                  4-1
+  Sat Dec 3
+           Pamplemousses SC                       v Grande Rivière Sud Est Wanderers SC     0-1
+           Entente Boulet Rouge-Riche Mare Rovers v Savanne SC                              1-2
+  Sun Dec 4
+           Cercle de Joachim SC                   v Petite Rivière Noire FC                 2-0
+           AS Vacoas-Phoenix                      v La Cure Sylvester SC                    3-1
+
+▪ Matchday 7
+  Fri Dec 9
+           Pamplemousses SC                       v Cercle de Joachim SC                    1-0
+  Sat Dec 10
+           Roche-Bois Bolton City                 v Grande Rivière Sud Est Wanderers SC     0-1
+           AS Vacoas-Phoenix                      v Entente Boulet Rouge-Riche Mare Rovers  2-1
+  Sun Dec 11
+           Savanne SC                             v Petite Rivière Noire FC                 0-3
+           AS Port-Louis 2000                     v La Cure Sylvester SC                    4-0
+
+▪ Matchday 8
+  Thu Dec 15
+           Pamplemousses SC                       v AS Port-Louis 2000                      0-1
+  Fri Dec 16
+           La Cure Sylvester SC                   v Petite Rivière Noire FC                 2-0
+  Sat Dec 17
+           Entente Boulet Rouge-Riche Mare Rovers v Roche-Bois Bolton City                  2-0
+           Cercle de Joachim SC                   v Savanne SC                              2-1
+  Sun Dec 18
+           Grande Rivière Sud Est Wanderers SC    v AS Vacoas-Phoenix                       1-1
+
+▪ Matchday 9
+  Sun Jan 29 2023
+           AS Vacoas-Phoenix                      v AS Port-Louis 2000                      0-2
+           La Cure Sylvester SC                   v Savanne SC                              1-2
+  Wed Mar 22
+           Petite Rivière Noire FC                v Grande Rivière Sud Est Wanderers SC     0-3 [awarded]
+           Cercle de Joachim SC                   v Entente Boulet Rouge-Riche Mare Rovers  2-3
+  Thu Mar 23
+           Roche-Bois Bolton City                 v Pamplemousses SC                        0-1
+
+▪ Matchday 10
+  Fri Feb 3
+           La Cure Sylvester SC                   v Entente Boulet Rouge-Riche Mare Rovers  0-4
+  Sat Feb 4
+           AS Vacoas-Phoenix                      v Pamplemousses SC                        0-0
+           Roche-Bois Bolton City                 v Cercle de Joachim SC                    0-1
+  Sun Feb 5
+           Savanne SC                             v Grande Rivière Sud Est Wanderers SC     1-2
+           AS Port-Louis 2000                     v Petite Rivière Noire FC                 1-0
+
+▪ Matchday 11
+  Fri Feb 10
+           Savanne SC                             v Roche-Bois Bolton City                  1-1
+  Sat Feb 11
+           Petite Rivière Noire FC                v Entente Boulet Rouge-Riche Mare Rovers  1-3
+           Pamplemousses SC                       v La Cure Sylvester SC                    3-0
+  Sun Feb 12
+           Grande Rivière Sud Est Wanderers SC    v AS Port-Louis 2000                      2-0
+           Cercle de Joachim SC                   v AS Vacoas-Phoenix                       3-1
+
+▪ Matchday 12
+  Thu Feb 23
+           Pamplemousses SC                       v Entente Boulet Rouge-Riche Mare Rovers  2-0
+  Fri Feb 24
+           AS Port-Louis 2000                     v Cercle de Joachim SC                    0-2
+  Sat Feb 25
+           AS Vacoas-Phoenix                      v Savanne SC                              2-0
+           Grande Rivière Sud Est Wanderers SC    v La Cure Sylvester SC                    2-1
+  Sun Feb 26
+           Roche-Bois Bolton City                 v Petite Rivière Noire FC                 0-4
+
+▪ Matchday 13
+  Fri Mar 3
+           AS Vacoas-Phoenix                      v Roche-Bois Bolton City                  1-0
+  Sat Mar 4
+           Pamplemousses SC                       v Petite Rivière Noire FC                 2-1
+           Cercle de Joachim SC                   v La Cure Sylvester SC                    4-1
+  Sun Mar 5
+           Entente Boulet Rouge-Riche Mare Rovers v Grande Rivière Sud Est Wanderers SC     0-3 [awarded]
+  Wed Mar 8
+           AS Port-Louis 2000                     v Savanne SC                              1-0
+
+▪ Matchday 14
+  Thu Mar 9
+           La Cure Sylvester SC                   v Roche-Bois Bolton City                  2-0
+  Fri Mar 10
+           Cercle de Joachim SC                   v Grande Rivière Sud Est Wanderers SC     0-0
+  Mon Mar 13
+           Petite Rivière Noire FC                v AS Vacoas-Phoenix                       1-1
+  Wed Mar 15
+           Entente Boulet Rouge-Riche Mare Rovers v AS Port-Louis 2000                      0-4
+  Thu Mar 16
+           Pamplemousses SC                       v Savanne SC                              2-0
+
+▪ Matchday 15
+  Sat Mar 18
+           Petite Rivière Noire FC                v Cercle de Joachim SC                    2-1
+           Roche-Bois Bolton City                 v AS Port-Louis 2000                      0-0
+  Sun Mar 19
+           Grande Rivière Sud Est Wanderers SC    v Pamplemousses SC                        1-2
+           Savanne SC                             v Entente Boulet Rouge-Riche Mare Rovers  1-3
+  Tue Mar 28
+           La Cure Sylvester SC                   v AS Vacoas-Phoenix                       0-0
+
+▪ Matchday 16
+  Fri Mar 24
+           La Cure Sylvester SC                   v AS Port-Louis 2000                      0-2
+  Sat Mar 25
+           Entente Boulet Rouge-Riche Mare Rovers v AS Vacoas-Phoenix                       1-2
+           Petite Rivière Noire FC                v Savanne SC                              1-1
+  Sun Mar 26
+           Grande Rivière Sud Est Wanderers SC    v Roche-Bois Bolton City                  2-0
+           Cercle de Joachim SC                   v Pamplemousses SC                        0-1
+
+▪ Matchday 17
+  Fri Mar 31
+           Savanne SC                             v Cercle de Joachim SC                    1-0
+  Sat Apr 1
+           AS Vacoas-Phoenix                      v Grande Rivière Sud Est Wanderers SC     0-1
+           AS Port-Louis 2000                     v Pamplemousses SC                        1-2
+  Sun Apr 2
+           Roche-Bois Bolton City                 v Entente Boulet Rouge-Riche Mare Rovers  0-4
+           Petite Rivière Noire FC                v La Cure Sylvester SC                    3-0
+
+▪ Matchday 18
+  Thu Apr 13
+           AS Port-Louis 2000                     v AS Vacoas-Phoenix                       2-1
+           Pamplemousses SC                       v Roche-Bois Bolton City                  1-0
+  Fri Apr 14
+           Entente Boulet Rouge-Riche Mare Rovers v Cercle de Joachim SC                    0-1
+  Sat Apr 15
+           Grande Rivière Sud Est Wanderers SC    v Petite Rivière Noire FC                 2-3
+           Savanne SC                             v La Cure Sylvester SC                    2-1

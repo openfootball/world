@@ -1,0 +1,185 @@
+= Mauritius | Mauritian Super League 2018/2019
+
+# Date       Fri Nov 23 2018 - Sat Apr 27 2019 (155d)
+# Teams      10
+# Matches    90
+# Source     https://www.rsssf.org/tablesm/mauri2019.html
+
+
+▪ Matchday 1
+  Fri Nov 23 2018
+           AS Vacoas-Phoenix       v AS Quatre-Bornes         0-0
+           AS Rivière du Rempart   v La Cure Sylvester SC     2-4
+  Sat Nov 24
+           Petite Rivière Noire FC v Roche-Bois Bolton City   0-0
+  Sun Nov 25
+           Pamplemousses SC        v AS Port-Louis 2000       1-1
+           Cercle de Joachim SC    v Savanne SC               2-1
+
+▪ Matchday 2
+  Fri Dec 7
+           Roche-Bois Bolton City  v AS Vacoas-Phoenix        2-0
+           AS Port-Louis 2000      v AS Rivière du Rempart    4-0
+  Sat Dec 8
+           La Cure Sylvester SC    v AS Quatre-Bornes         0-0
+  Sun Dec 9
+           Savanne SC              v Pamplemousses SC         1-1
+  Wed Jan 16 2019
+           Cercle de Joachim SC    v Petite Rivière Noire FC  1-1
+
+▪ Matchday 3
+  Fri Dec 14 2018
+           Petite Rivière Noire FC v La Cure Sylvester SC     3-4
+           AS Rivière du Rempart   v Roche-Bois Bolton City   1-5
+  Sat Dec 15
+           Savanne SC              v AS Vacoas-Phoenix        0-0
+  Sun Dec 16
+           AS Quatre-Bornes        v AS Port-Louis 2000       1-2
+           Pamplemousses SC        v Cercle de Joachim SC     2-1
+
+▪ Matchday 4
+  Thu Feb 7 2019
+           La Cure Sylvester SC    v AS Port-Louis 2000       1-1
+  Thu Feb 14
+           Petite Rivière Noire FC v Pamplemousses SC         1-1
+           AS Quatre-Bornes        v Roche-Bois Bolton City   0-1
+  Mon Mar 11
+           AS Vacoas-Phoenix       v Cercle de Joachim SC     1-2
+           Savanne SC              v AS Rivière du Rempart    4-0
+
+▪ Matchday 5
+  Fri Jan 11
+           La Cure Sylvester SC    v Savanne SC               2-1
+           AS Vacoas-Phoenix       v AS Rivière du Rempart    2-1
+  Sat Jan 12
+           Roche-Bois Bolton City  v Cercle de Joachim SC     3-1
+  Sun Jan 13
+           AS Port-Louis 2000      v Petite Rivière Noire FC  1-2
+           AS Quatre-Bornes        v Pamplemousses SC         1-1
+
+▪ Matchday 6
+  Fri Jan 18
+           AS Rivière du Rempart   v Petite Rivière Noire FC  2-4
+           Pamplemousses SC        v AS Vacoas-Phoenix        0-1
+  Sat Jan 19
+           AS Port-Louis 2000      v Savanne SC               0-0
+  Sun Jan 20
+           Roche-Bois Bolton City  v La Cure Sylvester SC     1-2
+           Cercle de Joachim SC    v AS Quatre-Bornes         0-1
+
+▪ Matchday 7
+  Fri Jan 25
+           Pamplemousses SC        v AS Rivière du Rempart    5-0
+           La Cure Sylvester SC    v AS Vacoas-Phoenix        1-3
+  Sat Jan 26
+           Roche-Bois Bolton City  v Savanne SC               2-2
+  Sun Jan 27
+           AS Port-Louis 2000      v Cercle de Joachim SC     2-0
+           AS Quatre-Bornes        v Petite Rivière Noire FC  0-2
+
+▪ Matchday 8
+  Sat Feb 2
+           AS Vacoas-Phoenix       v AS Port-Louis 2000       2-2
+           Savanne SC              v Petite Rivière Noire FC  1-1
+  Sun Feb 3
+           Pamplemousses SC        v Roche-Bois Bolton City   0-0
+           Cercle de Joachim SC    v La Cure Sylvester SC     3-2
+  Mon Feb 4
+           AS Rivière du Rempart   v AS Quatre-Bornes         2-0
+
+▪ Matchday 9
+  Fri Feb 8
+           Petite Rivière Noire FC v AS Vacoas-Phoenix        0-2
+           Savanne SC              v AS Quatre-Bornes         2-1
+  Sat Feb 9
+           AS Rivière du Rempart   v Cercle de Joachim SC     2-1
+  Sun Feb 10
+           AS Port-Louis 2000      v Roche-Bois Bolton City   1-1
+           La Cure Sylvester SC    v Pamplemousses SC         1-5
+
+▪ Matchday 10
+  Fri Feb 15
+           La Cure Sylvester SC    v AS Rivière du Rempart    0-0
+           Savanne SC              v Cercle de Joachim SC     1-0
+  Sun Mar 24
+           AS Quatre-Bornes        v AS Vacoas-Phoenix        1-1
+  Wed Apr 3
+           AS Port-Louis 2000      v Pamplemousses SC         0-1
+  Fri Apr 12
+           Roche-Bois Bolton City  v Petite Rivière Noire FC  1-1
+
+▪ Matchday 11
+  Fri Feb 22
+           Petite Rivière Noire FC v Cercle de Joachim SC     2-2
+           AS Vacoas-Phoenix       v Roche-Bois Bolton City   0-0
+  Sun Feb 24
+           AS Quatre-Bornes        v La Cure Sylvester SC     0-4
+           Pamplemousses SC        v Savanne SC               4-0
+           AS Rivière du Rempart   v AS Port-Louis 2000       1-0
+
+▪ Matchday 12
+  Fri Mar 1
+           Pamplemousses SC        v Cercle de Joachim SC     0-0
+           La Cure Sylvester SC    v Petite Rivière Noire FC  2-3
+  Sun Mar 3
+           AS Port-Louis 2000      v AS Quatre-Bornes         1-1
+           Roche-Bois Bolton City  v AS Rivière du Rempart    6-0
+           AS Vacoas-Phoenix       v Savanne SC               1-0
+
+▪ Matchday 13
+  Fri Mar 8
+           AS Rivière du Rempart   v Savanne SC               0-1
+           Cercle de Joachim SC    v AS Vacoas-Phoenix        0-0
+  Sun Mar 10
+           Roche-Bois Bolton City  v AS Quatre-Bornes         2-0
+  Sun Apr 14
+           AS Port-Louis 2000      v La Cure Sylvester SC     0-3
+  Mon Apr 15
+           Pamplemousses SC        v Petite Rivière Noire FC  4-1
+
+▪ Matchday 14
+  Wed Mar 13
+           Pamplemousses SC        v AS Quatre-Bornes         5-0
+           Petite Rivière Noire FC v AS Port-Louis 2000       0-1
+  Thu Mar 14
+           Cercle de Joachim SC    v Roche-Bois Bolton City   0-1
+  Fri Mar 15
+           Savanne SC              v La Cure Sylvester SC     2-1
+           AS Rivière du Rempart   v AS Vacoas-Phoenix        1-4
+
+▪ Matchday 15
+  Fri Mar 29
+           Petite Rivière Noire FC v AS Rivière du Rempart    0-1
+           AS Vacoas-Phoenix       v Pamplemousses SC         0-2
+  Sat Mar 30
+           La Cure Sylvester SC    v Roche-Bois Bolton City   0-1
+  Sun Mar 31
+           Savanne SC              v AS Port-Louis 2000       1-1
+           AS Quatre-Bornes        v Cercle de Joachim SC     0-3
+
+▪ Matchday 16
+  Fri Apr 5
+           Savanne SC              v Roche-Bois Bolton City   1-4
+           Petite Rivière Noire FC v AS Quatre-Bornes         3-0
+  Sun Apr 7
+           AS Rivière du Rempart   v Pamplemousses SC         2-4
+           Cercle de Joachim SC    v AS Port-Louis 2000       0-1
+           AS Vacoas-Phoenix       v La Cure Sylvester SC     2-2
+
+▪ Matchday 17
+  Fri Apr 19
+           La Cure Sylvester SC    v Cercle de Joachim SC     0-3
+           AS Quatre-Bornes        v AS Rivière du Rempart    1-5
+  Sat Apr 20
+           Petite Rivière Noire FC v Savanne SC               3-2
+           Roche-Bois Bolton City  v Pamplemousses SC         0-2
+           AS Port-Louis 2000      v AS Vacoas-Phoenix        3-1
+
+▪ Matchday 18
+  Fri Apr 26
+           AS Vacoas-Phoenix       v Petite Rivière Noire FC  4-2
+           Cercle de Joachim SC    v AS Rivière du Rempart    0-0
+  Sat Apr 27
+           Roche-Bois Bolton City  v AS Port-Louis 2000       3-0
+           Pamplemousses SC        v La Cure Sylvester SC     3-1
+           AS Quatre-Bornes        v Savanne SC               0-6
