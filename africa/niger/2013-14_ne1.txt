@@ -1,0 +1,338 @@
+= Niger | Super Ligue 2013/2014
+
+# Date       Sat Dec 07 2013 - Mon Jun 30 2014 (205d)
+# Teams      14
+# Matches    182
+# Source     https://globalsportsarchive.com/en/soccer/competition/ligue-1-orange-2013-2014/3206
+
+
+▪ Matchday 1
+  Sat Dec 7 2013
+           US Gendarmerie Nationale v Kandadji Sport            2-1
+           Urana FC                 v AS Douanes                0-0
+           AS NIGELEC               v Zumunta AC                0-0
+  Sun Dec 8
+           AS FAN                   v Espoir FC                 2-1
+           Akokana FC               v AS GNN                    0-1
+           Sahel SC                 v Alkali Nassara Club       3-1
+  Wed Feb 12 2014
+           Dan Kassawa FC           v Olympic FC                0-0
+
+▪ Matchday 2
+  Tue Dec 10 2013
+           Akokana FC               v AS Douanes                0-1
+  Wed Dec 11
+           Urana FC                 v AS GNN                    1-1
+           Kandadji Sport           v Alkali Nassara Club       2-0
+           US Gendarmerie Nationale v Espoir FC                 1-0
+  Sat Dec 14
+           Sahel SC                 v Dan Kassawa FC            3-0
+           Zumunta AC               v AS FAN                    0-2
+  Sun Dec 15
+           Olympic FC               v AS NIGELEC                0-0
+
+▪ Matchday 3
+  Wed Dec 18
+           AS GNN                   v Olympic FC                1-1
+  Sat Dec 21
+           Alkali Nassara Club      v AS FAN                    0-0
+  Sun Dec 22
+           Espoir FC                v Kandadji Sport            1-1
+           Zumunta AC               v Akokana FC                2-3
+           AS NIGELEC               v Urana FC                  0-0
+  Wed Jan 15 2014
+           AS Douanes               v Sahel SC                  0-0
+  Tue Feb 18
+           Dan Kassawa FC           v US Gendarmerie Nationale  1-1
+
+▪ Matchday 4
+  Thu Dec 26 2013
+           AS NIGELEC               v Akokana FC                1-0
+  Fri Dec 27
+           Sahel SC                 v Zumunta AC                2-1
+  Sat Dec 28
+           Olympic FC               v Alkali Nassara Club       2-1
+           US Gendarmerie Nationale v AS GNN                    0-0
+  Sun Dec 29
+           AS Douanes               v Kandadji Sport            1-1
+           AS FAN                   v Urana FC                  0-0
+  Wed Mar 5 2014
+           Dan Kassawa FC           v Espoir FC                 1-0
+
+▪ Matchday 5
+  Fri Jan 3
+           AS Douanes               v US Gendarmerie Nationale  2-0
+  Sat Jan 4
+           Akokana FC               v Olympic FC                2-0
+           Kandadji Sport           v AS NIGELEC                1-1
+           AS GNN                   v Zumunta AC                0-0
+           Espoir FC                v Alkali Nassara Club       0-0
+  Sun Jan 5
+           Urana FC                 v Sahel SC                  1-0
+           AS FAN                   v Dan Kassawa FC            3-2
+
+▪ Matchday 6
+  Tue Jan 7
+           Urana FC                 v Olympic FC                1-1
+  Wed Jan 8
+           Akokana FC               v Sahel SC                  1-0
+           AS NIGELEC               v Dan Kassawa FC            1-0
+  Sat Jan 11
+           Alkali Nassara Club      v AS Douanes                0-1
+           US Gendarmerie Nationale v Zumunta AC                1-0
+  Sun Jan 12
+           Kandadji Sport           v AS FAN                    2-2
+           Espoir FC                v AS GNN                    2-1
+
+▪ Matchday 7
+  Fri Jan 17
+           AS GNN                   v AS NIGELEC                2-2
+  Sat Jan 18
+           AS FAN                   v US Gendarmerie Nationale  1-0
+           Olympic FC               v Kandadji Sport            1-0
+  Sun Jan 19
+           Alkali Nassara Club      v Urana FC                  0-4
+           Dan Kassawa FC           v Akokana FC                0-2
+           Sahel SC                 v Espoir FC                 1-1
+           Zumunta AC               v AS Douanes                2-2
+
+▪ Matchday 8
+  Wed Jan 22
+           Dan Kassawa FC           v Urana FC                  1-1
+           Alkali Nassara Club      v Akokana FC                1-3
+           AS Douanes               v Espoir FC                 2-0
+  Fri Jan 24
+           Zumunta AC               v Kandadji Sport            4-0
+  Sat Jan 25
+           AS GNN                   v Sahel SC                  1-0
+  Sun Jan 26
+           Olympic FC               v US Gendarmerie Nationale  1-0
+           AS NIGELEC               v AS FAN                    0-0
+
+▪ Matchday 9
+  Fri Jan 31
+           AS FAN                   v Sahel SC                  0-2
+  Sat Feb 1
+           Akokana FC               v Urana FC                  0-0
+           Kandadji Sport           v Dan Kassawa FC            3-2
+           Olympic FC               v Zumunta AC                1-0
+  Sun Feb 2
+           AS Douanes               v AS GNN                    1-1
+           US Gendarmerie Nationale v Alkali Nassara Club       3-1
+  Wed Feb 26
+           Espoir FC                v AS NIGELEC                1-1
+
+▪ Matchday 10
+  Wed Feb 5
+           AS GNN                   v Alkali Nassara Club       3-1
+  Fri Feb 7
+           US Gendarmerie Nationale v Akokana FC                1-1
+  Sat Feb 8
+           Espoir FC                v Olympic FC                0-1
+  Sun Feb 9
+           Urana FC                 v Kandadji Sport            0-0
+           Zumunta AC               v Dan Kassawa FC            5-0
+  Tue Feb 11
+           Sahel SC                 v AS NIGELEC                0-2
+  Tue Feb 18
+           AS Douanes               v AS FAN                    0-0
+
+▪ Matchday 11
+  Wed Feb 12
+           Akokana FC               v Kandadji Sport            1-0
+  Sat Feb 15
+           AS GNN                   v Dan Kassawa FC            4-0
+           Sahel SC                 v US Gendarmerie Nationale  3-4
+           Alkali Nassara Club      v Zumunta AC                1-1
+  Sun Feb 16
+           Urana FC                 v Espoir FC                 0-0
+  Mon Feb 17
+           Olympic FC               v AS FAN                    0-1
+  Sun Mar 9
+           AS NIGELEC               v AS Douanes                0-0
+
+▪ Matchday 12
+  Wed Feb 19
+           Akokana FC               v Espoir FC                 1-1
+  Sat Feb 22
+           Dan Kassawa FC           v Alkali Nassara Club       1-1
+           Kandadji Sport           v Sahel SC                  0-2
+  Sun Feb 23
+           AS FAN                   v AS GNN                    2-1
+           Zumunta AC               v Urana FC                  1-0
+           AS Douanes               v Olympic FC                0-2
+  Tue Feb 25
+           AS NIGELEC               v US Gendarmerie Nationale  1-0
+
+▪ Matchday 13
+  Fri Feb 28
+           US Gendarmerie Nationale v Urana FC                  2-1
+           AS Douanes               v Dan Kassawa FC            0-2
+  Sat Mar 1
+           Espoir FC                v Zumunta AC                0-1
+           AS FAN                   v Akokana FC                4-0
+           Kandadji Sport           v AS GNN                    0-2
+  Sun Mar 2
+           Olympic FC               v Sahel SC                  0-1
+  Mon Mar 10
+           Alkali Nassara Club      v AS NIGELEC                0-1
+
+▪ Matchday 14
+  Sun Mar 16
+           Urana FC                 v US Gendarmerie Nationale  1-1
+           Zumunta AC               v Espoir FC                 1-2
+           AS GNN                   v Kandadji Sport            3-2
+           AS NIGELEC               v Alkali Nassara Club       2-0
+           Akokana FC               v AS FAN                    1-0
+           Dan Kassawa FC           v AS Douanes                0-2
+           Sahel SC                 v Olympic FC                0-0
+
+▪ Matchday 15
+  Sat Mar 22
+           Sahel SC                 v Kandadji Sport            5-0
+           Urana FC                 v Zumunta AC                1-0
+           Alkali Nassara Club      v Dan Kassawa FC            0-1
+  Sun Mar 23
+           Olympic FC               v AS Douanes                2-0
+           Espoir FC                v Akokana FC                0-1
+  Mon Mar 24
+           AS GNN                   v AS FAN                    2-1
+  Tue Mar 25
+           US Gendarmerie Nationale v AS NIGELEC                0-0
+
+▪ Matchday 16
+  Wed Mar 26
+           Kandadji Sport           v Akokana FC                2-5
+  Sat Mar 29
+           US Gendarmerie Nationale v Sahel SC                  2-1
+           Zumunta AC               v Alkali Nassara Club       1-2
+  Sun Mar 30
+           Espoir FC                v Urana FC                  0-1
+           AS FAN                   v Olympic FC                0-1
+           AS Douanes               v AS NIGELEC                0-1
+  Wed Apr 9
+           Dan Kassawa FC           v AS GNN                    0-1
+
+▪ Matchday 17
+  Tue Mar 18
+           Akokana FC               v US Gendarmerie Nationale  3-0
+  Wed Apr 2
+           Kandadji Sport           v Urana FC                  0-1
+  Fri Apr 4
+           AS NIGELEC               v Sahel SC                  1-0
+  Sat Apr 5
+           Dan Kassawa FC           v Zumunta AC                1-1
+           Olympic FC               v Espoir FC                 3-1
+  Sun Apr 6
+           AS FAN                   v AS Douanes                1-0
+  Tue Apr 15
+           Alkali Nassara Club      v AS GNN                    0-2
+
+▪ Matchday 18
+  Sun Apr 20
+           AS GNN                   v AS Douanes                3-1
+           Urana FC                 v Akokana FC                2-0
+           Sahel SC                 v AS FAN                    1-0
+           Alkali Nassara Club      v US Gendarmerie Nationale  1-0
+           AS NIGELEC               v Espoir FC                 1-1
+           Dan Kassawa FC           v Kandadji Sport            0-1
+           Zumunta AC               v Olympic FC                0-0
+
+▪ Matchday 19
+  Sat Apr 26
+           Urana FC                 v Dan Kassawa FC            3-0
+           Espoir FC                v AS Douanes                2-0
+           US Gendarmerie Nationale v Olympic FC                0-2
+  Sun Apr 27
+           Akokana FC               v Alkali Nassara Club       3-0
+           Sahel SC                 v AS GNN                    1-1
+           AS FAN                   v AS NIGELEC                3-3
+  Tue May 13
+           Kandadji Sport           v Zumunta AC                2-0
+
+▪ Matchday 20
+  Tue Apr 29
+           Akokana FC               v Dan Kassawa FC            0-0
+  Wed Apr 30
+           Urana FC                 v Alkali Nassara Club       1-0
+  Sat May 3
+           US Gendarmerie Nationale v AS FAN                    0-2
+           Espoir FC                v Sahel SC                  1-1
+  Sun May 4
+           AS NIGELEC               v AS GNN                    0-0
+           AS Douanes               v Zumunta AC                1-0
+  Wed May 28
+           Kandadji Sport           v Olympic FC                2-1
+
+▪ Matchday 21
+  Fri May 16
+           Zumunta AC               v US Gendarmerie Nationale  1-0
+  Sat May 17
+           AS FAN                   v Kandadji Sport            2-2
+           Dan Kassawa FC           v AS NIGELEC                0-2
+           AS Douanes               v Alkali Nassara Club       6-0
+           AS GNN                   v Espoir FC                 1-0
+  Sun May 18
+           Olympic FC               v Urana FC                  0-0
+           Sahel SC                 v Akokana FC                6-0
+
+▪ Matchday 22
+  Wed May 21
+           Sahel SC                 v Urana FC                  2-1
+           Olympic FC               v Akokana FC                1-1
+  Sat May 24
+           AS NIGELEC               v Kandadji Sport            2-1
+           Zumunta AC               v AS GNN                    0-0
+           Alkali Nassara Club      v Espoir FC                 1-3
+           Dan Kassawa FC           v AS FAN                    2-1
+  Sun May 25
+           US Gendarmerie Nationale v AS Douanes                1-1
+
+▪ Matchday 23
+  Sat May 31
+           Urana FC                 v AS FAN                    0-1
+           AS GNN                   v US Gendarmerie Nationale  0-1
+           AS Douanes               v Kandadji Sport            0-2
+           Espoir FC                v Dan Kassawa FC            1-1
+  Sun Jun 1
+           Akokana FC               v AS NIGELEC                1-1
+           Alkali Nassara Club      v Olympic FC                0-4
+           Zumunta AC               v Sahel SC                  0-0
+
+▪ Matchday 24
+  Wed Jun 4
+           Urana FC                 v AS NIGELEC                0-1
+  Fri Jun 6
+           Sahel SC                 v AS Douanes                0-1
+  Sat Jun 7
+           US Gendarmerie Nationale v Dan Kassawa FC            3-0
+           AS FAN                   v Alkali Nassara Club       5-0
+           Akokana FC               v Zumunta AC                2-0
+  Sun Jun 8
+           Kandadji Sport           v Espoir FC                 0-2
+           Olympic FC               v AS GNN                    1-2
+
+▪ Matchday 25
+  Fri Jun 20
+           AS FAN                   v Zumunta AC                1-2
+  Sat Jun 21
+           Espoir FC                v US Gendarmerie Nationale  1-2
+           AS NIGELEC               v Olympic FC                1-1
+  Sun Jun 22
+           Alkali Nassara Club      v Kandadji Sport            0-3 [awarded]
+           AS Douanes               v Akokana FC                2-1
+           AS GNN                   v Urana FC                  2-0
+           Dan Kassawa FC           v Sahel SC                  3-1
+
+▪ Matchday 26
+  Thu Jun 26
+           AS Douanes               v Urana FC                  3-0
+           Alkali Nassara Club      v Sahel SC                  0-3 [awarded]
+  Sat Jun 28
+           AS GNN                   v Akokana FC                3-0
+  Sun Jun 29
+           Zumunta AC               v AS NIGELEC                0-2
+           Espoir FC                v AS FAN                    1-1
+           Olympic FC               v Dan Kassawa FC            2-1
+  Mon Jun 30
+           Kandadji Sport           v US Gendarmerie Nationale  0-1
